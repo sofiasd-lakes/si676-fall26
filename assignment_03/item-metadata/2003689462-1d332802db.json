@@ -1,0 +1,1931 @@
+{
+  "articles_and_essays": [
+    {
+      "score": 7.4697413,
+      "title": "Posters on the Move",
+      "url": "https://blogs.loc.gov/picturethis/2019/08/posters-on-the-move/"
+    },
+    {
+      "score": 6.1073666,
+      "title": "Scientist and Inventor Thomas Edison",
+      "url": "https://blogs.loc.gov/teachers/2017/02/scientist-and-inventor-thomas-edison/"
+    },
+    {
+      "score": 6.1073666,
+      "title": "Inventions and Discoveries - John Bull and Uncle Sam: Four Centuries of British-American Relations",
+      "url": "https://www.loc.gov/exhibits/british/brit-5.html"
+    },
+    {
+      "score": 6.1073666,
+      "title": "Reason Gallery C - American Treasures at the Library of Congress",
+      "url": "https://www.loc.gov/exhibits/treasures/tr22c.html"
+    },
+    {
+      "score": 6.1073666,
+      "title": "Moving Image Research at the Library of Congress",
+      "url": "https://guides.loc.gov/moving-image-research"
+    }
+  ],
+  "cite_this": {
+    "apa": "(ca. 1896) <cite>Edison's greatest marvel--The Vitascope</cite>. , ca. 1896. New York: Metropolitan Print Company. [Photograph] Retrieved from the Library of Congress, https://www.loc.gov/item/2003689462/.",
+    "chicago": "<cite>Edison's greatest marvel--The Vitascope</cite>. , ca. 1896. New York: Metropolitan Print Company. Photograph. https://www.loc.gov/item/2003689462/.",
+    "mla": "<cite>Edison's greatest marvel--The Vitascope</cite>. New York: Metropolitan Print Company. Photograph. Retrieved from the Library of Congress, &lt;www.loc.gov/item/2003689462/&gt;."
+  },
+  "item": {
+    "_version_": 1870422138897301504,
+    "access_restricted": false,
+    "aka": [
+      "https://www.loc.gov/pictures/item/2003689462/",
+      "http://www.loc.gov/item/2003689462/",
+      "http://www.loc.gov/pictures/item/2003689462/",
+      "https://www.loc.gov/pictures/collection/cph/item/2003689462/",
+      "http://www.loc.gov/pictures/collection/cph/item/2003689462/",
+      "https://hdl.loc.gov/loc.pnp/ppmsc.03761",
+      "https://hdl.loc.gov/loc.pnp/ppmsc.03761",
+      "https://hdl.loc.gov/loc.pnp/ppmsca.05943",
+      "https://hdl.loc.gov/loc.pnp/ppmsca.05943",
+      "https://hdl.loc.gov/loc.pnp/cph.3b52803",
+      "https://hdl.loc.gov/loc.pnp/cph.3b52803",
+      "https://hdl.loc.gov/loc.pnp/cph.3b52607",
+      "https://hdl.loc.gov/loc.pnp/cph.3b52607",
+      "https://hdl.loc.gov/loc.pnp/cph.3a40082",
+      "https://hdl.loc.gov/loc.pnp/cph.3a40082",
+      "https://hdl.loc.gov/loc.pnp/cph.3a34013",
+      "https://hdl.loc.gov/loc.pnp/cph.3a34013",
+      "http://www.loc.gov/resource/ppmsc.03761/",
+      "http://www.loc.gov/resource/ppmsca.05943/",
+      "http://www.loc.gov/resource/cph.3b52803/",
+      "http://www.loc.gov/resource/cph.3b52607/",
+      "http://www.loc.gov/resource/cph.3a40082/",
+      "http://www.loc.gov/resource/cph.3a34013/",
+      "http://lccn.loc.gov/2003689462",
+      "https://search.catalog.loc.gov/instances/fc8d62ea-21d5-52f8-ae61-f6f02953645b"
+    ],
+    "call_number": "POS - MOT. PIC. - 1896 .V58, no. 1 (C size) [P&P] POS - MOT. PIC. - 1896 .V58, no. 1a Another impression.",
+    "campaigns": [],
+    "control_number": "",
+    "created": "2026-07-07T05:49:47Z",
+    "created_published": [
+      "New York : Metropolitan Print Company, c1896."
+    ],
+    "created_published_date": "c1896.",
+    "date": "1896",
+    "dates": [
+      {
+        "1896": "https://www.loc.gov/search/?dates=1896/1896&fo=json"
+      }
+    ],
+    "description": [
+      "1 print (poster) : lithograph, color ; 73 x 97 cm. | Motion picture poster for \"Edison's greatest marvel--The Vitascope\" show movie audience watching large screen with woman dancing on screen and others in background watching."
+    ],
+    "digital_id": [
+      "ppmsc 03761 https://hdl.loc.gov/loc.pnp/ppmsc.03761",
+      "ppmsca 05943 https://hdl.loc.gov/loc.pnp/ppmsca.05943",
+      "cph 3b52803 https://hdl.loc.gov/loc.pnp/cph.3b52803",
+      "cph 3b52607 https://hdl.loc.gov/loc.pnp/cph.3b52607",
+      "cph 3a40082 https://hdl.loc.gov/loc.pnp/cph.3a40082",
+      "cph 3a34013 https://hdl.loc.gov/loc.pnp/cph.3a34013"
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2026-07-11T12:38:11.625Z",
+    "extract_urls": [
+      "http://www.loc.gov/pictures/collection/cph/item/2003689462/#cph",
+      "http://lccn.loc.gov/2003689462#catalog-split-08"
+    ],
+    "format": [
+      {
+        "photo, print, drawing": "https://www.loc.gov/search/?fa=original_format:photo,+print,+drawing&fo=json"
+      }
+    ],
+    "format_headings": [
+      "Lithographs--Color--1890-1900.",
+      "Motion picture posters--American--1890-1900.",
+      "Posters--American--1890-1900."
+    ],
+    "genre": [
+      "Motion picture posters--American--1890-1900",
+      "Posters--American--1890-1900",
+      "Lithographs--Color--1890-1900"
+    ],
+    "group": [
+      "cph",
+      "catalog-split-08",
+      "catalog",
+      "miscellaneous-items-high-demand",
+      "main-catalog-split-08"
+    ],
+    "hassegments": false,
+    "id": "http://www.loc.gov/item/2003689462/",
+    "image_url": [
+      "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03700/03761_150px.jpg#h=113&w=150",
+      "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03700/03761t.gif#h=113&w=150",
+      "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03700/03761r.jpg#h=484&w=640",
+      "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03700/03761v.jpg#h=774&w=1024"
+    ],
+    "index": 1,
+    "item": {
+      "call_number": "POS - MOT. PIC. - 1896 .V58, no. 1 (C size) [P&P] POS - MOT. PIC. - 1896 .V58, no. 1a Another impression.",
+      "control_number": "2003689462",
+      "created": "2026-07-07T05:49:47Z",
+      "created_published": "New York : Metropolitan Print Company, c1896.",
+      "created_published_date": "c1896.",
+      "date": "c1896.",
+      "digital_id": [
+        "ppmsc 03761 https://hdl.loc.gov/loc.pnp/ppmsc.03761",
+        "ppmsca 05943 https://hdl.loc.gov/loc.pnp/ppmsca.05943",
+        "cph 3b52803 https://hdl.loc.gov/loc.pnp/cph.3b52803",
+        "cph 3b52607 https://hdl.loc.gov/loc.pnp/cph.3b52607",
+        "cph 3a40082 https://hdl.loc.gov/loc.pnp/cph.3a40082",
+        "cph 3a34013 https://hdl.loc.gov/loc.pnp/cph.3a34013"
+      ],
+      "display_offsite": true,
+      "format": [
+        "still image"
+      ],
+      "formats": [
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=format&q=Lithographs--Color--1890-1900.&co=cph",
+          "title": "Lithographs--Color--1890-1900."
+        },
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=format&q=Motion%20picture%20posters--American--1890-1900.&co=cph",
+          "title": "Motion picture posters--American--1890-1900."
+        },
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=format&q=Posters--American--1890-1900.&co=cph",
+          "title": "Posters--American--1890-1900."
+        }
+      ],
+      "genre": [
+        "Motion picture posters--American--1890-1900",
+        "Posters--American--1890-1900",
+        "Lithographs--Color--1890-1900"
+      ],
+      "id": "2003689462",
+      "language": [
+        "eng"
+      ],
+      "link": "https://www.loc.gov/pictures/item/2003689462/",
+      "marc": "https://www.loc.gov/pictures/item/2003689462/marc/",
+      "medium": [
+        "1 print (poster) : lithograph, color ; 73 x 97 cm."
+      ],
+      "medium_brief": "1 print (poster) :",
+      "mediums": [
+        "1 print (poster) : lithograph, color ; 73 x 97 cm."
+      ],
+      "modified": "2026-07-07T05:50:36Z",
+      "notes": [
+        "29057B U.S. Copyright Office.",
+        "Title from item.",
+        "Copyright 1896 by Raff & Gammon.",
+        "No. 29057B2.",
+        "No. 1. Published in: The tradition of technology : Landmarks of Western technology ... / Leonard C. Bruno. Washington, D.C. : Library of Congress, 1995, p. 250.",
+        "No. 1. Published in: Eyes of the nation : a visual history of the United States / Vincent Virga and curators of the Library of Congress ; historical commentary by Alan Brinkley. New York : Knopf, 1997.",
+        "Conserved; 002183.8, 002196.24, etc 1976 Library of Congress Conservation Division. For treatment information, contact the Preservation Directorate. https://ask.loc.gov/preservation pda",
+        "No. 1a. Exhibited: On the Edge of Your Seat: Popular Theater and Film in Early 20th Century American Art, Weisman Art Museum, University of Minnesota, Minneapolis, 2002-03.",
+        "No. 1a. Exhibited: \"Moving Pictures : The Un-easy Relationship between American Art and Early Film\" at the Williams College of Art, MA, and other venues, 2005-2007.",
+        "No. 1a. Exhibited: \"Goddesses in the Machine: Fashion in American Silent Film\" at the Bard Graduate Center, 18 West 86th Street\nNew York, NY 10024, September 18, 2026 - January 3, 2027."
+      ],
+      "raw_collections": [
+        "00",
+        "1",
+        "1a",
+        "9",
+        "cph",
+        "diof",
+        "exh",
+        "flickrmovies",
+        "l4340",
+        "l4491",
+        "l5397",
+        "pp"
+      ],
+      "repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print",
+      "reproduction_number": "LC-DIG-ppmsc-03761 (digital file from original item)\nLC-DIG-ppmsca-05943 (digital file from original print, no. 1a, post-conservation)\nLC-USZC4-1297 (color film copy transparency of no. 1a, pre-conservation)\nLC-USZC4-1102 (color film copy transparency of no. 1)\nLC-USZ62-39741 (b&w film copy neg. of no. 1)\nLC-USZ62-33505 (b&w film copy neg. of no. 1)",
+      "resource_links": [
+        "https://hdl.loc.gov/loc.pnp/ppmsc.03761",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.05943",
+        "https://hdl.loc.gov/loc.pnp/cph.3b52803",
+        "https://hdl.loc.gov/loc.pnp/cph.3b52607",
+        "https://hdl.loc.gov/loc.pnp/cph.3a40082",
+        "https://hdl.loc.gov/loc.pnp/cph.3a34013"
+      ],
+      "rights_advisory": "No known restrictions on publication.",
+      "rights_information": "No known restrictions on publication.",
+      "service_low": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03700/03761_150px.jpg",
+      "service_medium": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03700/03761r.jpg",
+      "sort_date": "1896",
+      "source_created": "2003-12-02T00:00:00Z",
+      "source_modified": "2026-07-02T16:33:23Z",
+      "subject_headings": [
+        "Edison, Thomas A.--(Thomas Alva),--1847-1931--Associated objects.",
+        "Motion picture theaters--1890-1900.",
+        "Motion picture devices--1890-1900.",
+        "Advertisements--1890-1900."
+      ],
+      "subjects": [
+        "Edison, Thomas A.--(Thomas Alva),--1847-1931--Associated objects",
+        "Motion picture theaters--1890-1900",
+        "Motion picture devices--1890-1900",
+        "Advertisements--1890-1900"
+      ],
+      "summary": "Motion picture poster for \"Edison's greatest marvel--The Vitascope\" show movie audience watching large screen with woman dancing on screen and others in background watching.",
+      "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03700/03761_150px.jpg",
+      "title": "Edison's greatest marvel--The Vitascope"
+    },
+    "language": [
+      "english"
+    ],
+    "languages": [
+      {
+        "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "2003689462",
+    "link": "https://www.loc.gov/pictures/item/2003689462/",
+    "marc": "https://www.loc.gov/pictures/item/2003689462/marc/",
+    "medium": [
+      "1 print (poster) : lithograph, color ; 73 x 97 cm."
+    ],
+    "medium_brief": "1 print (poster) :",
+    "mime_type": [
+      "image/gif",
+      "image/jpg",
+      "image/tif"
+    ],
+    "modified": "2026-07-07T05:50:36Z",
+    "notes": [
+      "29057B U.S. Copyright Office.",
+      "Title from item.",
+      "Copyright 1896 by Raff & Gammon.",
+      "No. 29057B2.",
+      "No. 1. Published in: The tradition of technology : Landmarks of Western technology ... / Leonard C. Bruno. Washington, D.C. : Library of Congress, 1995, p. 250.",
+      "No. 1. Published in: Eyes of the nation : a visual history of the United States / Vincent Virga and curators of the Library of Congress ; historical commentary by Alan Brinkley. New York : Knopf, 1997.",
+      "Conserved; 002183.8, 002196.24, etc 1976 Library of Congress Conservation Division. For treatment information, contact the Preservation Directorate. https://ask.loc.gov/preservation pda",
+      "No. 1a. Exhibited: On the Edge of Your Seat: Popular Theater and Film in Early 20th Century American Art, Weisman Art Museum, University of Minnesota, Minneapolis, 2002-03.",
+      "No. 1a. Exhibited: \"Moving Pictures : The Un-easy Relationship between American Art and Early Film\" at the Williams College of Art, MA, and other venues, 2005-2007.",
+      "No. 1a. Exhibited: \"Goddesses in the Machine: Fashion in American Silent Film\" at the Bard Graduate Center, 18 West 86th Street\nNew York, NY 10024, September 18, 2026 - January 3, 2027."
+    ],
+    "number": [
+      "sheet",
+      "online resource",
+      "2026-07-02t16:33:23",
+      "2003689462"
+    ],
+    "number_carrier_type": [
+      "sheet",
+      "online resource"
+    ],
+    "number_lccn": [
+      "2003689462"
+    ],
+    "number_source_modified": [
+      "2026-07-02t16:33:23"
+    ],
+    "online_format": [
+      "image"
+    ],
+    "original_format": [
+      "photo, print, drawing"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/2003689462/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/2003689462/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/2003689462/dc"
+      }
+    ],
+    "partof": [
+      {
+        "count": 1163601,
+        "title": "prints and photographs division",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+and+photographs+division&fo=json"
+      },
+      {
+        "count": 1902686,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "raw_collections": [
+      "00",
+      "1",
+      "1a",
+      "9",
+      "cph",
+      "diof",
+      "exh",
+      "flickrmovies",
+      "l4340",
+      "l4491",
+      "l5397",
+      "pp"
+    ],
+    "related": {
+      "neighbors": "https://www.loc.gov/pictures/related/?&co=cph&pk=2003689462&st=gallery&sb=call_number#focus"
+    },
+    "repository": [
+      "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print"
+    ],
+    "reproduction_number": "LC-DIG-ppmsc-03761 (digital file from original item)\nLC-DIG-ppmsca-05943 (digital file from original print, no. 1a, post-conservation)\nLC-USZC4-1297 (color film copy transparency of no. 1a, pre-conservation)\nLC-USZC4-1102 (color film copy transparency of no. 1)\nLC-USZ62-39741 (b&w film copy neg. of no. 1)\nLC-USZ62-33505 (b&w film copy neg. of no. 1)",
+    "reproductions": [],
+    "resource_links": [
+      "https://hdl.loc.gov/loc.pnp/ppmsc.03761",
+      "https://hdl.loc.gov/loc.pnp/ppmsca.05943",
+      "https://hdl.loc.gov/loc.pnp/cph.3b52803",
+      "https://hdl.loc.gov/loc.pnp/cph.3b52607",
+      "https://hdl.loc.gov/loc.pnp/cph.3a40082",
+      "https://hdl.loc.gov/loc.pnp/cph.3a34013"
+    ],
+    "resources": [
+      {
+        "caption": "digital file from original item",
+        "files": 1,
+        "image": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03700/03761_150px.jpg",
+        "url": "https://www.loc.gov/resource/ppmsc.03761/"
+      },
+      {
+        "caption": "digital file from original print no. 1a, post-conservation",
+        "files": 1,
+        "image": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/05900/05943_150px.jpg",
+        "url": "https://www.loc.gov/resource/ppmsca.05943/"
+      },
+      {
+        "caption": "digital file from color film copy transparency of no. 1a, pre-conservation",
+        "files": 1,
+        "image": "https://tile.loc.gov/storage-services/service/pnp/cph/3b50000/3b52000/3b52800/3b52803_150px.jpg",
+        "url": "https://www.loc.gov/resource/cph.3b52803/"
+      },
+      {
+        "caption": "digital file from color film copy transparency of no. 1",
+        "files": 1,
+        "image": "https://tile.loc.gov/storage-services/service/pnp/cph/3b50000/3b52000/3b52600/3b52607_150px.jpg",
+        "url": "https://www.loc.gov/resource/cph.3b52607/"
+      },
+      {
+        "caption": "digital file from b&w film copy neg. LC-USZ62-39741 of no. 1",
+        "files": 1,
+        "image": "https://tile.loc.gov/storage-services/service/pnp/cph/3a40000/3a40000/3a40000/3a40082_150px.jpg",
+        "url": "https://www.loc.gov/resource/cph.3a40082/"
+      },
+      {
+        "caption": "digital file from b&w film copy neg. LC-USZ62-33505 of no. 1",
+        "files": 1,
+        "image": "https://tile.loc.gov/storage-services/service/pnp/cph/3a30000/3a34000/3a34000/3a34013_150px.jpg",
+        "url": "https://www.loc.gov/resource/cph.3a34013/"
+      }
+    ],
+    "rights": [],
+    "rights_advisory": "No known restrictions on publication.",
+    "rights_information": "No known restrictions on publication.",
+    "score": 18.511093,
+    "shard": "00",
+    "shelf_id": "POS - MOT. PIC. - 1896 .V58, no. 1 (C size) [P&P] POS - MOT. PIC. - 1896 .V58, no. 1a Another impression.",
+    "site": [
+      "pictures",
+      "catalog"
+    ],
+    "sort_date": "1896",
+    "source_created": "2003-12-02T00:00:00Z",
+    "source_modified": "2000-01-01T12:00:00Z",
+    "subject": [
+      "advertisements",
+      "motion picture posters",
+      "associated objects",
+      "motion picture devices",
+      "lithographs",
+      "posters",
+      "american",
+      "color",
+      "edison, thomas a.",
+      "motion picture theaters",
+      "thomas alva)"
+    ],
+    "subject_headings": [
+      "Edison, Thomas A.--(Thomas Alva),--1847-1931--Associated objects",
+      "Motion picture theaters--1890-1900",
+      "Motion picture devices--1890-1900",
+      "Advertisements--1890-1900"
+    ],
+    "subjects": [
+      {
+        "advertisements": "https://www.loc.gov/search/?fa=subject:advertisements&fo=json"
+      },
+      {
+        "american": "https://www.loc.gov/search/?fa=subject:american&fo=json"
+      },
+      {
+        "associated objects": "https://www.loc.gov/search/?fa=subject:associated+objects&fo=json"
+      },
+      {
+        "color": "https://www.loc.gov/search/?fa=subject:color&fo=json"
+      },
+      {
+        "edison, thomas a.": "https://www.loc.gov/search/?fa=subject:edison,+thomas+a.&fo=json"
+      },
+      {
+        "lithographs": "https://www.loc.gov/search/?fa=subject:lithographs&fo=json"
+      },
+      {
+        "motion picture devices": "https://www.loc.gov/search/?fa=subject:motion+picture+devices&fo=json"
+      },
+      {
+        "motion picture posters": "https://www.loc.gov/search/?fa=subject:motion+picture+posters&fo=json"
+      },
+      {
+        "motion picture theaters": "https://www.loc.gov/search/?fa=subject:motion+picture+theaters&fo=json"
+      },
+      {
+        "posters": "https://www.loc.gov/search/?fa=subject:posters&fo=json"
+      },
+      {
+        "thomas alva)": "https://www.loc.gov/search/?fa=subject:thomas+alva%29&fo=json"
+      }
+    ],
+    "summary": "Motion picture poster for \"Edison's greatest marvel--The Vitascope\" show movie audience watching large screen with woman dancing on screen and others in background watching.",
+    "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03700/03761_150px.jpg",
+    "timestamp": "2026-07-11T12:39:14.584Z",
+    "title": "Edison's greatest marvel--The Vitascope",
+    "type": [
+      "still image"
+    ],
+    "unrestricted": true,
+    "url": "https://www.loc.gov/item/2003689462/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2002712197",
+        "http://www.loc.gov/resource/cph.3b49627/",
+        "https://hdl.loc.gov/loc.pnp/cph.3b49627",
+        "http://www.loc.gov/item/2002712197/",
+        "https://www.loc.gov/pictures/item/2002712197/",
+        "http://www.loc.gov/pictures/item/2002712197/",
+        "https://www.loc.gov/pictures/collection/pos/item/2002712197/",
+        "http://www.loc.gov/pictures/collection/pos/item/2002712197/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "glenny, alice russell"
+      ],
+      "date": "1895-01-01",
+      "dates": [
+        "1895"
+      ],
+      "description": [
+        "Woman, head-and-shoulders portrait, facing front, with roses in her hair and a ribbon encircling her head."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2020-09-19T11:18:37.162Z",
+      "group": [
+        "awhbib",
+        "pos",
+        "catalog-split-15",
+        "catalog",
+        "american-womens-history",
+        "artist-posters",
+        "main-catalog-split-15",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2002712197/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b49000/3b49600/3b49627_150px.jpg#h=150&w=92",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b49000/3b49600/3b49627t.gif#h=150&w=92",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b49000/3b49600/3b49627r.jpg#h=640&w=393"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "new york",
+        "buffalo"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2014-01-28t09:09:43",
+        "2002712197",
+        "http://www.loc.gov/item/2002712197",
+        "http://www.loc.gov/item/12848471"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "american women: a gateway to library of congress resources for the study of women's history and culture in the united states",
+        "prints and photographs division",
+        "posters: artist posters",
+        "prints & photographs online catalog (library of congress)",
+        "catalog"
+      ],
+      "score": 36.862453,
+      "shelf_id": "POS - US .G593, no. 1",
+      "site": [
+        "catalog",
+        "pictures"
+      ],
+      "subject": [
+        "women",
+        "advertisements",
+        "lithographs",
+        "new york (state)",
+        "buffalo",
+        "posters",
+        "newspapers",
+        "american",
+        "color",
+        "portrait prints"
+      ],
+      "timestamp": "2022-12-10T04:46:15.761Z",
+      "title": "Women's edition (Buffalo) Courier",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2002712197/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/93513098/",
+        "https://hdl.loc.gov/loc.pnp/cph.3d01858",
+        "http://www.loc.gov/resource/cph.3d01858/",
+        "https://hdl.loc.gov/loc.pnp/cph.3b52933",
+        "http://lccn.loc.gov/93513098",
+        "http://www.loc.gov/resource/cph.3b52933/",
+        "https://www.loc.gov/pictures/item/93513098/",
+        "http://www.loc.gov/pictures/item/93513098/",
+        "https://www.loc.gov/pictures/collection/pos/item/93513098/",
+        "http://www.loc.gov/pictures/collection/pos/item/93513098/"
+      ],
+      "campaigns": [],
+      "date": "1896-01-01",
+      "dates": [
+        "1896"
+      ],
+      "description": [
+        "Woman holding lily."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2020-09-22T11:25:53.599Z",
+      "group": [
+        "awhbib",
+        "pos",
+        "catalog-split-06",
+        "catalog",
+        "american-womens-history",
+        "artist-posters",
+        "main-catalog-split-06",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/93513098/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b50000/3b52000/3b52900/3b52933_150px.jpg#h=150&w=107",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b50000/3b52000/3b52900/3b52933t.gif#h=150&w=107",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b50000/3b52000/3b52900/3b52933r.jpg#h=640&w=457"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2017-10-15t12:55:17",
+        "http://www.loc.gov/item/11624015",
+        "http://www.loc.gov/item/93513098",
+        "93513098"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "american women: a gateway to library of congress resources for the study of women's history and culture in the united states",
+        "prints and photographs division",
+        "posters: artist posters",
+        "prints & photographs online catalog (library of congress)",
+        "catalog"
+      ],
+      "score": 30.850193,
+      "shelf_id": "POS - US .D49, no. 5",
+      "site": [
+        "catalog",
+        "pictures"
+      ],
+      "subject": [
+        "lilies",
+        "women",
+        "advertisements",
+        "lithographs",
+        "easter",
+        "newspapers",
+        "american",
+        "color",
+        "book & magazine posters"
+      ],
+      "timestamp": "2022-12-10T04:46:40.769Z",
+      "title": "The New York Times. Easter. The model of decent and dignified journalism",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/93513098/"
+    },
+    {
+      "access_restricted": true,
+      "aka": [
+        "http://www.loc.gov/resource/ds.11735/",
+        "http://www.loc.gov/item/2002719208/",
+        "http://lccn.loc.gov/2002719208",
+        "https://hdl.loc.gov/loc.pnp/ds.11735",
+        "https://www.loc.gov/pictures/item/2002719208/",
+        "http://www.loc.gov/pictures/item/2002719208/",
+        "https://www.loc.gov/pictures/collection/pos/item/2002719208/",
+        "http://www.loc.gov/pictures/collection/pos/item/2002719208/",
+        "https://hdl.loc.gov/loc.pnp/ds.11735"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "binder, joseph"
+      ],
+      "date": "1939",
+      "dates": [
+        "1939"
+      ],
+      "description": [
+        "Poster shows the trylon and the perisphere, symbols of the World's Fair, with skyscrapers, airplanes flying in formation, and search lights."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-04-24T19:53:01.698Z",
+      "group": [
+        "cosmos/catalog",
+        "pos",
+        "catalog-split-15",
+        "catalog",
+        "cosmos-with-carl-sagan-catalog",
+        "artist-posters",
+        "main-catalog-split-15",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2002719208/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ds/11700/11735_150px.jpg#h=150&w=103"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "new york"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/12903271",
+        "sheet",
+        "2002719208",
+        "http://www.loc.gov/item/2002719208",
+        "2018-03-26t11:49:10",
+        "2022-08-18t14:15:12"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "prints and photographs division",
+        "posters: artist posters",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "finding our place in the cosmos: from galileo to sagan and beyond"
+      ],
+      "score": 28.784744,
+      "shelf_id": "POS - US .B552, no. 10",
+      "site": [
+        "catalog",
+        "pictures"
+      ],
+      "subject": [
+        "new york world's fair",
+        "new york, n.y.)",
+        "lithographs",
+        "new york (state)",
+        "posters",
+        "american",
+        "color",
+        "exhibitions",
+        "new york"
+      ],
+      "timestamp": "2023-04-24T19:54:47.129Z",
+      "title": "New York World's Fair, the world of tomorrow, 1939",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2002719208/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/collections/performing-arts-posters/about-this-collection/",
+        "http://www.loc.gov/collections/var/",
+        "https://lccn.loc.gov/95861315",
+        "https://www.loc.gov/item/95861315",
+        "http://lccn.loc.gov/95861315",
+        "http://www.loc.gov/item/95861315/",
+        "https://search.catalog.loc.gov/instances/64e9735f-91b7-58a8-b7ee-258307373b5f",
+        "https://hdl.loc.gov/loc.pnp/pp.var"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "a.s. seer print",
+        "strobridge & co. lith",
+        "u.s. printing co",
+        "u.s. lithograph co",
+        "metropolitan litho. studio",
+        "courier litho. co",
+        "h.c. miner litho. co"
+      ],
+      "count": 2100,
+      "date": "1850",
+      "dates": [
+        "[1840 TO 1936]",
+        "1850"
+      ],
+      "description": [
+        "Contains approximately 2,100 posters in the online Performing Arts Posters category represent the entire contents of three collections: the Magic Poster Collection, the Minstrel Poster Collection, and the Theatrical Poster Collection."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-05T06:23:33.682Z",
+      "group": [
+        "collections-portal"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/collections/performing-arts-posters/about-this-collection/",
+      "image_url": [
+        "https://www.loc.gov/static/collections/performing-arts-posters/500_500.jpg"
+      ],
+      "index": 4,
+      "items": "https://www.loc.gov/collections/performing-arts-posters/",
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "number": [
+        "http://www.loc.gov/item/11666277",
+        "2025-06-06t17:51:12.200000",
+        "sheet",
+        "95861315",
+        "http://www.loc.gov/item/95861315"
+      ],
+      "original_format": [
+        "collection",
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "prints and photographs division",
+        "posters: performing arts posters",
+        "digital collections"
+      ],
+      "score": 28.784744,
+      "shelf_id": "~/collections/performing-arts-posters/about-this-collection/",
+      "subject": [
+        "arts and culture",
+        "photographs, prints & posters",
+        "theater and dance",
+        "stock posters",
+        "strobridge & co. lith",
+        "u.s. printing co",
+        "lithographs",
+        "posters",
+        "photomechanical prints",
+        "group portraits",
+        "theater",
+        "american",
+        "color",
+        "theatrical posters",
+        "performing arts",
+        "portrait prints",
+        "woodcuts",
+        "comedies"
+      ],
+      "timestamp": "2026-12-05T08:57:47.978Z",
+      "title": "Posters: Performing Arts Posters",
+      "type": [
+        "collection"
+      ],
+      "url": "https://www.loc.gov/collections/performing-arts-posters/about-this-collection/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2004673467/",
+        "http://www.loc.gov/item/2004673467/",
+        "http://www.loc.gov/pictures/item/2004673467/",
+        "https://www.loc.gov/pictures/collection/pos/item/2004673467/",
+        "http://www.loc.gov/pictures/collection/pos/item/2004673467/",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.05942",
+        "https://hdl.loc.gov/loc.pnp/ppmsc.03519",
+        "https://hdl.loc.gov/loc.pnp/cph.3b09701",
+        "http://www.loc.gov/resource/ppmsc.03519/",
+        "http://www.loc.gov/resource/ppmsca.05942/",
+        "http://www.loc.gov/resource/cph.3b09701/",
+        "http://lccn.loc.gov/2004673467"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "courier company"
+      ],
+      "date": "1898-01-01",
+      "dates": [
+        "1898"
+      ],
+      "description": [
+        "1 print (poster) : lithograph. | Motion picture poster for \"Lyman H. Howe's new marvels in moving pictures\" shows people watching a motion picture in a theater of a battle at sea during the Spanish-American War; includes insert of head-and-shoulders portrait of Lyman H. Howe in upper left corner."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T22:02:50.624Z",
+      "group": [
+        "pos",
+        "catalog-split-07",
+        "catalog",
+        "artist-posters",
+        "main-catalog-split-07",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2004673467/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03500/03519_150px.jpg#h=150&w=110",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03500/03519t.gif#h=150&w=110",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03500/03519r.jpg#h=640&w=470",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03500/03519v.jpg#h=1024&w=752"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2018-11-09t11:22:45",
+        "2004673467",
+        "http://www.loc.gov/item/13683502"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "prints and photographs division",
+        "posters: artist posters",
+        "prints & photographs online catalog (library of congress)",
+        "catalog"
+      ],
+      "score": 26.868492,
+      "shelf_id": "POS - MOT. PIC. - 1898 .H65, no. 2 (C size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "battleships",
+        "motion picture posters",
+        "lithographs",
+        "spanish-american war",
+        "naval warfare",
+        "american",
+        "motion picture theaters",
+        "motion pictures",
+        "color",
+        "howe, lyman h.",
+        "united states",
+        "portrait prints"
+      ],
+      "timestamp": "2022-04-23T07:48:28.007Z",
+      "title": "Lyman H. Howe's new marvels in moving pictures",
+      "url": "https://www.loc.gov/item/2004673467/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2007676115/",
+        "http://www.loc.gov/item/2007676115/",
+        "http://www.loc.gov/pictures/item/2007676115/",
+        "https://www.loc.gov/pictures/collection/cph/item/2007676115/",
+        "http://www.loc.gov/pictures/collection/cph/item/2007676115/",
+        "http://www.loc.gov/resource/ppmsc.03750/",
+        "http://www.loc.gov/resource/cph.3g13512/",
+        "https://hdl.loc.gov/loc.pnp/cph.3g13512",
+        "https://hdl.loc.gov/loc.pnp/ppmsc.03750",
+        "http://lccn.loc.gov/2007676115"
+      ],
+      "campaigns": [],
+      "date": "1913-01-01",
+      "dates": [
+        "1913"
+      ],
+      "description": [
+        "1 print : lithograph, color ; 76 x 58 cm. | Advertising poster for Thomas Edison's kinetoscope films shows in the background, a boardwalk visible on the horizon; in the foreground, two women are perched on a rock in the ocean, they are wearing turn-of-the-century bathing costumes; one of the women is waving a white handkerchief."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-08-26T04:26:44.386Z",
+      "group": [
+        "cph",
+        "catalog-split-03",
+        "catalog",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-03",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2007676115/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03700/03750_150px.jpg#h=150&w=113",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03700/03750t.gif#h=150&w=113",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03700/03750r.jpg#h=640&w=483",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03700/03750v.jpg#h=1024&w=772"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2007676115",
+        "2020-07-09t11:01:32",
+        "http://www.loc.gov/item/14712501"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "miscellaneous items in high demand"
+      ],
+      "score": 26.666674,
+      "shelf_id": "Unprocessed in PR 13 CN 2000:057 [item] [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "advertisements",
+        "motion picture posters",
+        "lithographs",
+        "american",
+        "color",
+        "bathing beauties"
+      ],
+      "timestamp": "2022-05-02T04:24:40.516Z",
+      "title": "The Pastime moving picture show",
+      "url": "https://www.loc.gov/item/2007676115/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "cph",
+      "catalog-split-08",
+      "catalog",
+      "miscellaneous-items-high-demand",
+      "main-catalog-split-08",
+      "awhbib",
+      "pos",
+      "catalog-split-15",
+      "american-womens-history",
+      "artist-posters",
+      "main-catalog-split-15",
+      "main-catalog",
+      "catalog-split-06",
+      "main-catalog-split-06",
+      "cosmos/catalog",
+      "cosmos-with-carl-sagan-catalog",
+      "collections-portal",
+      "catalog-split-07",
+      "main-catalog-split-07",
+      "catalog-split-03",
+      "main-catalog-split-03",
+      "paprika-gdc",
+      "nsr",
+      "national-screening-room",
+      "catalog-split-13",
+      "main-catalog-split-13",
+      "catalog-split-04",
+      "main-catalog-split-04"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 25,
+    "delimiter": null,
+    "digital_id": null,
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 4.224953651428223,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": "2003689462/",
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/item/2003689462/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ]
+    },
+    "request_url": "https://www.loc.gov/item/2003689462/?fo=json",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "shards": [
+      "00"
+    ],
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": null,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "layouts/item/layout",
+    "timestamp": 1796498854.1590402,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "related": {
+    "group_record": null,
+    "lot_link": null,
+    "neighbors": "https://www.loc.gov/pictures/related/?&co=cph&pk=2003689462&st=gallery&sb=call_number#focus",
+    "survey_link": null
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/91740527",
+        "http://www.loc.gov/item/91740527/",
+        "http://www.loc.gov/resource/gdc.gdcarpl-96358/",
+        "http://www.loc.gov/resource/gdc.gdcarpl-96943/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "hingle, pat",
+        "gertrude clarke whittall poetry and literature fund",
+        "archive of recorded poetry and literature (library of congress)"
+      ],
+      "date": "1984",
+      "dates": [
+        "1984"
+      ],
+      "description": [
+        "A one-man drama in which actor Pat Hingle as an aging Mr. Edison reflects on his life and work."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-04-30T06:05:30.519Z",
+      "group": [
+        "paprika-gdc",
+        "catalog-split-03",
+        "catalog",
+        "main-catalog-split-03"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/91740527/",
+      "image_url": [],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "audio/mpeg"
+      ],
+      "number": [
+        "91740527",
+        "1992-04-20t16:55:09.400000"
+      ],
+      "online_format": [
+        "audio"
+      ],
+      "original_format": [
+        "sound recording"
+      ],
+      "partof": [
+        "catalog",
+        "archive of recorded poetry and literature"
+      ],
+      "score": 19.40469,
+      "shelf_id": "https://repo.loc.gov/access/public/gdc/gdcarpl-96358/.resource.json",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "drama",
+        "edison, thomas a.",
+        "thomas alva)"
+      ],
+      "timestamp": "2025-04-30T06:11:31.689Z",
+      "title": "Thomas Edison, reflections of a genius",
+      "type": [
+        "sound recording-nonmusical"
+      ],
+      "url": "https://www.loc.gov/item/91740527/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/00694140",
+        "http://www.loc.gov/item/00694140/",
+        "https://search.catalog.loc.gov/instances/ad225f54-a30c-54c3-b788-c205bc9200c9",
+        "https://hdl.loc.gov/loc.mbrsmi/ntscrm.00016611",
+        "http://www.loc.gov/resource/ntscrm.00016611/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "brower, robert",
+        "edison collection (library of congress)",
+        "turbett, ben",
+        "fulton, helen",
+        "o'malley, pat",
+        "thomas a. edison, inc",
+        "king, carleton s."
+      ],
+      "date": "1915",
+      "dates": [
+        "1915"
+      ],
+      "description": [
+        "Herbert McLean, Sr. has two adult sons, Herbert Jr., and Jack. He is also the guardian of a young woman, Marjorie. Jack is good and generous, but Herbert Sr. favors Herbert Jr. Jack and Marjorie share a love of music. She is a pianist and he is a violinist. They are playing a duet when Herbert Jr. enters the house. He spends a few minutes with his father, long enough to accuse his brother of some financial transgression that was probably his own. He then interrupts the musical performance to tell his brother that their father wants to speak to him. While Jack is out of the room being scolded for something he didn't do, Herbert, Jr. presents Marjorie with flowers and a bracelet. Jack returns to see that Herbert Jr. is courting Marjorie. He smiles indulgently and quietly leaves. However, after an evening out with Marjorie, Herbert Jr. heads off to meet another woman. He and Jack both come into an inheritance. Herbert Jr. gambles away all of his money, while Jack buys a Stradivarius violin. Herbert Sr. berates Jack again, this time for squandering his inheritance on a \"fiddle\". Late one night, Herbert Jr. sneaks into the study to steal bonds from his father's safe. When he is caught, he blames it on Jack. Herbert Sr. kicks Jack out of the house. Jack takes his Stradivarius and goes to New York City to seek his fortune. After months of looking for work, he meets a prospersous man who is very impressed with the violin, and offers to help Jack. Meanwhile, Herbert Jr., still gambling, uses his father bonds as security for an I.O.U.. A gambler comes to the house to collect on the debt. Finally Herbert Sr. realizes that he has been abusing the wrong son, and banishes Herbert Jr. The father then launches an nation-wide search for Jack. When it fails, Marjorie proposes a trip to New York City to take her guardian's mind off his loss. While there, they are invited to a demonstration of the new Diamond Disc Phonographs at the Edison Shop. Listening intently to the recording, Marjorie recognizes the violinist. It is Jack. She and Herbert Sr. head up to the Edison Recording Laboratory in Orange, New Jersey. They find Jack and all is forgiven. Jack explains to them that \"The Edison Diamond Disc is the laboratory re-creation of music, not a mere, mechanical reproduction\". After a panoramic shot of the Edison complex, Jack says \"In accomplishing the actual re-creation of music by means of this new invention, Mr. Edison spent four years of research work in acoustics and chemistry and over two million dollars in experiments alone.\" After another panoramic shot of the buildings, Jack exclaims, \"There he is now, Mr. Edison, himself.\""
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-11-18T19:06:14.021Z",
+      "group": [
+        "nsr",
+        "catalog-split-08",
+        "catalog",
+        "national-screening-room",
+        "main-catalog-split-08"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/00694140/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/00016611/00016611.gif"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "video/mp4",
+        "image/jpeg",
+        "video/quicktime",
+        "application/x-video"
+      ],
+      "number": [
+        "2024-02-05t14:07:29",
+        "film reel",
+        "2025-06-06t18:21:31.900000",
+        "00694140"
+      ],
+      "online_format": [
+        "image",
+        "video"
+      ],
+      "original_format": [
+        "film, video"
+      ],
+      "partof": [
+        "national screening room",
+        "inventing entertainment: the early motion pictures and sound recordings of the edison companies",
+        "catalog",
+        "motion picture, broadcasting and recorded sound division"
+      ],
+      "score": 19.40469,
+      "shelf_id": "FAB 6129, FAB 6134 (viewing print)",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "gambling",
+        "short films",
+        "silent films",
+        "drama",
+        "sound recording industry",
+        "thomas a. edison, inc",
+        "melodramas (motion pictures)",
+        "stradivarius violin",
+        "edison, thomas a.",
+        "fiction films",
+        "fathers and sons",
+        "sibling rivalry",
+        "thomas alva)"
+      ],
+      "timestamp": "2026-11-18T19:09:21.067Z",
+      "title": "The voice of the violin",
+      "type": [
+        "moving image"
+      ],
+      "url": "https://www.loc.gov/item/00694140/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/00694187",
+        "http://www.loc.gov/item/00694187/",
+        "https://search.catalog.loc.gov/instances/04ff8678-17f2-5763-89cb-9dc86142af9a",
+        "https://hdl.loc.gov/loc.mbrsmi/ntscrm.00826721",
+        "http://www.loc.gov/resource/ntscrm.00826721/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "bray studios",
+        "edison collection (library of congress)",
+        "general electric company"
+      ],
+      "date": "1922",
+      "dates": [
+        "1922"
+      ],
+      "description": [
+        "Documentary recording the 74-year-old Edison's collaborations with his staff, conversations with industrial leaders, and supervision of the factory's production line. The majority of the film chronicles Edison's trip to the incandescent light bulb factory and details its manufacturing process."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-11-18T19:06:14.021Z",
+      "group": [
+        "nsr",
+        "catalog-split-03",
+        "catalog",
+        "national-screening-room",
+        "main-catalog-split-03"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/00694187/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/00826721/00826721.gif"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "west orange",
+        "new jersey"
+      ],
+      "mime_type": [
+        "image/gif",
+        "video/mp4",
+        "image/jpeg",
+        "video/quicktime",
+        "application/x-video"
+      ],
+      "number": [
+        "2025-06-06t18:21:45.200000",
+        "film reel",
+        "00694187",
+        "2024-04-25t17:03:03"
+      ],
+      "online_format": [
+        "image",
+        "video"
+      ],
+      "original_format": [
+        "film, video"
+      ],
+      "partof": [
+        "national screening room",
+        "inventing entertainment: the early motion pictures and sound recordings of the edison companies",
+        "catalog",
+        "motion picture, broadcasting and recorded sound division"
+      ],
+      "score": 19.40469,
+      "shelf_id": "FAB 9821-9822 (viewing print)",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "laboratories",
+        "offices",
+        "short films",
+        "performance",
+        "nonfiction films",
+        "piano",
+        "silent films",
+        "glenmont (west orange, n.j.)",
+        "electric lamp industry",
+        "west orange",
+        "documentary films",
+        "new jersey",
+        "edison, thomas a.",
+        "thomas alva)"
+      ],
+      "timestamp": "2026-11-18T19:09:21.067Z",
+      "title": "A day with Thomas A. Edison",
+      "type": [
+        "moving image"
+      ],
+      "url": "https://www.loc.gov/item/00694187/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2018601272",
+        "http://www.loc.gov/item/2018601272/",
+        "http://midwesttapes.com/images/movies/000/000/000/011/244/000000000011244315.jpg"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "pbs distribution (firm)",
+        "ferrari, michelle",
+        "american experience films",
+        "42nd parallel films",
+        "murphy, michael",
+        "wgbh (television station : boston, mass.)",
+        "pollak, amanda",
+        "insignia films",
+        "o'donnell, george",
+        "gitelman, lisa",
+        "myhrvold, nathan",
+        "uz, rafael de la",
+        "copyright collection (library of congress)",
+        "kusiak, john",
+        "willis, p. andrew"
+      ],
+      "date": "2015",
+      "dates": [
+        "2015"
+      ],
+      "description": [
+        "Documentary about Thomas Edison that explores the complex alchemy that accounts for the enduring celebrity of America's most famous inventor. It offers new perspectives on the man and his milieu, and illuminates not only the true nature of invention, but its role in turn-of-the-century America's rush into the future."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-06-02T21:51:48.489Z",
+      "group": [
+        "catalog-split-13",
+        "catalog",
+        "main-catalog-split-13",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://lccn.loc.gov/2018601272",
+      "image_url": [],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "number": [
+        "2018-06-26t11:23:20",
+        "2018601272",
+        "videodisc",
+        "900016612"
+      ],
+      "original_format": [
+        "film, video"
+      ],
+      "other_title": [
+        "American experience"
+      ],
+      "partof": [
+        "catalog"
+      ],
+      "score": 15.517336,
+      "shelf_id": "DVE 2738 (viewing copy)",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "inventors",
+        "biographical television programs",
+        "documentary television programs",
+        "nonfiction television programs",
+        "biography",
+        "edison, thomas a.",
+        "united states",
+        "video recordings for the hearing impaired",
+        "thomas alva)"
+      ],
+      "timestamp": "2023-07-10T15:44:30.657Z",
+      "title": "Edison",
+      "type": [
+        "moving image"
+      ],
+      "url": "//lccn.loc.gov/2018601272"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://hdl.loc.gov/loc.mbrsmi/collmbr.mi000009",
+        "http://www.loc.gov/resource/collmbr.mi000009/",
+        "http://www.loc.gov/item/00529686/",
+        "http://lccn.loc.gov/00529686"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "library of congress. national digital library program",
+        "library of congress. motion picture, broadcasting, and recorded sound division"
+      ],
+      "date": "1999",
+      "dates": [
+        "1999"
+      ],
+      "description": [
+        "Features motion pictures, sound recordings, photographs, and original magazine articles.  Includes histories of Edison's invention and manufacture of motion pictures and sound recordings, and a special biography page on Edison, inventor of the phonograph, kinetograph, and kinetoscope."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-06-02T18:41:55.801Z",
+      "group": [
+        "catalog-split-04",
+        "catalog",
+        "main-catalog-split-04",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://lccn.loc.gov/00529686",
+      "image_url": [],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "number": [
+        "2006-01-30t16:58:21",
+        "00529686",
+        "rc0000200393"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "American memory",
+        "Edison motion pictures and sound recordings",
+        "Motion pictures and sound recordings of the Edison companies"
+      ],
+      "partof": [
+        "catalog"
+      ],
+      "score": 15.517336,
+      "shelf_id": "TK140.E3",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "archives",
+        "inventors",
+        "sound recordings",
+        "united states",
+        "motion pictures",
+        "edison, thomas a.",
+        "archival resources",
+        "thomas alva)"
+      ],
+      "timestamp": "2023-07-07T10:15:31.570Z",
+      "title": "Inventing entertainment the motion pictures and sound recordings of the Edison companies.",
+      "type": [
+        "text"
+      ],
+      "url": "//lccn.loc.gov/00529686"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/2003557176/",
+        "http://lccn.loc.gov/2003557176",
+        "http://memory.loc.gov/ammem/ndlpedu/lessons/99/edison/intro.html"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "library of congress",
+        "markham, barbara",
+        "gabrick, robert"
+      ],
+      "date": "2003",
+      "dates": [
+        "2003"
+      ],
+      "description": [
+        "Comprehensive lesson plan designed to assist students in grades 7-12 investigate electrification as both a technological and social process using documents from American Memory, plus supplementary material, focusing on Thomas Alva Edison."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-06-02T18:44:43.717Z",
+      "group": [
+        "catalog-split-04",
+        "catalog",
+        "main-catalog-split-04",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://lccn.loc.gov/2003557176",
+      "image_url": [],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "number": [
+        "2003557176",
+        "2003-07-10t15:11:58"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Teacher lesson plan"
+      ],
+      "partof": [
+        "catalog"
+      ],
+      "score": 15.517336,
+      "shelf_id": "HD9685.U5",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "electrification",
+        "study and teaching",
+        "technology",
+        "social aspects",
+        "edison, thomas a.",
+        "thomas alva)"
+      ],
+      "timestamp": "2023-07-07T13:04:24.824Z",
+      "title": "Thank you, Mr. Edison electricity, innovation, and social change",
+      "type": [
+        "text"
+      ],
+      "url": "//lccn.loc.gov/2003557176"
+    }
+  ],
+  "reproductions": "<p>If an image is displaying, you can download it yourself. (Some images \ndisplay only as thumbnails outside the Library of Congress because of rights \nconsiderations, but you have access to larger size images on site.)\n</p>\n\n<p>  \nAlternatively, you can purchase copies of various types through Library \nof Congress Duplication Services</a>.\n</p>\n\n<p> \n<ol>\n<p>\n<li><strong>If a digital image is displaying:</strong> The qualities of the digital image \npartially depend on whether it was made from the original or an \nintermediate such as a copy negative or transparency. If the Reproduction \nNumber field above includes a reproduction number that starts with \nLC-DIG..., then there is a digital image that was made directly \nfrom the original and is of sufficient resolution for most publication\n purposes.\n</li> \n</p>\n\n<li><strong>If there is information listed in the Reproduction Number field above:</strong> \nYou can use the reproduction number to purchase a copy from Duplication \nServices.  It will be made from the source listed in the parentheses after\n the number.  \n<p> \nIf only black-and-white (&quot;b&w&quot;) sources are listed and you \n desire a copy showing color or tint (assuming the original has any), \n you can generally purchase a quality copy of the original in color by \n citing the Call Number listed above and including the catalog record \n (&quot;About This Item&quot;) with your request.\n </p>\n</li>\n\n<li><strong>If there is no information listed in the Reproduction Number field \nabove:</strong> You can generally purchase a quality copy through \nDuplication Services. Cite the Call Number listed above and include the catalog record (&quot;About This Item&quot;) with \n your request.\n</li>\n</ol>\n</p>\n\n<p> \nPrice lists, contact information, and order forms are available on the\n <a href=\"https://www.loc.gov/duplicationservices/\">Duplication Services Web site</a>.  \n</p>\n\n\n\n",
+  "resources": [
+    {
+      "caption": "digital file from original item",
+      "files": [
+        [
+          {
+            "height": 0,
+            "levels": 1,
+            "mimetype": "image/tiff",
+            "size": 62516766,
+            "url": "https://tile.loc.gov/storage-services/master/pnp/ppmsc/03700/03761u.tif",
+            "width": 0
+          },
+          {
+            "height": 113,
+            "levels": 1,
+            "mimetype": "image/jpeg",
+            "size": 14046,
+            "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03700/03761_150px.jpg",
+            "width": 150
+          },
+          {
+            "height": 113,
+            "levels": 1,
+            "mimetype": "image/gif",
+            "size": 16999,
+            "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03700/03761t.gif",
+            "width": 150
+          },
+          {
+            "height": 484,
+            "levels": 1,
+            "mimetype": "image/jpeg",
+            "size": 85734,
+            "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03700/03761r.jpg",
+            "width": 640
+          },
+          {
+            "height": 774,
+            "levels": 1,
+            "mimetype": "image/jpeg",
+            "size": 215926,
+            "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03700/03761v.jpg",
+            "width": 1024
+          }
+        ]
+      ],
+      "image": "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03700/03761_150px.jpg",
+      "url": "https://www.loc.gov/resource/ppmsc.03761/"
+    },
+    {
+      "caption": "digital file from original print no. 1a, post-conservation",
+      "files": [
+        [
+          {
+            "height": 0,
+            "levels": 1,
+            "mimetype": "image/tiff",
+            "size": 75009324,
+            "url": "https://tile.loc.gov/storage-services/master/pnp/ppmsca/05900/05943u.tif",
+            "width": 0
+          },
+          {
+            "height": 114,
+            "levels": 1,
+            "mimetype": "image/jpeg",
+            "size": 11877,
+            "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/05900/05943_150px.jpg",
+            "width": 150
+          },
+          {
+            "height": 114,
+            "levels": 1,
+            "mimetype": "image/gif",
+            "size": 16441,
+            "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/05900/05943t.gif",
+            "width": 150
+          },
+          {
+            "height": 488,
+            "levels": 1,
+            "mimetype": "image/jpeg",
+            "size": 68435,
+            "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/05900/05943r.jpg",
+            "width": 640
+          },
+          {
+            "height": 781,
+            "levels": 1,
+            "mimetype": "image/jpeg",
+            "size": 179921,
+            "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/05900/05943v.jpg",
+            "width": 1024
+          }
+        ]
+      ],
+      "image": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/05900/05943_150px.jpg",
+      "url": "https://www.loc.gov/resource/ppmsca.05943/"
+    },
+    {
+      "caption": "digital file from color film copy transparency of no. 1a, pre-conservation",
+      "files": [
+        [
+          {
+            "height": 0,
+            "levels": 1,
+            "mimetype": "image/tiff",
+            "size": 5410762,
+            "url": "https://tile.loc.gov/storage-services/master/pnp/cph/3b50000/3b52000/3b52800/3b52803u.tif",
+            "width": 0
+          },
+          {
+            "height": 115,
+            "levels": 1,
+            "mimetype": "image/jpeg",
+            "size": 6700,
+            "url": "https://tile.loc.gov/storage-services/service/pnp/cph/3b50000/3b52000/3b52800/3b52803_150px.jpg",
+            "width": 150
+          },
+          {
+            "height": 115,
+            "levels": 1,
+            "mimetype": "image/gif",
+            "size": 17172,
+            "url": "https://tile.loc.gov/storage-services/service/pnp/cph/3b50000/3b52000/3b52800/3b52803t.gif",
+            "width": 150
+          },
+          {
+            "height": 489,
+            "levels": 1,
+            "mimetype": "image/jpeg",
+            "size": 64738,
+            "url": "https://tile.loc.gov/storage-services/service/pnp/cph/3b50000/3b52000/3b52800/3b52803r.jpg",
+            "width": 640
+          }
+        ]
+      ],
+      "image": "https://tile.loc.gov/storage-services/service/pnp/cph/3b50000/3b52000/3b52800/3b52803_150px.jpg",
+      "url": "https://www.loc.gov/resource/cph.3b52803/"
+    },
+    {
+      "caption": "digital file from color film copy transparency of no. 1",
+      "files": [
+        [
+          {
+            "height": 0,
+            "levels": 1,
+            "mimetype": "image/tiff",
+            "size": 5290938,
+            "url": "https://tile.loc.gov/storage-services/master/pnp/cph/3b50000/3b52000/3b52600/3b52607u.tif",
+            "width": 0
+          },
+          {
+            "height": 112,
+            "levels": 1,
+            "mimetype": "image/jpeg",
+            "size": 6711,
+            "url": "https://tile.loc.gov/storage-services/service/pnp/cph/3b50000/3b52000/3b52600/3b52607_150px.jpg",
+            "width": 150
+          },
+          {
+            "height": 112,
+            "levels": 1,
+            "mimetype": "image/gif",
+            "size": 17341,
+            "url": "https://tile.loc.gov/storage-services/service/pnp/cph/3b50000/3b52000/3b52600/3b52607t.gif",
+            "width": 150
+          },
+          {
+            "height": 478,
+            "levels": 1,
+            "mimetype": "image/jpeg",
+            "size": 66318,
+            "url": "https://tile.loc.gov/storage-services/service/pnp/cph/3b50000/3b52000/3b52600/3b52607r.jpg",
+            "width": 640
+          }
+        ]
+      ],
+      "image": "https://tile.loc.gov/storage-services/service/pnp/cph/3b50000/3b52000/3b52600/3b52607_150px.jpg",
+      "url": "https://www.loc.gov/resource/cph.3b52607/"
+    },
+    {
+      "caption": "digital file from b&w film copy neg. LC-USZ62-39741 of no. 1",
+      "files": [
+        [
+          {
+            "height": 0,
+            "levels": 1,
+            "mimetype": "image/tiff",
+            "size": 1820970,
+            "url": "https://tile.loc.gov/storage-services/master/pnp/cph/3a40000/3a40000/3a40000/3a40082u.tif",
+            "width": 0
+          },
+          {
+            "height": 116,
+            "levels": 1,
+            "mimetype": "image/jpeg",
+            "size": 5207,
+            "url": "https://tile.loc.gov/storage-services/service/pnp/cph/3a40000/3a40000/3a40000/3a40082_150px.jpg",
+            "width": 150
+          },
+          {
+            "height": 116,
+            "levels": 1,
+            "mimetype": "image/gif",
+            "size": 20467,
+            "url": "https://tile.loc.gov/storage-services/service/pnp/cph/3a40000/3a40000/3a40000/3a40082t.gif",
+            "width": 150
+          },
+          {
+            "height": 493,
+            "levels": 1,
+            "mimetype": "image/jpeg",
+            "size": 70652,
+            "url": "https://tile.loc.gov/storage-services/service/pnp/cph/3a40000/3a40000/3a40000/3a40082r.jpg",
+            "width": 640
+          }
+        ]
+      ],
+      "image": "https://tile.loc.gov/storage-services/service/pnp/cph/3a40000/3a40000/3a40000/3a40082_150px.jpg",
+      "url": "https://www.loc.gov/resource/cph.3a40082/"
+    },
+    {
+      "caption": "digital file from b&w film copy neg. LC-USZ62-33505 of no. 1",
+      "files": [
+        [
+          {
+            "height": 0,
+            "levels": 1,
+            "mimetype": "image/tiff",
+            "size": 1857874,
+            "url": "https://tile.loc.gov/storage-services/master/pnp/cph/3a30000/3a34000/3a34000/3a34013u.tif",
+            "width": 0
+          },
+          {
+            "height": 118,
+            "levels": 1,
+            "mimetype": "image/jpeg",
+            "size": 5044,
+            "url": "https://tile.loc.gov/storage-services/service/pnp/cph/3a30000/3a34000/3a34000/3a34013_150px.jpg",
+            "width": 150
+          },
+          {
+            "height": 118,
+            "levels": 1,
+            "mimetype": "image/gif",
+            "size": 20158,
+            "url": "https://tile.loc.gov/storage-services/service/pnp/cph/3a30000/3a34000/3a34000/3a34013t.gif",
+            "width": 150
+          },
+          {
+            "height": 503,
+            "levels": 1,
+            "mimetype": "image/jpeg",
+            "size": 69432,
+            "url": "https://tile.loc.gov/storage-services/service/pnp/cph/3a30000/3a34000/3a34000/3a34013r.jpg",
+            "width": 640
+          }
+        ]
+      ],
+      "image": "https://tile.loc.gov/storage-services/service/pnp/cph/3a30000/3a34000/3a34000/3a34013_150px.jpg",
+      "url": "https://www.loc.gov/resource/cph.3a34013/"
+    }
+  ],
+  "thesaurus_entry": null,
+  "timestamp": 1796498858384,
+  "unrestricted": true
+}

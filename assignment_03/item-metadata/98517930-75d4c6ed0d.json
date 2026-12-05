@@ -1,0 +1,1588 @@
+{
+  "articles_and_essays": [
+    {
+      "score": 12.305231,
+      "title": "Today in History - April 10",
+      "url": "https://www.loc.gov/item/today-in-history/april-10/"
+    },
+    {
+      "score": 5.8458776,
+      "title": "Infrastructure and Primary Sources: Posters from the Works Progress Administration",
+      "url": "https://blogs.loc.gov/teachers/2021/10/infrastructure-and-primary-sources-posters-from-the-works-progress-administration/"
+    },
+    {
+      "score": 5.8458776,
+      "title": "Great Depression and New Deal: A General Resource Guide",
+      "url": "https://guides.loc.gov/great-depression-new-deal"
+    }
+  ],
+  "cite_this": {
+    "apa": "Dusek, J. &amp; Federal Art Project, S. () <cite>Plains farms need trees Trees prevent wind erosion, save moisture ... protect crops, contribute to human comfort and happiness / / J. Dusek</cite>. ,. [Chicago: illinois wpa art project] [Photograph] Retrieved from the Library of Congress, https://www.loc.gov/item/98517930/.",
+    "chicago": "Dusek, Joseph, Artist, and Sponsor Federal Art Project. <cite>Plains farms need trees Trees prevent wind erosion, save moisture ... protect crops, contribute to human comfort and happiness / / J. Dusek</cite>. ,. [Chicago: illinois wpa art project] Photograph. https://www.loc.gov/item/98517930/.",
+    "mla": "Dusek, Joseph, Artist, and Sponsor Federal Art Project. <cite>Plains farms need trees Trees prevent wind erosion, save moisture ... protect crops, contribute to human comfort and happiness / / J. Dusek</cite>. [Chicago: illinois wpa art project] Photograph. Retrieved from the Library of Congress, &lt;www.loc.gov/item/98517930/&gt;."
+  },
+  "item": {
+    "_version_": 1754109075583401984,
+    "access_restricted": false,
+    "aka": [
+      "http://www.loc.gov/pictures/collection/wpapos/item/98517930/",
+      "http://www.loc.gov/item/98517930/",
+      "http://www.loc.gov/pictures/item/98517930/",
+      "https://hdl.loc.gov/loc.pnp/cph.3b48715",
+      "http://www.loc.gov/resource/cph.3b48715/",
+      "http://lccn.loc.gov/98517930"
+    ],
+    "call_number": "POS - WPA - ILL .D87, no. 3 (C size) [P&P]",
+    "campaigns": [],
+    "contributor_names": [
+      "Dusek, Joseph, artist",
+      "Federal Art Project, sponsor"
+    ],
+    "contributors": [
+      {
+        "dusek, joseph": "https://www.loc.gov/search/?fa=contributor:dusek,+joseph&fo=json"
+      },
+      {
+        "federal art project": "https://www.loc.gov/search/?fa=contributor:federal+art+project&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created": "2016-04-20 04:14:53",
+    "created_published": [
+      "Chi[cago] : Illinois WPA Art Project, [between 1936 and 1940]"
+    ],
+    "created_published_date": "[between 1936 and 1940]",
+    "date": "1936-01-01",
+    "dates": [
+      {
+        "1936": "https://www.loc.gov/search/?dates=1936/1936&fo=json"
+      }
+    ],
+    "description": [
+      "1 print on board (poster) : silkscreen, color. | Poster encouraging planting trees as a method of soil conservation."
+    ],
+    "digital_id": [
+      "cph 3b48715 //hdl.loc.gov/loc.pnp/cph.3b48715"
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2021-09-01T23:01:18.339Z",
+    "extract_urls": [
+      "http://www.loc.gov/pictures/collection/wpapos/item/98517930/#wpapos",
+      "http://lccn.loc.gov/98517930#catalog-split-10"
+    ],
+    "format": [
+      {
+        "photo, print, drawing": "https://www.loc.gov/search/?fa=original_format:photo,+print,+drawing&fo=json"
+      }
+    ],
+    "format_headings": [
+      "Posters--1930-1940.",
+      "Screen prints--Color--1930-1940."
+    ],
+    "genre": [
+      "Posters--1930-1940",
+      "Screen prints--Color--1930-1940"
+    ],
+    "group": [
+      "wpapos",
+      "catalog-split-10",
+      "catalog",
+      "wpa-posters",
+      "main-catalog-split-10",
+      "main-catalog"
+    ],
+    "hassegments": false,
+    "id": "http://www.loc.gov/item/98517930/",
+    "image_url": [
+      "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48700/3b48715t.gif#h=150&w=101",
+      "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48700/3b48715_150px.jpg#h=150&w=102",
+      "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48700/3b48715r.jpg#h=640&w=433"
+    ],
+    "index": 1,
+    "item": {
+      "call_number": "POS - WPA - ILL .D87, no. 3 (C size) [P&P]",
+      "contributor_names": [
+        "Federal Art Project, sponsor "
+      ],
+      "contributors": [
+        "Dusek, Joseph, artist.",
+        "Federal Art Project, sponsor."
+      ],
+      "control_number": "98517930",
+      "created": "2016-04-20 04:14:53",
+      "created_published": "Chi[cago] : Illinois WPA Art Project, [between 1936 and 1940]",
+      "created_published_date": "[between 1936 and 1940]",
+      "creators": [
+        {
+          "link": "//www.loc.gov/pictures/related/?fi=name&q=Dusek%2C%20Joseph&co=wpapos",
+          "role": "artist",
+          "title": "Dusek, Joseph"
+        },
+        {
+          "link": "//www.loc.gov/pictures/related/?fi=name&q=Federal%20Art%20Project&co=wpapos",
+          "role": "sponsor",
+          "title": "Federal Art Project"
+        }
+      ],
+      "date": "[between 1936 and 1940]",
+      "digital_id": [
+        "cph 3b48715 //hdl.loc.gov/loc.pnp/cph.3b48715"
+      ],
+      "display_offsite": true,
+      "format": [
+        "still image"
+      ],
+      "formats": [
+        {
+          "link": "//www.loc.gov/pictures/related/?fi=format&q=Posters--1930-1940.&co=wpapos",
+          "title": "Posters--1930-1940."
+        },
+        {
+          "link": "//www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.&co=wpapos",
+          "title": "Screen prints--Color--1930-1940."
+        }
+      ],
+      "genre": [
+        "Posters--1930-1940",
+        "Screen prints--Color--1930-1940"
+      ],
+      "id": "98517930",
+      "language": [
+        "eng"
+      ],
+      "link": "//www.loc.gov/pictures/item/98517930/",
+      "marc": "//www.loc.gov/pictures/item/98517930/marc/",
+      "medium": [
+        "1 print on board (poster) : silkscreen, color."
+      ],
+      "medium_brief": "1 print on board (poster) :",
+      "mediums": [
+        "1 print on board (poster) : silkscreen, color."
+      ],
+      "modified": "2016-04-20 04:14:54",
+      "notes": [
+        "Write the director, Prairie States Forestry Project, Lincoln, Nebraska.",
+        "Date stamped on verso: Feb 10 1940.",
+        "Work Projects Administration Poster Collection (Library of Congress).",
+        "Posters of the WPA / Christopher DeNoon. Los Angeles : Wheatly Press, c1987, no. 2"
+      ],
+      "number_former_id": [
+        "https://www.loc.gov/item/98517930",
+        "https://www.loc.gov/item/11724190"
+      ],
+      "repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+      "reproduction_number": "LC-USZC2-815 (color film copy slide)",
+      "resource_links": [
+        "//hdl.loc.gov/loc.pnp/cph.3b48715"
+      ],
+      "rights_advisory": "No known restrictions on publication.",
+      "rights_information": "No known restrictions on publication.",
+      "service_low": "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48700/3b48715_150px.jpg",
+      "service_medium": "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48700/3b48715r.jpg",
+      "sort_date": "1936",
+      "source_created": "1998-10-22 00:00:00",
+      "source_modified": "2007-11-16 10:03:24",
+      "stmt_of_responsibility": "J. Dusek.",
+      "subject_headings": [
+        "Trees--1930-1940.",
+        "Farms--1930-1940.",
+        "Soil conservation--1930-1940."
+      ],
+      "subjects": [
+        "Trees--1930-1940",
+        "Farms--1930-1940",
+        "Soil conservation--1930-1940"
+      ],
+      "summary": "Poster encouraging planting trees as a method of soil conservation.",
+      "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48700/3b48715_150px.jpg",
+      "title": "Plains farms need trees Trees prevent wind erosion, save moisture ... protect crops, contribute to human comfort and happiness /"
+    },
+    "language": [
+      "english"
+    ],
+    "languages": [
+      {
+        "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "98517930",
+    "link": "//www.loc.gov/pictures/item/98517930/",
+    "marc": "//www.loc.gov/pictures/item/98517930/marc/",
+    "medium": [
+      "1 print on board (poster) : silkscreen, color."
+    ],
+    "medium_brief": "1 print on board (poster) :",
+    "mime_type": [
+      "image/gif",
+      "image/jpg",
+      "image/tif"
+    ],
+    "modified": "2016-04-20 04:14:54",
+    "notes": [
+      "Write the director, Prairie States Forestry Project, Lincoln, Nebraska.",
+      "Date stamped on verso: Feb 10 1940.",
+      "Work Projects Administration Poster Collection (Library of Congress).",
+      "Posters of the WPA / Christopher DeNoon. Los Angeles : Wheatly Press, c1987, no. 2"
+    ],
+    "number": [
+      "2007-11-16t10:03:24",
+      "http://www.loc.gov/item/98517930",
+      "98517930",
+      "http://www.loc.gov/item/11724190"
+    ],
+    "number_former_id": [
+      "http://www.loc.gov/item/98517930",
+      "http://www.loc.gov/item/11724190"
+    ],
+    "number_lccn": [
+      "98517930"
+    ],
+    "number_source_modified": [
+      "2007-11-16t10:03:24"
+    ],
+    "online_format": [
+      "image"
+    ],
+    "original_format": [
+      "photo, print, drawing"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/98517930/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/98517930/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/98517930/dc"
+      }
+    ],
+    "partof": [
+      {
+        "count": 932,
+        "title": "by the people, for the people: posters from the wpa, 1936-1943",
+        "url": "https://www.loc.gov/search/?fa=partof:by+the+people,+for+the+people:+posters+from+the+wpa,+1936-1943&fo=json"
+      },
+      {
+        "count": 944,
+        "title": "posters: wpa posters",
+        "url": "https://www.loc.gov/collections/works-progress-administration-posters/?fo=json"
+      },
+      {
+        "count": 419428,
+        "title": "american memory",
+        "url": "https://www.loc.gov/search/?fa=partof:american+memory&fo=json"
+      },
+      {
+        "count": 908303,
+        "title": "prints & photographs online catalog (library of congress)",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+%26+photographs+online+catalog+%28library+of+congress%29&fo=json"
+      },
+      {
+        "count": 1163601,
+        "title": "prints and photographs division",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+and+photographs+division&fo=json"
+      },
+      {
+        "count": 1902686,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "related": {
+      "neighbors": "//www.loc.gov/pictures/related/?&co=wpapos&pk=98517930&st=gallery&sb=call_number#focus"
+    },
+    "repository": [
+      "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA"
+    ],
+    "reproduction_number": "LC-USZC2-815 (color film copy slide)",
+    "reproductions": [],
+    "resource_links": [
+      "//hdl.loc.gov/loc.pnp/cph.3b48715"
+    ],
+    "resources": [
+      {
+        "caption": "color film copy slide",
+        "files": 1,
+        "image": "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48700/3b48715_150px.jpg",
+        "url": "https://www.loc.gov/resource/cph.3b48715/"
+      }
+    ],
+    "rights": [
+      "<p>The Library of Congress does not&nbsp;own rights to material  in its collections. Therefore, it does not license or charge permission fees  for use of such material and cannot grant or deny permission to publish or  otherwise distribute the material. </p>\n<p>Ultimately, it is the researcher's obligation to assess copyright or other use restrictions and  obtain permission from third parties when necessary before publishing or  otherwise distributing materials found in the Library's collections. </p>\n<p>For information about reproducing,  publishing, and citing material from this collection, as well as access to the  original items, see: <a href=\"https://www.loc.gov/rr/print/res/217_wpa.html\">Work Projects Administration Posters - Rights and Restrictions Information</a> </p>\n\n"
+    ],
+    "rights_advisory": "No known restrictions on publication.",
+    "rights_information": "No known restrictions on publication.",
+    "score": 19.47925,
+    "shard": "00",
+    "shelf_id": "POS - WPA - ILL .D87, no. 3 (C size) [P&P]",
+    "site": [
+      "pictures",
+      "catalog"
+    ],
+    "sort_date": "1936",
+    "source_created": "1998-10-22 00:00:00",
+    "source_modified": "2007-11-16 10:03:24",
+    "stmt_of_responsibility": "J. Dusek.",
+    "subject": [
+      "soil conservation",
+      "color",
+      "posters",
+      "farms",
+      "screen prints",
+      "trees"
+    ],
+    "subject_headings": [
+      "Trees--1930-1940",
+      "Farms--1930-1940",
+      "Soil conservation--1930-1940"
+    ],
+    "subjects": [
+      {
+        "color": "https://www.loc.gov/search/?fa=subject:color&fo=json"
+      },
+      {
+        "farms": "https://www.loc.gov/search/?fa=subject:farms&fo=json"
+      },
+      {
+        "posters": "https://www.loc.gov/search/?fa=subject:posters&fo=json"
+      },
+      {
+        "screen prints": "https://www.loc.gov/search/?fa=subject:screen+prints&fo=json"
+      },
+      {
+        "soil conservation": "https://www.loc.gov/search/?fa=subject:soil+conservation&fo=json"
+      },
+      {
+        "trees": "https://www.loc.gov/search/?fa=subject:trees&fo=json"
+      }
+    ],
+    "summary": "Poster encouraging planting trees as a method of soil conservation.",
+    "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48700/3b48715_150px.jpg",
+    "timestamp": "2023-01-04T16:12:53.157Z",
+    "title": "Plains farms need trees Trees prevent wind erosion, save moisture ... protect crops, contribute to human comfort and happiness / / J. Dusek.",
+    "type": [
+      "still image"
+    ],
+    "unrestricted": true,
+    "url": "https://www.loc.gov/item/98517930/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/wpapos/item/98509768/",
+        "http://www.loc.gov/item/98509768/",
+        "http://www.loc.gov/pictures/item/98509768/",
+        "https://hdl.loc.gov/loc.pnp/cph.3f05219",
+        "http://www.loc.gov/resource/cph.3f05219/",
+        "http://lccn.loc.gov/98509768"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "dusek, joseph"
+      ],
+      "date": "1941-01-01",
+      "description": [
+        "1 print on board (poster) : silkscreen, color. | Poster shows a young woman holding books and a young man holding machine parts, with factories and city skyline below."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T23:01:16.385Z",
+      "group": [
+        "wpapos",
+        "catalog-split-04",
+        "catalog",
+        "wpa-posters",
+        "main-catalog-split-04",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/98509768/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05200/3f05219_150px.jpg#h=150&w=102",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05200/3f05219t.gif#h=150&w=102",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05200/3f05219r.jpg#h=640&w=434",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05200/3f05219v.jpg#h=1024&w=694"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "latlong": [
+        42.0480818,
+        -88.3142463
+      ],
+      "location": [
+        "illinois"
+      ],
+      "location_str": "",
+      "lonlat": [
+        -88.3142463,
+        42.0480818
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/98509768",
+        "98509768",
+        "http://www.loc.gov/item/11716767",
+        "2007-11-16t10:02:52"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)",
+        "american memory",
+        "by the people, for the people: posters from the wpa, 1936-1943",
+        "posters: wpa posters"
+      ],
+      "score": 41.257786,
+      "shelf_id": "POS - WPA - ILL .D87, no. 2 (B size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "united states",
+        "public relations",
+        "young adults",
+        "illinois",
+        "color",
+        "posters",
+        "screen prints",
+        "national youth administration",
+        "occupations"
+      ],
+      "timestamp": "2023-01-04T16:12:15.809Z",
+      "title": "Jobs - get the facts about occupations - free classes for young men and women 16 to 25 yrs.--National Youth Administration of Illinois",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/98509768/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/92500875/",
+        "http://www.loc.gov/item/92500875/",
+        "http://www.loc.gov/pictures/item/92500875/",
+        "https://www.loc.gov/pictures/collection/wpapos/item/92500875/",
+        "http://www.loc.gov/pictures/collection/wpapos/item/92500875/",
+        "https://hdl.loc.gov/loc.pnp/cph.3f03742",
+        "https://hdl.loc.gov/loc.pnp/cph.3f03742",
+        "http://www.loc.gov/resource/cph.3f03742/",
+        "http://lccn.loc.gov/92500875"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "federal art project"
+      ],
+      "date": "1941-01-01",
+      "dates": [
+        "1941"
+      ],
+      "description": [
+        "1 print on board (poster) : silkscreen, color. | Poster for the annual farm and home week at the College of Agriculture, University of Illinois, Champaign-Urbana, January 6-10, 1941, showing a snow-covered barn, silo, and mailbox."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2022-12-24T13:31:46.106Z",
+      "group": [
+        "wpapos",
+        "catalog-split-04",
+        "catalog",
+        "wpa-posters",
+        "main-catalog-split-04",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/92500875/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f03000/3f03700/3f03742_150px.jpg#h=150&w=102",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f03000/3f03700/3f03742t.gif#h=150&w=102",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f03000/3f03700/3f03742r.jpg#h=640&w=435",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f03000/3f03700/3f03742v.jpg#h=1024&w=696"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "illinois"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2022-12-16t09:23:49",
+        "http://www.loc.gov/item/92500875",
+        "92500875",
+        "http://www.loc.gov/item/11592717"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)",
+        "american memory",
+        "by the people, for the people: posters from the wpa, 1936-1943",
+        "posters: wpa posters"
+      ],
+      "score": 39.44508,
+      "shelf_id": "POS - WPA - ILL .01 .A57, no. 1 (B size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "barns",
+        "university of illinois at urbana-champaign",
+        "meetings",
+        "illinois",
+        "color",
+        "mailboxes",
+        "farms",
+        "college of agriculture",
+        "screen prints",
+        "exhibition posters"
+      ],
+      "timestamp": "2023-01-04T16:11:56.156Z",
+      "title": "Annual farm and home week",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/92500875/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/98509759/",
+        "http://www.loc.gov/item/98509759/",
+        "http://www.loc.gov/pictures/item/98509759/",
+        "https://www.loc.gov/pictures/collection/wpapos/item/98509759/",
+        "http://www.loc.gov/pictures/collection/wpapos/item/98509759/",
+        "https://hdl.loc.gov/loc.pnp/cph.3f05220",
+        "https://hdl.loc.gov/loc.pnp/cph.3f05220",
+        "http://www.loc.gov/resource/cph.3f05220/",
+        "http://lccn.loc.gov/98509759"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "dusek, joseph"
+      ],
+      "date": "1939",
+      "dates": [
+        "1939"
+      ],
+      "description": [
+        "1 print on board (poster) : silkscreen, color. | Poster showing parade of girls pushing baby carriages."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-07-05T12:38:20.806Z",
+      "group": [
+        "wpapos",
+        "catalog-split-04",
+        "catalog",
+        "wpa-posters",
+        "main-catalog-split-04"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/98509759/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05200/3f05220t.gif#h=150&w=101",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05200/3f05220_150px.jpg#h=150&w=102",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05200/3f05220r.jpg#h=640&w=433",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05200/3f05220v.jpg#h=1024&w=693"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "illinois"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "98509759",
+        "http://www.loc.gov/item/11716759",
+        "2025-05-19t14:16:49",
+        "http://www.loc.gov/item/98509759"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "prints and photographs division",
+        "american memory",
+        "by the people, for the people: posters from the wpa, 1936-1943",
+        "posters: wpa posters"
+      ],
+      "score": 39.403744,
+      "shelf_id": "POS - WPA - ILL .D87, no. 1 (B size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "recreation",
+        "parades & processions",
+        "illinois",
+        "color",
+        "posters",
+        "baby carriages",
+        "screen prints",
+        "children playing with dolls"
+      ],
+      "timestamp": "2025-12-16T03:45:39.257Z",
+      "title": "Doll & buggy parade--W.P.A recreation project, Dist. No. 2",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/98509759/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/98510133/",
+        "http://www.loc.gov/item/98510133/",
+        "http://www.loc.gov/pictures/item/98510133/",
+        "https://www.loc.gov/pictures/collection/wpapos/item/98510133/",
+        "http://www.loc.gov/pictures/collection/wpapos/item/98510133/",
+        "https://hdl.loc.gov/loc.pnp/cph.3f05186",
+        "https://hdl.loc.gov/loc.pnp/cph.3f05186",
+        "http://www.loc.gov/resource/cph.3f05186/",
+        "http://lccn.loc.gov/98510133"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "federal art project"
+      ],
+      "date": "1936-01-01",
+      "dates": [
+        "1936"
+      ],
+      "description": [
+        "1 print on board (poster) : silkscreen, color. | Poster for statewide WPA Library Project, Illinois, showing a child pulling a sled full of books toward a house."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-02-25T13:34:22.106Z",
+      "group": [
+        "wpapos",
+        "catalog-split-14",
+        "catalog",
+        "wpa-posters",
+        "main-catalog-split-14",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/98510133/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05100/3f05186_150px.jpg#h=150&w=103",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05100/3f05186t.gif#h=150&w=103",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05100/3f05186r.jpg#h=640&w=439",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05100/3f05186v.jpg#h=1024&w=703"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "illinois"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/11717116",
+        "http://www.loc.gov/item/98510133",
+        "2023-02-13t17:26:07",
+        "98510133"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)",
+        "american memory",
+        "by the people, for the people: posters from the wpa, 1936-1943",
+        "posters: wpa posters"
+      ],
+      "score": 39.204742,
+      "shelf_id": "POS - WPA - ILL .H385, no. 2 (B size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "books",
+        "children playing in snow",
+        "sleds & sleighs",
+        "illinois",
+        "color",
+        "posters",
+        "screen prints"
+      ],
+      "timestamp": "2023-02-25T13:35:27.773Z",
+      "title": "January--A year of good reading ahead",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/98510133/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/wpapos/item/98516112/",
+        "http://www.loc.gov/item/98516112/",
+        "http://www.loc.gov/pictures/item/98516112/",
+        "https://hdl.loc.gov/loc.pnp/cph.3b48856",
+        "http://www.loc.gov/resource/cph.3b48856/",
+        "http://lccn.loc.gov/98516112"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "federal art project",
+        "herzog, harry"
+      ],
+      "date": "1940-01-01",
+      "description": [
+        "1 print on board (poster) : silkscreen, color. | Poster for New York City WPA Art Project sponsored children's festival at the Community Square, Queensbridge Housing Project, 41st Avenue, Long Island City, showing two children playing in a housing project park."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T23:01:17.281Z",
+      "group": [
+        "wpapos",
+        "catalog-split-01",
+        "catalog",
+        "wpa-posters",
+        "main-catalog-split-01",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/98516112/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48800/3b48856_150px.jpg#h=150&w=97",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48800/3b48856t.gif#h=150&w=97",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48800/3b48856r.jpg#h=640&w=413"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "latlong": [
+        41.9584257,
+        -73.4934565
+      ],
+      "location": [
+        "new york"
+      ],
+      "location_str": "",
+      "lonlat": [
+        -73.4934565,
+        41.9584257
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "98516112",
+        "http://www.loc.gov/item/98516112",
+        "2007-11-20t10:59:31",
+        "http://www.loc.gov/item/11722521"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)",
+        "american memory",
+        "by the people, for the people: posters from the wpa, 1936-1943",
+        "posters: wpa posters"
+      ],
+      "score": 39.204742,
+      "shelf_id": "POS - WPA - NY .H47, no. 4 (B size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "festivals",
+        "new york (state)",
+        "children playing outdoors",
+        "color",
+        "posters",
+        "new york",
+        "screen prints"
+      ],
+      "timestamp": "2023-01-04T16:12:34.345Z",
+      "title": "Children's festival Saturday, May 25th, 1940, Community Square, Queensbridge Housing Project /",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/98516112/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/wpapos/item/98516347/",
+        "http://www.loc.gov/item/98516347/",
+        "http://www.loc.gov/pictures/item/98516347/",
+        "https://hdl.loc.gov/loc.pnp/cph.3f05367",
+        "http://www.loc.gov/resource/cph.3f05367/",
+        "http://lccn.loc.gov/98516347"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "federal art project"
+      ],
+      "date": "1941-01-01",
+      "description": [
+        "1 print on board (poster) : silkscreen, color. | Poster announcing activities related to home defense held at Adelphi College, Garden City, New York, showing figure of Liberty standing before American flag."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T23:01:17.281Z",
+      "group": [
+        "wpapos",
+        "catalog-split-11",
+        "catalog",
+        "wpa-posters",
+        "main-catalog-split-11",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/98516347/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05300/3f05367_150px.jpg#h=150&w=99",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05300/3f05367t.gif#h=150&w=100",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05300/3f05367r.jpg#h=640&w=425",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05300/3f05367v.jpg#h=1024&w=679"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "latlong": [
+        41.9584257,
+        -73.4934565
+      ],
+      "location": [
+        "new york"
+      ],
+      "location_str": "",
+      "lonlat": [
+        -73.4934565,
+        41.9584257
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "98516347",
+        "http://www.loc.gov/item/11722750",
+        "http://www.loc.gov/item/98516347",
+        "2007-10-12t09:34:08"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)",
+        "american memory",
+        "by the people, for the people: posters from the wpa, 1936-1943",
+        "posters: wpa posters"
+      ],
+      "score": 39.204742,
+      "shelf_id": "POS - WPA - NY .D03, no. 1 (B size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "civil defense",
+        "new york (state)",
+        "color",
+        "american",
+        "posters",
+        "flags",
+        "new york",
+        "screen prints"
+      ],
+      "timestamp": "2023-01-04T16:12:34.345Z",
+      "title": "Defense! Long Island women : Home defense day : Exhibits - demonstrations - lectures - drills - music /",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/98516347/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "wpapos",
+      "catalog-split-10",
+      "catalog",
+      "wpa-posters",
+      "main-catalog-split-10",
+      "main-catalog",
+      "catalog-split-04",
+      "main-catalog-split-04",
+      "catalog-split-14",
+      "main-catalog-split-14",
+      "catalog-split-01",
+      "main-catalog-split-01",
+      "catalog-split-11",
+      "main-catalog-split-11",
+      "cms",
+      "managed-content",
+      "hlas-annotations",
+      "catalog-split-06",
+      "main-catalog-split-06",
+      "collections-portal"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "cph.3b48715",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 3.73717999458313,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/cph.3b48715/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/cph.3b48715/?fo=json",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": null,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1796498693.1930335,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": 0,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 4793210,
+      "url": "https://tile.loc.gov/storage-services/master/pnp/cph/3b40000/3b48000/3b48700/3b48715u.tif",
+      "width": 0
+    },
+    {
+      "height": 150,
+      "levels": 1,
+      "mimetype": "image/gif",
+      "size": 13141,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48700/3b48715t.gif",
+      "width": 101
+    },
+    {
+      "height": 150,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 5902,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48700/3b48715_150px.jpg",
+      "width": 102
+    },
+    {
+      "height": 640,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 49570,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48700/3b48715r.jpg",
+      "width": 433
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": null,
+    "previous": null,
+    "total": 1
+  },
+  "related": {
+    "group_record": null,
+    "lot_link": null,
+    "neighbors": "//www.loc.gov/pictures/related/?&co=wpapos&pk=98517930&st=gallery&sb=call_number#focus",
+    "survey_link": null
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/collections/works-progress-administration-posters/articles-and-essays/collection-highlights/?st=gallery"
+      ],
+      "campaigns": [],
+      "date": "1936",
+      "dates": [
+        "[1936 TO 1943]"
+      ],
+      "description": [
+        "The following presentation of collection highlights was selected by Library staff who have worked closely with the WPA posters. The posters were selected with an eye toward their design, representation of a variety of states and artists, and as a way of featuring those that have not been widely published. These examples demonstrate the breadth and depth of the collection and the styles and content used by the WPA to advertise varied programs and campaigns."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-05T07:34:20.736Z",
+      "group": [
+        "cms",
+        "managed-content"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/collections/works-progress-administration-posters/articles-and-essays/collection-highlights/?st=gallery",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g00000/3g04000/3g04200/3g04243t.gif#h=150&w=121"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "mime_type": [
+        "image/jpg"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "web page"
+      ],
+      "partof": [
+        "posters: wpa posters"
+      ],
+      "score": 13.484543,
+      "shelf_id": "~/collections/works-progress-administration-posters/articles-and-essays/collection-highlights/?st=gallery",
+      "site": [
+        "cms"
+      ],
+      "subject": [
+        "federal art project",
+        "work projects administration",
+        "prints",
+        "mayor's poster project",
+        "new deal",
+        "posters",
+        "president roosevelt, franklin delano",
+        "lithographs",
+        "federal project number one"
+      ],
+      "timestamp": "2026-12-05T09:01:43.811Z",
+      "title": "Collection Highlights | Articles and Essays | Posters: WPA Posters | Digital Collections",
+      "type": [
+        "web page"
+      ],
+      "url": "https://www.loc.gov/collections/works-progress-administration-posters/articles-and-essays/collection-highlights/?st=gallery"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/collections/works-progress-administration-posters/articles-and-essays/federal-art-project-calendar/?st=slideshow"
+      ],
+      "campaigns": [],
+      "date": "1936",
+      "dates": [
+        "[1936 TO 1943]"
+      ],
+      "description": [
+        "This calendar was created by the New York City Poster Division in 1938 to show government officials the skilled artistic work the Federal Art Project was doing for the WPA. The Library's copy of the calendar was a gift from Richard Floethe in 1975."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-05T07:34:20.736Z",
+      "group": [
+        "cms",
+        "managed-content"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/collections/works-progress-administration-posters/articles-and-essays/federal-art-project-calendar/?st=slideshow",
+      "image_url": [
+        "https://www.loc.gov/static/collections/works-progress-administration-posters/images/calendar.jpg"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "mime_type": [
+        "image/jpg"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "web page"
+      ],
+      "partof": [
+        "posters: wpa posters"
+      ],
+      "score": 13.484543,
+      "shelf_id": "~/collections/works-progress-administration-posters/articles-and-essays/federal-art-project-calendar/?st=slideshow",
+      "site": [
+        "cms"
+      ],
+      "subject": [
+        "federal art project",
+        "work projects administration",
+        "prints",
+        "mayor's poster project",
+        "new deal",
+        "posters",
+        "president roosevelt, franklin delano",
+        "lithographs",
+        "federal project number one"
+      ],
+      "timestamp": "2026-12-05T09:01:43.811Z",
+      "title": "Federal Art Project Calendar | Articles and Essays | Posters: WPA Posters | Digital Collections",
+      "type": [
+        "web page"
+      ],
+      "url": "https://www.loc.gov/collections/works-progress-administration-posters/articles-and-essays/federal-art-project-calendar/?st=slideshow"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/collections/works-progress-administration-posters/articles-and-essays/interview-with-tony-velonis/"
+      ],
+      "campaigns": [],
+      "date": "1936",
+      "dates": [
+        "[1936 TO 1943]"
+      ],
+      "description": [
+        "In December of 1994, The Library of Congress hosted a symposium on the WPA titled \"Amassing 'American Stuff': The New Deal Arts Collections of the Library of Congress.\" The following interview with master silkscreen printer Anthony (Tony) Velonis took place at that time as one of several in-depth interviews with notable figures of the WPA projects."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-05T07:34:20.736Z",
+      "group": [
+        "cms",
+        "managed-content"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/collections/works-progress-administration-posters/articles-and-essays/interview-with-tony-velonis/",
+      "image_url": [
+        "https://www.loc.gov/static/collections/works-progress-administration-posters/images/velsi.jpg"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "mime_type": [
+        "image/jpg"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "web page"
+      ],
+      "partof": [
+        "posters: wpa posters"
+      ],
+      "score": 13.484543,
+      "shelf_id": "~/collections/works-progress-administration-posters/articles-and-essays/interview-with-tony-velonis/",
+      "site": [
+        "cms"
+      ],
+      "subject": [
+        "federal art project",
+        "work projects administration",
+        "prints",
+        "mayor's poster project",
+        "new deal",
+        "posters",
+        "president roosevelt, franklin delano",
+        "lithographs",
+        "federal project number one"
+      ],
+      "timestamp": "2026-12-05T09:01:43.811Z",
+      "title": "Interview with Tony Velonis | Articles and Essays | Posters: WPA Posters | Digital Collections",
+      "type": [
+        "web page"
+      ],
+      "url": "https://www.loc.gov/collections/works-progress-administration-posters/articles-and-essays/interview-with-tony-velonis/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/hlas-bi2008001745/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lima, eirivelthon",
+        "brannstrom, christian"
+      ],
+      "date": "2003",
+      "dates": [
+        "2003"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-11T13:07:48.555Z",
+      "group": [
+        "hlas-annotations"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/hlas-bi2008001745/",
+      "image_url": [],
+      "index": 4,
+      "language": [
+        "portuguese"
+      ],
+      "location": [
+        "brazil"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "latin american, caribbean, and european division",
+        "handbook of latin american studies",
+        "hlas volume 65",
+        "geography--brazil (snp)"
+      ],
+      "score": 11.4614525,
+      "shelf_id": "65:snp:hlas-bi2008001745",
+      "site": [
+        "handbook of latin american studies"
+      ],
+      "subject": [
+        "forests and forest industry -- amazon basin",
+        "amazon basin",
+        "amazon river region",
+        "trees -- amazon basin",
+        "forests and forest industry",
+        "farms",
+        "farms -- amazon basin",
+        "lumber trade",
+        "trees",
+        "family farms",
+        "forest management"
+      ],
+      "timestamp": "2026-08-11T14:38:08.883Z",
+      "title": "Florestas familiares: um pacto sócio-ambiental entre a indústria madeireira e a agricultura familiar na Amazônia",
+      "type": [
+        "annotated"
+      ],
+      "url": "https://www.loc.gov/item/hlas-bi2008001745/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/2020275686/",
+        "http://www.perma-bound.com/ws/image/cover/000166800/m",
+        "http://lccn.loc.gov/2020275686"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "stilton, geronimo",
+        "bigolin, silvia",
+        "cerchi, daria",
+        "pizzelli, anna"
+      ],
+      "date": "2018",
+      "dates": [
+        "2018"
+      ],
+      "description": [
+        "\"Geronimo decides to buy his aunt's old farm where he used to spend the holidays. It's filled with memories from his childhood! There is a large oak tree in the yard that holds legendary secrets to unlock\"--Amazon."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-06-02T19:11:11.113Z",
+      "group": [
+        "catalog-split-06",
+        "catalog",
+        "main-catalog-split-06",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://lccn.loc.gov/2020275686",
+      "image_url": [],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "number": [
+        "2020-09-25t11:06:43",
+        "2020275686",
+        "n1021058223"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "catalog"
+      ],
+      "score": 11.362576,
+      "shelf_id": "PZ7.S86008 Hq 2018",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "detective and mystery fiction",
+        "mystery fiction",
+        "mice, hamsters, guinea pigs, etc",
+        "fiction",
+        "secrets",
+        "secrecy",
+        "dragons, unicorns & mythical",
+        "trees",
+        "mystery and detective stories",
+        "humorous fiction",
+        "mice",
+        "animals",
+        "farms",
+        "animal fiction",
+        "adventure fiction",
+        "stilton, geronimo",
+        "juvenile works",
+        "humorous stories",
+        "mysteries & detective stories",
+        "juvenile fiction"
+      ],
+      "timestamp": "2023-07-12T04:14:48.597Z",
+      "title": "Hug a tree, Geronimo",
+      "type": [
+        "text"
+      ],
+      "url": "//lccn.loc.gov/2020275686"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/collections/visual-image-web-archive/about-this-collection/",
+        "http://www.loc.gov/collections/visimage/",
+        "http://www.loc.gov/collections/visual-image-website-archives/",
+        "https://lccn.loc.gov/2007700166",
+        "https://www.loc.gov/item/2007700166",
+        "http://lccn.loc.gov/2007700166",
+        "http://www.loc.gov/item/2007700166/",
+        "https://search.catalog.loc.gov/instances/876b6312-0d3c-5fda-8cb1-0677608fb01e",
+        "https://hdl.loc.gov/loc.natlib/collnatlib.00000014"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "library of congress",
+        "library of congress. prints and photographs division"
+      ],
+      "count": 19,
+      "date": "2008",
+      "dates": [
+        "2008"
+      ],
+      "description": [
+        "Like books and magazines in the Library's general collections, this set of websites complements the original and historical visual material held in the Prints &amp; Photographs Division. Included are sites for photographers and cartoonists represented in P&amp;P (e.g., Kuper, Prokudin-Gorskii, Rogovin, and Telnaes). Also, websites for new digital image formats (e.g., Wrist photography, Reicholdarts cell phone photos, and Micah Wright remix posters). Other sites document new ways of displaying the visual arts through virtual galleries (e.g., Alternative Museum) and new ways of representing architectural work and the built environment (e.g., McKissack, Pritzker Prize, Vergara's Invincible Cities, and Vi&#241;oly). Major then-current event themes include views of Kurdistan and the Iraq War."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-05T06:16:38.131Z",
+      "group": [
+        "collections-portal"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/collections/visual-image-web-archive/about-this-collection/",
+      "image_url": [
+        "https://www.loc.gov/static/collections/visual-image-web-archive/500_500.jpg"
+      ],
+      "index": 6,
+      "items": "https://www.loc.gov/collections/visual-image-web-archive/",
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states",
+        "russian federation",
+        "kurdistan"
+      ],
+      "number": [
+        "online resource",
+        "2007700166",
+        "2025-06-07t02:33:55.400000"
+      ],
+      "original_format": [
+        "collection",
+        "web archive"
+      ],
+      "partof": [
+        "visual image web archive",
+        "digital collections",
+        "prints and photographs division"
+      ],
+      "score": 9.699859,
+      "shelf_id": "~/collections/visual-image-web-archive/about-this-collection/",
+      "subject": [
+        "photographs",
+        "digital photographs",
+        "ethnographic photographs",
+        "portraits",
+        "cartoons (commentary)",
+        "caricatures",
+        "illustrated works",
+        "color",
+        "illustrations",
+        "arts and culture",
+        "art & architecture",
+        "cartoons (humor)",
+        "photographs, prints & posters",
+        "political cartoons"
+      ],
+      "timestamp": "2026-12-05T08:57:49.755Z",
+      "title": "Visual Image Web Archive",
+      "type": [
+        "collection"
+      ],
+      "url": "https://www.loc.gov/collections/visual-image-web-archive/about-this-collection/"
+    }
+  ],
+  "reproductions": "<p>If an image is displaying, you can download it yourself. (Some images \r\ndisplay only as thumbnails outside the Library of Congress because of rights \r\nconsiderations, but you have access to larger size images on site.)\r\n</p>\r\n\r\n<p>  \r\nAlternatively, you can purchase copies of various types through Library \r\nof Congress Duplication Services</a>.\r\n</p>\r\n\r\n<p> \r\n<ol>\r\n<p>\r\n<li><strong>If a digital image is displaying:</strong> The qualities of the digital image \r\npartially depend on whether it was made from the original or an \r\nintermediate such as a copy negative or transparency. If the Reproduction \r\nNumber field above includes a reproduction number that starts with \r\nLC-DIG..., then there is a digital image that was made directly \r\nfrom the original and is of sufficient resolution for most publication\r\n purposes.\r\n</li> \r\n</p>\r\n\r\n<li><strong>If there is information listed in the Reproduction Number field above:</strong> \r\nYou can use the reproduction number to purchase a copy from Duplication \r\nServices.  It will be made from the source listed in the parentheses after\r\n the number.  \r\n<p> \r\nIf only black-and-white (&quot;b&w&quot;) sources are listed and you \r\n desire a copy showing color or tint (assuming the original has any), \r\n you can generally purchase a quality copy of the original in color by \r\n citing the Call Number listed above and including the catalog record \r\n (&quot;About This Item&quot;) with your request.\r\n </p>\r\n</li>\r\n\r\n<li><strong>If there is no information listed in the Reproduction Number field \r\nabove:</strong> You can generally purchase a quality copy through \r\nDuplication Services. Cite the Call Number listed above and include the catalog record (&quot;About This Item&quot;) with \r\n your request.\r\n</li>\r\n</ol>\r\n</p>\r\n\r\n<p> \r\nPrice lists, contact information, and order forms are available on the\r\n <a href=\"//lcweb.loc.gov/preserv/pds/\">Duplication Services Web site</a>.  \r\n</p>\r\n\r\n\r\n\r\n",
+  "resource": {
+    "caption": "color film copy slide",
+    "image": "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48700/3b48715_150px.jpg",
+    "segment_count": 1,
+    "url": "https://www.loc.gov/resource/cph.3b48715/"
+  },
+  "resources": [
+    {
+      "caption": "color film copy slide",
+      "image": "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48700/3b48715_150px.jpg",
+      "segment_count": 1,
+      "url": "https://www.loc.gov/resource/cph.3b48715/"
+    }
+  ],
+  "thesaurus_entry": null,
+  "timestamp": 1796498696930,
+  "type": "legacyzoom",
+  "unrestricted": true,
+  "views": {
+    "brief": "https://www.loc.gov/resource/cph.3b48715/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/cph.3b48715/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/cph.3b48715/?fo=json&st=gallery",
+    "grid": "https://www.loc.gov/resource/cph.3b48715/?fo=json&st=grid",
+    "image": "https://www.loc.gov/resource/cph.3b48715/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/cph.3b48715/?fo=json&st=list",
+    "pdf": "https://www.loc.gov/resource/cph.3b48715/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/cph.3b48715/?fo=json",
+    "slideshow": "https://www.loc.gov/resource/cph.3b48715/?fo=json&st=slideshow",
+    "text": "https://www.loc.gov/resource/cph.3b48715/?fo=json&st=text"
+  }
+}

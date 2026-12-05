@@ -1,0 +1,1706 @@
+{
+  "articles_and_essays": null,
+  "cite_this": {
+    "apa": "Velonis, A. (1941) <cite>Photography exhibition Photographs by the W.P.A. Federal Art Project</cite>. Long Beach New York, 1941. [NYC: Federal Art Project] [Photograph] Retrieved from the Library of Congress, https://www.loc.gov/item/98507251/.",
+    "chicago": "Velonis, Anthony, Artist. <cite>Photography exhibition Photographs by the W.P.A. Federal Art Project</cite>. Long Beach New York, 1941. [NYC: Federal Art Project] Photograph. https://www.loc.gov/item/98507251/.",
+    "mla": "Velonis, Anthony, Artist. <cite>Photography exhibition Photographs by the W.P.A. Federal Art Project</cite>. [NYC: Federal Art Project] Photograph. Retrieved from the Library of Congress, &lt;www.loc.gov/item/98507251/&gt;."
+  },
+  "item": {
+    "_version_": 1754109026488025088,
+    "access_restricted": false,
+    "aka": [
+      "http://www.loc.gov/pictures/collection/wpapos/item/98507251/",
+      "http://www.loc.gov/item/98507251/",
+      "http://www.loc.gov/pictures/item/98507251/",
+      "https://hdl.loc.gov/loc.pnp/cph.3b48827",
+      "http://www.loc.gov/resource/cph.3b48827/",
+      "http://lccn.loc.gov/98507251"
+    ],
+    "call_number": "POS - WPA - NY .V44, no. 5 (B size) [P&P]",
+    "campaigns": [],
+    "contributor_names": [
+      "Velonis, Anthony, 1911-1997, artist"
+    ],
+    "contributors": [
+      {
+        "velonis, anthony": "https://www.loc.gov/search/?fa=contributor:velonis,+anthony&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created": "2016-04-21 09:41:01",
+    "created_published": [
+      "NYC : Federal Art Project, [1941]"
+    ],
+    "created_published_date": "[1941]",
+    "date": "1941-01-01",
+    "dates": [
+      {
+        "1941": "https://www.loc.gov/search/?dates=1941/1941&fo=json"
+      }
+    ],
+    "description": [
+      "1 print on board (poster) : silkscreen, color. | Poster for Federal Art Project exhibition of photographs at the Hotel Nassau, Long Beach, L.I., showing camera and photograph of buildings."
+    ],
+    "digital_id": [
+      "cph 3b48827 //hdl.loc.gov/loc.pnp/cph.3b48827"
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2021-09-01T23:01:15.957Z",
+    "extract_urls": [
+      "http://www.loc.gov/pictures/collection/wpapos/item/98507251/#wpapos",
+      "http://lccn.loc.gov/98507251#catalog-split-05"
+    ],
+    "format": [
+      {
+        "photo, print, drawing": "https://www.loc.gov/search/?fa=original_format:photo,+print,+drawing&fo=json"
+      }
+    ],
+    "format_headings": [
+      "Exhibition posters--1940-1950.",
+      "Screen prints--Color--1940-1950."
+    ],
+    "genre": [
+      "Exhibition posters--1940-1950",
+      "Screen prints--Color--1940-1950"
+    ],
+    "group": [
+      "wpapos",
+      "catalog-split-05",
+      "catalog",
+      "wpa-posters",
+      "main-catalog-split-05",
+      "main-catalog"
+    ],
+    "hassegments": false,
+    "id": "http://www.loc.gov/item/98507251/",
+    "image_url": [
+      "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48800/3b48827_150px.jpg#h=150&w=96",
+      "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48800/3b48827t.gif#h=150&w=96",
+      "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48800/3b48827r.jpg#h=640&w=408",
+      "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48800/3b48827v.jpg#h=1024&w=653"
+    ],
+    "index": 1,
+    "item": {
+      "call_number": "POS - WPA - NY .V44, no. 5 (B size) [P&P]",
+      "contributors": [
+        "Velonis, Anthony, 1911-1997, artist."
+      ],
+      "control_number": "98507251",
+      "created": "2016-04-21 09:41:01",
+      "created_published": "NYC : Federal Art Project, [1941]",
+      "created_published_date": "[1941]",
+      "creators": [
+        {
+          "link": "//www.loc.gov/pictures/related/?fi=name&q=Velonis%2C%20Anthony%2C%201911-1997&co=wpapos",
+          "role": "artist",
+          "title": "Velonis, Anthony, 1911-1997"
+        }
+      ],
+      "date": "[1941]",
+      "digital_id": [
+        "cph 3b48827 //hdl.loc.gov/loc.pnp/cph.3b48827"
+      ],
+      "display_offsite": true,
+      "format": [
+        "still image"
+      ],
+      "formats": [
+        {
+          "link": "//www.loc.gov/pictures/related/?fi=format&q=Exhibition%20posters--1940-1950.&co=wpapos",
+          "title": "Exhibition posters--1940-1950."
+        },
+        {
+          "link": "//www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1940-1950.&co=wpapos",
+          "title": "Screen prints--Color--1940-1950."
+        }
+      ],
+      "genre": [
+        "Exhibition posters--1940-1950",
+        "Screen prints--Color--1940-1950"
+      ],
+      "id": "98507251",
+      "language": [
+        "eng"
+      ],
+      "link": "//www.loc.gov/pictures/item/98507251/",
+      "location": [
+        "New York (State)--Long Beach"
+      ],
+      "marc": "//www.loc.gov/pictures/item/98507251/marc/",
+      "medium": [
+        "1 print on board (poster) : silkscreen, color."
+      ],
+      "medium_brief": "1 print on board (poster) :",
+      "mediums": [
+        "1 print on board (poster) : silkscreen, color."
+      ],
+      "modified": "2016-04-21 09:41:02",
+      "notes": [
+        "Work Projects Administration Poster Collection (Library of Congress).",
+        "Posters of the WPA / Christopher DeNoon. Los Angeles : Wheatly Press, c1987, no. 315",
+        "More information about the WPA Posters is available at http://hdl.loc.gov/loc.pnp/pp.wpapos"
+      ],
+      "number_former_id": [
+        "https://www.loc.gov/item/98507251",
+        "https://www.loc.gov/item/11714486"
+      ],
+      "place": [
+        {
+          "latitude": "",
+          "link": "//www.loc.gov/pictures/related/?fi=place&q=New%20York%20%28State%29--Long%20Beach&co=wpapos",
+          "longitude": "",
+          "title": "New York (State)--Long Beach"
+        }
+      ],
+      "repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print",
+      "reproduction_number": "LC-USZC2-927 (color film copy slide)",
+      "resource_links": [
+        "//hdl.loc.gov/loc.pnp/cph.3b48827"
+      ],
+      "rights_advisory": "No known restrictions on publication.",
+      "rights_information": "No known restrictions on publication.",
+      "service_low": "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48800/3b48827_150px.jpg",
+      "service_medium": "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48800/3b48827r.jpg",
+      "sort_date": "1941",
+      "source_created": "1998-05-05 00:00:00",
+      "source_modified": "2015-12-03 10:56:58",
+      "subject_headings": [
+        "Art exhibitions--New York (State)--Long Beach--1940-1950.",
+        "Cameras--1940-1950.",
+        "Photographic prints--1940-1950.",
+        "Skyscrapers--1940-1950.",
+        "New York (State)--Long Beach"
+      ],
+      "subjects": [
+        "Art exhibitions--New York (State)--Long Beach--1940-1950",
+        "Cameras--1940-1950",
+        "Photographic prints--1940-1950",
+        "Skyscrapers--1940-1950"
+      ],
+      "summary": "Poster for Federal Art Project exhibition of photographs at the Hotel Nassau, Long Beach, L.I., showing camera and photograph of buildings.",
+      "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48800/3b48827_150px.jpg",
+      "title": "Photography exhibition Photographs by the W.P.A. Federal Art Project."
+    },
+    "language": [
+      "english"
+    ],
+    "languages": [
+      {
+        "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "98507251",
+    "link": "//www.loc.gov/pictures/item/98507251/",
+    "location": [
+      "long beach",
+      "new york"
+    ],
+    "locations": [
+      {
+        "long beach": "https://www.loc.gov/search/?fa=location:long+beach&fo=json"
+      },
+      {
+        "new york": "https://www.loc.gov/search/?fa=location:new+york&fo=json"
+      }
+    ],
+    "marc": "//www.loc.gov/pictures/item/98507251/marc/",
+    "medium": [
+      "1 print on board (poster) : silkscreen, color."
+    ],
+    "medium_brief": "1 print on board (poster) :",
+    "mime_type": [
+      "image/gif",
+      "image/jpg",
+      "image/tif"
+    ],
+    "modified": "2016-04-21 09:41:02",
+    "notes": [
+      "Work Projects Administration Poster Collection (Library of Congress).",
+      "Posters of the WPA / Christopher DeNoon. Los Angeles : Wheatly Press, c1987, no. 315",
+      "More information about the WPA Posters is available at http://hdl.loc.gov/loc.pnp/pp.wpapos"
+    ],
+    "number": [
+      "http://www.loc.gov/item/98507251",
+      "2015-12-03t10:56:58",
+      "http://www.loc.gov/item/11714486",
+      "98507251"
+    ],
+    "number_former_id": [
+      "http://www.loc.gov/item/98507251",
+      "http://www.loc.gov/item/11714486"
+    ],
+    "number_lccn": [
+      "98507251"
+    ],
+    "number_source_modified": [
+      "2015-12-03t10:56:58"
+    ],
+    "online_format": [
+      "image"
+    ],
+    "original_format": [
+      "photo, print, drawing"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/98507251/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/98507251/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/98507251/dc"
+      }
+    ],
+    "partof": [
+      {
+        "count": 932,
+        "title": "by the people, for the people: posters from the wpa, 1936-1943",
+        "url": "https://www.loc.gov/search/?fa=partof:by+the+people,+for+the+people:+posters+from+the+wpa,+1936-1943&fo=json"
+      },
+      {
+        "count": 944,
+        "title": "posters: wpa posters",
+        "url": "https://www.loc.gov/collections/works-progress-administration-posters/?fo=json"
+      },
+      {
+        "count": 419428,
+        "title": "american memory",
+        "url": "https://www.loc.gov/search/?fa=partof:american+memory&fo=json"
+      },
+      {
+        "count": 908303,
+        "title": "prints & photographs online catalog (library of congress)",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+%26+photographs+online+catalog+%28library+of+congress%29&fo=json"
+      },
+      {
+        "count": 1163601,
+        "title": "prints and photographs division",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+and+photographs+division&fo=json"
+      },
+      {
+        "count": 1902686,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "place": [
+      {
+        "latitude": "",
+        "link": "//www.loc.gov/pictures/related/?fi=place&q=New%20York%20%28State%29--Long%20Beach&co=wpapos",
+        "longitude": "",
+        "title": "New York (State)--Long Beach"
+      }
+    ],
+    "related": {
+      "neighbors": "//www.loc.gov/pictures/related/?&co=wpapos&pk=98507251&st=gallery&sb=call_number#focus"
+    },
+    "repository": [
+      "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print"
+    ],
+    "reproduction_number": "LC-USZC2-927 (color film copy slide)",
+    "reproductions": [],
+    "resource_links": [
+      "//hdl.loc.gov/loc.pnp/cph.3b48827"
+    ],
+    "resources": [
+      {
+        "caption": "digital file from color film copy slide",
+        "files": 1,
+        "image": "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48800/3b48827_150px.jpg",
+        "url": "https://www.loc.gov/resource/cph.3b48827/"
+      }
+    ],
+    "rights": [
+      "<p>The Library of Congress does not&nbsp;own rights to material  in its collections. Therefore, it does not license or charge permission fees  for use of such material and cannot grant or deny permission to publish or  otherwise distribute the material. </p>\n<p>Ultimately, it is the researcher's obligation to assess copyright or other use restrictions and  obtain permission from third parties when necessary before publishing or  otherwise distributing materials found in the Library's collections. </p>\n<p>For information about reproducing,  publishing, and citing material from this collection, as well as access to the  original items, see: <a href=\"https://www.loc.gov/rr/print/res/217_wpa.html\">Work Projects Administration Posters - Rights and Restrictions Information</a> </p>\n\n"
+    ],
+    "rights_advisory": "No known restrictions on publication.",
+    "rights_information": "No known restrictions on publication.",
+    "score": 19.47925,
+    "shard": "00",
+    "shelf_id": "POS - WPA - NY .V44, no. 5 (B size) [P&P]",
+    "site": [
+      "pictures",
+      "catalog"
+    ],
+    "sort_date": "1941",
+    "source_created": "1998-05-05 00:00:00",
+    "source_modified": "2015-12-03 10:56:58",
+    "subject": [
+      "new york (state)",
+      "art exhibitions",
+      "cameras",
+      "exhibition posters",
+      "screen prints",
+      "long beach",
+      "photographic prints",
+      "skyscrapers",
+      "color"
+    ],
+    "subject_headings": [
+      "Art exhibitions--New York (State)--Long Beach--1940-1950",
+      "Cameras--1940-1950",
+      "Photographic prints--1940-1950",
+      "Skyscrapers--1940-1950"
+    ],
+    "subjects": [
+      {
+        "art exhibitions": "https://www.loc.gov/search/?fa=subject:art+exhibitions&fo=json"
+      },
+      {
+        "cameras": "https://www.loc.gov/search/?fa=subject:cameras&fo=json"
+      },
+      {
+        "color": "https://www.loc.gov/search/?fa=subject:color&fo=json"
+      },
+      {
+        "exhibition posters": "https://www.loc.gov/search/?fa=subject:exhibition+posters&fo=json"
+      },
+      {
+        "long beach": "https://www.loc.gov/search/?fa=subject:long+beach&fo=json"
+      },
+      {
+        "new york (state)": "https://www.loc.gov/search/?fa=subject:new+york+%28state%29&fo=json"
+      },
+      {
+        "photographic prints": "https://www.loc.gov/search/?fa=subject:photographic+prints&fo=json"
+      },
+      {
+        "screen prints": "https://www.loc.gov/search/?fa=subject:screen+prints&fo=json"
+      },
+      {
+        "skyscrapers": "https://www.loc.gov/search/?fa=subject:skyscrapers&fo=json"
+      }
+    ],
+    "summary": "Poster for Federal Art Project exhibition of photographs at the Hotel Nassau, Long Beach, L.I., showing camera and photograph of buildings.",
+    "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48800/3b48827_150px.jpg",
+    "timestamp": "2023-01-04T16:12:06.699Z",
+    "title": "Photography exhibition Photographs by the W.P.A. Federal Art Project.",
+    "type": [
+      "still image"
+    ],
+    "unrestricted": true,
+    "url": "https://www.loc.gov/item/98507251/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/wpapos/item/98517473/",
+        "http://www.loc.gov/item/98517473/",
+        "http://www.loc.gov/pictures/item/98517473/",
+        "https://hdl.loc.gov/loc.pnp/cph.3b48870",
+        "http://www.loc.gov/resource/cph.3b48870/",
+        "http://lccn.loc.gov/98517473"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "velonis, anthony"
+      ],
+      "date": "1940-01-01",
+      "dates": [
+        "1940"
+      ],
+      "description": [
+        "1 print on board (poster) : silkscreen, color. | Poster for Federal Art Project exhibition of oil paintings at the Hotel Nassau, Long Beach, L.I., showing palette and easel."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T23:01:18.339Z",
+      "group": [
+        "wpapos",
+        "catalog-split-12",
+        "catalog",
+        "wpa-posters",
+        "main-catalog-split-12",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/98517473/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48800/3b48870_150px.jpg#h=150&w=97",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48800/3b48870t.gif#h=150&w=97",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48800/3b48870r.jpg#h=640&w=413"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "long beach",
+        "new york"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "98517473",
+        "2017-05-18t14:36:48",
+        "http://www.loc.gov/item/11723794",
+        "http://www.loc.gov/item/98517473"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "posters: wpa posters",
+        "prints & photographs online catalog (library of congress)",
+        "american memory",
+        "prints and photographs division",
+        "by the people, for the people: posters from the wpa, 1936-1943",
+        "catalog"
+      ],
+      "score": 67.07021,
+      "shelf_id": "POS - WPA - NY .V44, no. 6 (B size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "art exhibitions",
+        "exhibition posters",
+        "screen prints",
+        "oil paintings",
+        "long beach",
+        "new york (state)",
+        "color"
+      ],
+      "timestamp": "2023-01-04T16:12:53.157Z",
+      "title": "Exhibition of oil paintings by well known artists",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/98517473/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/wpapos/item/98517474/",
+        "http://www.loc.gov/item/98517474/",
+        "http://www.loc.gov/pictures/item/98517474/",
+        "https://hdl.loc.gov/loc.pnp/cph.3b48867",
+        "http://www.loc.gov/resource/cph.3b48867/",
+        "http://lccn.loc.gov/98517474"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "velonis, anthony"
+      ],
+      "date": "1938-01-01",
+      "description": [
+        "1 print on board (poster) : silkscreen, color. | Poster for Federal Art Project exhibition of art by art teachers at the Federal Art Gallery, 225 West 57th Street, New York City, showing mortarboard, palette, picture frame, and brush."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T23:01:18.339Z",
+      "group": [
+        "wpapos",
+        "catalog-split-13",
+        "catalog",
+        "wpa-posters",
+        "main-catalog-split-13",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/98517474/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48800/3b48867_150px.jpg#h=150&w=96",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48800/3b48867t.gif#h=150&w=96",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48800/3b48867r.jpg#h=640&w=408"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "latlong": [
+        41.9584257,
+        -73.4934565
+      ],
+      "location": [
+        "new york"
+      ],
+      "location_str": "",
+      "lonlat": [
+        -73.4934565,
+        41.9584257
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/11723795",
+        "98517474",
+        "http://www.loc.gov/item/98517474",
+        "2015-12-03t09:52:41"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "posters: wpa posters",
+        "prints & photographs online catalog (library of congress)",
+        "american memory",
+        "prints and photographs division",
+        "by the people, for the people: posters from the wpa, 1936-1943",
+        "catalog"
+      ],
+      "score": 54.347157,
+      "shelf_id": "POS - WPA - NY .V44, no. 7 (B size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "art exhibitions",
+        "exhibition posters",
+        "screen prints",
+        "new york (state)",
+        "new york",
+        "color"
+      ],
+      "timestamp": "2023-01-04T16:12:53.157Z",
+      "title": "Exhibition of work by art teachers on the Federal Art Project",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/98517474/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/96510383/",
+        "http://www.loc.gov/item/96510383/",
+        "http://www.loc.gov/pictures/item/96510383/",
+        "https://www.loc.gov/pictures/collection/wpapos/item/96510383/",
+        "http://www.loc.gov/pictures/collection/wpapos/item/96510383/",
+        "https://hdl.loc.gov/loc.pnp/ds.14977",
+        "https://hdl.loc.gov/loc.pnp/ds.14977",
+        "https://hdl.loc.gov/loc.pnp/cph.3b49034",
+        "https://hdl.loc.gov/loc.pnp/cph.3b49034",
+        "https://hdl.loc.gov/loc.pnp/cph.3b38142",
+        "https://hdl.loc.gov/loc.pnp/cph.3b38142",
+        "http://www.loc.gov/resource/ds.14977/",
+        "http://www.loc.gov/resource/cph.3b49034/",
+        "http://www.loc.gov/resource/cph.3b38142/",
+        "http://lccn.loc.gov/96510383",
+        "https://search.catalog.loc.gov/instances/271597e3-641c-53fe-aa43-85e4dc466677"
+      ],
+      "campaigns": [],
+      "date": "1939",
+      "dates": [
+        "1939"
+      ],
+      "description": [
+        "1 print on board (poster) : silkscreen, color. | Poster for the Sioux City Camera Club's second annual exhibition of photographs at the Community Federal Art Center, Sioux City, Iowa, showing stylized man at a camera."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-12-16T03:45:02.545Z",
+      "group": [
+        "wpapos",
+        "catalog-split-03",
+        "catalog",
+        "wpa-posters",
+        "main-catalog-split-03"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/96510383/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ds/14900/14977_150px.jpg#h=150&w=99",
+        "https://tile.loc.gov/storage-services/service/pnp/ds/14900/14977r.jpg#h=640&w=421",
+        "https://tile.loc.gov/storage-services/service/pnp/ds/14900/14977v.jpg#h=1024&w=673"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "sioux city",
+        "iowa"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "online resource",
+        "http://www.loc.gov/item/96510383",
+        "sheet",
+        "96510383",
+        "http://www.loc.gov/item/11675134",
+        "2025-11-19t13:45:32.100000"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "posters: wpa posters",
+        "american memory",
+        "prints and photographs division",
+        "by the people, for the people: posters from the wpa, 1936-1943",
+        "catalog"
+      ],
+      "score": 48.437378,
+      "shelf_id": "POS - WPA - IOWA .01 .P523, no. 1 (B size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "art exhibitions",
+        "cameras",
+        "exhibition posters",
+        "screen prints",
+        "sioux city",
+        "photography",
+        "iowa",
+        "color"
+      ],
+      "timestamp": "2025-12-16T03:45:39.257Z",
+      "title": "Photographs, second annual exhibition, Sioux City Camera Club",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/96510383/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/wpapos/item/98515064/",
+        "http://www.loc.gov/item/98515064/",
+        "http://www.loc.gov/pictures/item/98515064/",
+        "https://hdl.loc.gov/loc.pnp/cph.3f05360",
+        "http://www.loc.gov/resource/cph.3f05360/",
+        "http://lccn.loc.gov/98515064"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "new york (n.y.). department of public welfare"
+      ],
+      "date": "1936-01-01",
+      "description": [
+        "1 print on board (poster) : silkscreen, color. | Poster for exhibition of art at the University Settlement, 184 Eldridge St. New York City."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T23:01:17.281Z",
+      "group": [
+        "wpapos",
+        "catalog-split-06",
+        "catalog",
+        "wpa-posters",
+        "main-catalog-split-06",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/98515064/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05300/3f05360_150px.jpg#h=150&w=102",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05300/3f05360t.gif#h=150&w=102",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05300/3f05360r.jpg#h=640&w=434",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05300/3f05360v.jpg#h=1024&w=695"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "latlong": [
+        41.9584257,
+        -73.4934565
+      ],
+      "location": [
+        "new york"
+      ],
+      "location_str": "",
+      "lonlat": [
+        -73.4934565,
+        41.9584257
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/98515064",
+        "2013-05-23t12:16:41",
+        "http://www.loc.gov/item/11721579",
+        "98515064"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "posters: wpa posters",
+        "prints & photographs online catalog (library of congress)",
+        "american memory",
+        "prints and photographs division",
+        "by the people, for the people: posters from the wpa, 1936-1943",
+        "catalog"
+      ],
+      "score": 46.745174,
+      "shelf_id": "POS - WPA - NY .01 .T743, no. 1 (B size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "art exhibitions",
+        "older people",
+        "exhibition posters",
+        "screen prints",
+        "arts & crafts",
+        "new york (state)",
+        "new york",
+        "color"
+      ],
+      "timestamp": "2023-01-04T16:12:34.345Z",
+      "title": "Treasure show of arts old and new Exhibited by men and women of 3 score and ten.",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/98515064/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/wpapos/item/98516040/",
+        "http://www.loc.gov/item/98516040/",
+        "http://www.loc.gov/pictures/item/98516040/",
+        "https://hdl.loc.gov/loc.pnp/cph.3f05317",
+        "http://www.loc.gov/resource/cph.3f05317/",
+        "http://lccn.loc.gov/98516040"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "halls, richard"
+      ],
+      "date": "1936-01-01",
+      "description": [
+        "1 print on board (poster) : silkscreen, color. | Poster for Works Progress Administration exhibition of art works at Kaufmann's Department Store, showing stylized spinning wheel and potter's wheel."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T23:01:17.281Z",
+      "group": [
+        "wpapos",
+        "catalog-split-01",
+        "catalog",
+        "wpa-posters",
+        "main-catalog-split-01",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/98516040/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05300/3f05317_150px.jpg#h=150&w=99",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05300/3f05317t.gif#h=150&w=99",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05300/3f05317r.jpg#h=640&w=422",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05300/3f05317v.jpg#h=1024&w=675"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "latlong": [
+        41.9584257,
+        -73.4934565
+      ],
+      "location": [
+        "new york"
+      ],
+      "location_str": "",
+      "lonlat": [
+        -73.4934565,
+        41.9584257
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/11722450",
+        "98516040",
+        "2007-11-20t10:56:07",
+        "http://www.loc.gov/item/98516040"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "posters: wpa posters",
+        "prints & photographs online catalog (library of congress)",
+        "american memory",
+        "prints and photographs division",
+        "by the people, for the people: posters from the wpa, 1936-1943",
+        "catalog"
+      ],
+      "score": 46.745174,
+      "shelf_id": "POS - WPA - NY .H355, no. 9 (B size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "art exhibitions",
+        "exhibition posters",
+        "screen prints",
+        "new york (state)",
+        "unemployed",
+        "new york",
+        "color"
+      ],
+      "timestamp": "2023-01-04T16:12:34.345Z",
+      "title": "Works Progress Administration presents an exhibition of selected skills of the unemployed Div. of Women's & Professional Projects /",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/98516040/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/wpapos/item/98516150/",
+        "http://www.loc.gov/item/98516150/",
+        "http://www.loc.gov/pictures/item/98516150/",
+        "https://hdl.loc.gov/loc.pnp/cph.3f05322",
+        "http://www.loc.gov/resource/cph.3f05322/",
+        "http://lccn.loc.gov/98516150"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "herzog, harry"
+      ],
+      "date": "1936-01-01",
+      "description": [
+        "1 print on board (poster) : silkscreen, color. | Poster for Federal Art Project exhibition of fine prints by WPA artists, at the Federal Art Gallery, 7 E. 38 Street, New York City."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T23:01:17.281Z",
+      "group": [
+        "wpapos",
+        "catalog-split-03",
+        "catalog",
+        "wpa-posters",
+        "main-catalog-split-03",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/98516150/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05300/3f05322_150px.jpg#h=100&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05300/3f05322t.gif#h=100&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05300/3f05322r.jpg#h=426&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05300/3f05322v.jpg#h=681&w=1024"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "latlong": [
+        41.9584257,
+        -73.4934565
+      ],
+      "location": [
+        "new york"
+      ],
+      "location_str": "",
+      "lonlat": [
+        -73.4934565,
+        41.9584257
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/98516150",
+        "98516150",
+        "http://www.loc.gov/item/11722558",
+        "2007-11-20t11:00:11"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "posters: wpa posters",
+        "prints & photographs online catalog (library of congress)",
+        "american memory",
+        "prints and photographs division",
+        "by the people, for the people: posters from the wpa, 1936-1943",
+        "catalog"
+      ],
+      "score": 46.745174,
+      "shelf_id": "POS - WPA - NY .H47, no. 7 (B size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "art exhibitions",
+        "exhibition posters",
+        "screen prints",
+        "new york (state)",
+        "new york",
+        "color",
+        "printmaking"
+      ],
+      "timestamp": "2023-01-04T16:12:34.345Z",
+      "title": "Exhibition of recent fine prints Etchings, lithographs, wood engravings by artists in the Graphic Art Division of the Federal Art Project, WPA : For allocation to tax-supported public institutions.",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/98516150/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "wpapos",
+      "catalog-split-05",
+      "catalog",
+      "wpa-posters",
+      "main-catalog-split-05",
+      "main-catalog",
+      "catalog-split-12",
+      "main-catalog-split-12",
+      "catalog-split-13",
+      "main-catalog-split-13",
+      "catalog-split-03",
+      "main-catalog-split-03",
+      "catalog-split-06",
+      "main-catalog-split-06",
+      "catalog-split-01",
+      "main-catalog-split-01",
+      "nsr",
+      "national-screening-room",
+      "catalog-split-07",
+      "main-catalog-split-07",
+      "catalog-split-00",
+      "main-catalog-split-00",
+      "hlas-annotations"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 25,
+    "delimiter": null,
+    "digital_id": null,
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 4.9115400314331055,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": "98507251/",
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/item/98507251/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ]
+    },
+    "request_url": "https://www.loc.gov/item/98507251/?fo=json",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "shards": [
+      "00"
+    ],
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": null,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "layouts/item/layout",
+    "timestamp": 1796481414.7883673,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "related": {
+    "group_record": null,
+    "lot_link": null,
+    "neighbors": "//www.loc.gov/pictures/related/?&co=wpapos&pk=98507251&st=gallery&sb=call_number#focus",
+    "survey_link": null
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2023623220",
+        "http://www.loc.gov/item/2023623220/",
+        "http://midwesttapes.com/images/movies/000/000/000/011/969/000000000011969989.jpg"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "grabenstein, chris",
+        "mccarthur, adam",
+        "patterson, james"
+      ],
+      "date": "2018",
+      "dates": [
+        "2018"
+      ],
+      "description": [
+        "Middle school comedian Jamie Grimm can't help feeling like he's reached the top, he has his own smash hit television show and he's won a national funny kid competition. Now he's taking his fame and fortune to international levels by competing in the upcoming world kid comic contest! Will Jamie prove that he's the funniest kid on Earth, or does he stand to lose his crown?"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2024-09-22T06:22:11.554Z",
+      "group": [
+        "catalog-split-06",
+        "catalog",
+        "main-catalog-split-06"
+      ],
+      "hassegments": false,
+      "id": "http://lccn.loc.gov/2023623220",
+      "image_url": [],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "long beach",
+        "new york"
+      ],
+      "number": [
+        "audio disc",
+        "n1030916891",
+        "2023623220",
+        "2024-09-20t16:53:27"
+      ],
+      "original_format": [
+        "sound recording"
+      ],
+      "other_title": [
+        "Series title: I funny"
+      ],
+      "partof": [
+        "catalog"
+      ],
+      "score": 16.70098,
+      "shelf_id": "SDD 67399",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "contests",
+        "comedians",
+        "voyages and travels",
+        "humorous fiction",
+        "families",
+        "long beach (n.y.)",
+        "people with disabilities",
+        "long beach",
+        "fiction",
+        "children's audiobooks",
+        "new york (state)",
+        "juvenile fiction",
+        "family life"
+      ],
+      "timestamp": "2024-09-22T06:23:59.392Z",
+      "title": "The nerdiest, wimpiest, dorkiest I funny ever",
+      "type": [
+        "sound recording-nonmusical"
+      ],
+      "url": "//lccn.loc.gov/2023623220"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/00694365",
+        "http://www.loc.gov/item/00694365/",
+        "https://search.catalog.loc.gov/instances/029f4597-89fb-5425-b5b8-219f0bb5b8e9",
+        "https://hdl.loc.gov/loc.mbrsmi/ntscrm.00045654",
+        "http://www.loc.gov/resource/ntscrm.00045654/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "niver (kemp) collection (library of congress)",
+        "paper print collection (library of congress)",
+        "smith, james blair",
+        "thomas a. edison, inc"
+      ],
+      "date": "1903",
+      "dates": [
+        "1903"
+      ],
+      "description": [
+        "Filmed from a moving boat, the film depicts the Hudson River (i.e., North River) shoreline and the piers of lower Manhattan beginning around Fulton Street and extending to Castle Garden and Battery Park. It begins at one of the American Line piers (Pier 14 or 15, opposite Fulton Street) where an American Line steamer, either the \"New York\" or \"Paris,\" is seen docked [Frame: 0120]. The camera passes one of the Manhattan-to-New Jersey commuter ferries to Jersey City or Communipaw [0860]. Proceeding south, the distinct double towers of the Park Row, or Syndicate Building, erected in 1897-98, can be seen in the background [0866]. A coastal freighter is next [1560], then Trinity Church appears, to the left of which can be seen the Surety Building, as a tug with a \"C\" on the stack passes in foreground [2032]. Several small steamboats come into view [2136], and the B.T. Babbitt Soap factory at Pier 6 is seen [2300], followed by the Pennsylvania Railroad piers (#5 & #4), with a group of docked railroad car floats [2556], and the Lehigh Valley Railroad piers (#3 & #2), also with car floats [3030]. Next are the Bowling Green Building (rectangular, with facade to camera) [3208], the Whitehall Building (vertical, thin side to camera) [3388], followed by Pennsylvania Railroad Pier #1 [3630]. Pier A (with a clock tower) is seen with the New York Harbor Police steam boat \"Patrol\" at its end [4654]. The Bowling Green Offices and the Produce Exchange at Bowling Green are visible in the background. The breakwater (sheltered landing) and the New York City Fireboat House appears [5270] and the distinctive round structure, Castle Garden, once a fort and immigrant station, but at the time of filming the City Aquarium, comes into view [5438]. The camera then pans east along the Battery Park promenade: the Barge Office (with tower) is visible in the distance [5804], and further out the Brooklyn shoreline with the grain elevators at Atlantic Avenue can be seen [6088]. This view is continued, with only a minor break in continuity, in the film Panorama of Sky Scrapers and Brooklyn Bridge From the East River. Together they comprise a sweep around the southern tip of Manhattan, from Fulton Street on the Hudson to the Brooklyn Bridge. \"A beautiful panoramic view of lower New York from Barclay Street to Battery Park, showing a beautiful stereoscopic effect of the sky-scrapers in the business section of the city. Old Castle Garden, at which place hundreds of thousands of emigrants have landed from time to time, but now used as an Aquarium, is also seen in the picture. One of the finest panoramic pictures of New York ever taken\"----Edison films catalog."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-11-18T19:06:11.539Z",
+      "group": [
+        "nsr",
+        "catalog-split-01",
+        "catalog",
+        "national-screening-room",
+        "main-catalog-split-01"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/00694365/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/00045654/00045654.gif"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "hudson river",
+        "new jersey",
+        "new york harbor",
+        "new york city",
+        "new york"
+      ],
+      "mime_type": [
+        "image/gif",
+        "video/mp4",
+        "image/jpeg",
+        "video/quicktime",
+        "application/x-video"
+      ],
+      "number": [
+        "2025-06-06t18:21:46.400000",
+        "film reel",
+        "2021-04-12t12:01:14",
+        "00694365"
+      ],
+      "online_format": [
+        "image",
+        "video"
+      ],
+      "original_format": [
+        "film, video"
+      ],
+      "partof": [
+        "national screening room",
+        "the life of a city: early films of new york, 1898-1906",
+        "motion picture, broadcasting and recorded sound division",
+        "inventing entertainment: the early motion pictures and sound recordings of the edison companies",
+        "catalog"
+      ],
+      "score": 15.541203,
+      "shelf_id": "FLA 5208 (viewing print) FEB 9366 (viewing print) FRA 2131 (dupe neg pic) FPE 5400 (dupe neg pic) FRB 0759 (master pos pic) FRB 2898 (master pos pic, copy 2?) Box 5558D (paper pos)",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "buildings, structures, etc",
+        "actualities (motion pictures)",
+        "short films",
+        "nonfiction films",
+        "silent films",
+        "new york harbor (n.y. and n.j.)",
+        "new york (n.y.)",
+        "new york (state)",
+        "skyscrapers",
+        "new york",
+        "waterfronts",
+        "hudson river (n.y. and n.j.)"
+      ],
+      "timestamp": "2026-11-18T19:10:29.701Z",
+      "title": "Sky scrapers of New York City, from the North River",
+      "type": [
+        "moving image"
+      ],
+      "url": "https://www.loc.gov/item/00694365/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/00694370",
+        "http://www.loc.gov/item/00694370/",
+        "https://search.catalog.loc.gov/instances/58579e34-4770-5a23-aaec-d6979920f89a",
+        "https://hdl.loc.gov/loc.mbrsmi/ntscrm.01627547",
+        "http://www.loc.gov/resource/ntscrm.01627547/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "american mutoscope and biograph company",
+        "paper print collection (library of congress)",
+        "mccutcheon, wallace"
+      ],
+      "date": "1905",
+      "dates": [
+        "1905"
+      ],
+      "description": [
+        "The view is from the top of the then newly-erected Times Building, at a height of approximately twenty stories. The film opens with a vertical pan, going from the street below up to the sky. The photographer then makes a pan to the north over the tops of the buildings from Bryant Park, south of 42nd Street (behind the New York Public Library) [Frame: 1078] up 6th Avenue to the Hippodrome Theatre at 43rd Street [1866]. A marquee on the theater reads \"A Yankee Circus On Mars.\" The camera continues to rotate toward 44th and 45th Streets between 6th and 7th Avenues, until coming to rest looking directly north up Times Square to 46th Street, where Broadway (left) and 7th Avenue (right) diverge again [3676]."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-11-18T19:06:11.539Z",
+      "group": [
+        "nsr",
+        "catalog-split-13",
+        "catalog",
+        "national-screening-room",
+        "main-catalog-split-13"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/00694370/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/01627547/01627547.gif"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "one times square",
+        "new york",
+        "new york city"
+      ],
+      "mime_type": [
+        "image/gif",
+        "video/mp4",
+        "image/jpeg",
+        "video/quicktime",
+        "application/x-video"
+      ],
+      "number": [
+        "2025-06-06t18:21:46.400000",
+        "00694370",
+        "film reel",
+        "2021-04-12t12:00:20"
+      ],
+      "online_format": [
+        "image",
+        "video"
+      ],
+      "original_format": [
+        "film, video"
+      ],
+      "partof": [
+        "catalog",
+        "national screening room",
+        "the life of a city: early films of new york, 1898-1906",
+        "motion picture, broadcasting and recorded sound division"
+      ],
+      "score": 15.541203,
+      "shelf_id": "FLA 5133 (viewing print) FYA 0886 (viewing print) FRA 2862 (dupe neg pic) FZA 2335 (dupe neg pic) Box 0909B (paper pos) Box 5534C (paper pos, copy 2)",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "keith-albee's new york hippodrome",
+        "buildings, structures, etc",
+        "actualities (motion pictures)",
+        "short films",
+        "nonfiction films",
+        "silent films",
+        "new york (n.y.)",
+        "new york (state)",
+        "skyscrapers",
+        "new york",
+        "one times square (new york, n.y.)"
+      ],
+      "timestamp": "2026-11-18T19:10:29.701Z",
+      "title": "Panorama from Times Building, New York",
+      "type": [
+        "moving image"
+      ],
+      "url": "https://www.loc.gov/item/00694370/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/00694389",
+        "http://www.loc.gov/item/00694389/",
+        "https://search.catalog.loc.gov/instances/5a2f3f98-7ba8-5f34-8529-a9724bf9ad0d",
+        "https://hdl.loc.gov/loc.mbrsmi/ntscrm.01629085",
+        "http://www.loc.gov/resource/ntscrm.01629085/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "american mutoscope and biograph company",
+        "niver (kemp) collection (library of congress)",
+        "paper print collection (library of congress)",
+        "bonine, r. (robert k.)"
+      ],
+      "date": "1902",
+      "dates": [
+        "1902"
+      ],
+      "description": [
+        "This shows a view looking south from Madison Square, across the intersection of Broadway, Fifth Avenue, and Twenty-third Street, to New York's famous skyscraper, the Fuller (or \"Flatiron\") Building, with a panorama of the surroundings. The cameraman elevates his camera, going from street level to the roof."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-11-18T19:06:14.021Z",
+      "group": [
+        "nsr",
+        "catalog-split-07",
+        "catalog",
+        "national-screening-room",
+        "main-catalog-split-07"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/00694389/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/01629085/01629085.gif"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "new york"
+      ],
+      "mime_type": [
+        "image/gif",
+        "video/mp4",
+        "image/jpeg",
+        "video/quicktime",
+        "application/x-video"
+      ],
+      "number": [
+        "2025-06-06t18:21:46.400000",
+        "film reel",
+        "00694389",
+        "2021-04-12t11:56:00"
+      ],
+      "online_format": [
+        "image",
+        "video"
+      ],
+      "original_format": [
+        "film, video"
+      ],
+      "other_title": [
+        "Variant title from AFI catalog: Eighth wonder",
+        "Variant title from Biograph production log: Flatiron Building panorama",
+        "Eighth wonder",
+        "Flatiron Building panorama"
+      ],
+      "partof": [
+        "catalog",
+        "national screening room",
+        "the life of a city: early films of new york, 1898-1906",
+        "motion picture, broadcasting and recorded sound division"
+      ],
+      "score": 15.541203,
+      "shelf_id": "FLA 4778 (viewing print) FEB 9838 (viewing print) FRA 1787 (dupe neg pic) FZA 2325 (dupe neg pic) FRB 0449 (master pos pic) Box 0919F (paper pos) Box 5147A (paper pos, copy 2)",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "actualities (motion pictures)",
+        "short films",
+        "nonfiction films",
+        "silent films",
+        "new york (state)",
+        "flatiron building (new york, n.y.)",
+        "skyscrapers",
+        "new york"
+      ],
+      "timestamp": "2026-11-18T19:10:29.701Z",
+      "title": "Panorama of Flatiron Building",
+      "type": [
+        "moving image"
+      ],
+      "url": "https://www.loc.gov/item/00694389/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/00694391",
+        "http://www.loc.gov/item/00694391/",
+        "https://search.catalog.loc.gov/instances/ecc72de9-eb78-57f5-b770-5703c1197dc9",
+        "https://hdl.loc.gov/loc.mbrsmi/ntscrm.00144800",
+        "http://www.loc.gov/resource/ntscrm.00144800/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "american mutoscope and biograph company",
+        "dobson, f. a.",
+        "slevin, jim",
+        "gauntier, gene",
+        "paper print collection (library of congress)"
+      ],
+      "date": "1906",
+      "dates": [
+        "1906"
+      ],
+      "description": [
+        "The story involves a construction foreman who fires one of his crew for fighting, which leads the disgruntled employee to steal. He then cause the blame to be put on the foreman, who is finally exonerated when the thief is exposed. All of this conflict is woven in and around the actual construction of the building as the work is in progress. There is even one scene of a hand-to-hand fight between the foreman and the villain that takes place on the unprotected ledge of the steel framework of the building."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-11-18T19:06:13.222Z",
+      "group": [
+        "nsr",
+        "catalog-split-00",
+        "catalog",
+        "national-screening-room",
+        "main-catalog-split-00"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/00694391/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/00144800/00144800.gif"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "new york"
+      ],
+      "mime_type": [
+        "image/gif",
+        "video/mp4",
+        "image/jpeg",
+        "video/quicktime",
+        "application/x-video"
+      ],
+      "number": [
+        "2025-06-06t18:21:46.600000",
+        "2021-04-12t12:02:03",
+        "film reel",
+        "00694391"
+      ],
+      "online_format": [
+        "image",
+        "video"
+      ],
+      "original_format": [
+        "film, video"
+      ],
+      "other_title": [
+        "Copyright title: Skyscrapers",
+        "Skyscrapers"
+      ],
+      "partof": [
+        "catalog",
+        "national screening room",
+        "the life of a city: early films of new york, 1898-1906",
+        "motion picture, broadcasting and recorded sound division"
+      ],
+      "score": 15.541203,
+      "shelf_id": "FLA 5702 (viewing print) FRA 2682 (dupe neg pic) FPE 5302 (dupe neg pic) Box 0364A (paper pos) Box 5206A (paper pos, copy 2)",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "melodramas (motion pictures)",
+        "vindication",
+        "construction workers",
+        "short films",
+        "fiction films",
+        "false testimony",
+        "silent films",
+        "theft",
+        "new york (state)",
+        "drama",
+        "skyscrapers",
+        "new york"
+      ],
+      "timestamp": "2026-11-18T19:10:29.701Z",
+      "title": "The skyscrapers of New York",
+      "type": [
+        "moving image"
+      ],
+      "url": "https://www.loc.gov/item/00694391/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/hlas-bi2007003468/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "museo de arte hispanoamericano \"isaac fernández blanco\" (buenos aires)",
+        "ángel, félix"
+      ],
+      "date": "2003",
+      "dates": [
+        "2003"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-11T13:07:19.011Z",
+      "group": [
+        "hlas-annotations"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/hlas-bi2007003468/",
+      "image_url": [],
+      "index": 6,
+      "language": [
+        "spanish"
+      ],
+      "location": [
+        "argentina"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "art--colonial--chile, argentina, paraguay, uruguay (hdf7200)",
+        "latin american, caribbean, and european division",
+        "hlas volume 64",
+        "handbook of latin american studies"
+      ],
+      "score": 13.643042,
+      "shelf_id": "64:hdf7200:hlas-bi2007003468",
+      "site": [
+        "handbook of latin american studies"
+      ],
+      "subject": [
+        "art exhibitions",
+        "colonial art",
+        "art, colonial",
+        "color in art",
+        "art, andean",
+        "colonial art -- andean region",
+        "analysis",
+        "art exhibitions -- andean region",
+        "andes region",
+        "exhibitions",
+        "coloring matter",
+        "history",
+        "color",
+        "andean region"
+      ],
+      "timestamp": "2026-08-11T14:31:39.390Z",
+      "title": "Colores en los Andes: hacer, saber y poder: 23 de octubre al 28 de diciembre de 2003",
+      "type": [
+        "annotated"
+      ],
+      "url": "https://www.loc.gov/item/hlas-bi2007003468/"
+    }
+  ],
+  "reproductions": "<p>If an image is displaying, you can download it yourself. (Some images \r\ndisplay only as thumbnails outside the Library of Congress because of rights \r\nconsiderations, but you have access to larger size images on site.)\r\n</p>\r\n\r\n<p>  \r\nAlternatively, you can purchase copies of various types through Library \r\nof Congress Duplication Services</a>.\r\n</p>\r\n\r\n<p> \r\n<ol>\r\n<p>\r\n<li><strong>If a digital image is displaying:</strong> The qualities of the digital image \r\npartially depend on whether it was made from the original or an \r\nintermediate such as a copy negative or transparency. If the Reproduction \r\nNumber field above includes a reproduction number that starts with \r\nLC-DIG..., then there is a digital image that was made directly \r\nfrom the original and is of sufficient resolution for most publication\r\n purposes.\r\n</li> \r\n</p>\r\n\r\n<li><strong>If there is information listed in the Reproduction Number field above:</strong> \r\nYou can use the reproduction number to purchase a copy from Duplication \r\nServices.  It will be made from the source listed in the parentheses after\r\n the number.  \r\n<p> \r\nIf only black-and-white (&quot;b&w&quot;) sources are listed and you \r\n desire a copy showing color or tint (assuming the original has any), \r\n you can generally purchase a quality copy of the original in color by \r\n citing the Call Number listed above and including the catalog record \r\n (&quot;About This Item&quot;) with your request.\r\n </p>\r\n</li>\r\n\r\n<li><strong>If there is no information listed in the Reproduction Number field \r\nabove:</strong> You can generally purchase a quality copy through \r\nDuplication Services. Cite the Call Number listed above and include the catalog record (&quot;About This Item&quot;) with \r\n your request.\r\n</li>\r\n</ol>\r\n</p>\r\n\r\n<p> \r\nPrice lists, contact information, and order forms are available on the\r\n <a href=\"//lcweb.loc.gov/preserv/pds/\">Duplication Services Web site</a>.  \r\n</p>\r\n\r\n\r\n\r\n",
+  "resources": [
+    {
+      "caption": "digital file from color film copy slide",
+      "files": [
+        [
+          {
+            "height": 0,
+            "levels": 1,
+            "mimetype": "image/tiff",
+            "size": 4516698,
+            "url": "https://tile.loc.gov/storage-services/master/pnp/cph/3b40000/3b48000/3b48800/3b48827u.tif",
+            "width": 0
+          },
+          {
+            "height": 150,
+            "levels": 1,
+            "mimetype": "image/jpeg",
+            "size": 4966,
+            "url": "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48800/3b48827_150px.jpg",
+            "width": 96
+          },
+          {
+            "height": 150,
+            "levels": 1,
+            "mimetype": "image/gif",
+            "size": 12821,
+            "url": "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48800/3b48827t.gif",
+            "width": 96
+          },
+          {
+            "height": 640,
+            "levels": 1,
+            "mimetype": "image/jpeg",
+            "size": 38053,
+            "url": "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48800/3b48827r.jpg",
+            "width": 408
+          },
+          {
+            "height": 1024,
+            "levels": 1,
+            "mimetype": "image/jpeg",
+            "size": 234705,
+            "url": "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48800/3b48827v.jpg",
+            "width": 653
+          }
+        ]
+      ],
+      "image": "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48800/3b48827_150px.jpg",
+      "url": "https://www.loc.gov/resource/cph.3b48827/"
+    }
+  ],
+  "thesaurus_entry": null,
+  "timestamp": 1796481419700,
+  "unrestricted": true
+}

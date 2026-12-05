@@ -1,0 +1,1541 @@
+{
+  "articles_and_essays": null,
+  "cite_this": {
+    "apa": "Conklin, N. F. &amp; McCallum, B. (1982) <cite>Josephine Wehby Sharbel Mrs. Arthur J., member of Lebanese community and parishioner of Saint Elias Maronite Catholic Church in Birmingham, Alabama</cite>. Alabama Birmingham United States, 1982. Birmingham, Alabama, April 28. [Photograph] Retrieved from the Library of Congress, https://www.loc.gov/item/afc1993001_195995_03/.",
+    "chicago": "Conklin, Nancy Faires, and Brenda McCallum. <cite>Josephine Wehby Sharbel Mrs. Arthur J., member of Lebanese community and parishioner of Saint Elias Maronite Catholic Church in Birmingham, Alabama</cite>. Alabama Birmingham United States, 1982. Birmingham, Alabama, April 28. Photograph. https://www.loc.gov/item/afc1993001_195995_03/.",
+    "mla": "Conklin, Nancy Faires, and Brenda McCallum. <cite>Josephine Wehby Sharbel Mrs. Arthur J., member of Lebanese community and parishioner of Saint Elias Maronite Catholic Church in Birmingham, Alabama</cite>. Birmingham, Alabama, April 28. Photograph. Retrieved from the Library of Congress, &lt;www.loc.gov/item/afc1993001_195995_03/&gt;."
+  },
+  "item": {
+    "_version_": 1734635753854468096,
+    "access_restricted": false,
+    "aka": [
+      "http://www.loc.gov/item/afc1993001_195995_03/",
+      "https://hdl.loc.gov/loc.afc/afc1993001.afc1993001_195995_03",
+      "http://www.loc.gov/resource/afc1993001.afc1993001_195995_03/",
+      "http://www.loc.gov/item/afc1993001.afc1993001_195995_03/"
+    ],
+    "call_number": [
+      "Call number: AFC 1993/001: 195995-3"
+    ],
+    "campaigns": [],
+    "contributor_names": [
+      "Conklin, Nancy Faires (Research team member)",
+      "McCallum, Brenda (Photographer)"
+    ],
+    "contributors": [
+      {
+        "conklin, nancy faires": "https://www.loc.gov/search/?fa=contributor:conklin,+nancy+faires&fo=json&st=image"
+      },
+      {
+        "mccallum, brenda": "https://www.loc.gov/search/?fa=contributor:mccallum,+brenda&fo=json&st=image"
+      }
+    ],
+    "created_published": [
+      "Birmingham, Alabama, April 28, 1982"
+    ],
+    "date": "1982-04-28",
+    "dates": [
+      {
+        "1982-04-28": "https://www.loc.gov/search/?dates=1982-04-28/1982-04-28&fo=json&st=image"
+      }
+    ],
+    "digital_id": [
+      "https://hdl.loc.gov/loc.afc/afc1993001.afc1993001_195995_03"
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2022-06-03T17:07:33.914Z",
+    "extract_urls": [
+      "http://c2vlpdmtool01.loc.gov/data-management-tool/export_group_xml/afc1993001/afc1993001_195995_03.xml#afc1993001"
+    ],
+    "format": [
+      {
+        "photo, print, drawing": "https://www.loc.gov/search/?fa=original_format:photo,+print,+drawing&fo=json&st=image"
+      }
+    ],
+    "genre": [
+      "Ethnography",
+      "Photographs",
+      "Documentary photographs"
+    ],
+    "group": [
+      "afc1993001",
+      "ethnic-heritage-and-language-schools"
+    ],
+    "hassegments": true,
+    "id": "http://www.loc.gov/item/afc1993001_195995_03/",
+    "image_url": [
+      "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_195995_03:afc1993001_195995_03_00x/full/pct:6.25/0/default.jpg#h=226&w=270",
+      "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_195995_03:afc1993001_195995_03_00x/full/pct:12.5/0/default.jpg#h=452&w=540",
+      "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_195995_03:afc1993001_195995_03_00x/full/pct:25/0/default.jpg#h=904&w=1080",
+      "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_195995_03:afc1993001_195995_03_00x/full/pct:50/0/default.jpg#h=1808&w=2161",
+      "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_195995_03:afc1993001_195995_03_00x/full/pct:100/0/default.jpg#h=3617&w=4322"
+    ],
+    "index": 19,
+    "item": {
+      "call_number": [
+        "Call number: AFC 1993/001: 195995-3"
+      ],
+      "contributors": [
+        "Conklin, Nancy Faires (Research team member)",
+        "McCallum, Brenda (Photographer)"
+      ],
+      "created_published": [
+        "Birmingham, Alabama, April 28, 1982"
+      ],
+      "date": "19820428",
+      "digital_id": [
+        "https://hdl.loc.gov/loc.afc/afc1993001.afc1993001_195995_03"
+      ],
+      "format": "still image",
+      "genre": [
+        "Ethnography",
+        "Photographs",
+        "Documentary photographs"
+      ],
+      "language": "eng",
+      "location": [
+        "United States -- Alabama -- Birmingham"
+      ],
+      "medium": [
+        "35 mm black-and-white film negatives"
+      ],
+      "notes": [
+        "Index data: 0 to 3, copy of photo of first Arabic class at St. Elias, taught by Mrs. Sharbel's father, Khattar Wehby, c.1915-1916; 4 & 5, copy of photo of later Arabic class at St. Elias; 6 to 8, some of Mrs. Sharbel's postcards from Lebanon (some from Zahle, Lebanon, her parents home town); 9 to 11, front left of Mrs. Sharbel's den, with home altar, family photographs, books, memorabilia above TV; 12 to 14, Mrs. Sharbel playing piano in her living room and singing the Lebanese national anthem, which she has translated from Arabic to English; 15, oil painting in Mrs. Sharbel's living room of her mother, done in the Lebanese fashion; 16, see 4 & 5 above; 17 to 20, collection of early Arabic anl grammar books used at St. Elias school by Mrs. Sharbel's father; 21, close up of home altar in den (see 9 to 11 above)"
+      ],
+      "repository": "American Folklife Center",
+      "rights": "No known restrictions on use or reproduction.",
+      "source_collection": "Ethnic Heritage and Language Schools in America Project collection (AFC 1993/001)",
+      "subjects": [
+        "Lebanese Americans",
+        "Ethnography",
+        "Photographs",
+        "Documentary photographs",
+        "United States -- Alabama -- Birmingham"
+      ],
+      "title": "Josephine Wehby Sharbel (Mrs. Arthur J.), member of Lebanese community and parishioner of Saint Elias Maronite Catholic Church in Birmingham, Alabama"
+    },
+    "language": [
+      "english"
+    ],
+    "languages": [
+      {
+        "english": "https://www.loc.gov/search/?fa=language:english&fo=json&st=image"
+      }
+    ],
+    "location": [
+      "alabama",
+      "birmingham",
+      "united states"
+    ],
+    "locations": [
+      {
+        "alabama": "https://www.loc.gov/search/?fa=location:alabama&fo=json&st=image"
+      },
+      {
+        "birmingham": "https://www.loc.gov/search/?fa=location:birmingham&fo=json&st=image"
+      },
+      {
+        "united states": "https://www.loc.gov/search/?fa=location:united+states&fo=json&st=image"
+      }
+    ],
+    "medium": [
+      "35 mm black-and-white film negatives"
+    ],
+    "mime_type": [
+      "image/tiff",
+      "image/jpeg",
+      "image/jp2"
+    ],
+    "notes": [
+      "Index data: 0 to 3, copy of photo of first Arabic class at St. Elias, taught by Mrs. Sharbel's father, Khattar Wehby, c.1915-1916; 4 & 5, copy of photo of later Arabic class at St. Elias; 6 to 8, some of Mrs. Sharbel's postcards from Lebanon (some from Zahle, Lebanon, her parents home town); 9 to 11, front left of Mrs. Sharbel's den, with home altar, family photographs, books, memorabilia above TV; 12 to 14, Mrs. Sharbel playing piano in her living room and singing the Lebanese national anthem, which she has translated from Arabic to English; 15, oil painting in Mrs. Sharbel's living room of her mother, done in the Lebanese fashion; 16, see 4 & 5 above; 17 to 20, collection of early Arabic anl grammar books used at St. Elias school by Mrs. Sharbel's father; 21, close up of home altar in den (see 9 to 11 above)"
+    ],
+    "online_format": [
+      "image"
+    ],
+    "original_format": [
+      "photo, print, drawing"
+    ],
+    "other_formats": [],
+    "partof": [
+      {
+        "count": 788,
+        "title": "ethnic heritage and language schools in america project",
+        "url": "https://www.loc.gov/collections/ethnic-heritage-and-language-schools-in-america-project/?fo=json&st=image"
+      },
+      {
+        "count": 182165,
+        "title": "american folklife center",
+        "url": "https://www.loc.gov/search/?fa=partof:american+folklife+center&fo=json&st=image"
+      }
+    ],
+    "repository": [
+      "American Folklife Center"
+    ],
+    "resources": [
+      {
+        "files": 23,
+        "image": "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_195995_03:afc1993001_195995_03_00x/full/pct:6.25/0/default.jpg",
+        "representative_index": 1,
+        "url": "https://www.loc.gov/resource/afc1993001.afc1993001_195995_03/"
+      }
+    ],
+    "rights": [
+      "<p>The Library of Congress believes that some of the materials in this collection are in the public domain or have no known copyright restrictions, and are therefore free to use or reuse. For example, the fieldwork in this collection is in the public domain in the United States.</p>\n<p>However, the Library has obtained permission for the use of other materials, and presents additional materials for educational and research purposes in accordance with fair use under United States copyright law. For example, some of the recordings contain copyrighted music, and not all of the performers and other individuals who were recorded signed releases for public use of their work.</p>\n<p>In addition, the American Folklife Center and the professional fieldworkers who carry out these projects feel a strong ethical responsibility to the people they have visited and who have consented to have their lives documented for the historical record. The Center asks that researchers approach the materials in this collection with respect for the culture and sensibilities of the people whose lives, ideas, and creativity are documented here. Researchers are also reminded that privacy and publicity rights may pertain to certain uses of this material.</p>\n<p>Researchers or others who would like to make further use of these collection materials should contact the Folklife Reading Room for assistance. Rights assessment is your responsibility. The written permission of the copyright owners in materials not in the public domain is required for distribution, reproduction, or other use of protected items beyond that allowed by fair use or other statutory exemptions. Permissions may additionally be required from holders of other rights (such as publicity and/or privacy rights). Whenever possible, we provide information that we have about copyright owners and related matters in the catalog records, finding aids and other texts that accompany collections. However, the information we have may not be accurate or complete.</p>\n<p>More about <a href=\"/legal/\">Copyright and other Restrictions</a></p>\n<p>For guidance about compiling full citations consult <a href=\"https://www.loc.gov/teachers/usingprimarysources/citing.html\">Citing Primary Sources</a>.</p>\n<p>Credit line: Ethnic Heritage and Language Schools in America Project collection (AFC 1993/001), American Folklife Center, Library of Congress</p>\n"
+    ],
+    "score": 17.123657,
+    "shard": "01",
+    "shelf_id": "Call number: AFC 1993/001: 195995-3",
+    "source_collection": "Ethnic Heritage and Language Schools in America Project collection (AFC 1993/001)",
+    "subject": [
+      "photographs",
+      "documentary photographs",
+      "lebanese americans",
+      "ethnography"
+    ],
+    "subject_headings": [
+      "Lebanese Americans",
+      "Ethnography",
+      "Photographs",
+      "Documentary photographs",
+      "United States -- Alabama -- Birmingham"
+    ],
+    "subjects": [
+      {
+        "documentary photographs": "https://www.loc.gov/search/?fa=subject:documentary+photographs&fo=json&st=image"
+      },
+      {
+        "ethnography": "https://www.loc.gov/search/?fa=subject:ethnography&fo=json&st=image"
+      },
+      {
+        "lebanese americans": "https://www.loc.gov/search/?fa=subject:lebanese+americans&fo=json&st=image"
+      },
+      {
+        "photographs": "https://www.loc.gov/search/?fa=subject:photographs&fo=json&st=image"
+      }
+    ],
+    "timestamp": "2022-06-03T17:32:46.620Z",
+    "title": "Josephine Wehby Sharbel (Mrs. Arthur J.), member of Lebanese community and parishioner of Saint Elias Maronite Catholic Church in Birmingham, Alabama",
+    "type": [
+      "still image"
+    ],
+    "url": "https://www.loc.gov/item/afc1993001_195995_03/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/afc1993001_bmc_03/",
+        "https://hdl.loc.gov/loc.afc/afc1993001.afc1993001_bmc_03",
+        "http://www.loc.gov/resource/afc1993001.afc1993001_bmc_03/",
+        "http://www.loc.gov/item/afc1993001.afc1993001_bmc_03/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "conklin, nancy faires",
+        "mccallum, brenda"
+      ],
+      "date": "1982-05-05",
+      "dates": [
+        "1982-05-05"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2022-06-03T17:18:58.270Z",
+      "group": [
+        "afc1993001",
+        "ethnic-heritage-and-language-schools"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/afc1993001_bmc_03/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_bmc_03:afc1993001_bmc_03_02/full/pct:6.25/0/default.jpg#h=214&w=315",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_bmc_03:afc1993001_bmc_03_02/full/pct:12.5/0/default.jpg#h=428&w=630",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_bmc_03:afc1993001_bmc_03_02/full/pct:25/0/default.jpg#h=856&w=1261",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_bmc_03:afc1993001_bmc_03_02/full/pct:50/0/default.jpg#h=1713&w=2522",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_bmc_03:afc1993001_bmc_03_02/full/pct:100/0/default.jpg#h=3427&w=5045"
+      ],
+      "index": 19,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "alabama",
+        "birmingham",
+        "united states"
+      ],
+      "mime_type": [
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "american folklife center",
+        "ethnic heritage and language schools in america project"
+      ],
+      "score": 47.989742,
+      "shelf_id": "Call number: AFC 1993/001: BMC-3",
+      "subject": [
+        "photographs",
+        "documentary photographs",
+        "lebanese americans",
+        "ethnography"
+      ],
+      "timestamp": "2022-06-03T17:34:23.177Z",
+      "title": "Home of Elizabeth Boohaker, Birmingham, Alabama",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/afc1993001_bmc_03/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/afc1993001_195995_01/",
+        "https://hdl.loc.gov/loc.afc/afc1993001.afc1993001_195995_01",
+        "http://www.loc.gov/resource/afc1993001.afc1993001_195995_01/",
+        "http://www.loc.gov/item/afc1993001.afc1993001_195995_01/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "conklin, nancy faires",
+        "mccallum, brenda"
+      ],
+      "date": "1982-04-28",
+      "dates": [
+        "1982-04-28"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2022-06-03T17:07:33.914Z",
+      "group": [
+        "afc1993001",
+        "ethnic-heritage-and-language-schools"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/afc1993001_195995_01/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_195995_01:afc1993001_195995_01_01/full/pct:6.25/0/default.jpg#h=337&w=226",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_195995_01:afc1993001_195995_01_01/full/pct:12.5/0/default.jpg#h=674&w=452",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_195995_01:afc1993001_195995_01_01/full/pct:25/0/default.jpg#h=1349&w=904",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_195995_01:afc1993001_195995_01_01/full/pct:50/0/default.jpg#h=2699&w=1808",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_195995_01:afc1993001_195995_01_01/full/pct:100/0/default.jpg#h=5398&w=3617"
+      ],
+      "index": 20,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "alabama",
+        "birmingham",
+        "united states"
+      ],
+      "mime_type": [
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "american folklife center",
+        "ethnic heritage and language schools in america project"
+      ],
+      "score": 39.024788,
+      "shelf_id": "Call number: AFC 1993/001: 195995-1",
+      "subject": [
+        "photographs",
+        "documentary photographs",
+        "ethnography"
+      ],
+      "timestamp": "2022-06-03T17:32:46.620Z",
+      "title": "Saint Elias Maronite Catholic Church, 838 8th Avenue South, Birmingham, Alabama",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/afc1993001_195995_01/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/afc1993001_195995_02/",
+        "https://hdl.loc.gov/loc.afc/afc1993001.afc1993001_195995_02",
+        "http://www.loc.gov/resource/afc1993001.afc1993001_195995_02/",
+        "http://www.loc.gov/item/afc1993001.afc1993001_195995_02/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "conklin, nancy faires",
+        "mccallum, brenda"
+      ],
+      "date": "1982-04-28",
+      "dates": [
+        "1982-04-28"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2022-06-03T17:07:33.914Z",
+      "group": [
+        "afc1993001",
+        "ethnic-heritage-and-language-schools"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/afc1993001_195995_02/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_195995_02:afc1993001_195995_02_00x/full/pct:6.25/0/default.jpg#h=226&w=337",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_195995_02:afc1993001_195995_02_00x/full/pct:12.5/0/default.jpg#h=452&w=674",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_195995_02:afc1993001_195995_02_00x/full/pct:25/0/default.jpg#h=904&w=1349",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_195995_02:afc1993001_195995_02_00x/full/pct:50/0/default.jpg#h=1808&w=2699",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_195995_02:afc1993001_195995_02_00x/full/pct:100/0/default.jpg#h=3617&w=5398"
+      ],
+      "index": 21,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "alabama",
+        "birmingham",
+        "united states"
+      ],
+      "mime_type": [
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "american folklife center",
+        "ethnic heritage and language schools in america project"
+      ],
+      "score": 39.024788,
+      "shelf_id": "Call number: AFC 1993/001: 195995-2",
+      "subject": [
+        "photographs",
+        "documentary photographs",
+        "ethnography"
+      ],
+      "timestamp": "2022-06-03T17:32:46.620Z",
+      "title": "Saint Elias Maronite Catholic Church, 838 8th Avenue South, Birmingham, Alabama",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/afc1993001_195995_02/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/afc1993001_197780_01/",
+        "https://hdl.loc.gov/loc.afc/afc1993001.afc1993001_197780_01",
+        "http://www.loc.gov/resource/afc1993001.afc1993001_197780_01/",
+        "http://www.loc.gov/item/afc1993001.afc1993001_197780_01/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "conklin, nancy faires",
+        "mccallum, brenda"
+      ],
+      "date": "1982-06-09",
+      "dates": [
+        "1982-06-09"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2022-06-03T17:13:16.883Z",
+      "group": [
+        "afc1993001",
+        "ethnic-heritage-and-language-schools"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/afc1993001_197780_01/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_197780_01:afc1993001_197780_01_01/full/pct:6.25/0/default.jpg#h=337&w=226",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_197780_01:afc1993001_197780_01_01/full/pct:12.5/0/default.jpg#h=674&w=452",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_197780_01:afc1993001_197780_01_01/full/pct:25/0/default.jpg#h=1349&w=904",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_197780_01:afc1993001_197780_01_01/full/pct:50/0/default.jpg#h=2699&w=1808",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_197780_01:afc1993001_197780_01_01/full/pct:100/0/default.jpg#h=5398&w=3617"
+      ],
+      "index": 22,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "alabama",
+        "birmingham",
+        "united states"
+      ],
+      "mime_type": [
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "american folklife center",
+        "ethnic heritage and language schools in america project"
+      ],
+      "score": 39.024788,
+      "shelf_id": "Call number: AFC 1993/001: 197780-1",
+      "subject": [
+        "ethnography",
+        "photographs",
+        "documentary photographs",
+        "greek americans"
+      ],
+      "timestamp": "2022-06-03T17:33:25.767Z",
+      "title": "Christine Grammas and Alexandra Bounduris at Grammas' home, Birmingham, Alabama",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/afc1993001_197780_01/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/afc1993001_197780_02/",
+        "https://hdl.loc.gov/loc.afc/afc1993001.afc1993001_197780_02",
+        "http://www.loc.gov/resource/afc1993001.afc1993001_197780_02/",
+        "http://www.loc.gov/item/afc1993001.afc1993001_197780_02/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "conklin, nancy faires",
+        "mccallum, brenda"
+      ],
+      "date": "1982-06-09",
+      "dates": [
+        "1982-06-09"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2022-06-03T17:13:16.883Z",
+      "group": [
+        "afc1993001",
+        "ethnic-heritage-and-language-schools"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/afc1993001_197780_02/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_197780_02:afc1993001_197780_02_02/full/pct:6.25/0/default.jpg#h=337&w=226",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_197780_02:afc1993001_197780_02_02/full/pct:12.5/0/default.jpg#h=674&w=452",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_197780_02:afc1993001_197780_02_02/full/pct:25/0/default.jpg#h=1349&w=904",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_197780_02:afc1993001_197780_02_02/full/pct:50/0/default.jpg#h=2699&w=1808",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_197780_02:afc1993001_197780_02_02/full/pct:100/0/default.jpg#h=5398&w=3617"
+      ],
+      "index": 23,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "alabama",
+        "birmingham",
+        "united states"
+      ],
+      "mime_type": [
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "american folklife center",
+        "ethnic heritage and language schools in america project"
+      ],
+      "score": 39.024788,
+      "shelf_id": "Call number: AFC 1993/001: 197780-2",
+      "subject": [
+        "ethnography",
+        "photographs",
+        "documentary photographs",
+        "greek americans"
+      ],
+      "timestamp": "2022-06-03T17:33:25.767Z",
+      "title": "Christine Grammas and Alexandra Bounduris at Grammas' home, Birmingham, Alabama",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/afc1993001_197780_02/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/afc1993001_bmc_01/",
+        "https://hdl.loc.gov/loc.afc/afc1993001.afc1993001_bmc_01",
+        "http://www.loc.gov/resource/afc1993001.afc1993001_bmc_01/",
+        "http://www.loc.gov/item/afc1993001.afc1993001_bmc_01/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "conklin, nancy faires",
+        "mccallum, brenda"
+      ],
+      "date": "1982-04-28",
+      "dates": [
+        "1982-04-28"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2022-06-03T17:18:58.270Z",
+      "group": [
+        "afc1993001",
+        "ethnic-heritage-and-language-schools"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/afc1993001_bmc_01/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_bmc_01:afc1993001_bmc_01_02/full/pct:6.25/0/default.jpg#h=315&w=214",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_bmc_01:afc1993001_bmc_01_02/full/pct:12.5/0/default.jpg#h=630&w=428",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_bmc_01:afc1993001_bmc_01_02/full/pct:25/0/default.jpg#h=1261&w=856",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_bmc_01:afc1993001_bmc_01_02/full/pct:50/0/default.jpg#h=2522&w=1713",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_bmc_01:afc1993001_bmc_01_02/full/pct:100/0/default.jpg#h=5045&w=3427"
+      ],
+      "index": 24,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "alabama",
+        "birmingham",
+        "united states"
+      ],
+      "mime_type": [
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "american folklife center",
+        "ethnic heritage and language schools in america project"
+      ],
+      "score": 39.024788,
+      "shelf_id": "Call number: AFC 1993/001: BMC-1",
+      "subject": [
+        "photographs",
+        "documentary photographs",
+        "ethnography"
+      ],
+      "timestamp": "2022-06-03T17:34:23.177Z",
+      "title": "St. Elias Maronite Catholic Church; The Cedars Club; Saint George Melkite Greek (Byzantine) Catholic Church, Birmingham, Alabama",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/afc1993001_bmc_01/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "afc1993001",
+      "ethnic-heritage-and-language-schools",
+      "catalog-split-04",
+      "catalog",
+      "main-catalog-split-04"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "afc1993001.afc1993001_195995_03",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 4.2731523513793945,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/afc1993001.afc1993001_195995_03/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json&r=-0.214,0.345,0.429,0.15,0&sp=19&st=image",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "-0.214,0.345,0.429,0.15,0",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ],
+      "r": [
+        "-0.214,0.345,0.429,0.15,0"
+      ],
+      "sp": [
+        "19"
+      ],
+      "st": [
+        "image"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/afc1993001.afc1993001_195995_03/?fo=json&r=-0.214,0.345,0.429,0.15,0&sp=19&st=image",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": 19,
+    "style": "image",
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1796498418.465849,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": 226,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_195995_03:afc1993001_195995_03_17/full/pct:6.25/0/default.jpg",
+      "width": 337
+    },
+    {
+      "height": 452,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_195995_03:afc1993001_195995_03_17/full/pct:12.5/0/default.jpg",
+      "width": 674
+    },
+    {
+      "height": 904,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_195995_03:afc1993001_195995_03_17/full/pct:25/0/default.jpg",
+      "width": 1349
+    },
+    {
+      "height": 1808,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_195995_03:afc1993001_195995_03_17/full/pct:50/0/default.jpg",
+      "width": 2699
+    },
+    {
+      "height": 3617,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_195995_03:afc1993001_195995_03_17/full/pct:100/0/default.jpg",
+      "width": 5398
+    },
+    {
+      "height": 3617,
+      "info": "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_195995_03:afc1993001_195995_03_17/info.json",
+      "levels": 7,
+      "mimetype": "image/jp2",
+      "size": 1457619,
+      "url": "https://tile.loc.gov/storage-services/service/afc/afc1993001/afc1993001_195995_03/afc1993001_195995_03_17.jp2",
+      "width": 5398
+    },
+    {
+      "height": null,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 39060570,
+      "url": "https://tile.loc.gov/storage-services/master/afc/afc1993001/afc1993001_195995_03/afc1993001_195995_03_17.tif",
+      "width": null
+    }
+  ],
+  "pagination": {
+    "current": 19,
+    "first": "https://www.loc.gov/resource/afc1993001.afc1993001_195995_03/?fo=json&sp=1&st=image",
+    "from": 19,
+    "last": "https://www.loc.gov/resource/afc1993001.afc1993001_195995_03/?fo=json&sp=21&st=image",
+    "next": "https://www.loc.gov/resource/afc1993001.afc1993001_195995_03/?fo=json&sp=20&st=image",
+    "of": 23,
+    "page_list": [
+      {
+        "number": 1,
+        "url": "https://www.loc.gov/resource/afc1993001.afc1993001_195995_03/?fo=json&sp=1&st=image"
+      },
+      {
+        "number": "...",
+        "url": "https://www.loc.gov/resource/afc1993001.afc1993001_195995_03/?fo=json&sp=16&st=image"
+      },
+      {
+        "number": 17,
+        "url": "https://www.loc.gov/resource/afc1993001.afc1993001_195995_03/?fo=json&sp=17&st=image"
+      },
+      {
+        "number": 18,
+        "url": "https://www.loc.gov/resource/afc1993001.afc1993001_195995_03/?fo=json&sp=18&st=image"
+      },
+      {
+        "number": 19,
+        "url": null
+      },
+      {
+        "number": 20,
+        "url": "https://www.loc.gov/resource/afc1993001.afc1993001_195995_03/?fo=json&sp=20&st=image"
+      },
+      {
+        "number": 21,
+        "url": "https://www.loc.gov/resource/afc1993001.afc1993001_195995_03/?fo=json&sp=21&st=image"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      50,
+      100,
+      150,
+      200
+    ],
+    "previous": "https://www.loc.gov/resource/afc1993001.afc1993001_195995_03/?fo=json&sp=18&st=image",
+    "results": "19 - 19",
+    "to": 19,
+    "total": 23
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2004695181",
+        "http://www.loc.gov/item/2004695181/",
+        "https://search.catalog.loc.gov/instances/c2499e67-b6f7-5316-8b27-3c1e3f867a45",
+        "https://hdl.loc.gov/loc.afc/collafc.afc1993001"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "deak, frank",
+        "fish, lydia m.",
+        "westover, victoria",
+        "american folklife center",
+        "conklin, nancy faires",
+        "bell, carole o.",
+        "haas, mary-louise",
+        "webber, philip e.",
+        "baird, scott j.",
+        "kloberdanz, timothy j.",
+        "sacks, maurie",
+        "topping, brett",
+        "nagy, susan mary",
+        "proschan, frank",
+        "mccallum, brenda",
+        "tarhan, lance",
+        "skillman, amy e.",
+        "leung, john",
+        "seipel, sandy",
+        "archive of folk culture (library of congress)",
+        "arocho, rudy",
+        "gates, bob",
+        "fleischhauer, carl",
+        "feintuch, burt",
+        "bromberg, joann berlin",
+        "marks, morton",
+        "cech, barbara",
+        "mcclain, margy",
+        "bradunas, elena",
+        "penti, marsha elizabeth",
+        "davis, lee",
+        "fast, jana",
+        "dwyer-shick, susan",
+        "miller, jefferson",
+        "long, lucy m.",
+        "basa, peter",
+        "vidutis, richard"
+      ],
+      "date": "1982",
+      "dates": [
+        "1982"
+      ],
+      "description": [
+        "The collection consists of field notes, interviews, curriculum materials, sound recordings, photographs, and one videorecording resulting from a survey conducted by the American Folklife Center, Library of Congress in 1982 which documented 23 ethnic schools in the United States. Fieldwork was conducted at various locations including: Armenian school in Watertown, Massachusetts; Cambodian school in Houston, Texas; Chinese school in San Antonio, Texas; Czech school in Cedar Rapids, Iowa; Dutch school in Pella, Iowa; German-Russian school in Strasburg, North Dakota; Greek school in Birmingham, Alabama; Greek school in Buffalo, New York; Hebrew school in Nashville, Tennessee; Hungarian school in New Brunswick, New Jersey; Hupa language school in Hoopa Valley, California; Islamic school in Seattle, Washington; Japanese school in Los Angeles, California; Korean school in Silver Spring, Maryland; Latvian school in Milwaukee, Wisconsin; Lebanese school in Birmingham, Alabama; Polish school in Chicago, Illinois; Portuguese school in Taunton, Massachusetts; Turkish school in New York, N.Y.; Ukrainian school in Woonsocket, Rhode Island; and the East Harlem Music School in New York, N.Y."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-11-04T11:43:39.467Z",
+      "group": [
+        "catalog-split-04",
+        "catalog",
+        "main-catalog-split-04"
+      ],
+      "hassegments": false,
+      "id": "http://lccn.loc.gov/2004695181",
+      "image_url": [],
+      "index": 19,
+      "language": [
+        "multiple languages",
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "number": [
+        "2004695181",
+        "2026-11-03t17:50:50.300000"
+      ],
+      "original_format": [
+        "manuscript/mixed material",
+        "collection"
+      ],
+      "other_title": [
+        "Also known as: Ethnic schools project"
+      ],
+      "partof": [
+        "american folklife center",
+        "catalog"
+      ],
+      "score": 42.707817,
+      "shelf_id": "http://lccn.loc.gov/2004695181",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "religious education",
+        "folk dancing",
+        "interviews",
+        "greek americans",
+        "japanese americans",
+        "ethnography",
+        "photographs",
+        "videocassettes",
+        "united states",
+        "ethiopian americans",
+        "lithuanian americans",
+        "folklore and education",
+        "curricula",
+        "jews",
+        "cambodian americans",
+        "dutch americans",
+        "lebanese americans",
+        "field notes",
+        "latvian americans",
+        "sound recordings",
+        "armenian americans",
+        "language schools",
+        "korean americans",
+        "hispanic americans",
+        "ethnic schools",
+        "hungarian americans",
+        "caribbean americans",
+        "jewish religious education",
+        "hupa indians",
+        "islamic education",
+        "buddhist education",
+        "field recordings",
+        "ukrainian americans",
+        "manuscripts",
+        "chinese americans",
+        "ethnic arts",
+        "arab americans",
+        "christian education",
+        "portuguese americans",
+        "study and teaching",
+        "turkish americans",
+        "education",
+        "language",
+        "czech americans",
+        "minorities",
+        "microfilms",
+        "polish americans",
+        "ethnicity in children"
+      ],
+      "timestamp": "2026-11-04T11:46:08.632Z",
+      "title": "Ethnic Heritage and Language Schools in America Project collection, 1982-1986",
+      "type": [
+        "manuscript"
+      ],
+      "url": "//lccn.loc.gov/2004695181"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/afc1993001_13_001/",
+        "https://hdl.loc.gov/loc.afc/afc1993001.afc1993001_13_001",
+        "http://www.loc.gov/resource/afc1993001.afc1993001_13_001/",
+        "http://www.loc.gov/item/afc1993001.afc1993001_13_001/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "conklin, nancy faires",
+        "mccallum, brenda"
+      ],
+      "date": "1982-01-01",
+      "dates": [
+        "1982"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2022-06-03T17:02:17.832Z",
+      "group": [
+        "afc1993001",
+        "ethnic-heritage-and-language-schools"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/afc1993001_13_001/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_13_001:afc1993001_13_001_0002/full/pct:6.25/0/default.jpg#h=287&w=227",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_13_001:afc1993001_13_001_0002/full/pct:12.5/0/default.jpg#h=575&w=454",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_13_001:afc1993001_13_001_0002/full/pct:25/0/default.jpg#h=1151&w=909",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_13_001:afc1993001_13_001_0002/full/pct:50/0/default.jpg#h=2302&w=1818",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_13_001:afc1993001_13_001_0002/full/pct:100/0/default.jpg#h=4604&w=3636"
+      ],
+      "index": 20,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "alabama",
+        "birmingham",
+        "united states"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "image/jp2",
+        "application/pdf",
+        "application/xml",
+        "image/tiff",
+        "text/plain"
+      ],
+      "online_format": [
+        "image",
+        "pdf",
+        "online text"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "american folklife center",
+        "ethnic heritage and language schools in america project"
+      ],
+      "score": 40.134758,
+      "shelf_id": "Call number: AFC 1993/001: Box 13, Folder 1",
+      "subject": [
+        "inventories",
+        "manuscripts",
+        "greek americans",
+        "lebanese americans",
+        "ethnography"
+      ],
+      "timestamp": "2022-06-03T17:32:09.966Z",
+      "title": "Contents: The Lebanese Arabic School and The Greek School, Birmingham, Alabama, Ethnic Heritage and Language Schools in America collection",
+      "type": [
+        "mixed material"
+      ],
+      "url": "https://www.loc.gov/item/afc1993001_13_001/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/afc1993001_13_002/",
+        "https://hdl.loc.gov/loc.afc/afc1993001.afc1993001_13_002",
+        "http://www.loc.gov/resource/afc1993001.afc1993001_13_002/",
+        "http://www.loc.gov/item/afc1993001.afc1993001_13_002/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "conklin, nancy faires",
+        "mccallum, brenda"
+      ],
+      "date": "1982-01-01",
+      "dates": [
+        "1982"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2022-06-03T17:02:17.832Z",
+      "group": [
+        "afc1993001",
+        "ethnic-heritage-and-language-schools"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/afc1993001_13_002/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_13_002:afc1993001_13_002_0002/full/pct:6.25/0/default.jpg#h=286&w=225",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_13_002:afc1993001_13_002_0002/full/pct:12.5/0/default.jpg#h=573&w=451",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_13_002:afc1993001_13_002_0002/full/pct:25/0/default.jpg#h=1147&w=903",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_13_002:afc1993001_13_002_0002/full/pct:50/0/default.jpg#h=2295&w=1807",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_13_002:afc1993001_13_002_0002/full/pct:100/0/default.jpg#h=4590&w=3615"
+      ],
+      "index": 21,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "alabama",
+        "birmingham",
+        "united states"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "image/jp2",
+        "application/pdf",
+        "application/xml",
+        "image/tiff",
+        "text/plain"
+      ],
+      "online_format": [
+        "image",
+        "pdf",
+        "online text"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "american folklife center",
+        "ethnic heritage and language schools in america project"
+      ],
+      "score": 40.134758,
+      "shelf_id": "Call number: AFC 1993/001: Box 13, Folder 2",
+      "subject": [
+        "photograph logs",
+        "manuscripts",
+        "greek americans",
+        "lebanese americans",
+        "ethnography"
+      ],
+      "timestamp": "2022-06-03T17:32:09.966Z",
+      "title": "Photo logs and corresponding contact sheets: The Lebanese Arabic School and The Greek School, Birmingham, Alabama, Ethnic Heritage and Language Schools in America collection",
+      "type": [
+        "mixed material"
+      ],
+      "url": "https://www.loc.gov/item/afc1993001_13_002/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/afc1993001_afs23634/",
+        "https://hdl.loc.gov/loc.afc/afc1993001.afc1993001_afs23634",
+        "http://www.loc.gov/resource/afc1993001.afc1993001_afs23634/",
+        "http://www.loc.gov/item/afc1993001.afc1993001_afs23634/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "conklin, nancy faires",
+        "mccallum, brenda"
+      ],
+      "date": "1982-04-28",
+      "dates": [
+        "1982-04-28"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2022-06-03T17:16:11.639Z",
+      "group": [
+        "afc1993001",
+        "ethnic-heritage-and-language-schools"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/afc1993001_afs23634/",
+      "image_url": [],
+      "index": 22,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "alabama",
+        "birmingham",
+        "united states"
+      ],
+      "mime_type": [
+        "audio/mp3",
+        "audio/wav",
+        "application/x-audio"
+      ],
+      "online_format": [
+        "audio"
+      ],
+      "original_format": [
+        "sound recording"
+      ],
+      "partof": [
+        "american folklife center",
+        "ethnic heritage and language schools in america project"
+      ],
+      "score": 40.134758,
+      "shelf_id": "MBRS shelflist: RYA 4596 Field project identifier: ES82-MCC-C1 Call number: AFC 1993/001: AFS 23634",
+      "subject": [
+        "field recordings",
+        "sound recordings",
+        "interviews",
+        "greek americans",
+        "lebanese americans",
+        "ethnography"
+      ],
+      "timestamp": "2022-06-03T17:34:07.038Z",
+      "title": "Interview with priest, Lebanese Arabic School and The Greek School, Birmingham, Alabama, part 1",
+      "type": [
+        "sound recording"
+      ],
+      "url": "https://www.loc.gov/item/afc1993001_afs23634/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/afc1993001_afs23635/",
+        "https://hdl.loc.gov/loc.afc/afc1993001.afc1993001_afs23635",
+        "http://www.loc.gov/resource/afc1993001.afc1993001_afs23635/",
+        "http://www.loc.gov/item/afc1993001.afc1993001_afs23635/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "conklin, nancy faires",
+        "mccallum, brenda"
+      ],
+      "date": "1982-04-28",
+      "dates": [
+        "1982-04-28"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2022-06-03T17:16:11.639Z",
+      "group": [
+        "afc1993001",
+        "ethnic-heritage-and-language-schools"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/afc1993001_afs23635/",
+      "image_url": [],
+      "index": 23,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "alabama",
+        "birmingham",
+        "united states"
+      ],
+      "mime_type": [
+        "audio/mp3",
+        "audio/wav",
+        "application/x-audio"
+      ],
+      "online_format": [
+        "audio"
+      ],
+      "original_format": [
+        "sound recording"
+      ],
+      "partof": [
+        "american folklife center",
+        "ethnic heritage and language schools in america project"
+      ],
+      "score": 40.134758,
+      "shelf_id": "MBRS shelflist: RYA 4597 Field project identifier: ES82-MCC-C2 Call number: AFC 1993/001: AFS 23635",
+      "subject": [
+        "field recordings",
+        "sound recordings",
+        "interviews",
+        "greek americans",
+        "lebanese americans",
+        "ethnography"
+      ],
+      "timestamp": "2022-06-03T17:34:07.038Z",
+      "title": "Interview with priest, Lebanese Arabic School and The Greek School, Birmingham, Alabama , part 2",
+      "type": [
+        "sound recording"
+      ],
+      "url": "https://www.loc.gov/item/afc1993001_afs23635/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/afc1993001_afs23636/",
+        "https://hdl.loc.gov/loc.afc/afc1993001.afc1993001_afs23636",
+        "http://www.loc.gov/resource/afc1993001.afc1993001_afs23636/",
+        "http://www.loc.gov/item/afc1993001.afc1993001_afs23636/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "conklin, nancy faires",
+        "mccallum, brenda"
+      ],
+      "date": "1982-04-28",
+      "dates": [
+        "1982-04-28"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2022-06-03T17:16:11.639Z",
+      "group": [
+        "afc1993001",
+        "ethnic-heritage-and-language-schools"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/afc1993001_afs23636/",
+      "image_url": [],
+      "index": 24,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "alabama",
+        "birmingham",
+        "united states"
+      ],
+      "mime_type": [
+        "audio/mp3",
+        "audio/wav",
+        "application/x-audio"
+      ],
+      "online_format": [
+        "audio"
+      ],
+      "original_format": [
+        "sound recording"
+      ],
+      "partof": [
+        "american folklife center",
+        "ethnic heritage and language schools in america project"
+      ],
+      "score": 40.134758,
+      "shelf_id": "MBRS shelflist: RYA 4598 Field project identifier: ES82-MCC-C3 Call number: AFC 1993/001: AFS 23636",
+      "subject": [
+        "field recordings",
+        "sound recordings",
+        "interviews",
+        "greek americans",
+        "lebanese americans",
+        "ethnography"
+      ],
+      "timestamp": "2022-06-03T17:34:07.038Z",
+      "title": "Interview, Lebanese Arabic School and The Greek School, Birmingham, Alabama",
+      "type": [
+        "sound recording"
+      ],
+      "url": "https://www.loc.gov/item/afc1993001_afs23636/"
+    }
+  ],
+  "resource": {
+    "caption": "",
+    "iiif_manifest_url": "https://www.loc.gov/resource/afc1993001.afc1993001_195995_03/manifest.json",
+    "image": "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_195995_03:afc1993001_195995_03_00x/full/pct:6.25/0/default.jpg",
+    "representative_index": 1,
+    "segment_count": 23,
+    "url": "https://www.loc.gov/resource/afc1993001.afc1993001_195995_03/"
+  },
+  "resources": [
+    {
+      "caption": "",
+      "iiif_manifest_url": "https://www.loc.gov/resource/afc1993001.afc1993001_195995_03/manifest.json",
+      "image": "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_195995_03:afc1993001_195995_03_00x/full/pct:6.25/0/default.jpg",
+      "representative_index": 1,
+      "segment_count": 23,
+      "url": "https://www.loc.gov/resource/afc1993001.afc1993001_195995_03/"
+    }
+  ],
+  "segments": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/resource/afc1993001.afc1993001_195995_03/?sp=19"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "conklin, nancy faires",
+        "mccallum, brenda"
+      ],
+      "date": "1982-04-28",
+      "dates": [
+        "1982-04-28"
+      ],
+      "description": [
+        ""
+      ],
+      "digitized": true,
+      "extract_timestamp": "2022-06-03T17:07:33.914Z",
+      "group": [
+        "afc1993001",
+        "ethnic-heritage-and-language-schools"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/resource/afc1993001.afc1993001_195995_03/?sp=19",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_195995_03:afc1993001_195995_03_17/full/pct:6.25/0/default.jpg#h=226&w=337",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_195995_03:afc1993001_195995_03_17/full/pct:12.5/0/default.jpg#h=452&w=674",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_195995_03:afc1993001_195995_03_17/full/pct:25/0/default.jpg#h=904&w=1349",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_195995_03:afc1993001_195995_03_17/full/pct:50/0/default.jpg#h=1808&w=2699",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc1993001:afc1993001_195995_03:afc1993001_195995_03_17/full/pct:100/0/default.jpg#h=3617&w=5398"
+      ],
+      "index": 19,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "alabama",
+        "birmingham",
+        "united states"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jp2",
+        "image/tiff"
+      ],
+      "number": [
+        "0000000019"
+      ],
+      "number_page": [
+        "0000000019"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "american folklife center",
+        "ethnic heritage and language schools in america project"
+      ],
+      "resources": [
+        {
+          "files": 1,
+          "url": "https://www.loc.gov/resource/afc1993001.afc1993001_195995_03/?sp=19"
+        }
+      ],
+      "segmentof": [
+        "http://www.loc.gov/resource/afc1993001.afc1993001_195995_03/"
+      ],
+      "shelf_id": "19",
+      "subject": [
+        "photographs",
+        "documentary photographs",
+        "lebanese americans",
+        "ethnography"
+      ],
+      "timestamp": "2022-06-03T17:32:27.293Z",
+      "title": "Image 19 of Josephine Wehby Sharbel (Mrs. Arthur J.), member of Lebanese community and parishioner of Saint Elias Maronite Catholic Church in Birmingham, Alabama ",
+      "type": [
+        "segment"
+      ],
+      "url": "https://www.loc.gov/resource/afc1993001.afc1993001_195995_03/?sp=19"
+    }
+  ],
+  "timestamp": 1796498422739,
+  "type": "zoom",
+  "viewer_pagination": {
+    "current": 19,
+    "first": "https://www.loc.gov/resource/afc1993001.afc1993001_195995_03/?fo=json&sp=1&st=image",
+    "from": 19,
+    "last": "https://www.loc.gov/resource/afc1993001.afc1993001_195995_03/?fo=json&sp=21&st=image",
+    "next": "https://www.loc.gov/resource/afc1993001.afc1993001_195995_03/?fo=json&sp=20&st=image",
+    "of": 23,
+    "page_list": [
+      {
+        "number": 1,
+        "url": "https://www.loc.gov/resource/afc1993001.afc1993001_195995_03/?fo=json&sp=1&st=image"
+      },
+      {
+        "number": "...",
+        "url": "https://www.loc.gov/resource/afc1993001.afc1993001_195995_03/?fo=json&sp=16&st=image"
+      },
+      {
+        "number": 17,
+        "url": "https://www.loc.gov/resource/afc1993001.afc1993001_195995_03/?fo=json&sp=17&st=image"
+      },
+      {
+        "number": 18,
+        "url": "https://www.loc.gov/resource/afc1993001.afc1993001_195995_03/?fo=json&sp=18&st=image"
+      },
+      {
+        "number": 19,
+        "url": null
+      },
+      {
+        "number": 20,
+        "url": "https://www.loc.gov/resource/afc1993001.afc1993001_195995_03/?fo=json&sp=20&st=image"
+      },
+      {
+        "number": 21,
+        "url": "https://www.loc.gov/resource/afc1993001.afc1993001_195995_03/?fo=json&sp=21&st=image"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      50,
+      100,
+      150,
+      200
+    ],
+    "previous": "https://www.loc.gov/resource/afc1993001.afc1993001_195995_03/?fo=json&sp=18&st=image",
+    "results": "19 - 19",
+    "to": 19,
+    "total": 23
+  },
+  "views": {
+    "brief": "https://www.loc.gov/resource/afc1993001.afc1993001_195995_03/?fo=json&st=brief",
+    "current": "image",
+    "epub": "https://www.loc.gov/resource/afc1993001.afc1993001_195995_03/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/afc1993001.afc1993001_195995_03/?fo=json&sp=1&st=gallery",
+    "grid": "https://www.loc.gov/resource/afc1993001.afc1993001_195995_03/?fo=json&sp=1&st=grid",
+    "image": "https://www.loc.gov/resource/afc1993001.afc1993001_195995_03/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/afc1993001.afc1993001_195995_03/?fo=json&sp=1&st=list",
+    "pdf": "https://www.loc.gov/resource/afc1993001.afc1993001_195995_03/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/afc1993001.afc1993001_195995_03/?fo=json&sp=19",
+    "slideshow": "https://www.loc.gov/resource/afc1993001.afc1993001_195995_03/?fo=json&sp=1&st=slideshow",
+    "text": "https://www.loc.gov/resource/afc1993001.afc1993001_195995_03/?fo=json&sp=19&st=text"
+  }
+}

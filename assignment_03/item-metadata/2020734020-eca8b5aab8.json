@@ -1,0 +1,1628 @@
+{
+  "articles_and_essays": null,
+  "cite_this": {
+    "apa": "Gotfryd, B., photographer. (ca. 1977) <cite>Andy Warhol polaroid; polavision</cite>. United States, ca. 1977. [Photograph] Retrieved from the Library of Congress, https://www.loc.gov/item/2020734020/.",
+    "chicago": "Gotfryd, Bernard, photographer. <cite>Andy Warhol polaroid; polavision</cite>. United States, ca. 1977. Photograph. https://www.loc.gov/item/2020734020/.",
+    "mla": "Gotfryd, Bernard, photographer. <cite>Andy Warhol polaroid; polavision</cite>. Photograph. Retrieved from the Library of Congress, &lt;www.loc.gov/item/2020734020/&gt;."
+  },
+  "collection": null,
+  "item": {
+    "_version_": 1774499432782364672,
+    "access_advisory": "Please use digital image: original slide is kept in cold storage for preservation.",
+    "access_restricted": false,
+    "aka": [
+      "https://www.loc.gov/pictures/item/2020734020/",
+      "http://www.loc.gov/item/2020734020/",
+      "http://www.loc.gov/pictures/item/2020734020/",
+      "https://hdl.loc.gov/loc.pnp/gtfy.04479",
+      "https://hdl.loc.gov/loc.pnp/gtfy.04479",
+      "http://www.loc.gov/resource/gtfy.04479/",
+      "http://lccn.loc.gov/2020734020"
+    ],
+    "call_number": "LC-GB05-  4479 [P&P]",
+    "campaigns": [],
+    "contributor_names": [
+      "Gotfryd, Bernard, photographer"
+    ],
+    "contributors": [
+      {
+        "gotfryd, bernard": "https://www.loc.gov/search/?fa=contributor:gotfryd,+bernard&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created": "2021-08-05T20:36:44Z",
+    "created_published": [
+      "[ca. 1977]"
+    ],
+    "created_published_date": "[ca. 1977]",
+    "date": "1977",
+    "dates": [
+      {
+        "1977": "https://www.loc.gov/search/?dates=1977/1977&fo=json"
+      }
+    ],
+    "description": [
+      "1 photograph : color transparency ; 35mm (slide format)"
+    ],
+    "digital_id": [
+      "gtfy 04479 https://hdl.loc.gov/loc.pnp/gtfy.04479"
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2023-07-17T14:42:41.412Z",
+    "extract_urls": [
+      "http://www.loc.gov/pictures/item/2020734020/#pp_other",
+      "http://lccn.loc.gov/2020734020#catalog-split-04"
+    ],
+    "format": [
+      {
+        "photo, print, drawing": "https://www.loc.gov/search/?fa=original_format:photo,+print,+drawing&fo=json"
+      }
+    ],
+    "format_headings": [
+      "Slides--Color--1970-1980."
+    ],
+    "genre": [
+      "Slides--Color--1970-1980"
+    ],
+    "group": [
+      "pp_other",
+      "catalog-split-04",
+      "catalog",
+      "prints-and-photographs-other",
+      "main-catalog-split-04"
+    ],
+    "hassegments": false,
+    "id": "http://www.loc.gov/item/2020734020/",
+    "image_url": [
+      "https://tile.loc.gov/storage-services/service/pnp/gtfy/04400/04479_150px.jpg#h=150&w=102",
+      "https://tile.loc.gov/storage-services/service/pnp/gtfy/04400/04479r.jpg#h=640&w=434",
+      "https://tile.loc.gov/storage-services/service/pnp/gtfy/04400/04479v.jpg#h=1024&w=695"
+    ],
+    "index": 1,
+    "item": {
+      "access_advisory": "Please use digital image: original slide is kept in cold storage for preservation.",
+      "call_number": "LC-GB05-  4479 [P&P]",
+      "contributors": [
+        "Gotfryd, Bernard, photographer."
+      ],
+      "control_number": "2020734020",
+      "created": "2021-08-05T20:36:44Z",
+      "created_published": "[ca. 1977]",
+      "created_published_date": "[ca. 1977]",
+      "creators": [
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=name&q=Gotfryd%2C%20Bernard",
+          "role": "photographer",
+          "title": "Gotfryd, Bernard"
+        }
+      ],
+      "date": "[ca. 1977]",
+      "digital_id": [
+        "gtfy 04479 https://hdl.loc.gov/loc.pnp/gtfy.04479"
+      ],
+      "display_offsite": true,
+      "format": [
+        "still image"
+      ],
+      "formats": [
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=format&q=Slides--Color--1970-1980.",
+          "title": "Slides--Color--1970-1980."
+        }
+      ],
+      "genre": [
+        "Slides--Color--1970-1980"
+      ],
+      "id": "2020734020",
+      "language": [
+        "eng"
+      ],
+      "link": "https://www.loc.gov/pictures/item/2020734020/",
+      "marc": "https://www.loc.gov/pictures/item/2020734020/marc/",
+      "medium": [
+        "1 photograph : color transparency ; 35mm (slide format)"
+      ],
+      "medium_brief": "1 photograph :",
+      "mediums": [
+        "1 photograph : color transparency ; 35mm (slide format)"
+      ],
+      "modified": "2021-08-05T20:36:46Z",
+      "notes": [
+        "Title based on information from slide mount and other caption information provided by the photographer.",
+        "Photo agency: Newsweek.",
+        "Polavision introduced by Polaroid in 1977 (Source: filmcolors.org, 2021)",
+        "Gift; Bernard Gotfryd; 2004; (DLC/PP-2004:032)."
+      ],
+      "other_control_numbers": [
+        "21976804"
+      ],
+      "part_of": "Bernard Gotfryd photograph collection (Library of Congress)",
+      "place": [
+        {
+          "latitude": "",
+          "link": "https://www.loc.gov/pictures/related/?fi=place&q=United%20States",
+          "longitude": "",
+          "title": "United States"
+        }
+      ],
+      "raw_collections": [
+        "diof",
+        "gtfy",
+        "pp"
+      ],
+      "repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+      "reproduction_number": "LC-DIG-gtfy-04479 (digital file from original)",
+      "resource_links": [
+        "https://hdl.loc.gov/loc.pnp/gtfy.04479"
+      ],
+      "restriction": "Please use digital image: original slide is kept in cold storage for preservation.",
+      "rights_advisory": "No known restrictions on publication. For information see \"Bernard Gotfryd,\"  https://hdl.loc.gov/loc.pnp/res.592.gotf",
+      "rights_information": "No known restrictions on publication. For information see \"Bernard Gotfryd,\"  https://hdl.loc.gov/loc.pnp/res.592.gotf",
+      "service_low": "https://tile.loc.gov/storage-services/service/pnp/gtfy/04400/04479_150px.jpg",
+      "service_medium": "https://tile.loc.gov/storage-services/service/pnp/gtfy/04400/04479r.jpg",
+      "sort_date": "1977",
+      "source_collection": [
+        "Bernard Gotfryd photograph collection (Library of Congress)"
+      ],
+      "source_created": "2021-03-31T00:00:00Z",
+      "source_modified": "2021-04-05T12:48:13Z",
+      "subject_headings": [
+        "United States.",
+        "artists",
+        "Personalities",
+        "United States"
+      ],
+      "subjects": [
+        "United States",
+        "Artists",
+        "Personalities"
+      ],
+      "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/gtfy/04400/04479_150px.jpg",
+      "title": "Andy Warhol [polaroid; polavision]"
+    },
+    "language": [
+      "english"
+    ],
+    "languages": [
+      {
+        "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "2020734020",
+    "link": "https://www.loc.gov/pictures/item/2020734020/",
+    "location": [
+      "united states"
+    ],
+    "location_country": [
+      "united states"
+    ],
+    "locations": [
+      {
+        "united states": "https://www.loc.gov/search/?fa=location:united+states&fo=json"
+      }
+    ],
+    "locations_country": [
+      {
+        "united states": "https://www.loc.gov/search/?fa=location_country:united+states&fo=json"
+      }
+    ],
+    "marc": "https://www.loc.gov/pictures/item/2020734020/marc/",
+    "medium": [
+      "1 photograph : color transparency ; 35mm (slide format)"
+    ],
+    "medium_brief": "1 photograph :",
+    "mime_type": [
+      "image/gif",
+      "image/jpg",
+      "image/tif"
+    ],
+    "modified": "2021-08-05T20:36:46Z",
+    "notes": [
+      "Title based on information from slide mount and other caption information provided by the photographer.",
+      "Photo agency: Newsweek.",
+      "Polavision introduced by Polaroid in 1977 (Source: filmcolors.org, 2021)",
+      "Gift; Bernard Gotfryd; 2004; (DLC/PP-2004:032)."
+    ],
+    "number": [
+      "sheet",
+      "http://www.loc.gov/item/21976804",
+      "2021-04-05t12:48:13",
+      "2020734020"
+    ],
+    "number_carrier_type": [
+      "sheet"
+    ],
+    "number_former_id": [
+      "http://www.loc.gov/item/21976804"
+    ],
+    "number_lccn": [
+      "2020734020"
+    ],
+    "number_source_modified": [
+      "2021-04-05t12:48:13"
+    ],
+    "online_format": [
+      "image"
+    ],
+    "original_format": [
+      "photo, print, drawing"
+    ],
+    "other_control_numbers": [
+      "21976804"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/2020734020/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/2020734020/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/2020734020/dc"
+      }
+    ],
+    "partof": [
+      {
+        "count": 908303,
+        "title": "prints & photographs online catalog (library of congress)",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+%26+photographs+online+catalog+%28library+of+congress%29&fo=json"
+      },
+      {
+        "count": 1163601,
+        "title": "prints and photographs division",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+and+photographs+division&fo=json"
+      },
+      {
+        "count": 1902686,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "place": [
+      {
+        "latitude": "",
+        "link": "https://www.loc.gov/pictures/related/?fi=place&q=United%20States",
+        "longitude": "",
+        "title": "United States"
+      }
+    ],
+    "raw_collections": [
+      "diof",
+      "gtfy",
+      "pp"
+    ],
+    "related": {
+      "neighbors": "https://www.loc.gov/pictures/related/?&pk=2020734020&st=gallery&sb=call_number#focus"
+    },
+    "repository": [
+      "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA"
+    ],
+    "reproduction_number": "LC-DIG-gtfy-04479 (digital file from original)",
+    "reproductions": [],
+    "resource_links": [
+      "https://hdl.loc.gov/loc.pnp/gtfy.04479"
+    ],
+    "resources": [
+      {
+        "caption": "digital file from original",
+        "files": 1,
+        "image": "https://tile.loc.gov/storage-services/service/pnp/gtfy/04400/04479_150px.jpg",
+        "url": "https://www.loc.gov/resource/gtfy.04479/"
+      }
+    ],
+    "restriction": "Please use digital image: original slide is kept in cold storage for preservation.",
+    "rights": [],
+    "rights_advisory": "No known restrictions on publication. For information see \"Bernard Gotfryd,\"  https://hdl.loc.gov/loc.pnp/res.592.gotf",
+    "rights_information": "No known restrictions on publication. For information see \"Bernard Gotfryd,\"  https://hdl.loc.gov/loc.pnp/res.592.gotf",
+    "score": 18.511093,
+    "shard": "00",
+    "shelf_id": "LC-GB05-  4479 [P&P]",
+    "site": [
+      "pictures",
+      "catalog"
+    ],
+    "sort_date": "1977",
+    "source_collection": "Bernard Gotfryd photograph collection (Library of Congress)",
+    "source_created": "2021-03-31T00:00:00Z",
+    "source_modified": "2000-01-01T12:00:00Z",
+    "subject": [
+      "personalities",
+      "slides",
+      "artists",
+      "united states",
+      "color"
+    ],
+    "subject_headings": [
+      "United States",
+      "Artists",
+      "Personalities"
+    ],
+    "subjects": [
+      {
+        "artists": "https://www.loc.gov/search/?fa=subject:artists&fo=json"
+      },
+      {
+        "color": "https://www.loc.gov/search/?fa=subject:color&fo=json"
+      },
+      {
+        "personalities": "https://www.loc.gov/search/?fa=subject:personalities&fo=json"
+      },
+      {
+        "slides": "https://www.loc.gov/search/?fa=subject:slides&fo=json"
+      },
+      {
+        "united states": "https://www.loc.gov/search/?fa=subject:united+states&fo=json"
+      }
+    ],
+    "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/gtfy/04400/04479_150px.jpg",
+    "timestamp": "2023-08-17T17:48:53.413Z",
+    "title": "Andy Warhol [polaroid; polavision]",
+    "type": [
+      "still image"
+    ],
+    "unrestricted": true,
+    "url": "https://www.loc.gov/item/2020734020/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://hdl.loc.gov/loc.pnp/eadpnp.pp019004",
+        "https://hdl.loc.gov/loc.pnp/eadpnp.pp019004",
+        "https://findingaids.loc.gov/db/search/xq/searchMfer02.xq?_id=loc.pnp.eadpnp.pp019004&_faSection=overview&_faSubsection=did&_dmdid="
+      ],
+      "campaigns": [],
+      "contributor": [
+        "gotfryd, bernard"
+      ],
+      "date": "1943",
+      "dates": [
+        "[1943 TO 2000]"
+      ],
+      "description": [
+        "Photographs cover national and some international news stories featuring prominent people and events from 1960 to the early 1990s, including prominent people from a variety of occupations: academics, actors, architects, artists, authors, business leaders, cartoonists, civic leaders, composers, designers, government officials (including United Nations representatives), journalists, lawyers, musicians, news anchors, poets, playwrights, politicians; presidents and their families; religious leaders, scientists; film, television, opera and theater directors and producers; and prominent persons in the labor rights, civil rights and women's rights movements. Subjects include art, art exhibits, civic, cultural and social activities; entertainment, health, music, political campaigns, presidential elections, popular culture, and television programs. Gotfryd captures his subjects in formal portraits, at events, or in activities associated with their careers. Coverage of news stories is broad with a focus on cultural and social events in the United States, particularly in New York City. Examples of prominent subjects include Vietnam War demonstrations, drug addiction, labor strikes, politics, theater and fashion among many others. Views of New York City street scenes, people, nightlife, buildings and bridges are also heavily represented. In addition to these subjects, many of the color slides also show United Nations meetings, views of Israel and the West Bank, and the Pope travelling to the U.S. and Poland."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-12-28T07:18:28.844Z",
+      "group": [
+        "findingaids"
+      ],
+      "hassegments": false,
+      "id": "http://hdl.loc.gov/loc.pnp/eadpnp.pp019004",
+      "image_url": [],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "application/pdf",
+        "text/html"
+      ],
+      "online_format": [
+        "pdf",
+        "web page"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "prints and photographs division",
+        "finding aids"
+      ],
+      "score": 33.769627,
+      "shelf_id": "http://hdl.loc.gov/loc.pnp/eadpnp.pp019004",
+      "site": [
+        "findingaids"
+      ],
+      "subject": [
+        "united nations",
+        "government officials",
+        "theatrical productions",
+        "new york (state)",
+        "color",
+        "actors",
+        "politicians",
+        "musicians",
+        "demonstrations",
+        "manners & customs",
+        "slides",
+        "people associated with education & communication",
+        "artists",
+        "united states",
+        "entertainers",
+        "people",
+        "people associated with arts, entertainment & sports",
+        "contact prints",
+        "gelatin silver prints",
+        "new york",
+        "business people",
+        "celebrities",
+        "designers",
+        "lawyers",
+        "safety film negatives",
+        "events",
+        "photojournalism",
+        "portrait photographs",
+        "meetings"
+      ],
+      "timestamp": "2025-12-28T07:24:44.109Z",
+      "title": "Bernard Gotfryd photograph collection (Library of Congress)",
+      "type": [
+        "still image"
+      ],
+      "url": "//hdl.loc.gov/loc.pnp/eadpnp.pp019004"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2020733881/",
+        "http://www.loc.gov/item/2020733881/",
+        "http://www.loc.gov/pictures/item/2020733881/",
+        "https://hdl.loc.gov/loc.pnp/gtfy.04340",
+        "https://hdl.loc.gov/loc.pnp/gtfy.04340",
+        "http://www.loc.gov/resource/gtfy.04340/",
+        "http://lccn.loc.gov/2020733881"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "gotfryd, bernard"
+      ],
+      "date": "1985",
+      "dates": [
+        "1985"
+      ],
+      "description": [
+        "1 photograph : color transparency ; 35mm (slide format)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-07-17T14:42:48.802Z",
+      "group": [
+        "pp_other",
+        "catalog-split-02",
+        "catalog",
+        "prints-and-photographs-other",
+        "main-catalog-split-02"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2020733881/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/gtfy/04300/04340_150px.jpg#h=150&w=101",
+        "https://tile.loc.gov/storage-services/service/pnp/gtfy/04300/04340r.jpg#h=640&w=433",
+        "https://tile.loc.gov/storage-services/service/pnp/gtfy/04300/04340v.jpg#h=1024&w=692"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "new york",
+        "united states",
+        "new york (state)"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/21976664",
+        "2021-04-05t12:47:21",
+        "2020733881",
+        "sheet"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)"
+      ],
+      "score": 26.66676,
+      "shelf_id": "LC-GB05-  4340 [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "personalities",
+        "slides",
+        "artists",
+        "united states",
+        "new york (state)",
+        "new york",
+        "color"
+      ],
+      "timestamp": "2023-08-17T17:48:45.585Z",
+      "title": "Michael Vollbracht, modern artist seen with works",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2020733881/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2020733882/",
+        "http://www.loc.gov/item/2020733882/",
+        "http://www.loc.gov/pictures/item/2020733882/",
+        "https://hdl.loc.gov/loc.pnp/gtfy.04341",
+        "https://hdl.loc.gov/loc.pnp/gtfy.04341",
+        "http://www.loc.gov/resource/gtfy.04341/",
+        "http://lccn.loc.gov/2020733882"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "gotfryd, bernard"
+      ],
+      "date": "1985",
+      "dates": [
+        "1985"
+      ],
+      "description": [
+        "1 photograph : color transparency ; 35mm (slide format)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-07-17T14:42:00.577Z",
+      "group": [
+        "pp_other",
+        "catalog-split-03",
+        "catalog",
+        "prints-and-photographs-other",
+        "main-catalog-split-03"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2020733882/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/gtfy/04300/04341_150px.jpg#h=150&w=102",
+        "https://tile.loc.gov/storage-services/service/pnp/gtfy/04300/04341r.jpg#h=640&w=434",
+        "https://tile.loc.gov/storage-services/service/pnp/gtfy/04300/04341v.jpg#h=1024&w=695"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "new york",
+        "united states",
+        "new york (state)"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/21976665",
+        "2020733882",
+        "2021-04-05t12:47:21",
+        "sheet"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)"
+      ],
+      "score": 26.66676,
+      "shelf_id": "LC-GB05-  4341 [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "personalities",
+        "slides",
+        "artists",
+        "united states",
+        "new york (state)",
+        "new york",
+        "color"
+      ],
+      "timestamp": "2023-08-17T17:48:45.585Z",
+      "title": "Michael Vollbracht, modern artist seen with works",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2020733882/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2020733883/",
+        "http://www.loc.gov/item/2020733883/",
+        "http://www.loc.gov/pictures/item/2020733883/",
+        "https://hdl.loc.gov/loc.pnp/gtfy.04342",
+        "https://hdl.loc.gov/loc.pnp/gtfy.04342",
+        "http://www.loc.gov/resource/gtfy.04342/",
+        "http://lccn.loc.gov/2020733883"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "gotfryd, bernard"
+      ],
+      "date": "1985",
+      "dates": [
+        "1985"
+      ],
+      "description": [
+        "1 photograph : color transparency ; 35mm (slide format)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-07-17T14:42:41.412Z",
+      "group": [
+        "pp_other",
+        "catalog-split-04",
+        "catalog",
+        "prints-and-photographs-other",
+        "main-catalog-split-04"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2020733883/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/gtfy/04300/04342_150px.jpg#h=150&w=102",
+        "https://tile.loc.gov/storage-services/service/pnp/gtfy/04300/04342r.jpg#h=640&w=434",
+        "https://tile.loc.gov/storage-services/service/pnp/gtfy/04300/04342v.jpg#h=1024&w=694"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "new york",
+        "united states",
+        "new york (state)"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2020733883",
+        "http://www.loc.gov/item/21976666",
+        "2021-04-05t12:47:21",
+        "sheet"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)"
+      ],
+      "score": 26.66676,
+      "shelf_id": "LC-GB05-  4342 [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "personalities",
+        "slides",
+        "artists",
+        "united states",
+        "new york (state)",
+        "new york",
+        "color"
+      ],
+      "timestamp": "2023-08-17T17:48:45.585Z",
+      "title": "Michael Vollbracht, modern artist seen with works",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2020733883/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2020733884/",
+        "http://www.loc.gov/item/2020733884/",
+        "http://www.loc.gov/pictures/item/2020733884/",
+        "https://hdl.loc.gov/loc.pnp/gtfy.04343",
+        "https://hdl.loc.gov/loc.pnp/gtfy.04343",
+        "http://www.loc.gov/resource/gtfy.04343/",
+        "http://lccn.loc.gov/2020733884"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "gotfryd, bernard"
+      ],
+      "date": "1985",
+      "dates": [
+        "1985"
+      ],
+      "description": [
+        "1 photograph : color transparency ; 35mm (slide format)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-07-17T14:42:07.899Z",
+      "group": [
+        "pp_other",
+        "catalog-split-05",
+        "catalog",
+        "prints-and-photographs-other",
+        "main-catalog-split-05"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2020733884/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/gtfy/04300/04343_150px.jpg#h=150&w=101",
+        "https://tile.loc.gov/storage-services/service/pnp/gtfy/04300/04343r.jpg#h=640&w=433",
+        "https://tile.loc.gov/storage-services/service/pnp/gtfy/04300/04343v.jpg#h=1024&w=692"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "new york",
+        "united states",
+        "new york (state)"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2021-04-05t12:47:22",
+        "2020733884",
+        "http://www.loc.gov/item/21976667",
+        "sheet"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)"
+      ],
+      "score": 26.66676,
+      "shelf_id": "LC-GB05-  4343 [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "personalities",
+        "slides",
+        "artists",
+        "united states",
+        "new york (state)",
+        "new york",
+        "color"
+      ],
+      "timestamp": "2023-08-17T17:48:45.585Z",
+      "title": "Michael Vollbracht, modern artist seen with works",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2020733884/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2020733885/",
+        "http://www.loc.gov/item/2020733885/",
+        "http://www.loc.gov/pictures/item/2020733885/",
+        "https://hdl.loc.gov/loc.pnp/gtfy.04344",
+        "https://hdl.loc.gov/loc.pnp/gtfy.04344",
+        "http://www.loc.gov/resource/gtfy.04344/",
+        "http://lccn.loc.gov/2020733885"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "gotfryd, bernard"
+      ],
+      "date": "1985",
+      "dates": [
+        "1985"
+      ],
+      "description": [
+        "1 photograph : color transparency ; 35mm (slide format)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-07-17T14:42:29.721Z",
+      "group": [
+        "pp_other",
+        "catalog-split-06",
+        "catalog",
+        "prints-and-photographs-other",
+        "main-catalog-split-06"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2020733885/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/gtfy/04300/04344_150px.jpg#h=150&w=102",
+        "https://tile.loc.gov/storage-services/service/pnp/gtfy/04300/04344r.jpg#h=640&w=434",
+        "https://tile.loc.gov/storage-services/service/pnp/gtfy/04300/04344v.jpg#h=1024&w=695"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "new york",
+        "united states",
+        "new york (state)"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2020733885",
+        "2021-04-05t12:47:22",
+        "http://www.loc.gov/item/21976668",
+        "sheet"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)"
+      ],
+      "score": 26.66676,
+      "shelf_id": "LC-GB05-  4344 [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "personalities",
+        "slides",
+        "artists",
+        "united states",
+        "new york (state)",
+        "new york",
+        "color"
+      ],
+      "timestamp": "2023-08-17T17:48:45.585Z",
+      "title": "Michael Vollbracht, modern artist seen with works",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2020733885/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "pp_other",
+      "catalog-split-04",
+      "catalog",
+      "prints-and-photographs-other",
+      "main-catalog-split-04",
+      "findingaids",
+      "catalog-split-02",
+      "main-catalog-split-02",
+      "catalog-split-03",
+      "main-catalog-split-03",
+      "catalog-split-05",
+      "main-catalog-split-05",
+      "catalog-split-06",
+      "main-catalog-split-06",
+      "collections-portal",
+      "cms",
+      "managed-content",
+      "catalog-split-09",
+      "main-catalog-split-09"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "gtfy.04479",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 9.48038935661316,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/gtfy.04479/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/gtfy.04479/?fo=json",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": null,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1796498506.0245202,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": 0,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 48883432,
+      "url": "https://tile.loc.gov/storage-services/master/pnp/gtfy/04400/04479u.tif",
+      "width": 0
+    },
+    {
+      "height": 0,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 97761446,
+      "url": "https://tile.loc.gov/storage-services/master/pnp/gtfy/04400/04479a.tif",
+      "width": 0
+    },
+    {
+      "height": 150,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 72092,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/gtfy/04400/04479_150px.jpg",
+      "width": 102
+    },
+    {
+      "height": 640,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 94469,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/gtfy/04400/04479r.jpg",
+      "width": 434
+    },
+    {
+      "height": 1024,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 332981,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/gtfy/04400/04479v.jpg",
+      "width": 695
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": null,
+    "previous": null,
+    "total": 1
+  },
+  "related": {
+    "group_record": null,
+    "lot_link": null,
+    "neighbors": "https://www.loc.gov/pictures/related/?&pk=2020734020&st=gallery&sb=call_number#focus",
+    "survey_link": null
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/collections/visual-image-web-archive/about-this-collection/",
+        "http://www.loc.gov/collections/visimage/",
+        "http://www.loc.gov/collections/visual-image-website-archives/",
+        "https://lccn.loc.gov/2007700166",
+        "https://www.loc.gov/item/2007700166",
+        "http://lccn.loc.gov/2007700166",
+        "http://www.loc.gov/item/2007700166/",
+        "https://search.catalog.loc.gov/instances/876b6312-0d3c-5fda-8cb1-0677608fb01e",
+        "https://hdl.loc.gov/loc.natlib/collnatlib.00000014"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "library of congress",
+        "library of congress. prints and photographs division"
+      ],
+      "count": 19,
+      "date": "2008",
+      "dates": [
+        "2008"
+      ],
+      "description": [
+        "Like books and magazines in the Library's general collections, this set of websites complements the original and historical visual material held in the Prints &amp; Photographs Division. Included are sites for photographers and cartoonists represented in P&amp;P (e.g., Kuper, Prokudin-Gorskii, Rogovin, and Telnaes). Also, websites for new digital image formats (e.g., Wrist photography, Reicholdarts cell phone photos, and Micah Wright remix posters). Other sites document new ways of displaying the visual arts through virtual galleries (e.g., Alternative Museum) and new ways of representing architectural work and the built environment (e.g., McKissack, Pritzker Prize, Vergara's Invincible Cities, and Vi&#241;oly). Major then-current event themes include views of Kurdistan and the Iraq War."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-05T06:16:38.131Z",
+      "group": [
+        "collections-portal"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/collections/visual-image-web-archive/about-this-collection/",
+      "image_url": [
+        "https://www.loc.gov/static/collections/visual-image-web-archive/500_500.jpg"
+      ],
+      "index": 1,
+      "items": "https://www.loc.gov/collections/visual-image-web-archive/",
+      "language": [
+        "english"
+      ],
+      "location": [
+        "russian federation",
+        "kurdistan",
+        "united states"
+      ],
+      "number": [
+        "online resource",
+        "2007700166",
+        "2025-06-07t02:33:55.400000"
+      ],
+      "original_format": [
+        "collection",
+        "web archive"
+      ],
+      "partof": [
+        "visual image web archive",
+        "digital collections",
+        "prints and photographs division"
+      ],
+      "score": 10.307906,
+      "shelf_id": "~/collections/visual-image-web-archive/about-this-collection/",
+      "subject": [
+        "cartoons (humor)",
+        "caricatures",
+        "photographs",
+        "portraits",
+        "ethnographic photographs",
+        "photographs, prints & posters",
+        "art & architecture",
+        "digital photographs",
+        "illustrated works",
+        "illustrations",
+        "political cartoons",
+        "cartoons (commentary)",
+        "arts and culture",
+        "color"
+      ],
+      "timestamp": "2026-12-05T08:57:49.755Z",
+      "title": "Visual Image Web Archive",
+      "type": [
+        "collection"
+      ],
+      "url": "https://www.loc.gov/collections/visual-image-web-archive/about-this-collection/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/collections/fsa-owi-color-photographs/articles-and-essays/owi-shooting-assignments/"
+      ],
+      "campaigns": [],
+      "date": "1939",
+      "dates": [
+        "[1939 TO 1944]"
+      ],
+      "description": [
+        "Summarized below are the subjects covered by particular photographers in the locations where they took color photographs. An index to geographic locations provides online access to images photographed in various locations."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-05T06:55:00.648Z",
+      "group": [
+        "cms",
+        "managed-content"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/collections/fsa-owi-color-photographs/articles-and-essays/owi-shooting-assignments/",
+      "image_url": [
+        "https://www.loc.gov/static/collections/fsa-owi-color-photographs/500_500.jpg"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "mime_type": [
+        "image/jpg"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "web page"
+      ],
+      "partof": [
+        "farm security administration/office of war information color photographs"
+      ],
+      "score": 8.755325,
+      "shelf_id": "~/collections/fsa-owi-color-photographs/articles-and-essays/owi-shooting-assignments/",
+      "site": [
+        "cms"
+      ],
+      "subject": [
+        "slides",
+        "delano, jack",
+        "photographs",
+        "palmer, alfred t.",
+        "transparencies",
+        "world war ii"
+      ],
+      "timestamp": "2026-12-05T08:58:37.792Z",
+      "title": "OWI Shooting Assignments | Articles and Essays | Farm Security Administration/Office of War Information Color Photographs | Digital Collections",
+      "type": [
+        "web page"
+      ],
+      "url": "https://www.loc.gov/collections/fsa-owi-color-photographs/articles-and-essays/owi-shooting-assignments/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/collections/fsa-owi-color-photographs/articles-and-essays/fsa-and-owi-photographers/"
+      ],
+      "campaigns": [],
+      "date": "1939",
+      "dates": [
+        "[1939 TO 1944]"
+      ],
+      "description": [
+        "This list identifies FSA/OWI photographers who worked with color film. The dates in parentheses indicate the period during which they produced color photographs. Following the photographer's names is a list of their color shooting assignments."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-05T06:55:00.648Z",
+      "group": [
+        "cms",
+        "managed-content"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/collections/fsa-owi-color-photographs/articles-and-essays/fsa-and-owi-photographers/",
+      "image_url": [
+        "https://www.loc.gov/static/collections/fsa-owi-color-photographs/500_500.jpg"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "mime_type": [
+        "image/jpg"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "web page"
+      ],
+      "partof": [
+        "farm security administration/office of war information color photographs"
+      ],
+      "score": 8.755325,
+      "shelf_id": "~/collections/fsa-owi-color-photographs/articles-and-essays/fsa-and-owi-photographers/",
+      "site": [
+        "cms"
+      ],
+      "subject": [
+        "slides",
+        "delano, jack",
+        "photographs",
+        "palmer, alfred t.",
+        "transparencies",
+        "world war ii"
+      ],
+      "timestamp": "2026-12-05T08:58:37.792Z",
+      "title": "FSA and OWI Photographers | Articles and Essays | Farm Security Administration/Office of War Information Color Photographs | Digital Collections",
+      "type": [
+        "web page"
+      ],
+      "url": "https://www.loc.gov/collections/fsa-owi-color-photographs/articles-and-essays/fsa-and-owi-photographers/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/collections/fsa-owi-color-photographs/articles-and-essays/fsa-shooting-assignments/"
+      ],
+      "campaigns": [],
+      "date": "1939",
+      "dates": [
+        "[1939 TO 1944]"
+      ],
+      "description": [
+        "Summarized below are the subjects covered by particular photographers in the locations where they took color photographs. An index to geographic locations provides online access to images photographed in various locations."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-05T06:55:00.648Z",
+      "group": [
+        "cms",
+        "managed-content"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/collections/fsa-owi-color-photographs/articles-and-essays/fsa-shooting-assignments/",
+      "image_url": [
+        "https://www.loc.gov/static/collections/fsa-owi-color-photographs/500_500.jpg"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "mime_type": [
+        "image/jpg"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "web page"
+      ],
+      "partof": [
+        "farm security administration/office of war information color photographs"
+      ],
+      "score": 8.755325,
+      "shelf_id": "~/collections/fsa-owi-color-photographs/articles-and-essays/fsa-shooting-assignments/",
+      "site": [
+        "cms"
+      ],
+      "subject": [
+        "slides",
+        "delano, jack",
+        "photographs",
+        "palmer, alfred t.",
+        "transparencies",
+        "world war ii"
+      ],
+      "timestamp": "2026-12-05T08:58:37.792Z",
+      "title": "FSA Shooting Assignments | Articles and Essays | Farm Security Administration/Office of War Information Color Photographs | Digital Collections",
+      "type": [
+        "web page"
+      ],
+      "url": "https://www.loc.gov/collections/fsa-owi-color-photographs/articles-and-essays/fsa-shooting-assignments/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/collections/korab/articles-and-essays/project-list-and-image-sampler/?st=gallery"
+      ],
+      "campaigns": [],
+      "date": "1937",
+      "dates": [
+        "[1937 TO 2000]"
+      ],
+      "description": [
+        "Korab Photographs of Buildings Designed by Eero Saarinen: List of Projects in Chronological Order"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-05T07:02:38.397Z",
+      "group": [
+        "cms",
+        "managed-content"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/collections/korab/articles-and-essays/project-list-and-image-sampler/?st=gallery",
+      "image_url": [
+        "https://www.loc.gov/static/collections/korab/500_500.jpg"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "mime_type": [
+        "image/jpg"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "web page"
+      ],
+      "partof": [
+        "korab collection"
+      ],
+      "score": 8.755325,
+      "shelf_id": "~/collections/korab/articles-and-essays/project-list-and-image-sampler/?st=gallery",
+      "site": [
+        "cms"
+      ],
+      "subject": [
+        "negatives",
+        "slides",
+        "airport terminals",
+        "architecture",
+        "korab, balthazar",
+        "sarrinen, eero"
+      ],
+      "timestamp": "2026-12-05T08:59:00.346Z",
+      "title": "Project List and Image Sampler | Articles and Essays | Korab Collection | Digital Collections",
+      "type": [
+        "web page"
+      ],
+      "url": "https://www.loc.gov/collections/korab/articles-and-essays/project-list-and-image-sampler/?st=gallery"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2004695177",
+        "http://www.loc.gov/item/2004695177/",
+        "https://hdl.loc.gov/loc.afc/collafc.afc1981004"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "dovydenas, jonas",
+        "klymasz, shirley",
+        "epstein, shifra",
+        "libonati, roland v. (roland victor)",
+        "brzovich, mato",
+        "hellenberg, antony",
+        "kubose, minnie somi",
+        "fiske-rusciano, roberta",
+        "gonzález, josé gamaliel",
+        "trbuhovic-grasa, gordana",
+        "choi, chungmoo",
+        "chicago ethnic arts project",
+        "bradunas, elena",
+        "kalčik, susan j.",
+        "fleischhauer, carl",
+        "robinson, beverly j.",
+        "march, richard",
+        "mack, james",
+        "george, philip b.",
+        "klymasz, robert bogdan",
+        "mathias, elizabeth",
+        "metcalfe, ralph h.",
+        "swenson, greta e.",
+        "illinois arts council",
+        "archive of folk culture (library of congress)",
+        "moloney, mick",
+        "american folklife center",
+        "lund, jens",
+        "bartis, peter"
+      ],
+      "date": "1976",
+      "dates": [
+        "1976"
+      ],
+      "description": [
+        "The collection consists of sound recordings, photographs, manuscript materials, videorecordings, publications, ephemera, administrative files, and field notes produced and collected during the 1977 Chicago Ethnic Arts Project field survey from 1976-1981; but primarily during fieldwork conducted by fourteen folklorists directed by the American Folklife Center in 1977. The final project report presented to the Illinois Arts Council summarized the current conditions and folk arts needs in a number of Chicago's ethnic communities. Materials from post-project activities such as workshops in the ethnic communities and a traveling photographic exhibit by Jonas Dovydenas are also included."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2024-09-18T06:31:35.657Z",
+      "group": [
+        "catalog-split-09",
+        "catalog",
+        "main-catalog-split-09"
+      ],
+      "hassegments": false,
+      "id": "http://lccn.loc.gov/2004695177",
+      "image_url": [],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "chicago",
+        "illinois"
+      ],
+      "number": [
+        "2004695177",
+        "2024-09-16t08:09:38"
+      ],
+      "original_format": [
+        "manuscript/mixed material",
+        "collection"
+      ],
+      "partof": [
+        "catalog",
+        "american folklife center"
+      ],
+      "score": 8.607759,
+      "shelf_id": "http://lccn.loc.gov/2004695177",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "musical instruments",
+        "african americans",
+        "chicago (ill.)",
+        "fishing",
+        "video recordings",
+        "weddings",
+        "american indian center of chicago",
+        "kubose, minnie somi",
+        "community life",
+        "roland victor)",
+        "musicians",
+        "quilts",
+        "videocassettes",
+        "needlework",
+        "greek americans",
+        "dance, black",
+        "manuscripts",
+        "swedish americans",
+        "orthodox eastern church members",
+        "wood-carving",
+        "weaving",
+        "pentecostals",
+        "murals",
+        "serbian americans",
+        "ura senke school",
+        "dance",
+        "lithuanian americans",
+        "processions, religious",
+        "danish americans",
+        "norwegian americans",
+        "korean americans",
+        "costume",
+        "festivals",
+        "interviews",
+        "cuban americans",
+        "italian americans",
+        "japanese americans",
+        "folklore",
+        "libonati, roland v.",
+        "polish americans",
+        "czech americans",
+        "buddhists",
+        "german americans",
+        "macedonian americans",
+        "brzovich, mato",
+        "music",
+        "indians of north america",
+        "jews",
+        "traveling exhibitions",
+        "hispanic americans",
+        "social life and customs",
+        "slides",
+        "artists",
+        "slovak americans",
+        "sound recordings",
+        "religious life and customs",
+        "blues (music)",
+        "finnish americans",
+        "slovenian americans",
+        "japanese tea ceremony",
+        "field recordings",
+        "croatian americans",
+        "ethnography",
+        "catholics",
+        "folk dancing",
+        "dolls",
+        "chinese americans",
+        "folk music",
+        "parades",
+        "photographs",
+        "songs",
+        "austrian americans",
+        "puerto ricans",
+        "illinois",
+        "social aspects",
+        "chicago",
+        "emigration and immigration",
+        "oral histories",
+        "ukrainian americans",
+        "fox indians",
+        "bakeries",
+        "street art",
+        "ethnic arts",
+        "irish americans"
+      ],
+      "timestamp": "2024-09-18T06:32:49.116Z",
+      "title": "Chicago Ethnic Arts Project collection,",
+      "type": [
+        "manuscript"
+      ],
+      "url": "//lccn.loc.gov/2004695177"
+    }
+  ],
+  "reproductions": "",
+  "resource": {
+    "caption": "digital file from original",
+    "image": "https://tile.loc.gov/storage-services/service/pnp/gtfy/04400/04479_150px.jpg",
+    "segment_count": 1,
+    "url": "https://www.loc.gov/resource/gtfy.04479/"
+  },
+  "resources": [
+    {
+      "caption": "digital file from original",
+      "image": "https://tile.loc.gov/storage-services/service/pnp/gtfy/04400/04479_150px.jpg",
+      "segment_count": 1,
+      "url": "https://www.loc.gov/resource/gtfy.04479/"
+    }
+  ],
+  "thesaurus_entry": null,
+  "timestamp": 1796498515505,
+  "type": "legacyzoom",
+  "unrestricted": true,
+  "views": {
+    "brief": "https://www.loc.gov/resource/gtfy.04479/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/gtfy.04479/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/gtfy.04479/?fo=json&st=gallery",
+    "grid": "https://www.loc.gov/resource/gtfy.04479/?fo=json&st=grid",
+    "image": "https://www.loc.gov/resource/gtfy.04479/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/gtfy.04479/?fo=json&st=list",
+    "pdf": "https://www.loc.gov/resource/gtfy.04479/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/gtfy.04479/?fo=json",
+    "slideshow": "https://www.loc.gov/resource/gtfy.04479/?fo=json&st=slideshow",
+    "text": "https://www.loc.gov/resource/gtfy.04479/?fo=json&st=text"
+  }
+}

@@ -1,0 +1,1659 @@
+{
+  "articles_and_essays": null,
+  "cite_this": {
+    "apa": "Hainzelman, T. (1687) <cite>Caffetiere De Diverses Formes</cite>. , 1687. [Photograph] Retrieved from the Library of Congress, https://www.loc.gov/item/96518489/.",
+    "chicago": "Hainzelman, T., Engraver. <cite>Caffetiere De Diverses Formes</cite>. , 1687. Photograph. https://www.loc.gov/item/96518489/.",
+    "mla": "Hainzelman, T., Engraver. <cite>Caffetiere De Diverses Formes</cite>. Photograph. Retrieved from the Library of Congress, &lt;www.loc.gov/item/96518489/&gt;."
+  },
+  "item": {
+    "_version_": 1731718866551177216,
+    "access_restricted": false,
+    "aka": [
+      "https://www.loc.gov/pictures/item/96518489/",
+      "http://www.loc.gov/item/96518489/",
+      "http://www.loc.gov/pictures/item/96518489/",
+      "https://www.loc.gov/pictures/collection/cph/item/96518489/",
+      "http://www.loc.gov/pictures/collection/cph/item/96518489/",
+      "http://www.loc.gov/resource/cph.3b36919/",
+      "https://hdl.loc.gov/loc.pnp/cph.3b36919",
+      "http://lccn.loc.gov/96518489"
+    ],
+    "call_number": "Illus. in TX415.B53 [Rare Book RR]",
+    "campaigns": [],
+    "contributor_names": [
+      "Hainzelman, T., engraver"
+    ],
+    "contributors": [
+      {
+        "hainzelman, t.": "https://www.loc.gov/search/?fa=contributor:hainzelman,+t.&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created": "2016-04-20T07:57:13Z",
+    "created_published": [
+      "1687."
+    ],
+    "created_published_date": "1687.",
+    "date": "1687-01-01",
+    "dates": [
+      {
+        "1687": "https://www.loc.gov/search/?dates=1687/1687&fo=json"
+      }
+    ],
+    "description": [
+      "1 print : engraving. | Illustration shows four styles of coffee or hot chocolate pots."
+    ],
+    "digital_id": [
+      "cph 3b36919 //hdl.loc.gov/loc.pnp/cph.3b36919"
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2021-08-24T22:27:06.711Z",
+    "extract_urls": [
+      "http://www.loc.gov/pictures/collection/cph/item/96518489/#cph",
+      "http://lccn.loc.gov/96518489#catalog-split-02"
+    ],
+    "format": [
+      {
+        "photo, print, drawing": "https://www.loc.gov/search/?fa=original_format:photo,+print,+drawing&fo=json"
+      }
+    ],
+    "format_headings": [
+      "Book illustrations--1680-1690.",
+      "Engravings--1680-1690."
+    ],
+    "genre": [
+      "Book illustrations--1680-1690",
+      "Engravings--1680-1690"
+    ],
+    "group": [
+      "cph",
+      "catalog-split-02",
+      "catalog",
+      "miscellaneous-items-high-demand",
+      "main-catalog-split-02",
+      "main-catalog"
+    ],
+    "hassegments": false,
+    "id": "http://www.loc.gov/item/96518489/",
+    "image_url": [
+      "https://tile.loc.gov/storage-services/service/pnp/cph/3b30000/3b36000/3b36900/3b36919_150px.jpg#h=150&w=107",
+      "https://tile.loc.gov/storage-services/service/pnp/cph/3b30000/3b36000/3b36900/3b36919t.gif#h=150&w=107",
+      "https://tile.loc.gov/storage-services/service/pnp/cph/3b30000/3b36000/3b36900/3b36919r.jpg#h=640&w=458"
+    ],
+    "index": 1,
+    "item": {
+      "call_number": "Illus. in TX415.B53 [Rare Book RR]",
+      "contributors": [
+        "Hainzelman, T., engraver."
+      ],
+      "control_number": "96518489",
+      "created": "2016-04-20T07:57:13Z",
+      "created_published": "1687.",
+      "created_published_date": "1687.",
+      "creators": [
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=name&q=Hainzelman%2C%20T.&co=cph",
+          "role": "engraver",
+          "title": "Hainzelman, T."
+        }
+      ],
+      "date": "1687.",
+      "digital_id": [
+        "cph 3b36919 //hdl.loc.gov/loc.pnp/cph.3b36919"
+      ],
+      "display_offsite": true,
+      "format": [
+        "still image"
+      ],
+      "formats": [
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=format&q=Book%20illustrations--1680-1690.&co=cph",
+          "title": "Book illustrations--1680-1690."
+        },
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=format&q=Engravings--1680-1690.&co=cph",
+          "title": "Engravings--1680-1690."
+        }
+      ],
+      "genre": [
+        "Book illustrations--1680-1690",
+        "Engravings--1680-1690"
+      ],
+      "id": "96518489",
+      "link": "https://www.loc.gov/pictures/item/96518489/",
+      "marc": "https://www.loc.gov/pictures/item/96518489/marc/",
+      "medium": [
+        "1 print : engraving."
+      ],
+      "medium_brief": "1 print :",
+      "mediums": [
+        "1 print : engraving."
+      ],
+      "modified": "2016-04-20T07:57:13Z",
+      "notes": [
+        "Illus. in: Le bon usage du thé, du caffé et du chocolat ... / Nicolas de Blegny, 1687, p. 155.",
+        "Bitting Collection.",
+        "Title from image caption."
+      ],
+      "number_former_id": [
+        "https://www.loc.gov/item/96518489",
+        "https://www.loc.gov/item/11682293"
+      ],
+      "other_control_numbers": [
+        "11682293"
+      ],
+      "reproduction_number": "LC-USZ62-90570 (b&w film copy neg.)",
+      "resource_links": [
+        "//hdl.loc.gov/loc.pnp/cph.3b36919"
+      ],
+      "service_low": "https://tile.loc.gov/storage-services/service/pnp/cph/3b30000/3b36000/3b36900/3b36919_150px.jpg",
+      "service_medium": "https://tile.loc.gov/storage-services/service/pnp/cph/3b30000/3b36000/3b36900/3b36919r.jpg",
+      "sort_date": "1687",
+      "source_created": "1996-09-12T00:00:00Z",
+      "source_modified": "2013-06-17T11:21:38Z",
+      "subject_headings": [
+        "Coffeepots--1680-1690."
+      ],
+      "subjects": [
+        "Coffeepots--1680-1690"
+      ],
+      "summary": "Illustration shows four styles of coffee or hot chocolate pots.",
+      "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/cph/3b30000/3b36000/3b36900/3b36919_150px.jpg",
+      "title": "Caffetiere de diverses formes"
+    },
+    "language": [
+      "english"
+    ],
+    "languages": [
+      {
+        "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "96518489",
+    "link": "https://www.loc.gov/pictures/item/96518489/",
+    "marc": "https://www.loc.gov/pictures/item/96518489/marc/",
+    "medium": [
+      "1 print : engraving."
+    ],
+    "medium_brief": "1 print :",
+    "mime_type": [
+      "image/gif",
+      "image/jpg",
+      "image/tif"
+    ],
+    "modified": "2016-04-20T07:57:13Z",
+    "notes": [
+      "Illus. in: Le bon usage du thé, du caffé et du chocolat ... / Nicolas de Blegny, 1687, p. 155.",
+      "Bitting Collection.",
+      "Title from image caption."
+    ],
+    "number": [
+      "2013-06-17t11:21:38",
+      "96518489",
+      "http://www.loc.gov/item/96518489",
+      "http://www.loc.gov/item/11682293"
+    ],
+    "number_former_id": [
+      "http://www.loc.gov/item/11682293",
+      "http://www.loc.gov/item/96518489"
+    ],
+    "number_lccn": [
+      "96518489"
+    ],
+    "number_source_modified": [
+      "2013-06-17t11:21:38"
+    ],
+    "online_format": [
+      "image"
+    ],
+    "original_format": [
+      "photo, print, drawing"
+    ],
+    "other_control_numbers": [
+      "11682293"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/96518489/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/96518489/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/96518489/dc"
+      }
+    ],
+    "partof": [
+      {
+        "count": 109638,
+        "title": "miscellaneous items in high demand",
+        "url": "https://www.loc.gov/search/?fa=partof:miscellaneous+items+in+high+demand&fo=json"
+      },
+      {
+        "count": 908303,
+        "title": "prints & photographs online catalog (library of congress)",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+%26+photographs+online+catalog+%28library+of+congress%29&fo=json"
+      },
+      {
+        "count": 1163601,
+        "title": "prints and photographs division",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+and+photographs+division&fo=json"
+      },
+      {
+        "count": 1902686,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "related": {
+      "neighbors": "https://www.loc.gov/pictures/related/?&co=cph&pk=96518489&st=gallery&sb=call_number#focus"
+    },
+    "reproduction_number": "LC-USZ62-90570 (b&w film copy neg.)",
+    "reproductions": [],
+    "resource_links": [
+      "//hdl.loc.gov/loc.pnp/cph.3b36919"
+    ],
+    "resources": [
+      {
+        "caption": "digital file from b&w film copy neg.",
+        "files": 1,
+        "image": "https://tile.loc.gov/storage-services/service/pnp/cph/3b30000/3b36000/3b36900/3b36919_150px.jpg",
+        "url": "https://www.loc.gov/resource/cph.3b36919/"
+      }
+    ],
+    "rights": [],
+    "score": 19.47925,
+    "shard": "00",
+    "shelf_id": "Illus. in TX415.B53 [Rare Book RR]",
+    "site": [
+      "pictures",
+      "catalog"
+    ],
+    "sort_date": "1687",
+    "source_created": "1996-09-12T00:00:00Z",
+    "source_modified": "2013-06-17T11:21:38Z",
+    "subject": [
+      "engravings",
+      "coffeepots",
+      "book illustrations"
+    ],
+    "subject_headings": [
+      "Coffeepots--1680-1690"
+    ],
+    "subjects": [
+      {
+        "book illustrations": "https://www.loc.gov/search/?fa=subject:book+illustrations&fo=json"
+      },
+      {
+        "coffeepots": "https://www.loc.gov/search/?fa=subject:coffeepots&fo=json"
+      },
+      {
+        "engravings": "https://www.loc.gov/search/?fa=subject:engravings&fo=json"
+      }
+    ],
+    "summary": "Illustration shows four styles of coffee or hot chocolate pots.",
+    "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/cph/3b30000/3b36000/3b36900/3b36919_150px.jpg",
+    "timestamp": "2022-05-02T12:50:06.058Z",
+    "title": "Caffetiere de diverses formes",
+    "unrestricted": true,
+    "url": "https://www.loc.gov/item/96518489/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://hdl.loc.gov/loc.pnp/ppmsca.02936",
+        "http://www.loc.gov/resource/ppmsca.02936/",
+        "https://hdl.loc.gov/loc.pnp/cph.3g05347",
+        "http://lccn.loc.gov/2002712175",
+        "http://www.loc.gov/item/2002712175/",
+        "http://www.loc.gov/resource/cph.3g05347/",
+        "https://www.loc.gov/pictures/item/2002712175/",
+        "http://www.loc.gov/pictures/item/2002712175/",
+        "https://www.loc.gov/pictures/collection/cph/item/2002712175/",
+        "http://www.loc.gov/pictures/collection/cph/item/2002712175/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "bry, theodor de"
+      ],
+      "date": "1590-01-01",
+      "dates": [
+        "1590"
+      ],
+      "description": [
+        "Allegorical print showing Adam standing, looking up, as Eve reaches for apple from the tree of knowledge. Serpent with head and upper body of a woman, entwined around the tree."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2020-09-19T11:18:37.162Z",
+      "group": [
+        "awhbib",
+        "cph",
+        "catalog-split-11",
+        "catalog",
+        "american-womens-history",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-11",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2002712175/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g00000/3g05000/3g05300/3g05347_150px.jpg#h=150&w=119",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g00000/3g05000/3g05300/3g05347t.gif#h=150&w=119",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g00000/3g05000/3g05300/3g05347r.jpg#h=640&w=506",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g00000/3g05000/3g05300/3g05347v.jpg#h=1024&w=810"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/2002712175",
+        "http://www.loc.gov/item/12861522",
+        "2002712175",
+        "2004-01-14t16:40:18"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "american women: a gateway to library of congress resources for the study of women's history and culture in the united states",
+        "rare book and special collections division",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "prints and photographs division",
+        "miscellaneous items in high demand"
+      ],
+      "score": 35.406544,
+      "shelf_id": "Illus. in F229 .H27",
+      "site": [
+        "catalog",
+        "pictures"
+      ],
+      "subject": [
+        "women",
+        "biblical figure)",
+        "eve",
+        "allegorical prints",
+        "book illustrations",
+        "adam",
+        "engravings",
+        "temptation"
+      ],
+      "timestamp": "2022-12-10T04:46:15.761Z",
+      "title": "[Adam and Eve in America]",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2002712175/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/resource/cph.3g05316/",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.02947",
+        "http://www.loc.gov/resource/cph.3a40394/",
+        "http://www.loc.gov/item/2002712199/",
+        "https://hdl.loc.gov/loc.pnp/cph.3a14895",
+        "https://hdl.loc.gov/loc.pnp/cph.3g05316",
+        "http://lccn.loc.gov/2002712199",
+        "http://www.loc.gov/resource/cph.3a14895/",
+        "http://www.loc.gov/resource/ppmsca.02947/",
+        "https://hdl.loc.gov/loc.pnp/cph.3a40394",
+        "https://www.loc.gov/pictures/item/2002712199/",
+        "http://www.loc.gov/pictures/item/2002712199/",
+        "https://www.loc.gov/pictures/collection/cph/item/2002712199/",
+        "http://www.loc.gov/pictures/collection/cph/item/2002712199/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "moorhead, scipio, active",
+        "moorhead, scipio"
+      ],
+      "date": "1773-01-01",
+      "dates": [
+        "1773"
+      ],
+      "description": [
+        "Phillis Wheatley, half-length portrait, seated at desk with pen and paper, facing left."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2020-09-19T11:18:37.162Z",
+      "group": [
+        "awhbib",
+        "catalog-split-01",
+        "catalog",
+        "cph",
+        "american-womens-history",
+        "main-catalog-split-01",
+        "main-catalog",
+        "miscellaneous-items-high-demand"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2002712199/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g00000/3g05000/3g05300/3g05316_150px.jpg#h=150&w=117",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g00000/3g05000/3g05300/3g05316t.gif#h=150&w=117",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g00000/3g05000/3g05300/3g05316r.jpg#h=640&w=499",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g00000/3g05000/3g05300/3g05316v.jpg#h=1024&w=798"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2018-07-26t09:51:00",
+        "http://www.loc.gov/item/2002712199",
+        "http://www.loc.gov/item/12847770",
+        "2002712199"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "american women: a gateway to library of congress resources for the study of women's history and culture in the united states",
+        "rare book and special collections division",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "prints and photographs division",
+        "miscellaneous items in high demand"
+      ],
+      "score": 35.406544,
+      "shelf_id": "Illus. in PS866 .W5 1773",
+      "site": [
+        "catalog",
+        "pictures"
+      ],
+      "subject": [
+        "women",
+        "engravings",
+        "book illustrations",
+        "portrait prints",
+        "frontispieces",
+        "poets",
+        "african americans",
+        "wheatley, phillis"
+      ],
+      "timestamp": "2022-12-10T04:46:15.761Z",
+      "title": "Phillis Wheatley, Negro servant to Mr. John Wheatley, of Boston",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2002712199/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://hdl.loc.gov/loc.pnp/ppmsca.02878",
+        "http://www.loc.gov/resource/ppmsca.02878/",
+        "http://www.loc.gov/item/2002716766/",
+        "http://lccn.loc.gov/2002716766",
+        "https://www.loc.gov/pictures/item/2002716766/",
+        "http://www.loc.gov/pictures/item/2002716766/",
+        "https://www.loc.gov/pictures/collection/cph/item/2002716766/",
+        "http://www.loc.gov/pictures/collection/cph/item/2002716766/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "chapman, j. g. (john gadsby)",
+        "rawdon, wright & hatch"
+      ],
+      "date": "1847-01-01",
+      "dates": [
+        "1847"
+      ],
+      "description": [
+        "Native woman standing in stream, clutching her clothes to her breast."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2020-09-19T11:19:55.674Z",
+      "group": [
+        "awhbib",
+        "cph",
+        "catalog-split-05",
+        "catalog",
+        "american-womens-history",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-05",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2002716766/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/02800/02878_150px.jpg#h=150&w=92",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/02800/02878t.gif#h=150&w=92",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/02800/02878r.jpg#h=640&w=391",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/02800/02878v.jpg#h=1024&w=625"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2004-02-10t16:27:32",
+        "http://www.loc.gov/item/12880151",
+        "2002716766"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "american women: a gateway to library of congress resources for the study of women's history and culture in the united states",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "prints and photographs division",
+        "miscellaneous items in high demand"
+      ],
+      "score": 35.406544,
+      "shelf_id": "Illus. in AY11 .E7",
+      "site": [
+        "catalog",
+        "pictures"
+      ],
+      "subject": [
+        "women",
+        "title pages",
+        "indians of north america",
+        "book illustrations",
+        "portrait prints",
+        "engravings"
+      ],
+      "timestamp": "2022-12-10T04:46:15.761Z",
+      "title": "[The chief's daughter]",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2002716766/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://hdl.loc.gov/loc.pnp/ppmsca.02971",
+        "http://www.loc.gov/resource/ppmsca.02971/",
+        "http://www.loc.gov/item/2002716771/",
+        "http://lccn.loc.gov/2002716771",
+        "https://www.loc.gov/pictures/item/2002716771/",
+        "http://www.loc.gov/pictures/item/2002716771/",
+        "https://www.loc.gov/pictures/collection/cph/item/2002716771/",
+        "http://www.loc.gov/pictures/collection/cph/item/2002716771/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "norman, john"
+      ],
+      "date": "1786-01-01",
+      "dates": [
+        "1786"
+      ],
+      "description": [
+        "Two images of childbirth: plate 23 (left) shows child in womb with umbilical cord and plate 24 (right) shows forceps being used to deliver child."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2020-09-19T11:19:55.674Z",
+      "group": [
+        "awhbib",
+        "cph",
+        "catalog-split-01",
+        "catalog",
+        "american-womens-history",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-01",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2002716771/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/02900/02971_150px.jpg#h=134&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/02900/02971t.gif#h=134&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/02900/02971r.jpg#h=573&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/02900/02971v.jpg#h=916&w=1024"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/12891908",
+        "2002716771",
+        "2004-02-10t16:13:14"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "american women: a gateway to library of congress resources for the study of women's history and culture in the united states",
+        "rare book and special collections division",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "prints and photographs division",
+        "miscellaneous items in high demand"
+      ],
+      "score": 35.406544,
+      "shelf_id": "Illus. in RG93 .S63",
+      "site": [
+        "catalog",
+        "pictures"
+      ],
+      "subject": [
+        "women",
+        "birth",
+        "medical illustrations",
+        "book illustrations",
+        "engravings",
+        "pregnancy"
+      ],
+      "timestamp": "2022-12-10T04:46:15.761Z",
+      "title": "[Child birth]",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2002716771/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/resource/ppmsca.02888/",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.02888",
+        "http://lccn.loc.gov/2002716773",
+        "http://www.loc.gov/item/2002716773/",
+        "https://www.loc.gov/pictures/item/2002716773/",
+        "http://www.loc.gov/pictures/item/2002716773/",
+        "https://www.loc.gov/pictures/collection/cph/item/2002716773/",
+        "http://www.loc.gov/pictures/collection/cph/item/2002716773/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "ryan, william redmond"
+      ],
+      "date": "1850-01-01",
+      "dates": [
+        "1850"
+      ],
+      "description": [
+        "Mexican mestizo women and men listening to man play a stringed instrument next to door of a house, California."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2020-09-19T11:19:55.674Z",
+      "group": [
+        "awhbib",
+        "cph",
+        "catalog-split-03",
+        "catalog",
+        "american-womens-history",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-03",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2002716773/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/02800/02888_150px.jpg#h=122&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/02800/02888t.gif#h=122&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/02800/02888r.jpg#h=521&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/02800/02888v.jpg#h=833&w=1024"
+      ],
+      "index": 5,
+      "language": [
+        "dutch",
+        "english",
+        "flemish"
+      ],
+      "location": [
+        "california"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2003-12-15t16:58:52",
+        "http://www.loc.gov/item/12889189",
+        "2002716773"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "american women: a gateway to library of congress resources for the study of women's history and culture in the united states",
+        "rare book and special collections division",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "prints and photographs division",
+        "miscellaneous items in high demand"
+      ],
+      "score": 35.406544,
+      "shelf_id": "Illus. in F865 .R97",
+      "site": [
+        "catalog",
+        "pictures"
+      ],
+      "subject": [
+        "mestizos",
+        "women",
+        "book illustrations",
+        "california",
+        "doors & doorways",
+        "engravings",
+        "social life",
+        "stringed instruments"
+      ],
+      "timestamp": "2022-12-10T04:46:15.761Z",
+      "title": "Een serenade in Uppen Californie",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2002716773/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://hdl.loc.gov/loc.pnp/ppmsca.02875",
+        "http://www.loc.gov/resource/ppmsca.02875/",
+        "http://lccn.loc.gov/2002716774",
+        "http://www.loc.gov/item/2002716774/",
+        "https://www.loc.gov/pictures/item/2002716774/",
+        "http://www.loc.gov/pictures/item/2002716774/",
+        "https://www.loc.gov/pictures/collection/cph/item/2002716774/",
+        "http://www.loc.gov/pictures/collection/cph/item/2002716774/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "ryan, william redmond"
+      ],
+      "date": "1850-01-01",
+      "dates": [
+        "1850"
+      ],
+      "description": [
+        "Mexican mestizo women washing clothes and carrying water jars on their heads, by a watering hole, as man stands next to them, California."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2020-09-19T11:19:55.674Z",
+      "group": [
+        "awhbib",
+        "cph",
+        "catalog-split-04",
+        "catalog",
+        "american-womens-history",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-04",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2002716774/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/02800/02875_150px.jpg#h=103&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/02800/02875t.gif#h=103&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/02800/02875r.jpg#h=441&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/02800/02875v.jpg#h=705&w=1024"
+      ],
+      "index": 6,
+      "language": [
+        "dutch",
+        "english",
+        "flemish"
+      ],
+      "location": [
+        "california"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2002716774",
+        "2003-12-08t15:50:39",
+        "http://www.loc.gov/item/12889120"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "american women: a gateway to library of congress resources for the study of women's history and culture in the united states",
+        "rare book and special collections division",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "prints and photographs division",
+        "miscellaneous items in high demand"
+      ],
+      "score": 35.406544,
+      "shelf_id": "Illus. in F865 .R97",
+      "site": [
+        "catalog",
+        "pictures"
+      ],
+      "subject": [
+        "mestizos",
+        "women",
+        "water carriers",
+        "water holes",
+        "engravings",
+        "book illustrations",
+        "california",
+        "laundry",
+        "domestic life"
+      ],
+      "timestamp": "2022-12-10T04:46:15.761Z",
+      "title": "Een waterplaats in Neder Californie",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2002716774/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "cph",
+      "catalog-split-02",
+      "catalog",
+      "miscellaneous-items-high-demand",
+      "main-catalog-split-02",
+      "main-catalog",
+      "awhbib",
+      "catalog-split-11",
+      "american-womens-history",
+      "main-catalog-split-11",
+      "catalog-split-01",
+      "main-catalog-split-01",
+      "catalog-split-05",
+      "main-catalog-split-05",
+      "catalog-split-03",
+      "main-catalog-split-03",
+      "catalog-split-04",
+      "main-catalog-split-04",
+      "usrep102",
+      "us-report",
+      "paprika-gdc",
+      "paprika-rbc",
+      "catalog-split-13",
+      "main-catalog-split-13",
+      "catalog-split-14",
+      "rbc/scd",
+      "main-catalog-split-14",
+      "rare-book-scan-on-demand-new"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "cph.3b36919",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 14.525912284851074,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/cph.3b36919/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/cph.3b36919/?fo=json",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": null,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1796499003.5658789,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": 0,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 1688738,
+      "url": "https://tile.loc.gov/storage-services/master/pnp/cph/3b30000/3b36000/3b36900/3b36919u.tif",
+      "width": 0
+    },
+    {
+      "height": 150,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 5041,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/cph/3b30000/3b36000/3b36900/3b36919_150px.jpg",
+      "width": 107
+    },
+    {
+      "height": 150,
+      "levels": 1,
+      "mimetype": "image/gif",
+      "size": 19557,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/cph/3b30000/3b36000/3b36900/3b36919t.gif",
+      "width": 107
+    },
+    {
+      "height": 640,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 67240,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/cph/3b30000/3b36000/3b36900/3b36919r.jpg",
+      "width": 458
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": null,
+    "previous": null,
+    "total": 1
+  },
+  "related": {
+    "group_record": null,
+    "lot_link": null,
+    "neighbors": "https://www.loc.gov/pictures/related/?&co=cph&pk=96518489&st=gallery&sb=call_number#focus",
+    "survey_link": null
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/usrep220329/",
+        "http://www.loc.gov/resource/usrep.usrep220329/",
+        "http://www.loc.gov/item/usrep.usrep220329/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "supreme court of the united states",
+        "day, william rufus"
+      ],
+      "date": "1910",
+      "dates": [
+        "1910"
+      ],
+      "description": [
+        "U.S. Reports Volume 220; October Term, 1910; Hills &(and) Company, Limited, v. Hoover"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-03-02T21:47:25.418Z",
+      "group": [
+        "usrep102",
+        "us-report"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/usrep220329/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:ll:usrep:usrep220:usrep220329:usrep220329/full/pct:25/0/default.jpg"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "application/pdf"
+      ],
+      "online_format": [
+        "pdf"
+      ],
+      "original_format": [
+        "periodical"
+      ],
+      "partof": [
+        "u.s. reports: volume 220",
+        "u.s. reports: intellectual property law",
+        "united states reports (official opinions of the u.s. supreme court)",
+        "law library of congress"
+      ],
+      "score": 7.885991,
+      "shelf_id": "Call Number: KF101 Series: Intellectual Property Law Series: Volume 220",
+      "subject": [
+        "periodical",
+        "double remedies",
+        "supreme court",
+        "government documents",
+        "law",
+        "court cases",
+        "intellectual property law",
+        "replevin",
+        "relief",
+        "united states",
+        "court decisions",
+        "copyright",
+        "court opinions",
+        "judicial review and appeals",
+        "common law",
+        "law library",
+        "judicial decisions",
+        "copyright infringement",
+        "u.s. reports",
+        "penalties",
+        "engravings"
+      ],
+      "timestamp": "2026-03-03T00:27:52.945Z",
+      "title": "U.S. Reports: Hills & Co. v. Hoover, 220 U.S. 329 (1911).",
+      "type": [
+        "periodical"
+      ],
+      "url": "https://www.loc.gov/item/usrep220329/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/10004453",
+        "http://www.loc.gov/item/10004453/",
+        "https://search.catalog.loc.gov/instances/fc4dd96b-07c7-57f5-a5d9-3ae8f04ed65d",
+        "https://hdl.loc.gov/loc.gdc/gdclccn.10004453",
+        "http://www.loc.gov/resource/gdc.10004453/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "landseer, thomas",
+        "landseer, edwin"
+      ],
+      "date": "1853",
+      "dates": [
+        "1853"
+      ],
+      "description": [
+        "The frontispiece is the engraved t.p. of an earlier work: \"Twenty engravings of lions, tigers, panthers & leopards by Tho. Landseer from originals by Stvbbs, Rvbens, Spilsbvry, Rembrant, Reydinger & Edwin Landseer, with an essay on the Carnivora by J. Landseer, 1823.\" The 20 engravings form the first 20 plates of the present work. Also available in digital form on the Library of Congress Web site."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-07-16T06:54:26.718Z",
+      "group": [
+        "catalog-split-01",
+        "catalog",
+        "paprika-gdc",
+        "main-catalog-split-01"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/10004453/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:gdc:10004453:00005/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:gdc:10004453:00005/full/pct:6.25/0/default.jpg#h=312&w=237",
+        "https://tile.loc.gov/image-services/iiif/public:gdc:10004453:00005/full/pct:12.5/0/default.jpg#h=625&w=475",
+        "https://tile.loc.gov/image-services/iiif/public:gdc:10004453:00005/full/pct:25.0/0/default.jpg#h=1250&w=950",
+        "https://tile.loc.gov/image-services/iiif/public:gdc:10004453:00005/full/pct:50.0/0/default.jpg#h=2500&w=1900",
+        "https://tile.loc.gov/image-services/iiif/public:gdc:10004453:00005/full/pct:100.0/0/default.jpg#h=5000&w=3800"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "england"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "application/pdf",
+        "application/json",
+        "text/plain"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/gdclccn.10004453",
+        "2026-07-15t17:18:40.500000",
+        "10004453"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Twenty engravings of lions, tigers, panthers & leopards by Tho[mas] Landseer"
+      ],
+      "partof": [
+        "selected digitized books",
+        "general collections",
+        "catalog"
+      ],
+      "score": 7.885991,
+      "shelf_id": "N7660 .L3 N7660 .L3a",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "landseer, edwin",
+        "animals",
+        "sir",
+        "illustrated works",
+        "landseer, thomas",
+        "zoological illustration",
+        "engravings",
+        "pictorial works",
+        "england"
+      ],
+      "timestamp": "2026-07-16T13:58:00.265Z",
+      "title": "Engravings of lions, tigers, panthers, leopards, dogs, &c., chiefly after the designs of Sir Edwin Landseer",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/10004453/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/06003893",
+        "http://www.loc.gov/item/06003893/",
+        "https://search.catalog.loc.gov/instances/e17ed6fe-56a8-59da-9017-6f63df232241",
+        "http://www.loc.gov/resource/rbc.2017preimp03893v2/",
+        "http://www.loc.gov/resource/rbc.2017preimp03893v1/",
+        "https://hdl.loc.gov/loc.rbc/Pre1801.03893v2.1",
+        "https://hdl.loc.gov/loc.rbc/Pre1801.03893v1.1"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "pre- imprint collection (library of congress)",
+        "tournefort, joseph pitton de"
+      ],
+      "date": "1694",
+      "dates": [
+        "1694"
+      ],
+      "description": [
+        "Each volume has added t.-p., engraved. Engraved initials and vignettes. LC copy incomplete: Vol. 3 wanting. \"Auteurs citez\" v. 1, prelim. leaves 8-10."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-14T07:50:04.086Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-13",
+        "catalog",
+        "main-catalog-split-13"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/06003893/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2017preimp03893v1:0009/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2017preimp03893v1:0009/full/pct:12.5/0/default.jpg#h=425&w=295",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2017preimp03893v1:0009/full/pct:25.0/0/default.jpg#h=851&w=590",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2017preimp03893v1:0009/full/pct:50.0/0/default.jpg#h=1703&w=1180",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2017preimp03893v1:0009/full/pct:100.0/0/default.jpg#h=3406&w=2361"
+      ],
+      "index": 3,
+      "language": [
+        "french"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbctos.2017preimp03893v1",
+        "http://www.loc.gov/resource/rbctos.2017preimp03893v2",
+        "4583689",
+        "2026-02-09t16:14:28.500000",
+        "online resource",
+        "06003893"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Élémens de botanique,",
+        "Méthode pour connoître les plantes"
+      ],
+      "partof": [
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog",
+        "tradition of science"
+      ],
+      "score": 6.4893413,
+      "shelf_id": "QK41 .T7",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "botanical surveys",
+        "botany",
+        "engravings",
+        "pre-linnean works"
+      ],
+      "timestamp": "2026-08-14T10:23:59.932Z",
+      "title": "Élémens de botanique, ou, Méthode pour connoître les plantes",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/06003893/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/55047835",
+        "http://www.loc.gov/item/55047835/",
+        "https://search.catalog.loc.gov/instances/724fd231-6462-5bf8-8b17-8ee2cc55d098",
+        "http://www.loc.gov/resource/rbc.2010Yudin47835/",
+        "https://hdl.loc.gov/loc.rbc/yudin.47835"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "safonova, aleksandra",
+        "ri︠e︡shetnikovʺ, a. (andreĭ)",
+        "ri︠e︡shetnikovʺ, ivan",
+        "yudin collection (library of congress)"
+      ],
+      "date": "1787",
+      "dates": [
+        "1787"
+      ],
+      "description": [
+        "Cover title. Signed on plate i: Andreĭ i Ivanʺ Reshetnikovy. Dedicated to the children of Vasiliĭ Petrovich Saltykov, Sergei ̆and Mikhaĭl -- Preliminary leaf [2]. Etched/engraved throughout; printed on blue paper. Issued in printed paper wrappers. Sopikov refers to LC copy incomplete?: leaves ix, x, xi wanting. Has child's inscription facing leaf xxi: Sīi︠a︡ azbuka Aleksandry Safonovoĭ. Has LC and GPO bookplates for the Yudin Collection. May have been part of the library of G.V. Yudin. Has penciled [accession?] number on paper cover: 235/909. Eighteenth century Russian publications in the Library of Congress (Fessenko), 897 Sopikov, V.S. Opytʺ rossīĭskoĭ biblīografīi (Izd. 2), 1845 (a general mention of Ri︠e︡shetnikov's alphabet-penmanship books) Also available in digital form on the Library of Congress Web site. Did not find in Svodnyĭ katalog XVIII. Russian National Library has editions for 1795/1799 and 1796. he07 2024-01-08 Signed on plate i: Андрей и Иванъ Решетниковы. LC copy has child's inscription facing leaf xxi: Сія азбука Александры Сафоновой. DLC"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-19T09:14:45.415Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-05",
+        "catalog",
+        "main-catalog-split-05"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/55047835/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2010Yudin47835:0008/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2010Yudin47835:0008/full/pct:12.5/0/default.jpg#h=331&w=481",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2010Yudin47835:0008/full/pct:25.0/0/default.jpg#h=662&w=962",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2010Yudin47835:0008/full/pct:50.0/0/default.jpg#h=1325&w=1924",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2010Yudin47835:0008/full/pct:100.0/0/default.jpg#h=2651&w=3848"
+      ],
+      "index": 4,
+      "language": [
+        "russian"
+      ],
+      "location": [
+        "moscow",
+        "russia"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2026-08-17t15:04:19.400000",
+        "55047835",
+        "http://www.loc.gov/resource/rbc0001.2010yudin47835"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Россійскія прописи, служащія для наученія дѣтей, правильному и основательному чистописанію /",
+        "Rossiĭskii︠a︡ propisi, sluzhashchii︠a︡ dli︠a︡ nauchenii︠a︡ deteĭ, pravilʹnomu i osnovatelʹnomu chistopisanii︠u︡",
+        "Engraved title page has title: Propisʹ, pokazyvai︠u︡shchai︠a︡ krasotu rossīĭskago pisʹma. Izdannai︠a︡ vʺ Moskvi︠e︡, 1787 goda"
+      ],
+      "partof": [
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 6.4893413,
+      "shelf_id": "Z44 .R4 1787",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "penmanship, russian",
+        "etchings",
+        "early works to 1800",
+        "cyrillic alphabet",
+        "moscow",
+        "penmanship specimen books",
+        "engravings",
+        "russia"
+      ],
+      "timestamp": "2026-08-19T09:24:38.588Z",
+      "title": "Rossīĭskīi︠a︡ propisi, sluzhashchīi︠a︡ dli︠a︡ nauchenīi︠a︡ di︠e︡teĭ, pravilʹnomu i osnovatelʹnomu chistopisanīi︠u︡",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/55047835/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/02005142",
+        "http://www.loc.gov/item/02005142/",
+        "https://search.catalog.loc.gov/instances/de53ce38-c4e0-53ea-9326-018effa08fd6",
+        "http://www.loc.gov/resource/rbc.2023rosen05142/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.05142"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "davis, j. c. bancroft (john chandler bancroft)",
+        "stevens, henry",
+        "c. whittingham and co",
+        "spain",
+        "charles v",
+        "jay i. kislak collection (library of congress)",
+        "lucas, fred. w. (frederic william)",
+        "lessing j. rosenwald reference collection (library of congress)",
+        "chiswick press"
+      ],
+      "date": "1893",
+      "dates": [
+        "1893"
+      ],
+      "description": [
+        "Title in red and black; title vignette. \"Privately printed by Charles Whittingham and Co., Tooks Court, Chancery Lane, London, 1893\"--Colophon. \"The entire impression consists of 88 copies: 13 on vellum Nos. 1-13; 75 on paper Nos. 14-88\"--T.p. verso. Decorative and historiated initials throughout. Issued in pictorial paper covers over boards and dust jacket. Upper edge gilt. LC Copy 1 is no. 58 of the limited edition. In dust jacket. Kislak accession no.: 1986.020.00.0001. LC Copy 1 formerly shelved in the Rare Bk & Special Collections Div. under call nos.: F1411.S73 Office; later Rare Bk Coll : LAW. vj34 2007-08-27 LC Copy 2 formerly shelved under call no.: LAW SPAIN COLONIES 2 1893 LLRBR and listed under call no.: LAW SPAIN COLONIES 4 Indians 1893 LL. vj34 2007-08-27 LC Copy 3 formerly shelved under call no.: LAW : Rosenwald Reading Rm. vj34 2007-07-16 Better: KKT2680.A28+, ll06"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-10-07T12:44:09.479Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-14",
+        "catalog",
+        "rbc/scd",
+        "main-catalog-split-14",
+        "rare-book-scan-on-demand-new"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/02005142/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen05142:0004/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen05142:0004/full/pct:6.25/0/default.jpg#h=355&w=256",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen05142:0004/full/pct:12.5/0/default.jpg#h=711&w=513",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen05142:0004/full/pct:25.0/0/default.jpg#h=1423&w=1027",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen05142:0004/full/pct:50.0/0/default.jpg#h=2846&w=2054",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen05142:0004/full/pct:100.0/0/default.jpg#h=5693&w=4108"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "latin america",
+        "spain"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "application/pdf",
+        "application/json",
+        "text/plain"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2023rosen05142",
+        "02005142",
+        "2026-09-18t11:22:41"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 6.4893413,
+      "shelf_id": "KKT2680 .A35 1893 KKT2680 .A35 1893 Copy 2 KKT2680 .A35 1893 Copy 3 KKT2680 .A35 1893 Copy 4",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "etchings",
+        "spain",
+        "engravings",
+        "latin america",
+        "reproductions",
+        "indians of the west indies",
+        "law",
+        "legal status, laws, etc",
+        "indians, treatment of",
+        "colonies"
+      ],
+      "timestamp": "2026-10-07T13:29:31.163Z",
+      "title": "The new laws of the Indies for the good treatment and preservation of the Indians",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/02005142/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/32004830",
+        "http://www.loc.gov/item/32004830/",
+        "https://search.catalog.loc.gov/instances/34be34c3-7148-5058-9bd0-d3ebe52aa331",
+        "http://www.loc.gov/resource/rbc.2024rosen32004830/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.32004830",
+        "http://www.loc.gov/resource/rbc0001.2024rosen32004830/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "loga, valerian von",
+        "lessing j. rosenwald collection (library of congress)",
+        "königliche museen zu berlin"
+      ],
+      "date": "1910",
+      "dates": [
+        "1910"
+      ],
+      "description": [
+        "At head of title \"Königliche museen zu Berlin.\" \"Literatur-verzeichnis\": p. [53]-54. National union catalog, pre-1956 imprints, NL 0449536 (vol. 338, p. 535) LAC knj 2019-09-13 create (1 card) LAC ddw 2022-07-27 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-10-21T13:10:55.585Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-04",
+        "catalog",
+        "main-catalog-split-04"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/32004830/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2024rosen32004830:0008/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2024rosen32004830:0008/full/pct:12.5/0/default.jpg#h=448&w=305",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2024rosen32004830:0008/full/pct:25.0/0/default.jpg#h=896&w=610",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2024rosen32004830:0008/full/pct:50.0/0/default.jpg#h=1793&w=1220",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2024rosen32004830:0008/full/pct:100.0/0/default.jpg#h=3586&w=2441"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "text/plain",
+        "application/json",
+        "application/pdf"
+      ],
+      "number": [
+        "32004830",
+        "http://www.loc.gov/resource/rbc0001.2024rosen32004830",
+        "2026-10-14t12:44:25"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "rare book selections",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 6.4893413,
+      "shelf_id": "NE60 .L6 NE60 .L6 Copy 2",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "collectors and collecting",
+        "staatliche museen zu berlin (germany)",
+        "kupferstichkabinett",
+        "catalogs",
+        "cataloging",
+        "engravings",
+        "classification"
+      ],
+      "timestamp": "2026-10-21T13:35:30.260Z",
+      "title": "Ordnung und katalogisierung eines kupferstich-kabinetts, erfahrungen und vorschläge,",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/32004830/"
+    }
+  ],
+  "reproductions": "<p>If an image is displaying, you can download it yourself. (Some images \ndisplay only as thumbnails outside the Library of Congress because of rights \nconsiderations, but you have access to larger size images on site.)\n</p>\n\n<p>  \nAlternatively, you can purchase copies of various types through Library \nof Congress Duplication Services</a>.\n</p>\n\n<p> \n<ol>\n<p>\n<li><strong>If a digital image is displaying:</strong> The qualities of the digital image \npartially depend on whether it was made from the original or an \nintermediate such as a copy negative or transparency. If the Reproduction \nNumber field above includes a reproduction number that starts with \nLC-DIG..., then there is a digital image that was made directly \nfrom the original and is of sufficient resolution for most publication\n purposes.\n</li> \n</p>\n\n<li><strong>If there is information listed in the Reproduction Number field above:</strong> \nYou can use the reproduction number to purchase a copy from Duplication \nServices.  It will be made from the source listed in the parentheses after\n the number.  \n<p> \nIf only black-and-white (&quot;b&w&quot;) sources are listed and you \n desire a copy showing color or tint (assuming the original has any), \n you can generally purchase a quality copy of the original in color by \n citing the Call Number listed above and including the catalog record \n (&quot;About This Item&quot;) with your request.\n </p>\n</li>\n\n<li><strong>If there is no information listed in the Reproduction Number field \nabove:</strong> You can generally purchase a quality copy through \nDuplication Services. Cite the Call Number listed above and include the catalog record (&quot;About This Item&quot;) with \n your request.\n</li>\n</ol>\n</p>\n\n<p> \nPrice lists, contact information, and order forms are available on the\n <a href=\"//www.loc.gov/duplicationservices/\">Duplication Services Web site</a>.  \n</p>\n\n\n\n",
+  "resource": {
+    "caption": "digital file from b&w film copy neg.",
+    "image": "https://tile.loc.gov/storage-services/service/pnp/cph/3b30000/3b36000/3b36900/3b36919_150px.jpg",
+    "segment_count": 1,
+    "url": "https://www.loc.gov/resource/cph.3b36919/"
+  },
+  "resources": [
+    {
+      "caption": "digital file from b&w film copy neg.",
+      "image": "https://tile.loc.gov/storage-services/service/pnp/cph/3b30000/3b36000/3b36900/3b36919_150px.jpg",
+      "segment_count": 1,
+      "url": "https://www.loc.gov/resource/cph.3b36919/"
+    }
+  ],
+  "thesaurus_entry": null,
+  "timestamp": 1796499018092,
+  "type": "legacyzoom",
+  "unrestricted": true,
+  "views": {
+    "brief": "https://www.loc.gov/resource/cph.3b36919/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/cph.3b36919/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/cph.3b36919/?fo=json&st=gallery",
+    "grid": "https://www.loc.gov/resource/cph.3b36919/?fo=json&st=grid",
+    "image": "https://www.loc.gov/resource/cph.3b36919/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/cph.3b36919/?fo=json&st=list",
+    "pdf": "https://www.loc.gov/resource/cph.3b36919/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/cph.3b36919/?fo=json",
+    "slideshow": "https://www.loc.gov/resource/cph.3b36919/?fo=json&st=slideshow",
+    "text": "https://www.loc.gov/resource/cph.3b36919/?fo=json&st=text"
+  }
+}

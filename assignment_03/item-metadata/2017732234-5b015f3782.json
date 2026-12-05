@@ -1,0 +1,1763 @@
+{
+  "articles_and_essays": [
+    {
+      "score": 7.4697413,
+      "title": "Anything to Get the Shot: Itinerant Photographers",
+      "url": "https://blogs.loc.gov/picturethis/2016/04/anything-to-get-the-shot-itinerant-photographers/"
+    }
+  ],
+  "cite_this": {
+    "apa": "Shahn, B., photographer. (1938) <cite>Itinerant photographer in Columbus, Ohio</cite>. Columbus Ohio United States, 1938. Aug. [Photograph] Retrieved from the Library of Congress, https://www.loc.gov/item/2017732234/.",
+    "chicago": "Shahn, Ben, photographer. <cite>Itinerant photographer in Columbus, Ohio</cite>. Columbus Ohio United States, 1938. Aug. Photograph. https://www.loc.gov/item/2017732234/.",
+    "mla": "Shahn, Ben, photographer. <cite>Itinerant photographer in Columbus, Ohio</cite>. Aug. Photograph. Retrieved from the Library of Congress, &lt;www.loc.gov/item/2017732234/&gt;."
+  },
+  "item": {
+    "_version_": 1731098922962649088,
+    "access_restricted": false,
+    "aka": [
+      "http://www.loc.gov/pictures/collection/fsa/item/2017732234/",
+      "http://www.loc.gov/item/2017732234/",
+      "http://www.loc.gov/pictures/item/2017732234/",
+      "https://hdl.loc.gov/loc.pnp/fsa.8a18478",
+      "http://www.loc.gov/resource/fsa.8a18478/",
+      "http://lccn.loc.gov/2017732234"
+    ],
+    "call_number": "LC-USF33- 006582-M2 [P&P] Additional information about this photograph might be available through the Flickr Commons project at http://www.flickr.com/photos/library_of_congress/3549666828 (corresponding photographic print)",
+    "campaigns": [],
+    "contributor_names": [
+      "Shahn, Ben, 1898-1969, photographer"
+    ],
+    "contributors": [
+      {
+        "shahn, ben": "https://www.loc.gov/search/?fa=contributor:shahn,+ben&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created": "2017-08-11T17:13:29Z",
+    "created_published": [
+      "1938 Aug."
+    ],
+    "created_published_date": "1938 Aug.",
+    "date": "1938-01-01",
+    "dates": [
+      {
+        "1938": "https://www.loc.gov/search/?dates=1938/1938&fo=json"
+      }
+    ],
+    "description": [
+      "1 negative : nitrate ; 35 mm."
+    ],
+    "digital_id": [
+      "fsa 8a18478 //hdl.loc.gov/loc.pnp/fsa.8a18478"
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2021-09-01T20:12:36.440Z",
+    "extract_urls": [
+      "http://www.loc.gov/pictures/collection/fsa/item/2017732234/#fsa",
+      "http://lccn.loc.gov/2017732234#catalog-split-15"
+    ],
+    "format": [
+      {
+        "photo, print, drawing": "https://www.loc.gov/search/?fa=original_format:photo,+print,+drawing&fo=json"
+      }
+    ],
+    "format_headings": [
+      "Nitrate negatives."
+    ],
+    "genre": [
+      "Nitrate negatives"
+    ],
+    "group": [
+      "fsa",
+      "catalog-split-15",
+      "catalog",
+      "fsa-owi-black-and-white-negatives",
+      "main-catalog-split-15",
+      "main-catalog"
+    ],
+    "hassegments": false,
+    "id": "http://www.loc.gov/item/2017732234/",
+    "image_url": [
+      "https://tile.loc.gov/storage-services/service/pnp/fsa/8a18000/8a18400/8a18478_150px.jpg#h=107&w=150",
+      "https://tile.loc.gov/storage-services/service/pnp/fsa/8a18000/8a18400/8a18478t.gif#h=102&w=150",
+      "https://tile.loc.gov/storage-services/service/pnp/fsa/8a18000/8a18400/8a18478t.jpg#h=435&w=640",
+      "https://tile.loc.gov/storage-services/service/pnp/fsa/8a18000/8a18400/8a18478r.jpg#h=457&w=640",
+      "https://tile.loc.gov/storage-services/service/pnp/fsa/8a18000/8a18400/8a18478v.jpg#h=730&w=1024"
+    ],
+    "index": 1,
+    "item": {
+      "call_number": "LC-USF33- 006582-M2 [P&P] Additional information about this photograph might be available through the Flickr Commons project at http://www.flickr.com/photos/library_of_congress/3549666828 (corresponding photographic print)",
+      "contributors": [
+        "Shahn, Ben, 1898-1969, photographer."
+      ],
+      "control_number": "2017732234",
+      "created": "2017-08-11T17:13:29Z",
+      "created_published": "1938 Aug.",
+      "created_published_date": "1938 Aug.",
+      "creators": [
+        {
+          "link": "//www.loc.gov/pictures/related/?fi=name&q=Shahn%2C%20Ben%2C%201898-1969&co=fsa",
+          "role": "photographer",
+          "title": "Shahn, Ben, 1898-1969"
+        }
+      ],
+      "date": "1938 Aug.",
+      "digital_id": [
+        "fsa 8a18478 //hdl.loc.gov/loc.pnp/fsa.8a18478"
+      ],
+      "display_offsite": true,
+      "format": [
+        "still image"
+      ],
+      "formats": [
+        {
+          "link": "//www.loc.gov/pictures/related/?fi=format&q=Nitrate%20negatives.&co=fsa",
+          "title": "Nitrate negatives."
+        }
+      ],
+      "genre": [
+        "Nitrate negatives"
+      ],
+      "id": "2017732234",
+      "language": [
+        "eng"
+      ],
+      "link": "//www.loc.gov/pictures/item/2017732234/",
+      "location": [
+        "Ohio--Columbus"
+      ],
+      "marc": "//www.loc.gov/pictures/item/2017732234/marc/",
+      "medium": [
+        "1 negative : nitrate ; 35 mm."
+      ],
+      "medium_brief": "1 negative :",
+      "mediums": [
+        "1 negative : nitrate ; 35 mm."
+      ],
+      "modified": "2017-08-11T17:13:29Z",
+      "notes": [
+        "Title and other information from caption card.",
+        "Additional information about this photograph might be available through the Flickr Commons project at https://www.flickr.com/photos/library_of_congress/3549666828",
+        "Transfer; United States. Office of War Information. Overseas Picture Division. Washington Division; 1944.",
+        "More information about the FSA/OWI Collection is available at http://hdl.loc.gov/loc.pnp/pp.fsaowi"
+      ],
+      "number_former_id": [
+        "https://www.loc.gov/item/2017732234",
+        "https://www.loc.gov/item/fsa1997018410/PP"
+      ],
+      "other_control_numbers": [
+        "19815926",
+        "fsa1997018410/PP"
+      ],
+      "other_number": "F 6148",
+      "part_of": "Farm Security Administration - Office of War Information Photograph Collection (Library of Congress)",
+      "place": [
+        {
+          "latitude": "",
+          "link": "//www.loc.gov/pictures/related/?fi=place&q=Ohio--Columbus&co=fsa",
+          "longitude": "",
+          "title": "Ohio--Columbus"
+        },
+        {
+          "latitude": "",
+          "link": "//www.loc.gov/pictures/related/?fi=place&q=Ohio--Columbus&co=fsa",
+          "longitude": "",
+          "title": "Ohio--Columbus"
+        }
+      ],
+      "repository": "Library of Congress Prints and Photographs Division Washington, DC 20540 USA http://hdl.loc.gov/loc.pnp/pp.print",
+      "reproduction_number": "LC-DIG-fsa-8a18478 (digital file from original neg.)",
+      "resource_links": [
+        "//hdl.loc.gov/loc.pnp/fsa.8a18478"
+      ],
+      "rights_advisory": "No known restrictions. For information, see U.S. Farm Security Administration/Office of War Information Black & White https://www.loc.gov/rr/print/res/071_fsab.html",
+      "rights_information": "No known restrictions. For information, see U.S. Farm Security Administration/Office of War Information Black & White https://www.loc.gov/rr/print/res/071_fsab.html",
+      "service_low": "https://tile.loc.gov/storage-services/service/pnp/fsa/8a18000/8a18400/8a18478_150px.jpg",
+      "service_medium": "https://tile.loc.gov/storage-services/service/pnp/fsa/8a18000/8a18400/8a18478r.jpg",
+      "sort_date": "1938",
+      "source_collection": [
+        "Farm Security Administration - Office of War Information Photograph Collection (Library of Congress)"
+      ],
+      "source_created": "1997-08-07T00:00:00Z",
+      "source_modified": "2017-07-21T14:48:20Z",
+      "subject_headings": [
+        "Photographers--Ohio--Columbus--1930-1940.",
+        "United States--Ohio--Columbus.",
+        "Ohio--Columbus"
+      ],
+      "subjects": [
+        "Photographers--Ohio--Columbus--1930-1940",
+        "United States--Ohio--Columbus"
+      ],
+      "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/fsa/8a18000/8a18400/8a18478_150px.jpg",
+      "title": "Itinerant photographer in Columbus, Ohio"
+    },
+    "language": [
+      "english"
+    ],
+    "languages": [
+      {
+        "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "2017732234",
+    "link": "//www.loc.gov/pictures/item/2017732234/",
+    "location": [
+      "columbus",
+      "ohio",
+      "united states"
+    ],
+    "location_city": [
+      "columbus"
+    ],
+    "location_country": [
+      "united states"
+    ],
+    "location_state": [
+      "ohio"
+    ],
+    "locations": [
+      {
+        "columbus": "https://www.loc.gov/search/?fa=location:columbus&fo=json"
+      },
+      {
+        "ohio": "https://www.loc.gov/search/?fa=location:ohio&fo=json"
+      },
+      {
+        "united states": "https://www.loc.gov/search/?fa=location:united+states&fo=json"
+      }
+    ],
+    "locations_city": [
+      {
+        "columbus": "https://www.loc.gov/search/?fa=location_city:columbus&fo=json"
+      }
+    ],
+    "locations_country": [
+      {
+        "united states": "https://www.loc.gov/search/?fa=location_country:united+states&fo=json"
+      }
+    ],
+    "locations_state": [
+      {
+        "ohio": "https://www.loc.gov/search/?fa=location_state:ohio&fo=json"
+      }
+    ],
+    "marc": "//www.loc.gov/pictures/item/2017732234/marc/",
+    "medium": [
+      "1 negative : nitrate ; 35 mm."
+    ],
+    "medium_brief": "1 negative :",
+    "mime_type": [
+      "image/gif",
+      "image/jpg",
+      "image/tif"
+    ],
+    "modified": "2017-08-11T17:13:29Z",
+    "notes": [
+      "Title and other information from caption card.",
+      "Additional information about this photograph might be available through the Flickr Commons project at https://www.flickr.com/photos/library_of_congress/3549666828",
+      "Transfer; United States. Office of War Information. Overseas Picture Division. Washington Division; 1944.",
+      "More information about the FSA/OWI Collection is available at http://hdl.loc.gov/loc.pnp/pp.fsaowi"
+    ],
+    "number": [
+      "http://www.loc.gov/item/2017732234",
+      "http://www.loc.gov/item/19815926",
+      "http://www.loc.gov/item/fsa1997018410/pp",
+      "2017-07-21t14:48:20",
+      "2017732234"
+    ],
+    "number_former_id": [
+      "http://www.loc.gov/item/19815926",
+      "http://www.loc.gov/item/fsa1997018410/pp",
+      "http://www.loc.gov/item/2017732234"
+    ],
+    "number_lccn": [
+      "2017732234"
+    ],
+    "number_source_modified": [
+      "2017-07-21t14:48:20"
+    ],
+    "online_format": [
+      "image"
+    ],
+    "original_format": [
+      "photo, print, drawing"
+    ],
+    "other_control_numbers": [
+      "19815926",
+      "fsa1997018410/PP"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/2017732234/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/2017732234/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/2017732234/dc"
+      }
+    ],
+    "other_number": "F 6148",
+    "partof": [
+      {
+        "count": 171515,
+        "title": "farm security administration/office of war information black-and-white negatives",
+        "url": "https://www.loc.gov/collections/fsa-owi-black-and-white-negatives/?fo=json"
+      },
+      {
+        "count": 419428,
+        "title": "american memory",
+        "url": "https://www.loc.gov/search/?fa=partof:american+memory&fo=json"
+      },
+      {
+        "count": 908303,
+        "title": "prints & photographs online catalog (library of congress)",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+%26+photographs+online+catalog+%28library+of+congress%29&fo=json"
+      },
+      {
+        "count": 1163601,
+        "title": "prints and photographs division",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+and+photographs+division&fo=json"
+      },
+      {
+        "count": 1902686,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "place": [
+      {
+        "latitude": "",
+        "link": "//www.loc.gov/pictures/related/?fi=place&q=Ohio--Columbus&co=fsa",
+        "longitude": "",
+        "title": "Ohio--Columbus"
+      },
+      {
+        "latitude": "",
+        "link": "//www.loc.gov/pictures/related/?fi=place&q=Ohio--Columbus&co=fsa",
+        "longitude": "",
+        "title": "Ohio--Columbus"
+      }
+    ],
+    "related": {
+      "neighbors": "//www.loc.gov/pictures/related/?&co=fsa&pk=2017732234&st=gallery&sb=call_number#focus"
+    },
+    "repository": [
+      "Library of Congress Prints and Photographs Division Washington, DC 20540 USA http://hdl.loc.gov/loc.pnp/pp.print"
+    ],
+    "reproduction_number": "LC-DIG-fsa-8a18478 (digital file from original neg.)",
+    "reproductions": [
+      "<p> If an image is displaying, you can download it yourself. (Some images display only as thumbnails outside the Library of Congress because of rights considerations, but you have access to larger size images on site.) </p>\n<p> Alternatively, you can purchase copies of various types through Library  of Congress Duplication Services. </p>\n<ol class=\"margin-bottom-single-li\">\n\t<li> <strong>If a digital image is displaying:</strong> The qualities of the digital image partially depend on whether it was made from the original or an intermediate such as a copy negative or transparency. If the Reproduction Number field above includes a reproduction number that starts with LC-DIG..., then there is a digital image that was made directly from the original and is of sufficient resolution for most publication    purposes. </li>\n\t<li> <strong>If there is information listed in the Reproduction Number field above:</strong> You can use the reproduction number to purchase a copy from Duplication Services.  It will be made from the source listed in the parentheses after  the number.\n\t\t If only black-and-white (\"b&amp;w\") sources are listed and you desire a copy showing color or tint (assuming the original has any), you can generally purchase a quality copy of the original in color by citing the Call Number listed above and including the catalog record (\"About This Item\") with your request.\n\t</li>\n\t<li> <strong>If there is no information listed in the Reproduction Number field above:</strong> You can generally purchase a quality copy through Duplication Services. Cite the Call Number listed above and include the catalog record (\"About This Item\") with your request. </li>\n</ol>\n<p> Price lists, contact information, and order forms are available on the <a href=\"https://lcweb.loc.gov/preserv/pds/\">Duplication Services Web site</a>. </p>\n<h4>Expect Delays in Service of Nitrate Negatives </h4>\n<p>Reproductions of all types are available, but Duplication Services anticipates an  8-10 week turnaround in completing orders, as all negatives must be reproduced at  their off-site, cold storage facility. </p>\n<p> Clues that an FSA/OWI/OEM image may be affected are:<br />\n\t<strong>Medium</strong> field says \"1 negative : nitrate\" OR <br />\n\t<strong>Reproduction Number</strong> field begins with: LC-USF33- </p>\n<p> If either is the case, you may wish to consult with Prints and Photographs Division reference staff (202-707-6394). In certain instances, duplicate negatives are available for copying. </p>\n"
+    ],
+    "resource_links": [
+      "//hdl.loc.gov/loc.pnp/fsa.8a18478"
+    ],
+    "resources": [
+      {
+        "caption": "digital file from original neg.",
+        "files": 1,
+        "image": "https://tile.loc.gov/storage-services/service/pnp/fsa/8a18000/8a18400/8a18478_150px.jpg",
+        "url": "https://www.loc.gov/resource/fsa.8a18478/"
+      }
+    ],
+    "rights": [
+      "<p>The contents of the Library of Congress Farm Security Administration/Office of War Information Black-and-White Negatives are in the public domain and are free to use and reuse.</p>\r\n<p> Credit Line: Library of Congress, Prints &amp; Photographs Division, Farm Security Administration/Office of War Information Black-and-White Negatives.</p>\r\n<p>For information about reproducing, publishing, and citing material from this collection, as well as access to the original items, see: <a href=\"https://www.loc.gov/rr/print/res/071_fsab.html\">U.S. Farm Security Administration/Office of War Information Black &amp; White Photographs - Rights and Restrictions Information</a>\r\n</p>\r\n<p>More about <a href=\"/legal/\">Copyright and other Restrictions</a> </p>\r\n<p>For guidance about compiling full citations consult <a href=\"https://www.loc.gov/teachers/usingprimarysources/citing.html\">Citing Primary Sources</a>.</p>"
+    ],
+    "rights_advisory": "No known restrictions. For information, see U.S. Farm Security Administration/Office of War Information Black & White https://www.loc.gov/rr/print/res/071_fsab.html",
+    "rights_information": "No known restrictions. For information, see U.S. Farm Security Administration/Office of War Information Black & White https://www.loc.gov/rr/print/res/071_fsab.html",
+    "score": 19.47925,
+    "shard": "00",
+    "shelf_id": "LC-USF33- 006582-M2 [P&P] Additional information about this photograph might be available through the Flickr Commons project at http://www.flickr.com/photos/library_of_congress/3549666828 (corresponding photographic print)",
+    "site": [
+      "pictures",
+      "catalog"
+    ],
+    "sort_date": "1938",
+    "source_collection": "Farm Security Administration - Office of War Information Photograph Collection (Library of Congress)",
+    "source_created": "1997-08-07T00:00:00Z",
+    "source_modified": "2017-07-21T14:48:20Z",
+    "subject": [
+      "ohio",
+      "united states",
+      "columbus",
+      "nitrate negatives",
+      "photographers"
+    ],
+    "subject_headings": [
+      "Photographers--Ohio--Columbus--1930-1940",
+      "United States--Ohio--Columbus"
+    ],
+    "subjects": [
+      {
+        "columbus": "https://www.loc.gov/search/?fa=subject:columbus&fo=json"
+      },
+      {
+        "nitrate negatives": "https://www.loc.gov/search/?fa=subject:nitrate+negatives&fo=json"
+      },
+      {
+        "ohio": "https://www.loc.gov/search/?fa=subject:ohio&fo=json"
+      },
+      {
+        "photographers": "https://www.loc.gov/search/?fa=subject:photographers&fo=json"
+      },
+      {
+        "united states": "https://www.loc.gov/search/?fa=subject:united+states&fo=json"
+      }
+    ],
+    "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/fsa/8a18000/8a18400/8a18478_150px.jpg",
+    "timestamp": "2022-04-25T16:36:21.958Z",
+    "title": "Itinerant photographer in Columbus, Ohio",
+    "unrestricted": true,
+    "url": "https://www.loc.gov/item/2017732234/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2017732273",
+        "http://www.loc.gov/item/2017732273/",
+        "https://hdl.loc.gov/loc.pnp/fsa.8a18518",
+        "http://www.loc.gov/resource/fsa.8a18518/",
+        "https://www.loc.gov/pictures/item/2017732273/",
+        "http://www.loc.gov/pictures/item/2017732273/",
+        "https://www.loc.gov/pictures/collection/fsa/item/2017732273/",
+        "http://www.loc.gov/pictures/collection/fsa/item/2017732273/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "shahn, ben"
+      ],
+      "date": "1938-01-01",
+      "dates": [
+        "1938"
+      ],
+      "description": [
+        "Title and other information from caption card. Transfer; United States. Office of War Information. Overseas Picture Division. Washington Division; 1944. More information about the FSA/OWI Collection is available at http://hdl.loc.gov/loc.pnp/pp.fsaowi"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2022-04-28T09:02:09.322Z",
+      "group": [
+        "catalog",
+        "fsa",
+        "catalog-split-02",
+        "main-catalog",
+        "fsa-owi-black-and-white-negatives",
+        "main-catalog-split-02"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2017732273/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8a18000/8a18500/8a18518_150px.jpg#h=107&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8a18000/8a18500/8a18518t.gif#h=103&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8a18000/8a18500/8a18518r.jpg#h=457&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8a18000/8a18500/8a18518v.jpg#h=730&w=1024"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "columbus",
+        "ohio",
+        "united states"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/2017732273",
+        "2017732273",
+        "http://www.loc.gov/item/19815965",
+        "http://www.loc.gov/item/fsa1997018449/pp",
+        "2022-04-13t15:18:30"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "american memory",
+        "farm security administration/office of war information black-and-white negatives",
+        "lot 1008",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 35.396294,
+      "shelf_id": "LC-USF33- 006590-M1",
+      "site": [
+        "catalog",
+        "pictures"
+      ],
+      "subject": [
+        "nitrate negatives",
+        "columbus",
+        "ohio",
+        "united states"
+      ],
+      "timestamp": "2022-04-28T09:07:25.191Z",
+      "title": "Sign on side of house in Columbus, Ohio",
+      "url": "https://www.loc.gov/item/2017732273/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/fsa/item/2017732149/",
+        "http://www.loc.gov/item/2017732149/",
+        "http://www.loc.gov/pictures/item/2017732149/",
+        "https://hdl.loc.gov/loc.pnp/fsa.8a18392",
+        "http://www.loc.gov/resource/fsa.8a18392/",
+        "http://lccn.loc.gov/2017732149"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "shahn, ben"
+      ],
+      "date": "1938-01-01",
+      "dates": [
+        "1938"
+      ],
+      "description": [
+        "1 negative : nitrate ; 35 mm."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T20:12:35.924Z",
+      "group": [
+        "fsa",
+        "catalog-split-04",
+        "catalog",
+        "fsa-owi-black-and-white-negatives",
+        "main-catalog-split-04",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2017732149/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8a18000/8a18300/8a18392_150px.jpg#h=107&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8a18000/8a18300/8a18392t.gif#h=103&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8a18000/8a18300/8a18392r.jpg#h=456&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8a18000/8a18300/8a18392v.jpg#h=730&w=1024"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "columbus",
+        "ohio",
+        "united states"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/2017732149",
+        "http://www.loc.gov/item/19815829",
+        "http://www.loc.gov/item/fsa1997018325/pp",
+        "2017-07-21t14:44:19",
+        "2017732149"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "lot 1010",
+        "american memory",
+        "farm security administration/office of war information black-and-white negatives",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 35.396294,
+      "shelf_id": "LC-USF33- 006564-M2 [P&P] LOT 1010  (corresponding photographic print)",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "nitrate negatives",
+        "columbus",
+        "ohio",
+        "united states"
+      ],
+      "timestamp": "2022-04-25T16:36:05.830Z",
+      "title": "Fields and farm building at Hartman Farms, near Columbus, Ohio",
+      "url": "https://www.loc.gov/item/2017732149/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/fsa/item/2017732150/",
+        "http://www.loc.gov/item/2017732150/",
+        "http://www.loc.gov/pictures/item/2017732150/",
+        "https://hdl.loc.gov/loc.pnp/fsa.8a18393",
+        "http://www.loc.gov/resource/fsa.8a18393/",
+        "http://lccn.loc.gov/2017732150"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "shahn, ben"
+      ],
+      "date": "1938-01-01",
+      "dates": [
+        "1938"
+      ],
+      "description": [
+        "1 negative : nitrate ; 35 mm."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T20:12:35.924Z",
+      "group": [
+        "fsa",
+        "catalog-split-12",
+        "catalog",
+        "fsa-owi-black-and-white-negatives",
+        "main-catalog-split-12",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2017732150/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8a18000/8a18300/8a18393_150px.jpg#h=107&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8a18000/8a18300/8a18393t.gif#h=103&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8a18000/8a18300/8a18393r.jpg#h=457&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8a18000/8a18300/8a18393v.jpg#h=731&w=1024"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "columbus",
+        "ohio",
+        "united states"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/fsa1997018326/pp",
+        "2017732150",
+        "http://www.loc.gov/item/19815830",
+        "http://www.loc.gov/item/2017732150",
+        "2017-07-21t14:44:22"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "lot 1010",
+        "american memory",
+        "farm security administration/office of war information black-and-white negatives",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 35.396294,
+      "shelf_id": "LC-USF33- 006564-M3 [P&P] LOT 1010  (corresponding photographic print)",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "nitrate negatives",
+        "columbus",
+        "ohio",
+        "united states"
+      ],
+      "timestamp": "2022-04-25T16:36:05.830Z",
+      "title": "Fields and farm building at Hartman Farms, near Columbus, Ohio",
+      "url": "https://www.loc.gov/item/2017732150/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2017732151/",
+        "http://www.loc.gov/item/2017732151/",
+        "http://www.loc.gov/pictures/item/2017732151/",
+        "https://www.loc.gov/pictures/collection/fsa/item/2017732151/",
+        "http://www.loc.gov/pictures/collection/fsa/item/2017732151/",
+        "http://www.loc.gov/resource/fsa.8a18394/",
+        "https://hdl.loc.gov/loc.pnp/fsa.8a18394",
+        "http://lccn.loc.gov/2017732151"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "shahn, ben"
+      ],
+      "date": "1938-01-01",
+      "dates": [
+        "1938"
+      ],
+      "description": [
+        "1 negative : nitrate ; 35 mm."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T20:30:46.028Z",
+      "group": [
+        "fsa",
+        "catalog-split-13",
+        "catalog",
+        "fsa-owi-black-and-white-negatives",
+        "main-catalog-split-13",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2017732151/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8a18000/8a18300/8a18394_150px.jpg#h=106&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8a18000/8a18300/8a18394t.gif#h=103&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8a18000/8a18300/8a18394r.jpg#h=453&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8a18000/8a18300/8a18394v.jpg#h=725&w=1024"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "columbus",
+        "ohio",
+        "united states"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/fsa1997018327/pp",
+        "2017732151",
+        "http://www.loc.gov/item/2017732151",
+        "2021-02-01t07:42:14",
+        "http://www.loc.gov/item/19815832"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "lot 1010",
+        "american memory",
+        "farm security administration/office of war information black-and-white negatives",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 35.396294,
+      "shelf_id": "LC-USF33- 006564-M4 [P&P] LOT 1010 (corresponding photographic print)",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "nitrate negatives",
+        "columbus",
+        "ohio",
+        "united states"
+      ],
+      "timestamp": "2022-04-25T16:36:05.830Z",
+      "title": "Roadside advertising near Columbus, Ohio",
+      "url": "https://www.loc.gov/item/2017732151/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/fsa/item/2017732152/",
+        "http://www.loc.gov/item/2017732152/",
+        "http://www.loc.gov/pictures/item/2017732152/",
+        "https://hdl.loc.gov/loc.pnp/fsa.8a18395",
+        "http://www.loc.gov/resource/fsa.8a18395/",
+        "http://lccn.loc.gov/2017732152"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "shahn, ben"
+      ],
+      "date": "1938-01-01",
+      "dates": [
+        "1938"
+      ],
+      "description": [
+        "1 negative : nitrate ; 35 mm."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T20:12:35.924Z",
+      "group": [
+        "fsa",
+        "catalog-split-14",
+        "catalog",
+        "fsa-owi-black-and-white-negatives",
+        "main-catalog-split-14",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2017732152/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8a18000/8a18300/8a18395_150px.jpg#h=107&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8a18000/8a18300/8a18395t.gif#h=103&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8a18000/8a18300/8a18395r.jpg#h=458&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8a18000/8a18300/8a18395v.jpg#h=733&w=1024"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "columbus",
+        "ohio",
+        "united states"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2017732152",
+        "2017-07-21t14:44:28",
+        "http://www.loc.gov/item/fsa1997018328/pp",
+        "http://www.loc.gov/item/19815833",
+        "http://www.loc.gov/item/2017732152"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "lot 1010",
+        "american memory",
+        "farm security administration/office of war information black-and-white negatives",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 35.396294,
+      "shelf_id": "LC-USF33- 006564-M5 [P&P] LOT 1010  (corresponding photographic print)",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "nitrate negatives",
+        "columbus",
+        "ohio",
+        "united states"
+      ],
+      "timestamp": "2022-04-25T16:36:05.830Z",
+      "title": "Fields and farm buildings at Hartman Farms, near Columbus, Ohio",
+      "url": "https://www.loc.gov/item/2017732152/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/fsa/item/2017732330/",
+        "http://www.loc.gov/item/2017732330/",
+        "http://www.loc.gov/pictures/item/2017732330/",
+        "https://hdl.loc.gov/loc.pnp/fsa.8a18575",
+        "http://www.loc.gov/resource/fsa.8a18575/",
+        "http://lccn.loc.gov/2017732330"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "shahn, ben"
+      ],
+      "date": "1938-01-01",
+      "dates": [
+        "1938"
+      ],
+      "description": [
+        "1 negative : nitrate ; 35 mm."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T20:12:36.969Z",
+      "group": [
+        "fsa",
+        "catalog-split-12",
+        "catalog",
+        "fsa-owi-black-and-white-negatives",
+        "main-catalog-split-12",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2017732330/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8a18000/8a18500/8a18575_150px.jpg#h=105&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8a18000/8a18500/8a18575t.gif#h=103&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8a18000/8a18500/8a18575r.jpg#h=448&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8a18000/8a18500/8a18575v.jpg#h=717&w=1024"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "columbus",
+        "ohio",
+        "united states"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/19816026",
+        "http://www.loc.gov/item/fsa1997018506/pp",
+        "http://www.loc.gov/item/2017732330",
+        "2017732330",
+        "2017-07-21t14:52:43"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "american memory",
+        "lot 1009",
+        "farm security administration/office of war information black-and-white negatives",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 35.396294,
+      "shelf_id": "LC-USF33- 006602-M3 [P&P] LOT 1009  (corresponding photographic print)",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "nitrate negatives",
+        "columbus",
+        "ohio",
+        "united states"
+      ],
+      "timestamp": "2022-04-25T16:36:38.130Z",
+      "title": "Scene at Buckeye Lake Amusement Park, near Columbus, Ohio (see general caption)",
+      "url": "https://www.loc.gov/item/2017732330/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "fsa",
+      "catalog-split-15",
+      "catalog",
+      "fsa-owi-black-and-white-negatives",
+      "main-catalog-split-15",
+      "main-catalog",
+      "catalog-split-02",
+      "main-catalog-split-02",
+      "catalog-split-04",
+      "main-catalog-split-04",
+      "catalog-split-12",
+      "main-catalog-split-12",
+      "catalog-split-13",
+      "main-catalog-split-13",
+      "catalog-split-14",
+      "main-catalog-split-14",
+      "ndnp/dlc-2020_now",
+      "library-of-congress-washington-dc-awardee-8",
+      "rbpebib.mar",
+      "broadsides-and-printed-ephemera",
+      "catalog-split-01",
+      "main-catalog-split-01",
+      "catalog-split-10",
+      "main-catalog-split-10"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "fsa.8a18478",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 10.872011184692383,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/fsa.8a18478/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/fsa.8a18478/?fo=json",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": null,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1796498493.7484648,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": 0,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 13178000,
+      "url": "https://tile.loc.gov/storage-services/master/pnp/fsa/8a18000/8a18400/8a18478u.tif",
+      "width": 0
+    },
+    {
+      "height": 0,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 26305982,
+      "url": "https://tile.loc.gov/storage-services/master/pnp/fsa/8a18000/8a18400/8a18478a.tif",
+      "width": 0
+    },
+    {
+      "height": 107,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 5809,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/fsa/8a18000/8a18400/8a18478_150px.jpg",
+      "width": 150
+    },
+    {
+      "height": 102,
+      "levels": 1,
+      "mimetype": "image/gif",
+      "size": 11849,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/fsa/8a18000/8a18400/8a18478t.gif",
+      "width": 150
+    },
+    {
+      "height": 435,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 31394,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/fsa/8a18000/8a18400/8a18478t.jpg",
+      "width": 640
+    },
+    {
+      "height": 457,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 46438,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/fsa/8a18000/8a18400/8a18478r.jpg",
+      "width": 640
+    },
+    {
+      "height": 730,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 244493,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/fsa/8a18000/8a18400/8a18478v.jpg",
+      "width": 1024
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": null,
+    "previous": null,
+    "total": 1
+  },
+  "related": {
+    "group_record": null,
+    "lot_link": null,
+    "neighbors": "//www.loc.gov/pictures/related/?&co=fsa&pk=2017732234&st=gallery&sb=call_number#focus",
+    "survey_link": null
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/sn85042465/1887-03-19/ed-1/",
+        "http://www.loc.gov/resource/sn85042465/1887-03-19/ed-1/"
+      ],
+      "batch": [
+        "dlc_adirondack_ver01"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "library of congress, washington, dc"
+      ],
+      "date": "1887-03-19",
+      "dates": [
+        "1887-03-19"
+      ],
+      "description": [
+        "Columbus, Ohio"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-08-07T20:29:16.614Z",
+      "group": [
+        "ndnp/dlc-2020_now",
+        "library-of-congress-washington-dc-awardee-8"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/sn85042465/1887-03-19/ed-1/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_adirondack_ver01:data:sn85042465:00220720469:1887031901:0001/full/pct:3.125/0/default.jpg#h=276&w=197",
+        "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_adirondack_ver01:data:sn85042465:00220720469:1887031901:0001/full/pct:6.25/0/default.jpg#h=552&w=395",
+        "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_adirondack_ver01:data:sn85042465:00220720469:1887031901:0001/full/pct:12.5/0/default.jpg#h=1104&w=790"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "ohio",
+        "columbus",
+        "united states",
+        "franklin"
+      ],
+      "mime_type": [
+        "image/jp2",
+        "application/pdf",
+        "text/xml",
+        "image/jpeg"
+      ],
+      "number": [
+        "00220720469",
+        "1",
+        "sn85042465"
+      ],
+      "numeric_shelf_id": 188703191,
+      "online_format": [
+        "image",
+        "pdf",
+        "online text"
+      ],
+      "original_format": [
+        "newspaper"
+      ],
+      "partof": [
+        "the free american (columbus, ohio) 1887-18??",
+        "chronicling america",
+        "serial and government publications division"
+      ],
+      "publication_frequency": [
+        "weekly"
+      ],
+      "score": 23.562492,
+      "shelf_id": "sn85042465, 1887-03-19, Edition 1",
+      "site": [
+        "chroniclingamerica"
+      ],
+      "subject": [
+        "ohio",
+        "united states",
+        "columbus",
+        "newspapers",
+        "columbus (ohio)",
+        "franklin",
+        "african americans",
+        "african american",
+        "african american newspapers"
+      ],
+      "timestamp": "2023-08-07T20:58:50.809Z",
+      "title": "The free American (Columbus, Ohio), March 19, 1887",
+      "type": [
+        "issue"
+      ],
+      "url": "https://www.loc.gov/item/sn85042465/1887-03-19/ed-1/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/sn84025831/1901-07-27/ed-1/",
+        "http://www.loc.gov/resource/sn84025831/1901-07-27/ed-1/"
+      ],
+      "batch": [
+        "dlc_greatsalt_ver02"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "library of congress, washington, dc"
+      ],
+      "date": "1901-07-27",
+      "dates": [
+        "1901-07-27"
+      ],
+      "description": [
+        "Columbus, Ohio"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-08-07T20:31:56.082Z",
+      "group": [
+        "ndnp/dlc-2020_now",
+        "library-of-congress-washington-dc-awardee-8"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/sn84025831/1901-07-27/ed-1/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_greatsalt_ver02:data:sn84025831:00220720366:1901072701:0001/full/pct:3.125/0/default.jpg#h=275&w=222",
+        "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_greatsalt_ver02:data:sn84025831:00220720366:1901072701:0001/full/pct:6.25/0/default.jpg#h=550&w=444",
+        "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_greatsalt_ver02:data:sn84025831:00220720366:1901072701:0001/full/pct:12.5/0/default.jpg#h=1101&w=888"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "ohio",
+        "united states",
+        "columbus",
+        "franklin",
+        "franklin county"
+      ],
+      "mime_type": [
+        "image/jp2",
+        "application/pdf",
+        "text/xml",
+        "image/jpeg"
+      ],
+      "number": [
+        "sn84025831",
+        "00220720366",
+        "1"
+      ],
+      "numeric_shelf_id": 190107271,
+      "online_format": [
+        "image",
+        "pdf",
+        "online text"
+      ],
+      "original_format": [
+        "newspaper"
+      ],
+      "partof": [
+        "columbus standard (columbus, ohio) 1898-1901",
+        "chronicling america",
+        "serial and government publications division"
+      ],
+      "publication_frequency": [
+        "weekly"
+      ],
+      "score": 23.562492,
+      "shelf_id": "sn84025831, 1901-07-27, Edition 1",
+      "site": [
+        "chroniclingamerica"
+      ],
+      "subject": [
+        "franklin county (ohio)",
+        "ohio",
+        "united states",
+        "columbus",
+        "newspapers",
+        "columbus (ohio)",
+        "franklin",
+        "african americans",
+        "african american",
+        "franklin county",
+        "african american newspapers"
+      ],
+      "timestamp": "2023-08-08T08:34:16.236Z",
+      "title": "Columbus standard (Columbus, Ohio), July 27, 1901",
+      "type": [
+        "issue"
+      ],
+      "url": "https://www.loc.gov/item/sn84025831/1901-07-27/ed-1/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://memory.loc.gov/cgi-bin/query/r?ammem/AMALL:@field(NUMBER+@band(rbpe+1360130a))",
+        "http://www.loc.gov/resource/rbpe.1360130a/",
+        "https://hdl.loc.gov/loc.rbc/rbpe.1360130a",
+        "http://www.loc.gov/item/rbpe.1360130a/",
+        "http://lccn.loc.gov/2020776408",
+        "http://www.loc.gov/item/2020776408/",
+        "https://hdl.loc.gov/loc.rbc/rbpe.1360130a"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "emrie, j. r.",
+        "printed ephemera collection (library of congress)"
+      ],
+      "date": "1835",
+      "dates": [
+        "1835",
+        "1833"
+      ],
+      "description": [
+        "Available also through the Library of Congress web site in two forms: as facsimile page images and as full text in SGML. Printed Ephemera Collection; Portfolio 136, Folder 13a."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2020-09-17T08:42:55.069Z",
+      "group": [
+        "rbpebib.mar",
+        "catalog-split-04",
+        "catalog",
+        "broadsides-and-printed-ephemera",
+        "main-catalog-split-04",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2020776408/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe13/rbpe136/1360130a/001dq.gif",
+        "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe13/rbpe136/1360130a/001dt.gif#h=151&w=100",
+        "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe13/rbpe136/1360130a/001dq.gif#h=907&w=600",
+        "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe13/rbpe136/1360130a/001dr.jpg#h=3861&w=2554"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "columbus",
+        "ohio",
+        "united states"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/gif",
+        "application/xml",
+        "image/tiff",
+        "application/pdf"
+      ],
+      "number": [
+        "2020776408",
+        "rbpe1360130a",
+        "2022-07-18t12:13:58"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "printed ephemera: three centuries of broadsides and other printed ephemera",
+        "american memory",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 19.761839,
+      "shelf_id": "Portfolio 136, Folder 13a",
+      "site": [
+        "ammem",
+        "catalog"
+      ],
+      "subject": [
+        "columbus",
+        "ohio",
+        "united states",
+        "broadsides"
+      ],
+      "timestamp": "2023-06-08T14:27:15.775Z",
+      "title": "To the public, and patrons of the Columbus sentinel. The card of John A. Bryan, which appeared in the Columbus Sentinel, on the 14th ult., seems to require of me at this time some notice ... J. R. Emrie. Columbus, April 15, 1833.",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2020776408/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/resource/rbpe.1360130c/",
+        "https://hdl.loc.gov/loc.rbc/rbpe.1360130c",
+        "http://www.loc.gov/item/rbpe.1360130c/",
+        "http://memory.loc.gov/cgi-bin/query/r?ammem/AMALL:@field(NUMBER+@band(rbpe+1360130c))",
+        "http://www.loc.gov/item/2020776441/",
+        "http://lccn.loc.gov/2020776441",
+        "https://hdl.loc.gov/loc.rbc/rbpe.1360130c"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "ohio. general assembly",
+        "printed ephemera collection (library of congress)"
+      ],
+      "date": "1833",
+      "dates": [
+        "1833"
+      ],
+      "description": [
+        "Together with a letter from the Governor transmitting the Preamble and resolutions.; Page Order: Piece 1 is a Leaflet. Available also through the Library of Congress web site in two forms: as facsimile page images and as full text in SGML. Printed Ephemera Collection; Portfolio 136, Folder 13c."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2020-09-17T08:42:55.069Z",
+      "group": [
+        "rbpebib.mar",
+        "catalog-split-01",
+        "catalog",
+        "broadsides-and-printed-ephemera",
+        "main-catalog-split-01",
+        "main-catalog"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2020776441/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe13/rbpe136/1360130c/001dq.gif",
+        "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe13/rbpe136/1360130c/001dt.gif#h=122&w=100",
+        "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe13/rbpe136/1360130c/001dq.gif#h=733&w=600",
+        "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe13/rbpe136/1360130c/001dr.jpg#h=2833&w=2320"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "columbus",
+        "ohio",
+        "united states"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/gif",
+        "application/xml",
+        "image/tiff",
+        "application/pdf"
+      ],
+      "number": [
+        "2021-05-17t16:25:52",
+        "rbpe1360130c",
+        "2020776441"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "printed ephemera: three centuries of broadsides and other printed ephemera",
+        "american memory",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 19.761839,
+      "shelf_id": "Portfolio 136, Folder 13c",
+      "site": [
+        "ammem",
+        "catalog"
+      ],
+      "subject": [
+        "columbus",
+        "ohio",
+        "united states",
+        "broadsides"
+      ],
+      "timestamp": "2023-06-08T14:27:15.775Z",
+      "title": "Preamble and resolutions on the subject of the South Carolina ordinance ... Resolution in relation to a call of a convention to amend the constitution of the United States ... Resolution relating to the President's proclamation and message ... [",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2020776441/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://hdl.loc.gov/loc.rbc/rbpe.13602000",
+        "http://www.loc.gov/item/rbpe.13602000/",
+        "http://memory.loc.gov/cgi-bin/query/r?ammem/AMALL:@field(NUMBER+@band(rbpe+13602000))",
+        "http://www.loc.gov/resource/rbpe.13602000/",
+        "http://www.loc.gov/item/2021767245/",
+        "https://hdl.loc.gov/loc.rbc/rbpe.13602000",
+        "http://lccn.loc.gov/2021767245"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "printed ephemera collection (library of congress)"
+      ],
+      "date": "1836",
+      "dates": [
+        "1836"
+      ],
+      "description": [
+        "Available also through the Library of Congress web site in two forms: as facsimile page images and as full text in SGML. Printed Ephemera Collection; Portfolio 136, Folder 20."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2020-09-17T08:42:55.069Z",
+      "group": [
+        "rbpebib.mar",
+        "catalog-split-04",
+        "catalog",
+        "broadsides-and-printed-ephemera",
+        "main-catalog-split-04",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2021767245/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe13/rbpe136/13602000/001dq.gif",
+        "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe13/rbpe136/13602000/001dt.gif#h=157&w=100",
+        "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe13/rbpe136/13602000/001dq.gif#h=944&w=600",
+        "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe13/rbpe136/13602000/001dr.jpg#h=2340&w=1488"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "columbus",
+        "ohio",
+        "united states"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/gif",
+        "application/xml",
+        "image/tiff",
+        "application/pdf"
+      ],
+      "number": [
+        "2021-10-20t18:31:08",
+        "rbpe13602000",
+        "2021767245"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "printed ephemera: three centuries of broadsides and other printed ephemera",
+        "american memory",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 19.761839,
+      "shelf_id": "Portfolio 136, Folder 20",
+      "site": [
+        "ammem",
+        "catalog"
+      ],
+      "subject": [
+        "columbus",
+        "ohio",
+        "united states",
+        "broadsides"
+      ],
+      "timestamp": "2023-06-08T14:27:15.775Z",
+      "title": "To the ladies of Columbus. The late excitement in the Indian nation, having compelled the unfortunate inhabitants to abondon their homes, in such haste as to deprive them of the power of furnishing themselves with the necessities of life- and we",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2021767245/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://hdl.loc.gov/loc.rbc/rbpe.1360200a",
+        "http://www.loc.gov/resource/rbpe.1360200a/",
+        "http://memory.loc.gov/cgi-bin/query/r?ammem/AMALL:@field(NUMBER+@band(rbpe+1360200a))",
+        "http://www.loc.gov/item/rbpe.1360200a/",
+        "http://lccn.loc.gov/2020775201",
+        "https://hdl.loc.gov/loc.rbc/rbpe.1360200a",
+        "http://www.loc.gov/item/2020775201/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "ohio. adjutant general's office",
+        "ohio. adjutant general's department",
+        "printed ephemera collection (library of congress)"
+      ],
+      "date": "1838",
+      "dates": [
+        "1838"
+      ],
+      "description": [
+        "Page Order: Leaflet Available also through the Library of Congress web site in two forms: as facsimile page images and as full text in SGML. Printed Ephemera Collection; Portfolio 136, Folder 20a."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2020-09-17T08:42:55.069Z",
+      "group": [
+        "rbpebib.mar",
+        "catalog-split-10",
+        "catalog",
+        "broadsides-and-printed-ephemera",
+        "main-catalog-split-10",
+        "main-catalog"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2020775201/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe13/rbpe136/1360200a/001dq.gif",
+        "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe13/rbpe136/1360200a/001dt.gif#h=124&w=100",
+        "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe13/rbpe136/1360200a/001dq.gif#h=745&w=600",
+        "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe13/rbpe136/1360200a/001dr.jpg#h=2884&w=2323"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "columbus",
+        "ohio",
+        "united states"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/gif",
+        "application/xml",
+        "image/tiff",
+        "application/pdf"
+      ],
+      "number": [
+        "rbpe1360200a",
+        "2020775201",
+        "2021-05-03t10:57:25"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "printed ephemera: three centuries of broadsides and other printed ephemera",
+        "american memory",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 19.761839,
+      "shelf_id": "Portfolio 136, Folder 20a",
+      "site": [
+        "ammem",
+        "catalog"
+      ],
+      "subject": [
+        "columbus",
+        "ohio",
+        "united states",
+        "leaflets"
+      ],
+      "timestamp": "2023-06-08T14:27:15.775Z",
+      "title": "Adjutant General's office, Columbus, 10th April, 1838. To Sir: By a resolution of the last General Assembly, I am directed to contract with Captain S. Cooper of the United States' army, for a late work of which he is the author ... The number of",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2020775201/"
+    }
+  ],
+  "reproductions": "<p>\n    If an image is displaying, you can download it yourself. (Some images \n    display only as thumbnails outside the Library of Congress because of rights \n    considerations, but you have access to larger size images on site.)\n</p>\n<p>\nAlternatively, you can purchase copies of various types through Library \nof Congress Duplication Services</a>.\n</p>\n<p>\n    <ol>\n        <p>\n            <li>\n                <strong>If a digital image is displaying:</strong>\n                The qualities of the digital image \n                partially depend on whether it was made from the original or an  \n                intermediate such as a copy negative or transparency. If the Reproduction \n                Number field above includes a reproduction number that starts with  \n                LC-DIG..., then there is a digital image that was made directly \n                from the original and is of sufficient resolution for most publication\n                purposes.\n            </li>\n        </p>\n        <li>\n            <strong>If there is information listed in the Reproduction Number field above:</strong>\n            You can use the reproduction number to purchase a copy from Duplication \n            Services.  It will be made from the source listed in the parentheses after  \n            the number. \n            <table width=\"75%\" border=\"1\" align=\"center\" cellpadding=\"1\" bordercolor=\"#993333\">\n                <tr>\n                    <td>\n                        <p>\n                            <strong>\n                                <center>\n                                    Expect\n                                    Delays in Service of Nitrate Negatives\n                                </center>\n                            </strong>\n                        </p>\n\t\t\t\t\t\t\n<p>\t\t\t\t\t\t\nReproductions of all types are available, but Duplication Services anticipates an \n8-10 week turnaround in completing orders, as all negatives must be reproduced at \ntheir off-site, cold storage facility.\n</p>\n<p>\nClues that an FSA/OWI/OEM image may be affected are:<br />\n<strong>Medium</strong> field says \"1 negative : nitrate\" OR <br />\n<strong>Reproduction Number</strong> field begins with: LC-USF33- \n</p>\n              \n                        <p>\n                            If either is the case, you may wish to consult\n                            with Prints and Photographs Division reference staff\n                            (202-707-6394). In certain instances, duplicate\n                            negatives are available for copying.\n                        </p>\n                    </td>\n                </tr>\n            </table>\n            <p>\n                If only black-and-white (&quot;b&w&quot;) sources are listed and you \n                desire a copy showing color or tint (assuming the original has any),  \n                you can generally purchase a quality copy of the original in color by \n                citing the Call Number listed above and including the catalog record \n                (&quot;About This Item&quot;) with your request.\n            </p>\n        </li>\n        <li>\n            <strong>If there is no information listed in the Reproduction Number field \n                above:</strong>\n            You can generally purchase a quality copy through \n            Duplication Services. Cite the Call Number listed above and include the catalog record (&quot;About This Item&quot;) with \n            your request.\n        </li>\n    </ol>\n</p>\n<p>\n    Price lists, contact information, and order forms are available on the<a href=\"//lcweb.loc.gov/preserv/pds/\">Duplication Services Web site</a>. \n</p>\n",
+  "resource": {
+    "caption": "digital file from original neg.",
+    "image": "https://tile.loc.gov/storage-services/service/pnp/fsa/8a18000/8a18400/8a18478_150px.jpg",
+    "segment_count": 1,
+    "url": "https://www.loc.gov/resource/fsa.8a18478/"
+  },
+  "resources": [
+    {
+      "caption": "digital file from original neg.",
+      "image": "https://tile.loc.gov/storage-services/service/pnp/fsa/8a18000/8a18400/8a18478_150px.jpg",
+      "segment_count": 1,
+      "url": "https://www.loc.gov/resource/fsa.8a18478/"
+    }
+  ],
+  "thesaurus_entry": null,
+  "timestamp": 1796498504620,
+  "type": "legacyzoom",
+  "unrestricted": true,
+  "views": {
+    "brief": "https://www.loc.gov/resource/fsa.8a18478/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/fsa.8a18478/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/fsa.8a18478/?fo=json&st=gallery",
+    "grid": "https://www.loc.gov/resource/fsa.8a18478/?fo=json&st=grid",
+    "image": "https://www.loc.gov/resource/fsa.8a18478/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/fsa.8a18478/?fo=json&st=list",
+    "pdf": "https://www.loc.gov/resource/fsa.8a18478/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/fsa.8a18478/?fo=json",
+    "slideshow": "https://www.loc.gov/resource/fsa.8a18478/?fo=json&st=slideshow",
+    "text": "https://www.loc.gov/resource/fsa.8a18478/?fo=json&st=text"
+  }
+}

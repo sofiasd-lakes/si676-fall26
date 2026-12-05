@@ -1,0 +1,1383 @@
+{
+  "articles_and_essays": [
+    {
+      "score": 5.890831,
+      "title": "Resources from the Library of Congress for Teaching English and Language Arts",
+      "url": "https://blogs.loc.gov/teachers/2022/11/resources-from-the-library-of-congress-for-teaching-english-and-language-arts-2/"
+    },
+    {
+      "score": 5.890831,
+      "title": "Resources from the Library of Congress for Teaching English and Language Arts",
+      "url": "https://blogs.loc.gov/teachers/2023/11/resources-from-the-library-of-congress-for-teaching-english-and-language-arts-3/"
+    },
+    {
+      "score": 5.890831,
+      "title": "Teen Interns Reflect: Literature, Poetry, and Art in the Library’s Collections",
+      "url": "https://blogs.loc.gov/families/2025/08/teen-interns-reflect-literature-poetry-and-art-in-the-librarys-collections/"
+    },
+    {
+      "score": 5.890831,
+      "title": "Today in History - May 31",
+      "url": "https://www.loc.gov/item/today-in-history/may-31/"
+    }
+  ],
+  "cite_this": {
+    "apa": "(1888) <cite>Letter and corrected reprint of Walt Whitman's \"O Captain, My Captain\" with comments by author, 9 February</cite>. 9 February. [Manuscript/Mixed Material] Retrieved from the Library of Congress, https://www.loc.gov/item/mcc.055/.",
+    "chicago": "<cite>Letter and corrected reprint of Walt Whitman's \"O Captain, My Captain\" with comments by author, 9 February</cite>. 9 February, 1888. Manuscript/Mixed Material. https://www.loc.gov/item/mcc.055/.",
+    "mla": "<cite>Letter and corrected reprint of Walt Whitman's \"O Captain, My Captain\" with comments by author, 9 February</cite>. 9 February, 1888. Manuscript/Mixed Material. Retrieved from the Library of Congress, &lt;www.loc.gov/item/mcc.055/&gt;."
+  },
+  "item": {
+    "_version_": 1782022412988055552,
+    "access_restricted": false,
+    "aka": [
+      "http://www.loc.gov/item/mcc00081/",
+      "http://www.loc.gov/resource/mcc.055/",
+      "http://www.loc.gov/item/mcc.055/"
+    ],
+    "campaigns": [],
+    "created_published": [
+      "9 February 1888"
+    ],
+    "date": "1888-02-09",
+    "dates": [
+      {
+        "1888-02-09": "https://www.loc.gov/search/?dates=1888-02-09/1888-02-09&fo=json"
+      }
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2023-11-08T18:42:39.986Z",
+    "extract_urls": [
+      "https://c2vlpdmt01.loc.gov/data-management-tool/export_group_xml/mcc/mcc00081.xml#mcc"
+    ],
+    "format": [
+      {
+        "manuscript/mixed material": "https://www.loc.gov/search/?fa=original_format:manuscript/mixed+material&fo=json"
+      }
+    ],
+    "genre": [
+      "Manuscripts"
+    ],
+    "group": [
+      "mcc",
+      "words-and-deeds"
+    ],
+    "hassegments": true,
+    "id": "http://www.loc.gov/item/mcc.055/",
+    "image_url": [
+      "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:055:0001/full/pct:12.5/0/default.jpg#h=352&w=233",
+      "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:055:0001/full/pct:25/0/default.jpg#h=704&w=466",
+      "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:055:0001/full/pct:50/0/default.jpg#h=1409&w=933",
+      "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:055:0001/full/pct:100/0/default.jpg#h=2818&w=1866"
+    ],
+    "index": 1,
+    "item": {
+      "created_published": [
+        "9 February 1888"
+      ],
+      "date": "18880209",
+      "format": "Manuscript",
+      "genre": [
+        "Manuscripts"
+      ],
+      "language": [
+        "eng"
+      ],
+      "notes": [
+        "Reproduction number: A83 (color slide of letter); A84 (color slide of poem reprint); LC-MSS-77909-1 (B&W negative of poem reprint)",
+        "Inspired by the death of President Abraham Lincoln (1809-1865), Walt Whitman (1819-1892) wrote his famous dirge \"O Captain! My Captain!\" in 1865. A rare example of his rhymed, rhythmically regular verse, the poem was published in the Saturday Press to immediate acclaim and was included in the poet's Sequel to Drum-Taps also published that year. Whitman revised the poem in 1866 and again in 1871. It quickly became his single most popular poem, much to his consternation, and it was the only one of his poems in his compendium Leaves of Grass to be widely reprinted and anthologized during his lifetime.",
+        "In one such anthology, Riverside Literature Series No. 32, Whitman spotted some errors, and sent the publishers this corrected sheet with the following note written on the verso, dated 9 February 1888, from Camden, New Jersey. \"Thank you for the little books, No. 32 \"Riverside Literature Series\"--Somehow you have got a couple of bad perversions in \"O Captain,\" & I send you a corrected sheet.\" The editors apparently erred by picking up earlier versions of punctuation and whole lines, which the poet had revised in 1871 and now repudiated: \"Leave you not the little spot\" in the first stanza was supposed to be \"O the bleeding drops of red.\" In the second stanza, Whitman corrects \"This arm I push beneath you\" to \"This arm beneath your head.\" In the final stanza, the editors quoted, \"But the ship, the ship is anchored safe, its voyage safe and done\" whereas it should have read, \"The ship is anchored safe and sound, its voyage closed and done.\"",
+        "Whitman's lecture on Lincoln was much in demand during the poet's old age, and in the 1880s he usually included a recitation of \"O Captain.\" He gave the lecture and recitation almost annually in the 1880s--four times in 1886. He once told his friend Horace Traubel (1858-1919), \"Damn My Captain . . . I'm almost sorry I ever wrote the poem\" though it did have \"certain emotional immediate reasons for being.\" One of these was the centrality of the Civil War to Whitman's personal and poetic life and his perception of the war as a reflection of the nation on trial. Whitman also once envisioned Lincoln as an archangel captain and reportedly dreamed the night before the assassination about a ship entering a harbor under full sail."
+      ],
+      "repository": "Manuscript Division",
+      "rights": "No known restrictions on use or reproduction.",
+      "source_collection": "Walt Whitman Collection",
+      "subjects": [
+        "Poets",
+        "Poems",
+        "Presidents",
+        "Civil War, 1861-1865",
+        "Lincoln, Abraham (1809-1865)",
+        "Assassinations",
+        "cite>",
+        "Literature",
+        "cite>Leaves of Grass",
+        "Traubel, Horace (1858-1919)",
+        "\"O Captain, My Captain!\" (Poem)",
+        "cite>Riverside Literature Series",
+        "Manuscripts"
+      ],
+      "title": "Letter and corrected reprint of Walt Whitman's \"O Captain, My Captain\" with comments by author, 9 February 1888."
+    },
+    "language": [
+      "english"
+    ],
+    "languages": [
+      {
+        "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+      }
+    ],
+    "mime_type": [
+      "application/pdf",
+      "image/tiff",
+      "image/jpeg",
+      "image/jp2"
+    ],
+    "notes": [
+      "Reproduction number: A83 (color slide of letter); A84 (color slide of poem reprint); LC-MSS-77909-1 (B&W negative of poem reprint)",
+      "Inspired by the death of President Abraham Lincoln (1809-1865), Walt Whitman (1819-1892) wrote his famous dirge \"O Captain! My Captain!\" in 1865. A rare example of his rhymed, rhythmically regular verse, the poem was published in the Saturday Press to immediate acclaim and was included in the poet's Sequel to Drum-Taps also published that year. Whitman revised the poem in 1866 and again in 1871. It quickly became his single most popular poem, much to his consternation, and it was the only one of his poems in his compendium Leaves of Grass to be widely reprinted and anthologized during his lifetime.",
+      "In one such anthology, Riverside Literature Series No. 32, Whitman spotted some errors, and sent the publishers this corrected sheet with the following note written on the verso, dated 9 February 1888, from Camden, New Jersey. \"Thank you for the little books, No. 32 \"Riverside Literature Series\"--Somehow you have got a couple of bad perversions in \"O Captain,\" & I send you a corrected sheet.\" The editors apparently erred by picking up earlier versions of punctuation and whole lines, which the poet had revised in 1871 and now repudiated: \"Leave you not the little spot\" in the first stanza was supposed to be \"O the bleeding drops of red.\" In the second stanza, Whitman corrects \"This arm I push beneath you\" to \"This arm beneath your head.\" In the final stanza, the editors quoted, \"But the ship, the ship is anchored safe, its voyage safe and done\" whereas it should have read, \"The ship is anchored safe and sound, its voyage closed and done.\"",
+      "Whitman's lecture on Lincoln was much in demand during the poet's old age, and in the 1880s he usually included a recitation of \"O Captain.\" He gave the lecture and recitation almost annually in the 1880s--four times in 1886. He once told his friend Horace Traubel (1858-1919), \"Damn My Captain . . . I'm almost sorry I ever wrote the poem\" though it did have \"certain emotional immediate reasons for being.\" One of these was the centrality of the Civil War to Whitman's personal and poetic life and his perception of the war as a reflection of the nation on trial. Whitman also once envisioned Lincoln as an archangel captain and reportedly dreamed the night before the assassination about a ship entering a harbor under full sail."
+    ],
+    "online_format": [
+      "pdf",
+      "image"
+    ],
+    "original_format": [
+      "manuscript/mixed material"
+    ],
+    "other_formats": [],
+    "partof": [
+      {
+        "count": 1,
+        "title": "walt whitman collection",
+        "url": "https://www.loc.gov/search/?fa=partof:walt+whitman+collection&fo=json"
+      },
+      {
+        "count": 87,
+        "title": "words and deeds in american history: selected documents celebrating the manuscript division's first 100 years",
+        "url": "https://www.loc.gov/search/?fa=partof:words+and+deeds+in+american+history:+selected+documents+celebrating+the+manuscript+division%27s+first+100+years&fo=json"
+      },
+      {
+        "count": 170680,
+        "title": "manuscript division",
+        "url": "https://www.loc.gov/search/?fa=partof:manuscript+division&fo=json"
+      }
+    ],
+    "repository": [
+      "Manuscript Division"
+    ],
+    "resources": [
+      {
+        "files": 2,
+        "image": "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:055:0001/full/pct:12.5/0/default.jpg",
+        "pdf": "https://tile.loc.gov/storage-services/service/mss/mssmcc/055/055.pdf",
+        "url": "https://www.loc.gov/resource/mcc.055/"
+      }
+    ],
+    "rights": [],
+    "score": 19.47925,
+    "shard": "00",
+    "shelf_id": "mcc00081",
+    "source_collection": "Walt Whitman Collection",
+    "source_modified": "2000-01-01T12:00:00Z",
+    "subject": [
+      "lincoln, abraham",
+      "civil war",
+      "manuscripts",
+      "o captain, my captain!\" (poem)",
+      "cite>riverside literature series",
+      "assassinations",
+      "poems",
+      "cite",
+      "literature",
+      "presidents",
+      "cite>leaves of grass",
+      "traubel, horace",
+      "poets"
+    ],
+    "subject_headings": [
+      "Poets",
+      "Poems",
+      "Presidents",
+      "Civil War, 1861-1865",
+      "Lincoln, Abraham (1809-1865)",
+      "Assassinations",
+      "cite>",
+      "Literature",
+      "cite>Leaves of Grass",
+      "Traubel, Horace (1858-1919)",
+      "\"O Captain, My Captain!\" (Poem)",
+      "cite>Riverside Literature Series",
+      "Manuscripts"
+    ],
+    "subjects": [
+      {
+        "assassinations": "https://www.loc.gov/search/?fa=subject:assassinations&fo=json"
+      },
+      {
+        "cite": "https://www.loc.gov/search/?fa=subject:cite&fo=json"
+      },
+      {
+        "cite>leaves of grass": "https://www.loc.gov/search/?fa=subject:cite%3Eleaves+of+grass&fo=json"
+      },
+      {
+        "cite>riverside literature series": "https://www.loc.gov/search/?fa=subject:cite%3Eriverside+literature+series&fo=json"
+      },
+      {
+        "civil war": "https://www.loc.gov/search/?fa=subject:civil+war&fo=json"
+      },
+      {
+        "lincoln, abraham": "https://www.loc.gov/search/?fa=subject:lincoln,+abraham&fo=json"
+      },
+      {
+        "literature": "https://www.loc.gov/search/?fa=subject:literature&fo=json"
+      },
+      {
+        "manuscripts": "https://www.loc.gov/search/?fa=subject:manuscripts&fo=json"
+      },
+      {
+        "o captain, my captain!\" (poem)": "https://www.loc.gov/search/?fa=subject:o+captain,+my+captain!%22+%28poem%29&fo=json"
+      },
+      {
+        "poems": "https://www.loc.gov/search/?fa=subject:poems&fo=json"
+      },
+      {
+        "poets": "https://www.loc.gov/search/?fa=subject:poets&fo=json"
+      },
+      {
+        "presidents": "https://www.loc.gov/search/?fa=subject:presidents&fo=json"
+      },
+      {
+        "traubel, horace": "https://www.loc.gov/search/?fa=subject:traubel,+horace&fo=json"
+      }
+    ],
+    "timestamp": "2023-11-08T18:43:26.290Z",
+    "title": "Letter and corrected reprint of Walt Whitman's \"O Captain, My Captain\" with comments by author, 9 February 1888.",
+    "type": [
+      "Manuscript"
+    ],
+    "url": "https://www.loc.gov/item/mcc.055/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://hdl.loc.gov/loc.mss/eadmss.ms015012",
+        "https://hdl.loc.gov/loc.mss/eadmss.ms015012",
+        "https://findingaids.loc.gov/db/search/xq/searchMfer02.xq?_id=loc.mss.eadmss.ms015012&_faSection=overview&_faSubsection=did&_dmdid="
+      ],
+      "campaigns": [],
+      "contributor": [
+        "richards, william henry"
+      ],
+      "date": "1856",
+      "dates": [
+        "[1856 TO 1946]"
+      ],
+      "description": [
+        "Lawyer, educator, and librarian. Correspondence, legal files, financial files, printed matter, and clippings relating to Richards's career as a lawyer and professor and law librarian at Howard University, Washington, D.C."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-12-28T06:56:51.018Z",
+      "group": [
+        "findingaids"
+      ],
+      "hassegments": false,
+      "id": "http://hdl.loc.gov/loc.mss/eadmss.ms015012",
+      "image_url": [],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "application/pdf",
+        "text/html"
+      ],
+      "online_format": [
+        "pdf",
+        "web page"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "manuscript division",
+        "finding aids"
+      ],
+      "score": 305.03564,
+      "shelf_id": "http://hdl.loc.gov/loc.mss/eadmss.ms015012",
+      "site": [
+        "findingaids"
+      ],
+      "subject": [
+        "economic conditions",
+        "societies, etc",
+        "african americans",
+        "real property",
+        "hart, william henry harrison",
+        "niagara movement (organization)",
+        "temperance",
+        "powell, holland",
+        "affidavits",
+        "howard university. law department",
+        "african american lawyers",
+        "bethel literary and historical association of washington, d.c.",
+        "stocks",
+        "nelson, julia b.",
+        "deeds",
+        "minnesota",
+        "african american educators",
+        "washington (d.c.)",
+        "universities and colleges",
+        "white, jaretta",
+        "tennessee",
+        "civil rights",
+        "united states",
+        "literature",
+        "norwood, john c.",
+        "suffrage",
+        "fraternal organizations",
+        "educators",
+        "practice of law",
+        "miller, kelly",
+        "librarians",
+        "education (higher)",
+        "lawyers",
+        "insurance policies",
+        "women",
+        "civil rights movements",
+        "wills",
+        "history"
+      ],
+      "timestamp": "2025-12-28T07:24:07.819Z",
+      "title": "William Henry Richards papers, 1856-1946",
+      "type": [
+        "mixed material"
+      ],
+      "url": "//hdl.loc.gov/loc.mss/eadmss.ms015012"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/powmia/pwmaster_27222/",
+        "http://www.loc.gov/resource/powmia/pwmaster_27222/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "joint casualty resolution center-bangkok, thailand"
+      ],
+      "date": "1985-04-30",
+      "dates": [
+        "1985-04-30",
+        "1975-01-01",
+        "1980-01-01"
+      ],
+      "description": [
+        "Post-1975 Vietnam / DTG 300409ZAPR85"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-11-02T16:03:31.663Z",
+      "group": [
+        "powmia"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/powmia/pwmaster_27222/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/frd/pwmia/100/27222.gif"
+      ],
+      "index": 2,
+      "location": [
+        "post-1975 vietnam"
+      ],
+      "mime_type": [
+        "application/pdf"
+      ],
+      "number": [
+        "http://www.loc.gov/item/powmia/pw059109",
+        "none"
+      ],
+      "online_format": [
+        "pdf"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "source report",
+        "federal research division",
+        "defense pow/mia accounting agency",
+        "100",
+        "vietnam-era prisoner-of-war/missing-in-action database"
+      ],
+      "score": 239.83809,
+      "shelf_id": "http://www.loc.gov/item/powmia/pwmaster_27222/",
+      "subject": [
+        "tuyen quang",
+        "vinh phu",
+        "live sighting"
+      ],
+      "timestamp": "2026-12-02T19:12:05.062Z",
+      "title": "JCRC REPORT T85-022 -- HEARSAY OF AMERICANS HELD IN TUYEN QUANG; EVALUATION",
+      "type": [
+        "manuscript/mixed material"
+      ],
+      "url": "https://www.loc.gov/item/powmia/pwmaster_27222/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/powmia/pwmaster_27223/",
+        "http://www.loc.gov/resource/powmia/pwmaster_27223/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "defense intelligence agency"
+      ],
+      "date": "1985-04-02",
+      "dates": [
+        "1985-04-02",
+        "1980-01-01"
+      ],
+      "description": [
+        "Post-1975 Vietnam / DTG 021623ZAPR85"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-11-02T16:03:31.663Z",
+      "group": [
+        "powmia"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/powmia/pwmaster_27223/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/frd/pwmia/100/27223.gif"
+      ],
+      "index": 3,
+      "location": [
+        "post-1975 vietnam"
+      ],
+      "mime_type": [
+        "application/pdf"
+      ],
+      "number": [
+        "http://www.loc.gov/item/powmia/pw059110",
+        "none"
+      ],
+      "online_format": [
+        "pdf"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "source report",
+        "federal research division",
+        "defense pow/mia accounting agency",
+        "100",
+        "vietnam-era prisoner-of-war/missing-in-action database"
+      ],
+      "score": 239.83809,
+      "shelf_id": "http://www.loc.gov/item/powmia/pwmaster_27223/",
+      "subject": [
+        "phu tho",
+        "live sighting"
+      ],
+      "timestamp": "2026-12-02T19:12:05.062Z",
+      "title": "REQUEST FOR REINTERVIEW OF SOURCE",
+      "type": [
+        "manuscript/mixed material"
+      ],
+      "url": "https://www.loc.gov/item/powmia/pwmaster_27223/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/powmia/pwmaster_27224/",
+        "http://www.loc.gov/resource/powmia/pwmaster_27224/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "defense intelligence agency"
+      ],
+      "date": "1985-04-19",
+      "dates": [
+        "1985-04-19",
+        "1975-01-01",
+        "1979-01-01"
+      ],
+      "description": [
+        "Post-1975 Vietnam"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-11-02T16:03:31.663Z",
+      "group": [
+        "powmia"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/powmia/pwmaster_27224/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/frd/pwmia/100/27224.gif"
+      ],
+      "index": 4,
+      "location": [
+        "post-1975 vietnam"
+      ],
+      "mime_type": [
+        "application/pdf"
+      ],
+      "number": [
+        "none",
+        "http://www.loc.gov/item/powmia/pw059111"
+      ],
+      "online_format": [
+        "pdf"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "source report",
+        "federal research division",
+        "defense pow/mia accounting agency",
+        "100",
+        "vietnam-era prisoner-of-war/missing-in-action database"
+      ],
+      "score": 239.83809,
+      "shelf_id": "http://www.loc.gov/item/powmia/pwmaster_27224/",
+      "subject": [
+        "phu tho",
+        "live sighting",
+        "yen bai"
+      ],
+      "timestamp": "2026-12-02T19:12:05.062Z",
+      "title": "ACTION RECORD",
+      "type": [
+        "manuscript/mixed material"
+      ],
+      "url": "https://www.loc.gov/item/powmia/pwmaster_27224/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/powmia/pwmaster_27225/",
+        "http://www.loc.gov/resource/powmia/pwmaster_27225/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "joint casualty resolution center-bangkok, thailand"
+      ],
+      "date": "1985-04-15",
+      "dates": [
+        "1985-04-15",
+        "1972-01-01",
+        "1979-01-01"
+      ],
+      "description": [
+        "Post-1975 Vietnam / Refno 0155-1-01 / DTG 151738ZAPR85"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-11-02T16:03:31.663Z",
+      "group": [
+        "powmia"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/powmia/pwmaster_27225/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/frd/pwmia/100/27225.gif"
+      ],
+      "index": 5,
+      "location": [
+        "post-1975 vietnam"
+      ],
+      "mime_type": [
+        "application/pdf"
+      ],
+      "number": [
+        "0155-1-01",
+        "http://www.loc.gov/item/powmia/pw059112"
+      ],
+      "online_format": [
+        "pdf"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "source report",
+        "federal research division",
+        "defense pow/mia accounting agency",
+        "100",
+        "vietnam-era prisoner-of-war/missing-in-action database"
+      ],
+      "score": 239.83809,
+      "shelf_id": "http://www.loc.gov/item/powmia/pwmaster_27225/",
+      "subject": [
+        "garwood, robert r.",
+        "phong quang",
+        "live sighting",
+        "yen bai"
+      ],
+      "timestamp": "2026-12-02T19:12:05.062Z",
+      "title": "INFO REGARDING ALLEGED PRESENCE OF PWS IN NORTH VIETNAMESE CAMPS",
+      "type": [
+        "manuscript/mixed material"
+      ],
+      "url": "https://www.loc.gov/item/powmia/pwmaster_27225/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/powmia/pwmaster_27226/",
+        "http://www.loc.gov/resource/powmia/pwmaster_27226/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "defense intelligence agency"
+      ],
+      "date": "1985-04-02",
+      "dates": [
+        "1985-04-02",
+        "1979-01-01",
+        "1980-01-01"
+      ],
+      "description": [
+        "Post-1975 Vietnam / DTG 021623ZAPR85"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-11-02T16:03:31.663Z",
+      "group": [
+        "powmia"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/powmia/pwmaster_27226/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/frd/pwmia/100/27226.gif"
+      ],
+      "index": 6,
+      "location": [
+        "post-1975 vietnam"
+      ],
+      "mime_type": [
+        "application/pdf"
+      ],
+      "number": [
+        "http://www.loc.gov/item/powmia/pw059113",
+        "none"
+      ],
+      "online_format": [
+        "pdf"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "source report",
+        "federal research division",
+        "defense pow/mia accounting agency",
+        "100",
+        "vietnam-era prisoner-of-war/missing-in-action database"
+      ],
+      "score": 239.83809,
+      "shelf_id": "http://www.loc.gov/item/powmia/pwmaster_27226/",
+      "subject": [
+        "phu tho",
+        "live sighting",
+        "yen bai"
+      ],
+      "timestamp": "2026-12-02T19:12:05.062Z",
+      "title": "REQUEST FOR REINTERVIEW",
+      "type": [
+        "manuscript/mixed material"
+      ],
+      "url": "https://www.loc.gov/item/powmia/pwmaster_27226/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "mcc",
+      "words-and-deeds",
+      "findingaids",
+      "powmia",
+      "cms",
+      "managed-content",
+      "lcweb",
+      "collections-portal"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "mcc.055",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 6.3283851146698,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/mcc.055/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json&sp=1",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ],
+      "sp": [
+        "1"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/mcc.055/?fo=json&sp=1",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": 1,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1796499066.894632,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": 352,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:055:0001/full/pct:12.5/0/default.jpg",
+      "width": 233
+    },
+    {
+      "height": 704,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:055:0001/full/pct:25/0/default.jpg",
+      "width": 466
+    },
+    {
+      "height": 1409,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:055:0001/full/pct:50/0/default.jpg",
+      "width": 933
+    },
+    {
+      "height": 2818,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:055:0001/full/pct:100/0/default.jpg",
+      "width": 1866
+    },
+    {
+      "height": 2818,
+      "info": "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:055:0001/info.json",
+      "levels": 6,
+      "mimetype": "image/jp2",
+      "size": 1121687,
+      "url": "https://tile.loc.gov/storage-services/service/mss/mssmcc/055/0001.jp2",
+      "width": 1866
+    },
+    {
+      "height": null,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 15801096,
+      "url": "https://tile.loc.gov/storage-services/master/mss/mssmcc/055/0001.tif",
+      "width": null
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "first": null,
+    "from": 1,
+    "last": "https://www.loc.gov/resource/mcc.055/?fo=json&sp=2",
+    "next": "https://www.loc.gov/resource/mcc.055/?fo=json&sp=2",
+    "of": 2,
+    "page_list": [
+      {
+        "number": 1,
+        "url": null
+      },
+      {
+        "number": 2,
+        "url": "https://www.loc.gov/resource/mcc.055/?fo=json&sp=2"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": null,
+    "results": "1 - 1",
+    "to": 1,
+    "total": 2
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/about/office-of-the-inspector-general/reports/archive-2001-2013/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "office of the inspector general"
+      ],
+      "description": [
+        "The Library of Congress Office of the Inspector General Office of the Librarian Office of Workforce Diversity Review of the Office of Workforce Diversity Review Report No. 2007‐SP‐103 September 2007 UNITED STATES GOVERNMENT LIBRARY OF CONGRESS Memorandum Office of the Inspector General TO: James H. Billington Librarian of Congress FROM: Karl W. Schornagel Inspector General SUBJECT: Review of the Office of Workforce Diversity September 17, 2007 Review Report No. 2007‐SP‐103 This transmits our final review report on the Library’s Office of Workforce Diversity (OWD). The Executive Summary begins on page i and complete findings appear on pages 4 to 12. We performed this review as a “non‐audit service.” Accordingly, we did not report on internal control or compliance with laws and regulations. Likewise, we did not include specific recommendations. We appreciate the cooperation and courtesies extended by the OWD Director and staff during the review. We also wish to thank the union officials and speci"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-05T06:33:35.805Z",
+      "group": [
+        "cms",
+        "managed-content"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/static/portals/about/office-of-the-inspector-general/documents/rpt2007septreviewowd.pdf",
+      "image_url": [
+        "https://www.loc.gov/static/images/favicons/open-graph-logo.png"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "application/pdf"
+      ],
+      "online_format": [
+        "pdf"
+      ],
+      "original_format": [
+        "web page"
+      ],
+      "partof": [
+        "about the library of congress"
+      ],
+      "score": 460.43097,
+      "shelf_id": "~/about/office-of-the-inspector-general/reports/archive-2001-2013/",
+      "site": [
+        "cms"
+      ],
+      "subject": [
+        "review",
+        "audit",
+        "report",
+        "office",
+        "of",
+        "workforce",
+        "the",
+        "diversity"
+      ],
+      "timestamp": "2026-12-05T09:04:50.627Z",
+      "title": "Review of the Office of Workforce Diversity September 2007",
+      "type": [
+        "web page"
+      ],
+      "url": "//www.loc.gov/static/portals/about/office-of-the-inspector-general/documents/rpt2007septreviewowd.pdf"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/about/office-of-the-inspector-general/congressional-testimony/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "office of the inspector general"
+      ],
+      "description": [
+        "Testimony of Karl W. Schornagel, Inspector General, the Library of Congress House Administration Committee October 24, 2007 Chairman Brady, Mr. Ehlers, and members of the committee, I am pleased to be able to address with you today the issue of the controls the Library has placed over its collections. The Library estimates that it possesses over 135 million items, some dating back centuries, in numerous formats. A cornerstone of the Library’s stewardship of the nation’s knowledge is its collections security program. A series of thefts and mutilations of collection items in the 1990s caused the Library to rethink its posture on collections security and inventory controls – two items that are closely inter-related. Initially, the Librarian closed the stacks, both to the public and to most staff. Later, the Library created and implemented a comprehensive collections security plan. The collections were classified into five major categories: Platinum, Gold, Silver, Bronze, and Copper, and specific levels of inven"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-05T06:33:35.180Z",
+      "group": [
+        "cms",
+        "managed-content"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/static/portals/about/office-of-the-inspector-general/documents/tsm102407collectionsaccess.pdf",
+      "image_url": [
+        "https://www.loc.gov/static/images/favicons/open-graph-logo.png"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "application/pdf"
+      ],
+      "online_format": [
+        "pdf"
+      ],
+      "original_format": [
+        "web page"
+      ],
+      "partof": [
+        "about the library of congress"
+      ],
+      "score": 460.43097,
+      "shelf_id": "~/about/office-of-the-inspector-general/congressional-testimony/",
+      "site": [
+        "cms"
+      ],
+      "subject": [
+        "security",
+        "program",
+        "congress",
+        "of",
+        "library",
+        "collections",
+        "the"
+      ],
+      "timestamp": "2026-12-05T09:05:05.500Z",
+      "title": "Testimony of Karl W. Schornagel, Inspector General, the Library of Congress House Administration Committee October 24, 2007",
+      "type": [
+        "web page"
+      ],
+      "url": "//www.loc.gov/static/portals/about/office-of-the-inspector-general/documents/tsm102407collectionsaccess.pdf"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/about/office-of-the-inspector-general/reports/archive-2001-2013/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "office of the inspector general"
+      ],
+      "description": [
+        "October 31, 2006 A Message From the Inspector General I am pleased to present our Semiannual Report to the Congress for the period ending September 30, 2006. In the last six months we prepared reports on performance-based budgeting, warehouse controls, the “North Carolina Telecommunications Project” grant, the fiscal year (FY) 2005 Library-wide and Cooperative Acquisitions Program Revolving Fund financial statements, the digital talking book program, the NEWSLINE fund, and indirect cost rates related to two of the Library’s grant programs. We also reviewed the initiative to acquire an asset management system and project plans for the “New Visitors’ Experience.” In addition, we followed up on our FY 2004 audit of reading room space allocations and FY 2005 audit of succession planning, and continued to monitor visitor tunnel preparation activities. Finally, we conducted several investigations on topics ranging from copyright infringement to personal information security. In the next six months, we will repor"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-05T06:33:35.180Z",
+      "group": [
+        "cms",
+        "managed-content"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/static/portals/about/office-of-the-inspector-general/documents/rpt2006septsemi.pdf",
+      "image_url": [
+        "https://www.loc.gov/static/images/favicons/open-graph-logo.png"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "application/pdf"
+      ],
+      "online_format": [
+        "pdf"
+      ],
+      "original_format": [
+        "web page"
+      ],
+      "partof": [
+        "about the library of congress"
+      ],
+      "score": 460.43097,
+      "shelf_id": "~/about/office-of-the-inspector-general/reports/archive-2001-2013/",
+      "site": [
+        "cms"
+      ],
+      "subject": [
+        "audit",
+        "the",
+        "report",
+        "september",
+        "congress",
+        "to",
+        "of",
+        "library",
+        "semiannual"
+      ],
+      "timestamp": "2026-12-05T09:04:50.627Z",
+      "title": "Semiannual Report to the Congress the Library of Congress September 30, 2006",
+      "type": [
+        "web page"
+      ],
+      "url": "//www.loc.gov/static/portals/about/office-of-the-inspector-general/documents/rpt2006septsemi.pdf"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/flicc/ma/2006/ma0613.pdf"
+      ],
+      "campaigns": [],
+      "description": [
+        "flicc MEETING ANNOUNCEMENT MA2006-13 —FLICC Brown Bag Series— Photo: Carol Highsmith Standards Made the Web and Will Remake the Library Just over 10 years ago, Web pioneers agreed upon and implemented the standards and protocols that allowed the Internet to blossom. Learn what those standards are, how they effect libraries on a daily basis and what may be coming down the road to change our lives. By understanding these standards and how new standards are developed, professionals will be prepared to face the new world of libraries. This session will begin with current library standards and then anticipate those on the horizon and those developed by other disciplines. Join Marjorie M.K. Hlava, president of Access Innovations/Data Harmony/NICEM, as she discusses her work in the standards arena as it relates to her career in creating and maintaining databases, software systems and services. Hlava is also a past president of ASIST, ASIDIC, Documentation Abstracts and an active past board member of both NISO an"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-11-14T20:19:33.259Z",
+      "group": [
+        "lcweb"
+      ],
+      "hassegments": false,
+      "id": "https://www.loc.gov/flicc/ma/2006/ma0613.pdf",
+      "image_url": [],
+      "index": 4,
+      "mime_type": [
+        "application/pdf"
+      ],
+      "online_format": [
+        "pdf"
+      ],
+      "original_format": [
+        "book",
+        "web page"
+      ],
+      "partof": [
+        "federal library and information center committee"
+      ],
+      "score": 458.5334,
+      "shelf_id": "https://www.loc.gov/flicc/ma/2006/ma0613.pdf",
+      "site": [
+        "lcweb"
+      ],
+      "subject": [
+        "leading",
+        "embeded",
+        "brown",
+        "librarian",
+        "team",
+        "bag",
+        "and",
+        "the",
+        "making",
+        "flicc"
+      ],
+      "timestamp": "2026-11-14T21:32:37.483Z",
+      "title": "FLICC Brown BagThe Embeded Librarian: Making Leading the Team",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/flicc/ma/2006/ma0613.pdf"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/about/office-of-the-inspector-general/reports/archive-2001-2013/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "office of the inspector general"
+      ],
+      "description": [
+        "The Library of Congress Office of the Inspector General Human Resources Services Worklife Services Center Good Overall Service, but Weak Controls Leaves the Worklife Services Center Vulnerable to Abuse and Fraud Audit Report No. 2009‐PA‐101 June 2009 UNITED STATES GOVERNMENT LIBRARY OF CONGRESS Memorandum Office of the Inspector General TO: James H. Billington Librarian of Congress FROM: Karl W. Schornagel Inspector General SUBJECT: Good Overall Service, but Weak Controls Leaves the Worklife Services Center Vulnerable to Abuse and Fraud Audit Report No. 2009‐PA‐101 June 30, 2009 This transmits our final audit report on Human Resources Services’ Worklife Services Center. The Executive Summary begins on page i, and complete findings and recommendations appear on pages 4 to 17. Human Resources Services’ response is briefly summarized in the Executive Summary and in more detail after individual recommendations. Its complete response is included as an appendix to the report. Based on the written comm"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-05T06:33:35.805Z",
+      "group": [
+        "cms",
+        "managed-content"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/static/portals/about/office-of-the-inspector-general/documents/rpt2009juneworklifeservicesctr.pdf",
+      "image_url": [
+        "https://www.loc.gov/static/images/favicons/open-graph-logo.png"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "application/pdf"
+      ],
+      "online_format": [
+        "pdf"
+      ],
+      "original_format": [
+        "web page"
+      ],
+      "partof": [
+        "about the library of congress"
+      ],
+      "score": 458.5334,
+      "shelf_id": "~/about/office-of-the-inspector-general/reports/archive-2001-2013/",
+      "site": [
+        "cms"
+      ],
+      "subject": [
+        "report",
+        "fraud",
+        "worklife",
+        "to",
+        "good",
+        "center",
+        "the",
+        "overall",
+        "resources",
+        "weak",
+        "vulnerable",
+        "but",
+        "service",
+        "june",
+        "and",
+        "controls",
+        "audit",
+        "leaves",
+        "services",
+        "abuse",
+        "human"
+      ],
+      "timestamp": "2026-12-05T09:04:50.627Z",
+      "title": "Good Overall Service, But Weak Controls Leaves the Worklife Services Center Vulnerable to Abuse and Fraud",
+      "type": [
+        "web page"
+      ],
+      "url": "//www.loc.gov/static/portals/about/office-of-the-inspector-general/documents/rpt2009juneworklifeservicesctr.pdf"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/collections/department-of-defense-budget-reports/about-this-collection/",
+        "http://www.loc.gov/collections/military-budget-books/"
+      ],
+      "campaigns": [],
+      "count": 718,
+      "description": [
+        "This collection consists of: Department of Defense Annual Reports (1948-1996) and military service branch Justification of Estimates Books, \"J-Books\" (1980-1996). The digital collection is based on a large physical reference collection held by the Foreign Affairs, Defense, and Trade Section of the Congressional Research Service (CRS). CRS works exclusively for Congress. Serial and Government Publications Division, Library of Congress, digitized the collection. It includes approximately 700 items."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-05T06:16:38.131Z",
+      "group": [
+        "collections-portal"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/collections/department-of-defense-budget-reports/about-this-collection/",
+      "image_url": [
+        "https://www.loc.gov/static/collections/department-of-defense-budget-reports/500_500.jpg"
+      ],
+      "index": 6,
+      "items": "https://www.loc.gov/collections/department-of-defense-budget-reports/",
+      "original_format": [
+        "collection",
+        "book"
+      ],
+      "partof": [
+        "serial and government publications division",
+        "digital collections",
+        "department of defense annual reports (1948-1996) and military branch budget justification books (1980-1996)"
+      ],
+      "score": 357.9065,
+      "shelf_id": "~/collections/department-of-defense-budget-reports/about-this-collection/",
+      "subject": [
+        "documents",
+        "government, law & politics",
+        "american",
+        "financial records",
+        "war & military",
+        "american history",
+        "history"
+      ],
+      "timestamp": "2026-12-05T08:57:29.557Z",
+      "title": "Department of Defense Annual Reports (1948-1996) and Military Branch Budget Justification Books (1980-1996)",
+      "type": [
+        "collection"
+      ],
+      "url": "https://www.loc.gov/collections/department-of-defense-budget-reports/about-this-collection/"
+    }
+  ],
+  "resource": {
+    "caption": "",
+    "iiif_manifest_url": "https://www.loc.gov/resource/mcc.055/manifest.json",
+    "image": "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:055:0001/full/pct:12.5/0/default.jpg",
+    "pdf": "https://tile.loc.gov/storage-services/service/mss/mssmcc/055/055.pdf",
+    "segment_count": 2,
+    "url": "https://www.loc.gov/resource/mcc.055/"
+  },
+  "resources": [
+    {
+      "caption": "",
+      "iiif_manifest_url": "https://www.loc.gov/resource/mcc.055/manifest.json",
+      "image": "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:055:0001/full/pct:12.5/0/default.jpg",
+      "pdf": "https://tile.loc.gov/storage-services/service/mss/mssmcc/055/055.pdf",
+      "segment_count": 2,
+      "url": "https://www.loc.gov/resource/mcc.055/"
+    }
+  ],
+  "segments": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/resource/mcc.055/?sp=1"
+      ],
+      "campaigns": [],
+      "date": "1888-02-09",
+      "dates": [
+        "1888-02-09"
+      ],
+      "description": [
+        ""
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-11-08T18:42:39.986Z",
+      "group": [
+        "mcc",
+        "words-and-deeds"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/resource/mcc.055/?sp=1",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:055:0001/full/pct:12.5/0/default.jpg#h=352&w=233",
+        "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:055:0001/full/pct:25/0/default.jpg#h=704&w=466",
+        "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:055:0001/full/pct:50/0/default.jpg#h=1409&w=933",
+        "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:055:0001/full/pct:100/0/default.jpg#h=2818&w=1866"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jp2",
+        "image/tiff"
+      ],
+      "number": [
+        "0000000001"
+      ],
+      "number_page": [
+        "0000000001"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "walt whitman collection",
+        "manuscript division",
+        "words and deeds in american history: selected documents celebrating the manuscript division's first 100 years"
+      ],
+      "resources": [
+        {
+          "files": 1,
+          "url": "https://www.loc.gov/resource/mcc.055/?sp=1"
+        }
+      ],
+      "segmentof": [
+        "http://www.loc.gov/resource/mcc.055/"
+      ],
+      "shelf_id": "1",
+      "subject": [
+        "lincoln, abraham",
+        "civil war",
+        "manuscripts",
+        "o captain, my captain!\" (poem)",
+        "cite>riverside literature series",
+        "assassinations",
+        "poems",
+        "cite",
+        "literature",
+        "presidents",
+        "cite>leaves of grass",
+        "traubel, horace",
+        "poets"
+      ],
+      "timestamp": "2023-11-08T18:43:25.313Z",
+      "title": "Image 1 of Letter and corrected reprint of Walt Whitman's \"O Captain, My Captain\" with comments by author, 9 February 1888. ",
+      "type": [
+        "segment"
+      ],
+      "url": "https://www.loc.gov/resource/mcc.055/?sp=1"
+    }
+  ],
+  "timestamp": 1796499073223,
+  "type": "zoom",
+  "viewer_pagination": {
+    "current": 1,
+    "first": null,
+    "from": 1,
+    "last": "https://www.loc.gov/resource/mcc.055/?fo=json&sp=2",
+    "next": "https://www.loc.gov/resource/mcc.055/?fo=json&sp=2",
+    "of": 2,
+    "page_list": [
+      {
+        "number": 1,
+        "url": null
+      },
+      {
+        "number": 2,
+        "url": "https://www.loc.gov/resource/mcc.055/?fo=json&sp=2"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": null,
+    "results": "1 - 1",
+    "to": 1,
+    "total": 2
+  },
+  "views": {
+    "brief": "https://www.loc.gov/resource/mcc.055/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/mcc.055/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/mcc.055/?fo=json&sp=1&st=gallery",
+    "grid": "https://www.loc.gov/resource/mcc.055/?fo=json&sp=1&st=grid",
+    "image": "https://www.loc.gov/resource/mcc.055/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/mcc.055/?fo=json&sp=1&st=list",
+    "pdf": "https://www.loc.gov/resource/mcc.055/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/mcc.055/?fo=json&sp=1",
+    "slideshow": "https://www.loc.gov/resource/mcc.055/?fo=json&sp=1&st=slideshow",
+    "text": "https://www.loc.gov/resource/mcc.055/?fo=json&sp=1&st=text"
+  }
+}

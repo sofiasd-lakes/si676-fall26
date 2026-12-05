@@ -1,0 +1,1472 @@
+{
+  "articles_and_essays": [
+    {
+      "score": 7.3314676,
+      "title": "What Inventions Were Made by Kids? Inventing at the Library of Congress!",
+      "url": "https://blogs.loc.gov/families/2023/01/what-inventions-were-made-by-kids-inventing-at-the-library-of-congress/"
+    },
+    {
+      "score": 7.117754,
+      "title": "National Disability Employment Awareness Month and the Library of Congress",
+      "url": "https://blogs.loc.gov/inside_adams/2020/10/disability-employment-awareness-month/"
+    }
+  ],
+  "cite_this": {
+    "apa": "Harris & Ewing, photographer. (1931) <cite>Woman Reading Braille</cite>. United States, 1931. [or 1932] [Photograph] Retrieved from the Library of Congress, https://www.loc.gov/item/2016889835/.",
+    "chicago": "Harris & Ewing, photographer. <cite>Woman Reading Braille</cite>. United States, 1931. [or 1932] Photograph. https://www.loc.gov/item/2016889835/.",
+    "mla": "Harris & Ewing, photographer. <cite>Woman Reading Braille</cite>. [or 1932] Photograph. Retrieved from the Library of Congress, &lt;www.loc.gov/item/2016889835/&gt;."
+  },
+  "item": {
+    "_version_": 1755856403235340288,
+    "access_restricted": false,
+    "aka": [
+      "http://www.loc.gov/pictures/collection/hec/item/2016889835/",
+      "http://www.loc.gov/item/2016889835/",
+      "http://www.loc.gov/pictures/item/2016889835/",
+      "https://hdl.loc.gov/loc.pnp/hec.36683",
+      "http://www.loc.gov/resource/hec.36683/",
+      "http://lccn.loc.gov/2016889835"
+    ],
+    "call_number": "LC-H2- B-5015 [P&P]",
+    "campaigns": [],
+    "contributor_names": [
+      "Harris & Ewing, photographer"
+    ],
+    "contributors": [
+      {
+        "harris & ewing": "https://www.loc.gov/search/?fa=contributor:harris+%26+ewing&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created": "2018-01-17T21:05:44Z",
+    "created_published": [
+      "[1931 or 1932]"
+    ],
+    "created_published_date": "[1931 or 1932]",
+    "date": "1931-01-01",
+    "dates": [
+      {
+        "1931": "https://www.loc.gov/search/?dates=1931/1931&fo=json"
+      }
+    ],
+    "description": [
+      "1 negative : glass ; 4 x 5 in. or smaller"
+    ],
+    "digital_id": [
+      "hec 36683 //hdl.loc.gov/loc.pnp/hec.36683"
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2021-09-01T22:39:01.067Z",
+    "extract_urls": [
+      "http://www.loc.gov/pictures/collection/hec/item/2016889835/#hec",
+      "http://lccn.loc.gov/2016889835#catalog-split-02"
+    ],
+    "format": [
+      {
+        "photo, print, drawing": "https://www.loc.gov/search/?fa=original_format:photo,+print,+drawing&fo=json"
+      }
+    ],
+    "format_headings": [
+      "Glass negatives."
+    ],
+    "genre": [
+      "Glass negatives"
+    ],
+    "group": [
+      "hec",
+      "catalog-split-02",
+      "catalog",
+      "harris-ewing",
+      "main-catalog-split-02",
+      "main-catalog"
+    ],
+    "hassegments": false,
+    "id": "http://www.loc.gov/item/2016889835/",
+    "image_url": [
+      "https://tile.loc.gov/storage-services/service/pnp/hec/36600/36683_150px.jpg#h=116&w=150",
+      "https://tile.loc.gov/storage-services/service/pnp/hec/36600/36683t.gif#h=116&w=150",
+      "https://tile.loc.gov/storage-services/service/pnp/hec/36600/36683r.jpg#h=496&w=640",
+      "https://tile.loc.gov/storage-services/service/pnp/hec/36600/36683v.jpg#h=793&w=1024"
+    ],
+    "index": 1,
+    "item": {
+      "call_number": "LC-H2- B-5015 [P&P]",
+      "contributors": [
+        "Harris & Ewing, photographer."
+      ],
+      "control_number": "2016889835",
+      "created": "2018-01-17T21:05:44Z",
+      "created_published": "[1931 or 1932]",
+      "created_published_date": "[1931 or 1932]",
+      "creators": [
+        {
+          "link": "//www.loc.gov/pictures/related/?fi=name&q=Harris%20%26%20Ewing&co=hec",
+          "role": "photographer",
+          "title": "Harris & Ewing"
+        }
+      ],
+      "date": "[1931 or 1932]",
+      "digital_id": [
+        "hec 36683 //hdl.loc.gov/loc.pnp/hec.36683"
+      ],
+      "display_offsite": true,
+      "format": [
+        "still image"
+      ],
+      "formats": [
+        {
+          "link": "//www.loc.gov/pictures/related/?fi=format&q=Glass%20negatives.&co=hec",
+          "title": "Glass negatives."
+        }
+      ],
+      "genre": [
+        "Glass negatives"
+      ],
+      "id": "2016889835",
+      "language": [
+        "eng"
+      ],
+      "link": "//www.loc.gov/pictures/item/2016889835/",
+      "marc": "//www.loc.gov/pictures/item/2016889835/marc/",
+      "medium": [
+        "1 negative : glass ; 4 x 5 in. or smaller"
+      ],
+      "medium_brief": "1 negative :",
+      "mediums": [
+        "1 negative : glass ; 4 x 5 in. or smaller"
+      ],
+      "modified": "2018-01-17T21:05:44Z",
+      "notes": [
+        "Title devised by Library staff.",
+        "Date based on date of negatives in same range.",
+        "Gift; Harris & Ewing, Inc. 1955.",
+        "General information about the Harris & Ewing Collection is available at http://hdl.loc.gov/loc.pnp/pp.hec",
+        "Temp. note: Batch seven."
+      ],
+      "number_former_id": [
+        "https://www.loc.gov/item/2016889835",
+        "https://www.loc.gov/item/hec2013006719"
+      ],
+      "other_control_numbers": [
+        "20266445",
+        "hec2013006719"
+      ],
+      "part_of": "Harris & Ewing photograph collection",
+      "place": [
+        {
+          "latitude": "",
+          "link": "//www.loc.gov/pictures/related/?fi=place&q=United%20States&co=hec",
+          "longitude": "",
+          "title": "United States"
+        }
+      ],
+      "repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print",
+      "reproduction_number": "LC-DIG-hec-36683 (digital file from original negative)",
+      "resource_links": [
+        "//hdl.loc.gov/loc.pnp/hec.36683"
+      ],
+      "rights_advisory": "No known restrictions on publication. For more information, see Harris & Ewing Photographs - Rights and Restrictions Information https://www.loc.gov/rr/print/res/140_harr.html",
+      "rights_information": "No known restrictions on publication. For more information, see Harris & Ewing Photographs - Rights and Restrictions Information https://www.loc.gov/rr/print/res/140_harr.html",
+      "service_low": "https://tile.loc.gov/storage-services/service/pnp/hec/36600/36683_150px.jpg",
+      "service_medium": "https://tile.loc.gov/storage-services/service/pnp/hec/36600/36683r.jpg",
+      "sort_date": "1931",
+      "source_collection": [
+        "Harris & Ewing photograph collection"
+      ],
+      "source_created": "2013-04-04T00:00:00Z",
+      "source_modified": "2018-01-10T12:33:00Z",
+      "subject_headings": [
+        "United States.",
+        "United States"
+      ],
+      "subjects": [
+        "United States"
+      ],
+      "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/hec/36600/36683_150px.jpg",
+      "title": "[Woman reading braille]"
+    },
+    "language": [
+      "english"
+    ],
+    "languages": [
+      {
+        "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "2016889835",
+    "link": "//www.loc.gov/pictures/item/2016889835/",
+    "location": [
+      "united states"
+    ],
+    "location_country": [
+      "united states"
+    ],
+    "locations": [
+      {
+        "united states": "https://www.loc.gov/search/?fa=location:united+states&fo=json"
+      }
+    ],
+    "locations_country": [
+      {
+        "united states": "https://www.loc.gov/search/?fa=location_country:united+states&fo=json"
+      }
+    ],
+    "marc": "//www.loc.gov/pictures/item/2016889835/marc/",
+    "medium": [
+      "1 negative : glass ; 4 x 5 in. or smaller"
+    ],
+    "medium_brief": "1 negative :",
+    "mime_type": [
+      "image/gif",
+      "image/jpg",
+      "image/tif"
+    ],
+    "modified": "2018-01-17T21:05:44Z",
+    "notes": [
+      "Title devised by Library staff.",
+      "Date based on date of negatives in same range.",
+      "Gift; Harris & Ewing, Inc. 1955.",
+      "General information about the Harris & Ewing Collection is available at http://hdl.loc.gov/loc.pnp/pp.hec",
+      "Temp. note: Batch seven."
+    ],
+    "number": [
+      "http://www.loc.gov/item/hec2013006719",
+      "2016889835",
+      "2018-01-10t12:33:00",
+      "http://www.loc.gov/item/2016889835",
+      "http://www.loc.gov/item/20266445"
+    ],
+    "number_former_id": [
+      "http://www.loc.gov/item/20266445",
+      "http://www.loc.gov/item/hec2013006719",
+      "http://www.loc.gov/item/2016889835"
+    ],
+    "number_lccn": [
+      "2016889835"
+    ],
+    "number_source_modified": [
+      "2018-01-10t12:33:00"
+    ],
+    "online_format": [
+      "image"
+    ],
+    "original_format": [
+      "photo, print, drawing"
+    ],
+    "other_control_numbers": [
+      "20266445",
+      "hec2013006719"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/2016889835/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/2016889835/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/2016889835/dc"
+      }
+    ],
+    "partof": [
+      {
+        "count": 41544,
+        "title": "harris & ewing collection",
+        "url": "https://www.loc.gov/collections/harris-ewing/?fo=json"
+      },
+      {
+        "count": 908303,
+        "title": "prints & photographs online catalog (library of congress)",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+%26+photographs+online+catalog+%28library+of+congress%29&fo=json"
+      },
+      {
+        "count": 1163601,
+        "title": "prints and photographs division",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+and+photographs+division&fo=json"
+      },
+      {
+        "count": 1902686,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "place": [
+      {
+        "latitude": "",
+        "link": "//www.loc.gov/pictures/related/?fi=place&q=United%20States&co=hec",
+        "longitude": "",
+        "title": "United States"
+      }
+    ],
+    "related": {
+      "neighbors": "//www.loc.gov/pictures/related/?&co=hec&pk=2016889835&st=gallery&sb=call_number#focus"
+    },
+    "repository": [
+      "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print"
+    ],
+    "reproduction_number": "LC-DIG-hec-36683 (digital file from original negative)",
+    "reproductions": [],
+    "resource_links": [
+      "//hdl.loc.gov/loc.pnp/hec.36683"
+    ],
+    "resources": [
+      {
+        "caption": "digital file from original negative",
+        "files": 1,
+        "image": "https://tile.loc.gov/storage-services/service/pnp/hec/36600/36683_150px.jpg",
+        "url": "https://www.loc.gov/resource/hec.36683/"
+      }
+    ],
+    "rights": [
+      "<p>The Library of Congress does not&nbsp;own rights to material  in its collections. Therefore, it does not license or charge permission fees  for use of such material and cannot grant or deny permission to publish or  otherwise distribute the material. </p>\n<p>Ultimately, it is the researcher's obligation to assess copyright or other use restrictions and  obtain permission from third parties when necessary before publishing or  otherwise distributing materials found in the Library's collections. </p>\n<p>For information about reproducing,  publishing, and citing material from this collection, as well as access to the  original items, see: <a href=\"https://www.loc.gov/rr/print/res/140_harr.html\">Harris &amp; Ewing Photographs - Rights and Restrictions Information</a> </p>\n\n"
+    ],
+    "rights_advisory": "No known restrictions on publication. For more information, see Harris & Ewing Photographs - Rights and Restrictions Information https://www.loc.gov/rr/print/res/140_harr.html",
+    "rights_information": "No known restrictions on publication. For more information, see Harris & Ewing Photographs - Rights and Restrictions Information https://www.loc.gov/rr/print/res/140_harr.html",
+    "score": 19.47925,
+    "shard": "00",
+    "shelf_id": "LC-H2- B-5015 [P&P]",
+    "site": [
+      "pictures",
+      "catalog"
+    ],
+    "sort_date": "1931",
+    "source_collection": "Harris & Ewing photograph collection",
+    "source_created": "2013-04-04T00:00:00Z",
+    "source_modified": "2018-01-10T12:33:00Z",
+    "subject": [
+      "glass negatives",
+      "united states"
+    ],
+    "subject_headings": [
+      "United States"
+    ],
+    "subjects": [
+      {
+        "glass negatives": "https://www.loc.gov/search/?fa=subject:glass+negatives&fo=json"
+      },
+      {
+        "united states": "https://www.loc.gov/search/?fa=subject:united+states&fo=json"
+      }
+    ],
+    "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/hec/36600/36683_150px.jpg",
+    "timestamp": "2023-01-23T23:05:54.972Z",
+    "title": "[Woman reading braille]",
+    "type": [
+      "still image"
+    ],
+    "unrestricted": true,
+    "url": "https://www.loc.gov/item/2016889835/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/collections/harris-ewing/about-this-collection/",
+        "http://www.loc.gov/collections/hec/",
+        "https://lccn.loc.gov/2009632509",
+        "https://www.loc.gov/item/2009632509",
+        "http://lccn.loc.gov/2009632509",
+        "http://www.loc.gov/item/2009632509/",
+        "https://search.catalog.loc.gov/instances/b5d06934-7c34-5b0b-9dad-86ae3edb92bb",
+        "https://hdl.loc.gov/loc.pnp/pp.hec"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "harris & ewing"
+      ],
+      "count": 41544,
+      "date": "1905",
+      "dates": [
+        "[1905 TO 1945]",
+        "1905"
+      ],
+      "description": [
+        "Background and Scope of the Collection The Harris &amp; Ewing, Inc. Collection of photographic negatives includes glass and film negatives taken by Harris &amp; Ewing, Inc., which provide excellent coverage of Washington people, events, and architecture, during the period 1905-1945. Harris &amp; Ewing, Inc., gave its collection of negatives to the Library in 1955. The Library retained about 50,000 news photographs and 20,000 studio portraits of notable people. Approximately 28,000 negatives have been processed and are available for printing. (About 42,000 negatives still need to be indexed.)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-05T06:20:01.450Z",
+      "group": [
+        "collections-portal"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/collections/harris-ewing/about-this-collection/",
+      "image_url": [
+        "https://www.loc.gov/static/collections/harris-ewing/500_500.jpg"
+      ],
+      "index": 1,
+      "items": "https://www.loc.gov/collections/harris-ewing/",
+      "language": [
+        "english"
+      ],
+      "location": [
+        "washington d.c."
+      ],
+      "number": [
+        "2026-05-26t00:45:38",
+        "2009632509",
+        "sheet"
+      ],
+      "original_format": [
+        "collection",
+        "photo, print, drawing"
+      ],
+      "other_title": [
+        "Harris & Ewing collection"
+      ],
+      "partof": [
+        "harris & ewing collection",
+        "digital collections",
+        "prints and photographs division"
+      ],
+      "score": 28.850002,
+      "shelf_id": "~/collections/harris-ewing/about-this-collection/",
+      "subject": [
+        "film negatives",
+        "government, law & politics",
+        "photographs, prints & posters",
+        "glass negatives",
+        "american history",
+        "harris and ewing",
+        "studio portraits",
+        "journalism",
+        "photojournalism",
+        "portrait photographs",
+        "arts and culture",
+        "general",
+        "newport news",
+        "photographic prints"
+      ],
+      "timestamp": "2026-12-05T08:57:38.049Z",
+      "title": "Harris & Ewing Collection",
+      "type": [
+        "collection"
+      ],
+      "url": "https://www.loc.gov/collections/harris-ewing/about-this-collection/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/resource/cph.3c27905/",
+        "http://lccn.loc.gov/00652552",
+        "http://www.loc.gov/item/00652552/",
+        "https://hdl.loc.gov/loc.pnp/ppmsc.03677",
+        "https://hdl.loc.gov/loc.pnp/cph.3c27905",
+        "http://www.loc.gov/resource/ppmsc.03677/",
+        "https://www.loc.gov/pictures/item/00652552/",
+        "http://www.loc.gov/pictures/item/00652552/",
+        "https://www.loc.gov/pictures/collection/cph/item/00652552/",
+        "http://www.loc.gov/pictures/collection/cph/item/00652552/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "harris & ewing"
+      ],
+      "date": "1918-01-01",
+      "dates": [
+        "1918"
+      ],
+      "description": [
+        "J230772 U.S. Copyright Office. Copyright by Harris & Ewing."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2020-09-19T04:39:43.666Z",
+      "group": [
+        "natfor",
+        "cph",
+        "catalog-split-09",
+        "catalog",
+        "recordings-from-world-war-i-and-the-1920-election",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-09",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/00652552/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03600/03677_150px.jpg#h=150&w=105",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03600/03677t.gif#h=150&w=105",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03600/03677r.jpg#h=640&w=447",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03600/03677v.jpg#h=1024&w=715"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/00652552",
+        "http://www.loc.gov/item/12210257",
+        "2016-04-12t07:59:33",
+        "00652552"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "prints & photographs online catalog (library of congress)",
+        "american leaders speak: recordings from world war i",
+        "miscellaneous items in high demand",
+        "prints and photographs division",
+        "catalog"
+      ],
+      "score": 18.71705,
+      "shelf_id": "BIOG FILE - Long, Breckinridge, 1881-1958 [item]",
+      "site": [
+        "catalog",
+        "pictures"
+      ],
+      "subject": [
+        "portrait photographs",
+        "long, breckinridge",
+        "photographic prints"
+      ],
+      "timestamp": "2022-12-10T04:23:26.621Z",
+      "title": "[Breckinridge Long, head-and-shoulders portrait, facing slightly right]",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/00652552/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/00652553",
+        "https://hdl.loc.gov/loc.pnp/ppmsc.03678",
+        "http://www.loc.gov/item/00652553/",
+        "http://www.loc.gov/resource/ppmsc.03678/",
+        "http://www.loc.gov/resource/cph.3a33554/",
+        "https://hdl.loc.gov/loc.pnp/cph.3a33554",
+        "https://www.loc.gov/pictures/item/00652553/",
+        "http://www.loc.gov/pictures/item/00652553/",
+        "https://www.loc.gov/pictures/collection/cph/item/00652553/",
+        "http://www.loc.gov/pictures/collection/cph/item/00652553/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "harris & ewing"
+      ],
+      "date": "1914-01-01",
+      "dates": [
+        "1914"
+      ],
+      "description": [
+        "J192945 U.S. Copyright Office. Copyright by Harris & Ewing."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2020-09-19T04:39:43.666Z",
+      "group": [
+        "natfor",
+        "cph",
+        "catalog-split-10",
+        "catalog",
+        "recordings-from-world-war-i-and-the-1920-election",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-10",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/00652553/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03600/03678_150px.jpg#h=150&w=102",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03600/03678t.gif#h=150&w=102",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03600/03678r.jpg#h=640&w=436",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsc/03600/03678v.jpg#h=1024&w=697"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "00652553",
+        "2016-04-12t07:59:52",
+        "http://www.loc.gov/item/12210602",
+        "http://www.loc.gov/item/00652553"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "prints & photographs online catalog (library of congress)",
+        "american leaders speak: recordings from world war i",
+        "miscellaneous items in high demand",
+        "prints and photographs division",
+        "catalog"
+      ],
+      "score": 18.71705,
+      "shelf_id": "BIOG FILE - McAdoo, Wm. Gibbs, 1863-1941 [item]",
+      "site": [
+        "catalog",
+        "pictures"
+      ],
+      "subject": [
+        "portrait photographs",
+        "william gibbs)",
+        "mcadoo, w. g.",
+        "photographic prints"
+      ],
+      "timestamp": "2022-12-10T04:23:26.621Z",
+      "title": "[William G. McAdoo, half-length portrait, facing slightly left]",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/00652553/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://hdl.loc.gov/loc.pnp/cph.3a14198",
+        "http://www.loc.gov/resource/cph.3a14198/",
+        "http://www.loc.gov/item/00652539/",
+        "http://lccn.loc.gov/00652539",
+        "https://www.loc.gov/pictures/item/00652539/",
+        "http://www.loc.gov/pictures/item/00652539/",
+        "https://www.loc.gov/pictures/collection/cph/item/00652539/",
+        "http://www.loc.gov/pictures/collection/cph/item/00652539/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "harris & ewing"
+      ],
+      "date": "1920-01-01",
+      "dates": [
+        "1920"
+      ],
+      "description": [
+        "J543845 U.S. Copyright Office. Copyright by Harris & Ewing."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2020-09-19T04:39:43.666Z",
+      "group": [
+        "natfor",
+        "cph",
+        "catalog-split-14",
+        "catalog",
+        "recordings-from-world-war-i-and-the-1920-election",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-14",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/00652539/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3a10000/3a14000/3a14100/3a14198_150px.jpg#h=150&w=105",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3a10000/3a14000/3a14100/3a14198t.gif#h=150&w=105",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3a10000/3a14000/3a14100/3a14198r.jpg#h=640&w=446"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "00652539",
+        "2016-04-11t16:22:19",
+        "http://www.loc.gov/item/12209832",
+        "http://www.loc.gov/item/00652539"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "prints & photographs online catalog (library of congress)",
+        "american leaders speak: recordings from world war i",
+        "miscellaneous items in high demand",
+        "prints and photographs division",
+        "catalog"
+      ],
+      "score": 18.71705,
+      "shelf_id": "BIOG FILE - Colby, Bainbridge, 1869-1950 [item]",
+      "site": [
+        "catalog",
+        "pictures"
+      ],
+      "subject": [
+        "portrait photographs",
+        "colby, bainbridge",
+        "photographic prints"
+      ],
+      "timestamp": "2022-12-10T04:23:26.621Z",
+      "title": "[Bainbridge Colby, Secretary of State, head-and-shoulders portrait, facing front]",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/00652539/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/00652543/",
+        "http://lccn.loc.gov/00652543",
+        "https://hdl.loc.gov/loc.pnp/cph.3a37123",
+        "http://www.loc.gov/resource/cph.3a37123/",
+        "https://www.loc.gov/pictures/item/00652543/",
+        "http://www.loc.gov/pictures/item/00652543/",
+        "https://www.loc.gov/pictures/collection/cph/item/00652543/",
+        "http://www.loc.gov/pictures/collection/cph/item/00652543/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "harris & ewing"
+      ],
+      "date": "1920-01-01",
+      "dates": [
+        "1920"
+      ],
+      "description": [
+        "J243945 U.S. Copyright Office. Copyright by Harris & Ewing."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2020-09-19T04:39:43.666Z",
+      "group": [
+        "natfor",
+        "cph",
+        "catalog-split-09",
+        "catalog",
+        "recordings-from-world-war-i-and-the-1920-election",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-09",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/00652543/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3a30000/3a37000/3a37100/3a37123_150px.jpg#h=150&w=111",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3a30000/3a37000/3a37100/3a37123t.gif#h=150&w=111",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3a30000/3a37000/3a37100/3a37123r.jpg#h=640&w=474"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/00652543",
+        "http://www.loc.gov/item/12209902",
+        "00652543",
+        "2016-04-12t08:09:12"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "prints & photographs online catalog (library of congress)",
+        "american leaders speak: recordings from world war i",
+        "miscellaneous items in high demand",
+        "prints and photographs division",
+        "catalog"
+      ],
+      "score": 18.71705,
+      "shelf_id": "BIOG FILE - Daniels, Josephus, 1862-1948 [item]",
+      "site": [
+        "catalog",
+        "pictures"
+      ],
+      "subject": [
+        "portrait photographs",
+        "daniels, josephus",
+        "photographic prints"
+      ],
+      "timestamp": "2022-12-10T04:23:26.621Z",
+      "title": "[Josephus Daniels, half-length portrait, facing right]",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/00652543/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/98509971/",
+        "https://hdl.loc.gov/loc.pnp/cph.3c21158",
+        "http://www.loc.gov/resource/cph.3c21158/",
+        "http://lccn.loc.gov/98509971",
+        "https://www.loc.gov/pictures/item/98509971/",
+        "http://www.loc.gov/pictures/item/98509971/",
+        "https://www.loc.gov/pictures/collection/cph/item/98509971/",
+        "http://www.loc.gov/pictures/collection/cph/item/98509971/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "harris & ewing"
+      ],
+      "date": "1917-01-01",
+      "dates": [
+        "1917"
+      ],
+      "description": [
+        "J226796 U.S. Copyright Office. Copyright by Harris & Ewing."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2020-09-22T19:01:24.022Z",
+      "group": [
+        "natfor",
+        "cph",
+        "catalog-split-00",
+        "catalog",
+        "recordings-from-world-war-i-and-the-1920-election",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-00",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/98509971/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3c20000/3c21000/3c21100/3c21158_150px.jpg#h=150&w=121",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3c20000/3c21000/3c21100/3c21158t.gif#h=150&w=121",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3c20000/3c21000/3c21100/3c21158r.jpg#h=640&w=517",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3c20000/3c21000/3c21100/3c21158v.jpg#h=1024&w=828"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2016-04-12t08:08:09",
+        "http://www.loc.gov/item/11716966",
+        "http://www.loc.gov/item/98509971",
+        "98509971"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "prints & photographs online catalog (library of congress)",
+        "american leaders speak: recordings from world war i",
+        "miscellaneous items in high demand",
+        "prints and photographs division",
+        "catalog"
+      ],
+      "score": 18.71705,
+      "shelf_id": "BIOG FILE - Vanderlip, Frank A. [item]",
+      "site": [
+        "catalog",
+        "pictures"
+      ],
+      "subject": [
+        "portrait photographs",
+        "vanderlip, frank a.",
+        "photographic prints",
+        "frank arthur)"
+      ],
+      "timestamp": "2022-12-10T04:23:26.621Z",
+      "title": "[Frank A. Vanderlip, head-and-shoulders portrait, facing slightly right]",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/98509971/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "hec",
+      "catalog-split-02",
+      "catalog",
+      "harris-ewing",
+      "main-catalog-split-02",
+      "main-catalog",
+      "collections-portal",
+      "natfor",
+      "cph",
+      "catalog-split-09",
+      "recordings-from-world-war-i-and-the-1920-election",
+      "miscellaneous-items-high-demand",
+      "main-catalog-split-09",
+      "catalog-split-10",
+      "main-catalog-split-10",
+      "catalog-split-14",
+      "main-catalog-split-14",
+      "catalog-split-00",
+      "main-catalog-split-00",
+      "cms",
+      "managed-content"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "hec.36683",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 0.9226541519165039,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/hec.36683/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/hec.36683/?fo=json",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": null,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1796491425.8517468,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": 0,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 20253328,
+      "url": "https://tile.loc.gov/storage-services/master/pnp/hec/36600/36683u.tif",
+      "width": 0
+    },
+    {
+      "height": 0,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 155165012,
+      "url": "https://tile.loc.gov/storage-services/master/pnp/hec/36600/36683a.tif",
+      "width": 0
+    },
+    {
+      "height": 116,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 4252,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/hec/36600/36683_150px.jpg",
+      "width": 150
+    },
+    {
+      "height": 116,
+      "levels": 1,
+      "mimetype": "image/gif",
+      "size": 10445,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/hec/36600/36683t.gif",
+      "width": 150
+    },
+    {
+      "height": 496,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 34852,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/hec/36600/36683r.jpg",
+      "width": 640
+    },
+    {
+      "height": 793,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 233336,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/hec/36600/36683v.jpg",
+      "width": 1024
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": null,
+    "previous": null,
+    "total": 1
+  },
+  "related": {
+    "group_record": null,
+    "lot_link": null,
+    "neighbors": "//www.loc.gov/pictures/related/?&co=hec&pk=2016889835&st=gallery&sb=call_number#focus",
+    "survey_link": null
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/collections/civil-war-glass-negatives/articles-and-essays/does-the-camera-ever-lie/"
+      ],
+      "campaigns": [],
+      "date": "1861",
+      "dates": [
+        "[1861 TO 1865]"
+      ],
+      "description": [
+        "Detail from Quarters of photographers attached to Engineer Corps in front of Petersburg. Petersburg, Va. March 1865. Prints and Photographs Division, Library of Congress. Reproduction number: LC-B8184-7347 Photographers often want to communicate a thought or emotion with their work. Although the camera lens views the world impartially, the photographer constantly judges, deciding what to photograph and how to photograph it -- focusing on creating a strong image that will communicate the desired message. The words that accompany a photograph may also influence the way we \"read\" the picture."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-05T06:46:41.872Z",
+      "group": [
+        "cms",
+        "managed-content"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/collections/civil-war-glass-negatives/articles-and-essays/does-the-camera-ever-lie/",
+      "image_url": [
+        "https://www.loc.gov/static/collections/civil-war-glass-negatives/images/camera1.jpg"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "mime_type": [
+        "image/jpg"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "web page"
+      ],
+      "partof": [
+        "civil war glass negatives and related prints"
+      ],
+      "score": 8.672639,
+      "shelf_id": "~/collections/civil-war-glass-negatives/articles-and-essays/does-the-camera-ever-lie/",
+      "site": [
+        "cms"
+      ],
+      "subject": [
+        "portrait photographs",
+        "glass negatives",
+        "civil war"
+      ],
+      "timestamp": "2026-12-05T08:58:16.724Z",
+      "title": "Does the Camera Ever Lie? | Articles and Essays | Civil War Glass Negatives and Related Prints | Digital Collections",
+      "type": [
+        "web page"
+      ],
+      "url": "https://www.loc.gov/collections/civil-war-glass-negatives/articles-and-essays/does-the-camera-ever-lie/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/collections/civil-war-glass-negatives/articles-and-essays/mathew-brady-biographical-note/"
+      ],
+      "campaigns": [],
+      "date": "1861",
+      "dates": [
+        "[1861 TO 1865]"
+      ],
+      "description": [
+        "Early Career Mathew Brady arrived in New York City at the age of sixteen. He worked as a department store clerk, and started his own small business manufacturing jewelry cases. He also learned the new daguerreotype process, the first practical method of making photographic portraits. By 1844, he had his own daguerreotype studio on New York's Broadway (see the Background and Scope section of the Daguerreotype Collection for further information)."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-05T06:46:41.872Z",
+      "group": [
+        "cms",
+        "managed-content"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/collections/civil-war-glass-negatives/articles-and-essays/mathew-brady-biographical-note/",
+      "image_url": [
+        "https://www.loc.gov/static/collections/civil-war-glass-negatives/images/4a40924t.gif"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "mime_type": [
+        "image/jpg"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "web page"
+      ],
+      "partof": [
+        "civil war glass negatives and related prints"
+      ],
+      "score": 8.672639,
+      "shelf_id": "~/collections/civil-war-glass-negatives/articles-and-essays/mathew-brady-biographical-note/",
+      "site": [
+        "cms"
+      ],
+      "subject": [
+        "portrait photographs",
+        "glass negatives",
+        "civil war"
+      ],
+      "timestamp": "2026-12-05T08:58:16.724Z",
+      "title": "Mathew Brady: Biographical Note | Articles and Essays | Civil War Glass Negatives and Related Prints | Digital Collections",
+      "type": [
+        "web page"
+      ],
+      "url": "https://www.loc.gov/collections/civil-war-glass-negatives/articles-and-essays/mathew-brady-biographical-note/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/collections/civil-war-glass-negatives/articles-and-essays/solving-a-civil-war-photograph-mystery/"
+      ],
+      "campaigns": [],
+      "date": "1861",
+      "dates": [
+        "[1861 TO 1865]"
+      ],
+      "description": [
+        "General Grant at City Point Is this photo fact or fiction? The title information on the bottom left corner of the print says \"General Grant at City Point,\" so the image claims to show General Ulysses S. Grant on horseback, in front of his troops at City Point, Virginia, during the American Civil War. But, once you look closely at the content of the photo, questions begin to surface."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-05T06:46:41.872Z",
+      "group": [
+        "cms",
+        "managed-content"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/collections/civil-war-glass-negatives/articles-and-essays/solving-a-civil-war-photograph-mystery/",
+      "image_url": [
+        "https://www.loc.gov/static/collections/civil-war-glass-negatives/images/15886_150px.jpg"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "mime_type": [
+        "image/jpg"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "web page"
+      ],
+      "partof": [
+        "civil war glass negatives and related prints"
+      ],
+      "score": 8.672639,
+      "shelf_id": "~/collections/civil-war-glass-negatives/articles-and-essays/solving-a-civil-war-photograph-mystery/",
+      "site": [
+        "cms"
+      ],
+      "subject": [
+        "portrait photographs",
+        "glass negatives",
+        "civil war"
+      ],
+      "timestamp": "2026-12-05T08:58:16.724Z",
+      "title": "Solving a Civil War Photograph Mystery | Articles and Essays | Civil War Glass Negatives and Related Prints | Digital Collections",
+      "type": [
+        "web page"
+      ],
+      "url": "https://www.loc.gov/collections/civil-war-glass-negatives/articles-and-essays/solving-a-civil-war-photograph-mystery/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/collections/civil-war-glass-negatives/articles-and-essays/stereographs/"
+      ],
+      "campaigns": [],
+      "date": "1861",
+      "dates": [
+        "[1861 TO 1865]"
+      ],
+      "description": [
+        "Stereographs flourished from the early 1850s through the 1930s. During the Civil War, photographers produced thousands of stereo views ranging from camp scenes to dead soldiers on the battlefield."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-05T06:46:41.872Z",
+      "group": [
+        "cms",
+        "managed-content"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/collections/civil-war-glass-negatives/articles-and-essays/stereographs/",
+      "image_url": [
+        "https://www.loc.gov/static/collections/civil-war-glass-negatives/images/00174_150px.jpg"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "mime_type": [
+        "image/jpg"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "web page"
+      ],
+      "partof": [
+        "civil war glass negatives and related prints"
+      ],
+      "score": 8.672639,
+      "shelf_id": "~/collections/civil-war-glass-negatives/articles-and-essays/stereographs/",
+      "site": [
+        "cms"
+      ],
+      "subject": [
+        "portrait photographs",
+        "glass negatives",
+        "civil war"
+      ],
+      "timestamp": "2026-12-05T08:58:16.724Z",
+      "title": "Stereographs | Articles and Essays | Civil War Glass Negatives and Related Prints | Digital Collections",
+      "type": [
+        "web page"
+      ],
+      "url": "https://www.loc.gov/collections/civil-war-glass-negatives/articles-and-essays/stereographs/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/collections/civil-war-glass-negatives/articles-and-essays/taking-photographs-during-the-civil-war/"
+      ],
+      "campaigns": [],
+      "date": "1861",
+      "dates": [
+        "[1861 TO 1865]"
+      ],
+      "description": [
+        "Wagons and camera of Sam A. Cooley, U.S. photographer, Department of the South LC-DIG-cwpb-03518 During the Civil War, the process of taking photographs was complex and time-consuming."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-05T06:46:41.872Z",
+      "group": [
+        "cms",
+        "managed-content"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/collections/civil-war-glass-negatives/articles-and-essays/taking-photographs-during-the-civil-war/",
+      "image_url": [
+        "https://www.loc.gov/static/collections/civil-war-glass-negatives/images/03518_150px.jpg"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "mime_type": [
+        "image/jpg"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "web page"
+      ],
+      "partof": [
+        "civil war glass negatives and related prints"
+      ],
+      "score": 8.672639,
+      "shelf_id": "~/collections/civil-war-glass-negatives/articles-and-essays/taking-photographs-during-the-civil-war/",
+      "site": [
+        "cms"
+      ],
+      "subject": [
+        "portrait photographs",
+        "glass negatives",
+        "civil war"
+      ],
+      "timestamp": "2026-12-05T08:58:16.724Z",
+      "title": "Taking Photographs During the Civil War | Articles and Essays | Civil War Glass Negatives and Related Prints | Digital Collections",
+      "type": [
+        "web page"
+      ],
+      "url": "https://www.loc.gov/collections/civil-war-glass-negatives/articles-and-essays/taking-photographs-during-the-civil-war/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/collections/civil-war-glass-negatives/articles-and-essays/time-line-of-the-civil-war/"
+      ],
+      "campaigns": [],
+      "date": "1861",
+      "dates": [
+        "[1861 TO 1865]"
+      ],
+      "description": [
+        "1861-1865'"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-05T06:46:41.872Z",
+      "group": [
+        "cms",
+        "managed-content"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/collections/civil-war-glass-negatives/articles-and-essays/time-line-of-the-civil-war/",
+      "image_url": [
+        "https://www.loc.gov/static/collections/civil-war-glass-negatives/images/tl1861.gif"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "mime_type": [
+        "image/jpg"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "web page"
+      ],
+      "partof": [
+        "civil war glass negatives and related prints"
+      ],
+      "score": 8.672639,
+      "shelf_id": "~/collections/civil-war-glass-negatives/articles-and-essays/time-line-of-the-civil-war/",
+      "site": [
+        "cms"
+      ],
+      "subject": [
+        "portrait photographs",
+        "glass negatives",
+        "civil war"
+      ],
+      "timestamp": "2026-12-05T08:58:16.724Z",
+      "title": "Timeline of the Civil War | Articles and Essays | Civil War Glass Negatives and Related Prints | Digital Collections",
+      "type": [
+        "web page"
+      ],
+      "url": "https://www.loc.gov/collections/civil-war-glass-negatives/articles-and-essays/time-line-of-the-civil-war/"
+    }
+  ],
+  "reproductions": "<p>If an image is displaying, you can download it yourself. (Some images \ndisplay only as thumbnails outside the Library of Congress because of rights \nconsiderations, but you have access to larger size images on site.)\n</p>\n\n<p>  \nAlternatively, you can purchase copies of various types through Library \nof Congress Duplication Services</a>.\n</p>\n\n<p> \n<ol>\n<p>\n<li><strong>If a digital image is displaying:</strong> The qualities of the digital image \npartially depend on whether it was made from the original or an \nintermediate such as a copy negative or transparency. If the Reproduction \nNumber field above includes a reproduction number that starts with \nLC-DIG..., then there is a digital image that was made directly \nfrom the original and is of sufficient resolution for most publication\n purposes.\n</li> \n</p>\n\n<li><strong>If there is information listed in the Reproduction Number field above:</strong> \nYou can use the reproduction number to purchase a copy from Duplication \nServices.  It will be made from the source listed in the parentheses after\n the number.  \n<p> \nIf only black-and-white (&quot;b&w&quot;) sources are listed and you \n desire a copy showing color or tint (assuming the original has any), \n you can generally purchase a quality copy of the original in color by \n citing the Call Number listed above and including the catalog record \n (&quot;About This Item&quot;) with your request.\n </p>\n</li>\n\n<li><strong>If there is no information listed in the Reproduction Number field \nabove:</strong> You can generally purchase a quality copy through \nDuplication Services. Cite the Call Number listed above and include the catalog record (&quot;About This Item&quot;) with \n your request.\n</li>\n</ol>\n</p>\n\n<p> \nPrice lists, contact information, and order forms are available on the\n <a href=\"//lcweb.loc.gov/preserv/pds/\">Duplication Services Web site</a>.  \n</p>\n\n\n\n",
+  "resource": {
+    "caption": "digital file from original negative",
+    "image": "https://tile.loc.gov/storage-services/service/pnp/hec/36600/36683_150px.jpg",
+    "segment_count": 1,
+    "url": "https://www.loc.gov/resource/hec.36683/"
+  },
+  "resources": [
+    {
+      "caption": "digital file from original negative",
+      "image": "https://tile.loc.gov/storage-services/service/pnp/hec/36600/36683_150px.jpg",
+      "segment_count": 1,
+      "url": "https://www.loc.gov/resource/hec.36683/"
+    }
+  ],
+  "thesaurus_entry": null,
+  "timestamp": 1796491426775,
+  "type": "legacyzoom",
+  "unrestricted": true,
+  "views": {
+    "brief": "https://www.loc.gov/resource/hec.36683/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/hec.36683/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/hec.36683/?fo=json&st=gallery",
+    "grid": "https://www.loc.gov/resource/hec.36683/?fo=json&st=grid",
+    "image": "https://www.loc.gov/resource/hec.36683/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/hec.36683/?fo=json&st=list",
+    "pdf": "https://www.loc.gov/resource/hec.36683/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/hec.36683/?fo=json",
+    "slideshow": "https://www.loc.gov/resource/hec.36683/?fo=json&st=slideshow",
+    "text": "https://www.loc.gov/resource/hec.36683/?fo=json&st=text"
+  }
+}

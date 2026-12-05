@@ -1,0 +1,1922 @@
+{
+  "articles_and_essays": [
+    {
+      "score": 15.696487,
+      "title": "Alphabet Venture",
+      "url": "https://blogs.loc.gov/international-collections/2018/06/alphabet-venture/"
+    }
+  ],
+  "cite_this": {
+    "apa": "Catholic Church, Beckford, W., Bishop, C. F., Bure, G. D., Guyot De Villeneuve, F. G. A., Hoe, R. [...] Lessing J. Rosenwald Collection. (1524) <cite>Book of Hours</cite>. [Pdf] Retrieved from the Library of Congress, https://www.loc.gov/item/50041712/.",
+    "chicago": "Catholic Church, William Beckford, Cortlandt F Bishop, Guillaume-François De Bure, François Gustave Adolphe Guyot De Villeneuve, Robert Hoe, Geoffroy Tory,  Derôme. Binder, and  Lessing J. Rosenwald Collection. <cite>Book of Hours</cite>. 1524. Pdf. https://www.loc.gov/item/50041712/.",
+    "mla": "Catholic Church, et al. <cite>Book of Hours</cite>. 1524. Pdf. Retrieved from the Library of Congress, &lt;www.loc.gov/item/50041712/&gt;."
+  },
+  "item": {
+    "_version_": 1873942780748759040,
+    "access_restricted": false,
+    "aka": [
+      "http://lccn.loc.gov/50041712",
+      "http://www.loc.gov/item/50041712/",
+      "https://search.catalog.loc.gov/instances/051b78d3-2e94-515b-9e89-fa326070dfc2",
+      "http://www.loc.gov/resource/rbc.2003rosen0014/",
+      "https://hdl.loc.gov/loc.rbc/rosenwald.0014.2"
+    ],
+    "call_number": [
+      "Rosenwald 14 BX2080 .A2 1524"
+    ],
+    "campaigns": [],
+    "contributor_names": [
+      "Catholic Church",
+      "Beckford, William, 1760-1844, former owner",
+      "Bishop, Cortlandt F. (Cortlandt Field), 1870-1935, former owner",
+      "Bure, Guillaume-François de, 1731-1782, former owner",
+      "Guyot de Villeneuve, François Gustave Adolphe, 1825-1898, former owner",
+      "Hoe, Robert, 1839-1909, former owner",
+      "Tory, Geoffroy, approximately 1480-approximately 1533, attributed name",
+      "Derôme. binder",
+      "Lessing J. Rosenwald Collection (Library of Congress)"
+    ],
+    "contributors": [
+      {
+        "beckford, william": "https://www.loc.gov/search/?fa=contributor:beckford,+william&fo=json"
+      },
+      {
+        "bishop, cortlandt f. (cortlandt field)": "https://www.loc.gov/search/?fa=contributor:bishop,+cortlandt+f.+%28cortlandt+field%29&fo=json"
+      },
+      {
+        "bure, guillaume-françois de": "https://www.loc.gov/search/?fa=contributor:bure,+guillaume-fran%C3%A7ois+de&fo=json"
+      },
+      {
+        "catholic church": "https://www.loc.gov/search/?fa=contributor:catholic+church&fo=json"
+      },
+      {
+        "derôme": "https://www.loc.gov/search/?fa=contributor:der%C3%B4me&fo=json"
+      },
+      {
+        "guyot de villeneuve, françois gustave adolphe": "https://www.loc.gov/search/?fa=contributor:guyot+de+villeneuve,+fran%C3%A7ois+gustave+adolphe&fo=json"
+      },
+      {
+        "hoe, robert": "https://www.loc.gov/search/?fa=contributor:hoe,+robert&fo=json"
+      },
+      {
+        "lessing j. rosenwald collection (library of congress)": "https://www.loc.gov/search/?fa=contributor:lessing+j.+rosenwald+collection+%28library+of+congress%29&fo=json"
+      },
+      {
+        "tory, geoffroy": "https://www.loc.gov/search/?fa=contributor:tory,+geoffroy&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created_published": [
+      "1524."
+    ],
+    "date": "1524",
+    "dates": [
+      {
+        "1524": "https://www.loc.gov/search/?dates=1524/1524&fo=json"
+      }
+    ],
+    "description": [
+      "The Book of Hours was a prayer book for the laity that developed in late medieval Europe and that was used for private devotion. These works were often personalized for individual patrons and illuminated with miniature paintings depicting the life of Christ, the Virgin Mary, and individual saints. The text included a calendar of liturgical feast days and a series of prayers to be recited eight times a day, according to established practice. By the early Renaissance period the popularity of the Book of Hours demonstrated the growing interest of the laity in speaking directly with God and the saints, rather than exclusively through the church and the ordained clergy. This manuscript Book of Hours from early 16th century France was written on vellum skin and includes 16 large and 26 small miniature paintings highlighted in gold and painted with rich primary colors. It is embellished with headings and paragraph marks in blue and red ink, and is written in delicate Roman letters of the highest quality. Both the text and the illuminations are ascribed to the Parisian workshop of Geoffroy Tory. World Digital Library. This superb French Book of Hours, written in a fine roman script on 113 leaves of pure white vellum, has been attributed to the French miniaturist, calligrapher, and printer, Geoffroy Tory. The manuscript contains sixteen full page miniatures, twenty-six small miniatures of the evangelists and saints, and sixteen illuminated borders. The date 1524 appears in a shield located in the gold border surrounding one of the large miniatures, and it has been assumed that the volume was executed in that year. The large miniatures are brilliantly colored and filled with a wealth of detail and the landscapes and interiors are delicately executed. Former owners of this distinguished manuscript include Girardot de Préfond, Duc de la Vallière, William Beckford, Robert Hoe, and Cortland F. Bishop."
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2026-08-19T09:03:58.634Z",
+    "extract_urls": [
+      "https://repo.loc.gov/access/public/rbc/2003rosen0014/.resource.json#paprika-rbc",
+      "http://lccn.loc.gov/50041712#catalog-split-04"
+    ],
+    "format": [
+      {
+        "book": "https://www.loc.gov/search/?fa=original_format:book&fo=json"
+      }
+    ],
+    "genre": [
+      "Devotional literature",
+      "Prayers"
+    ],
+    "group": [
+      "paprika-rbc",
+      "catalog-split-04",
+      "catalog",
+      "main-catalog-split-04"
+    ],
+    "hassegments": true,
+    "id": "http://www.loc.gov/item/50041712/",
+    "image_url": [
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2003rosen0014:014/full/pct:12.5/0/default.jpg",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2003rosen0014:014/full/pct:12.5/0/default.jpg#h=308&w=387",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2003rosen0014:014/full/pct:25.0/0/default.jpg#h=616&w=775",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2003rosen0014:014/full/pct:50.0/0/default.jpg#h=1233&w=1550",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2003rosen0014:014/full/pct:100.0/0/default.jpg#h=2467&w=3101"
+    ],
+    "index": 26,
+    "item": {
+      "call_number": [
+        "Rosenwald 14 BX2080 .A2 1524"
+      ],
+      "contributors": [
+        "Catholic Church",
+        "Beckford, William, 1760-1844, former owner",
+        "Bishop, Cortlandt F. (Cortlandt Field), 1870-1935, former owner",
+        "Bure, Guillaume-François de, 1731-1782, former owner",
+        "Guyot de Villeneuve, François Gustave Adolphe, 1825-1898, former owner",
+        "Hoe, Robert, 1839-1909, former owner",
+        "Tory, Geoffroy, approximately 1480-approximately 1533, attributed name",
+        "Derôme. binder",
+        "Lessing J. Rosenwald Collection (Library of Congress)"
+      ],
+      "created_published": [
+        "1524."
+      ],
+      "date": "1524",
+      "format": [
+        "text"
+      ],
+      "genre": [
+        "Devotional literature",
+        "Prayers"
+      ],
+      "language": [
+        "lat"
+      ],
+      "location": [
+        "Washington (D.C.)"
+      ],
+      "medium": [
+        "113 leaves (23 lines (calendar 33 lines)), bound : parchment, col. ill. ; 24 cm."
+      ],
+      "notes": [
+        "Eighteenth-century French binding in the manner of Derôme.",
+        "Leaf [Ia] KL Ianuarius habet dies xxxi; calendar ens on leaf [6b]; leaf [8a]: Initium sancti euangelii secundum Ioannem; leaf [113b]: per omnia secula seculoru[m] Amen.",
+        "Miniature on leaf [79b] dated 1524.",
+        "Ms. written and decorated in Touraine? At one time erroneously attributed to Geoffroy Tory.",
+        "Library of Congress. Lessing J. Rosenwald collection, 14",
+        "Schutzner, S. Medieval and Renaissance manuscript books in the Library of Congress, 52",
+        "Bond, W.H. Supplement to the Census of medieval and Renaissance manuscripts in the United States and Canada, 157",
+        "Ricci, S. de. Census of medieval and Renaissance manuscripts in the United States and Canada, p. 1615, no. 9",
+        "Library of Congress. Lessing J. Rosenwald collection (1954) 10",
+        "Also available in digital form on the Library of Congress Web site.",
+        "In Latin.",
+        "Gift of Lessing J. Rosenwald. Former owners: Paul Girardot de Préfond; Louis Jean Gaignat; Guillaume François Debure; Louis César, duc de La Vallière; William Beckford; F.G.A. Guyot de Villeneuve; Robert Hoe; Cortlandt F. Bishop.",
+        "Conserved; 002256 1976 Library of Congress Conservation Division. For treatment information, contact the Preservation Directorate. https://ask.loc.gov/preservation pda",
+        "Form AACR2: vj46 12-04-91",
+        "LAC knj 2019-09-04 no edits (1 card)",
+        "LAC ael 2022-02-15 update (1 card)",
+        "Formerly identified as Rosenwald ms. no. 10",
+        "LAC ddw 2023-03-14 update (1 card)"
+      ],
+      "subjects": [
+        "Catholic Church--Prayers and devotions",
+        "Books of hours--Texts--Early works to 1800",
+        "Illumination of books and manuscripts, French--Washington (D.C.)",
+        "Manuscripts, Latin (Medieval and modern)--Washington (D.C.)"
+      ],
+      "summary": [
+        "The Book of Hours was a prayer book for the laity that developed in late medieval Europe and that was used for private devotion. These works were often personalized for individual patrons and illuminated with miniature paintings depicting the life of Christ, the Virgin Mary, and individual saints. The text included a calendar of liturgical feast days and a series of prayers to be recited eight times a day, according to established practice. By the early Renaissance period the popularity of the Book of Hours demonstrated the growing interest of the laity in speaking directly with God and the saints, rather than exclusively through the church and the ordained clergy. This manuscript Book of Hours from early 16th century France was written on vellum skin and includes 16 large and 26 small miniature paintings highlighted in gold and painted with rich primary colors. It is embellished with headings and paragraph marks in blue and red ink, and is written in delicate Roman letters of the highest quality. Both the text and the illuminations are ascribed to the Parisian workshop of Geoffroy Tory. World Digital Library.",
+        "This superb French Book of Hours, written in a fine roman script on 113 leaves of pure white vellum, has been attributed to the French miniaturist, calligrapher, and printer, Geoffroy Tory. The manuscript contains sixteen full page miniatures, twenty-six small miniatures of the evangelists and saints, and sixteen illuminated borders. The date 1524 appears in a shield located in the gold border surrounding one of the large miniatures, and it has been assumed that the volume was executed in that year. The large miniatures are brilliantly colored and filled with a wealth of detail and the landscapes and interiors are delicately executed. Former owners of this distinguished manuscript include Girardot de Préfond, Duc de la Vallière, William Beckford, Robert Hoe, and Cortland F. Bishop."
+      ],
+      "title": "[Book of hours]"
+    },
+    "language": [
+      "latin"
+    ],
+    "languages": [
+      {
+        "latin": "https://www.loc.gov/search/?fa=language:latin&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "50041712",
+    "location": [
+      "washington d.c."
+    ],
+    "locations": [
+      {
+        "washington d.c.": "https://www.loc.gov/search/?fa=location:washington+d.c.&fo=json"
+      }
+    ],
+    "medium": [
+      "113 leaves (23 lines (calendar 33 lines)), bound : parchment, col. ill. ; 24 cm."
+    ],
+    "mime_type": [
+      "image/jpeg",
+      "application/pdf",
+      "image/jp2"
+    ],
+    "notes": [
+      "Eighteenth-century French binding in the manner of Derôme.",
+      "Leaf [Ia] KL Ianuarius habet dies xxxi; calendar ens on leaf [6b]; leaf [8a]: Initium sancti euangelii secundum Ioannem; leaf [113b]: per omnia secula seculoru[m] Amen.",
+      "Miniature on leaf [79b] dated 1524.",
+      "Ms. written and decorated in Touraine? At one time erroneously attributed to Geoffroy Tory.",
+      "Library of Congress. Lessing J. Rosenwald collection, 14",
+      "Schutzner, S. Medieval and Renaissance manuscript books in the Library of Congress, 52",
+      "Bond, W.H. Supplement to the Census of medieval and Renaissance manuscripts in the United States and Canada, 157",
+      "Ricci, S. de. Census of medieval and Renaissance manuscripts in the United States and Canada, p. 1615, no. 9",
+      "Library of Congress. Lessing J. Rosenwald collection (1954) 10",
+      "In Latin.",
+      "Gift of Lessing J. Rosenwald. Former owners: Paul Girardot de Préfond; Louis Jean Gaignat; Guillaume François Debure; Louis César, duc de La Vallière; William Beckford; F.G.A. Guyot de Villeneuve; Robert Hoe; Cortlandt F. Bishop.",
+      "Conserved; 002256 1976 Library of Congress Conservation Division. For treatment information, contact the Preservation Directorate. https://ask.loc.gov/preservation pda",
+      "Form AACR2: vj46 12-04-91",
+      "LAC knj 2019-09-04 no edits (1 card)",
+      "LAC ael 2022-02-15 update (1 card)",
+      "Formerly identified as Rosenwald ms. no. 10",
+      "LAC ddw 2023-03-14 update (1 card)"
+    ],
+    "number": [
+      "2026-08-17t15:04:19.700000",
+      "http://www.loc.gov/resource/rbc0001.2003rosen0014",
+      "50041712"
+    ],
+    "number_former_id": [
+      "http://www.loc.gov/resource/rbc0001.2003rosen0014"
+    ],
+    "number_lccn": [
+      "50041712"
+    ],
+    "number_source_modified": [
+      "2026-08-17t15:04:19.700000"
+    ],
+    "online_format": [
+      "image",
+      "pdf"
+    ],
+    "original_format": [
+      "book"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/50041712/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/50041712/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/50041712/dc"
+      }
+    ],
+    "partof": [
+      {
+        "count": 2838,
+        "title": "lessing j. rosenwald collection",
+        "url": "https://www.loc.gov/collections/lessing-j-rosenwald/?fo=json"
+      },
+      {
+        "count": 6513,
+        "title": "rare book selections",
+        "url": "https://www.loc.gov/collections/rare-book-selections/?fo=json"
+      },
+      {
+        "count": 20945,
+        "title": "world digital library",
+        "url": "https://www.loc.gov/collections/world-digital-library/?fo=json"
+      },
+      {
+        "count": 29927,
+        "title": "rare book and special collections division",
+        "url": "https://www.loc.gov/search/?fa=partof:rare+book+and+special+collections+division&fo=json"
+      },
+      {
+        "count": 1902686,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "resources": [
+      {
+        "files": 125,
+        "former_urls": 1,
+        "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2003rosen0014:014/full/pct:12.5/0/default.jpg",
+        "paprika": [
+          "path",
+          "version",
+          "type",
+          "schema_version"
+        ],
+        "pdf": "https://tile.loc.gov/storage-services/public/rbc/2003rosen0014/2003rosen0014.pdf",
+        "representative_index": 13,
+        "url": "https://www.loc.gov/resource/rbc.2003rosen0014/"
+      }
+    ],
+    "rights": [
+      "<p>The Library of Congress is not aware of any U.S. copyright or any other restrictions in the documents in this collection. However, some of the content may be protected by the U.S. Copyright Law (Title 17, U.S.C.) and/or by the copyright or neighboring-rights laws of other nations. Additionally, the reproduction of some materials may be restricted by privacy and/or publicity rights. The determination of the status of an item ultimately rests with the person desiring to reproduce or use the item.</p>\r\n<p>Transmission or reproduction of protected items beyond that allowed by fair use requires the written permission of the copyright owners.</p>\r\n<p>Credit Line: Library of Congress, Rare Book and Special Collections Division</p>\r\n<h2>Availability of Reproductions</h2>\r\n<p>To inquire about copies of Rare Book and Special Collections Division items, contact the <a href=\"https://www.loc.gov/duplicationservices/\">Photoduplication Service</a> (telephone: 202-707-5640). Orders are accepted by mail and by fax.</p>\r\n<p>The Photoduplication Service estimates that it takes 3-6 weeks to complete an order.</p>\r\n<h2>For Further Information</h2>\r\n<p>If you have comments or additional questions, please <a href=\"https://www.loc.gov/rr/rarebook/contact.html\">contact us</a>.</p>\r\n"
+    ],
+    "score": 15.978855,
+    "shard": "08",
+    "shelf_id": "Rosenwald 14 BX2080 .A2 1524",
+    "site": [
+      "catalog"
+    ],
+    "source_modified": "2000-01-01T12:00:00Z",
+    "subject": [
+      "catholic church",
+      "prayers and devotions",
+      "books of hours",
+      "devotional literature",
+      "washington (d.c.)",
+      "prayers",
+      "texts",
+      "manuscripts, latin (medieval and modern)",
+      "illumination of books and manuscripts, french",
+      "early works to 1800"
+    ],
+    "subject_headings": [
+      "Catholic Church--Prayers and devotions",
+      "Books of hours--Texts--Early works to 1800",
+      "Illumination of books and manuscripts, French--Washington (D.C.)",
+      "Manuscripts, Latin (Medieval and modern)--Washington (D.C.)"
+    ],
+    "subjects": [
+      {
+        "books of hours": "https://www.loc.gov/search/?fa=subject:books+of+hours&fo=json"
+      },
+      {
+        "catholic church": "https://www.loc.gov/search/?fa=subject:catholic+church&fo=json"
+      },
+      {
+        "devotional literature": "https://www.loc.gov/search/?fa=subject:devotional+literature&fo=json"
+      },
+      {
+        "early works to 1800": "https://www.loc.gov/search/?fa=subject:early+works+to+1800&fo=json"
+      },
+      {
+        "illumination of books and manuscripts, french": "https://www.loc.gov/search/?fa=subject:illumination+of+books+and+manuscripts,+french&fo=json"
+      },
+      {
+        "manuscripts, latin (medieval and modern)": "https://www.loc.gov/search/?fa=subject:manuscripts,+latin+%28medieval+and+modern%29&fo=json"
+      },
+      {
+        "prayers": "https://www.loc.gov/search/?fa=subject:prayers&fo=json"
+      },
+      {
+        "prayers and devotions": "https://www.loc.gov/search/?fa=subject:prayers+and+devotions&fo=json"
+      },
+      {
+        "texts": "https://www.loc.gov/search/?fa=subject:texts&fo=json"
+      },
+      {
+        "washington (d.c.)": "https://www.loc.gov/search/?fa=subject:washington+%28d.c.%29&fo=json"
+      }
+    ],
+    "summary": [
+      "The Book of Hours was a prayer book for the laity that developed in late medieval Europe and that was used for private devotion. These works were often personalized for individual patrons and illuminated with miniature paintings depicting the life of Christ, the Virgin Mary, and individual saints. The text included a calendar of liturgical feast days and a series of prayers to be recited eight times a day, according to established practice. By the early Renaissance period the popularity of the Book of Hours demonstrated the growing interest of the laity in speaking directly with God and the saints, rather than exclusively through the church and the ordained clergy. This manuscript Book of Hours from early 16th century France was written on vellum skin and includes 16 large and 26 small miniature paintings highlighted in gold and painted with rich primary colors. It is embellished with headings and paragraph marks in blue and red ink, and is written in delicate Roman letters of the highest quality. Both the text and the illuminations are ascribed to the Parisian workshop of Geoffroy Tory. World Digital Library.",
+      "This superb French Book of Hours, written in a fine roman script on 113 leaves of pure white vellum, has been attributed to the French miniaturist, calligrapher, and printer, Geoffroy Tory. The manuscript contains sixteen full page miniatures, twenty-six small miniatures of the evangelists and saints, and sixteen illuminated borders. The date 1524 appears in a shield located in the gold border surrounding one of the large miniatures, and it has been assumed that the volume was executed in that year. The large miniatures are brilliantly colored and filled with a wealth of detail and the landscapes and interiors are delicately executed. Former owners of this distinguished manuscript include Girardot de Préfond, Duc de la Vallière, William Beckford, Robert Hoe, and Cortland F. Bishop."
+    ],
+    "timestamp": "2026-08-19T09:18:20.328Z",
+    "title": "[Book of hours]",
+    "type": [
+      "text"
+    ],
+    "url": "https://www.loc.gov/item/50041712/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/50041711",
+        "http://www.loc.gov/item/50041711/",
+        "https://search.catalog.loc.gov/instances/2ff5349d-6eb8-532a-b13f-8361da6e5962",
+        "http://www.loc.gov/resource/rbc.2023rosen0012/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.0012"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "catholic church",
+        "lessing j. rosenwald collection (library of congress)",
+        "fourier, pierre",
+        "lallemant, jean",
+        "thiard de bissy, henri de",
+        "holford, robert stayner",
+        "goldschmidt, e. ph. (ernst philip)",
+        "holford, george lindsay"
+      ],
+      "date": "1520",
+      "dates": [
+        "1520"
+      ],
+      "description": [
+        "Ms. Written and decorated in France (Touraine?). Library of Congress. Lessing J. Rosenwald collection, 12 Schutzner, S. Medieval and Renaissance manuscript books in the Library of Congress, 53 Bond, W.H. Supplement to the Census of medieval and Renaissance manuscripts in the United States and Canada, p. 123, no. 156 Ricci, S. de. Census of medieval and Renaissance manuscripts in the United States and Canada, p. 665, no. 1 Library of Congress. Lessing J. Rosenwald collection (1954), 8 Also available in digital form on the Library of Congress Web site. In Latin. LC copy: Gift of Lessing J. Rosenwald. Former owners: Jean Lallemant (for whom the book was made); Pierre Fourier; Henri Thiard de Bissy; George Charles Vernon; Robert S. Holford; Sir George Holford; E.P. Goldschmidt. Form AACR2: vj46 12-04-91 LAC knj 2019-09-04 no edits (2 cards) Formerly identified as Rosenwald ms. no. 11 LAC ddw 2023-03-14 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-10-07T12:42:53.562Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-03",
+        "catalog",
+        "rbc/scd",
+        "main-catalog-split-03",
+        "rare-book-scan-on-demand-new"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/50041711/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0012:0008/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0012:0008/full/pct:12.5/0/default.jpg#h=283&w=188",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0012:0008/full/pct:25.0/0/default.jpg#h=567&w=377",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0012:0008/full/pct:50.0/0/default.jpg#h=1135&w=755",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0012:0008/full/pct:100.0/0/default.jpg#h=2271&w=1511"
+      ],
+      "index": 26,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "washington d.c."
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2023rosen0012",
+        "50041711",
+        "2026-09-18t11:22:41.800000"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Rosenwald cited title: Horae Beatae Mariae Virginis ad usum Bituricensem"
+      ],
+      "partof": [
+        "catalog",
+        "lessing j. rosenwald collection",
+        "rare book and special collections division",
+        "rare book selections"
+      ],
+      "score": 59.509842,
+      "shelf_id": "Rosenwald 12 BX2080 .A2 1520",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "catholic church",
+        "prayers and devotions",
+        "books of hours",
+        "devotional literature",
+        "washington (d.c.)",
+        "prayers",
+        "texts",
+        "manuscripts, latin (medieval and modern)",
+        "illumination of books and manuscripts, french",
+        "early works to 1800"
+      ],
+      "timestamp": "2026-10-07T13:01:15.101Z",
+      "title": "[Book of hours : use of Bourges]",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/50041711/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/65058830",
+        "http://www.loc.gov/item/65058830/",
+        "https://search.catalog.loc.gov/instances/f1dea2e7-ec1f-5d89-9c00-55a57bfb1c44",
+        "http://www.loc.gov/resource/rbc.2023rosen0009/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.0009"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lessing j. rosenwald collection (library of congress)",
+        "catholic church",
+        "firmin-didot, ambroise"
+      ],
+      "date": "1500",
+      "dates": [
+        "1500"
+      ],
+      "description": [
+        "Ms. Written and decorated in Flanders (?) at the beginning of the 16th cent.? Leaves 20, 61-62, 86, and 136 blank. Leaf following 121 wanting, with text loss. Library of Congress. Lessing J. Rosenwald collection, 9 Schutzner, S. Medieval and Renaissance manuscript books in the Library of Congress, 51 Bond, W.H. Supplement to the Census of medieval and Renaissance manuscripts in the United States and Canada, p. 441, no. 2 In Latin. Gift of Lessing J. Rosenwald. Formerly owned by Ambroise Firmin-Didot. Form AACR2: vj46 12-04-91 Formerly identified as Rosenwald ms. no. 29 LAC ddw 2023-03-14 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-10-07T12:42:16.361Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-03",
+        "catalog",
+        "rbc/scd",
+        "main-catalog-split-03",
+        "rare-book-scan-on-demand-new"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/65058830/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0009:0002/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0009:0002/full/pct:12.5/0/default.jpg#h=323&w=235",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0009:0002/full/pct:25.0/0/default.jpg#h=646&w=471",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0009:0002/full/pct:50.0/0/default.jpg#h=1293&w=943",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0009:0002/full/pct:100.0/0/default.jpg#h=2586&w=1887"
+      ],
+      "index": 27,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "washington d.c."
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "65058830",
+        "http://www.loc.gov/resource/rbc0001.2023rosen0009",
+        "2026-09-18t11:22:38.200000"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "catalog",
+        "lessing j. rosenwald collection",
+        "rare book and special collections division",
+        "rare book selections"
+      ],
+      "score": 52.674606,
+      "shelf_id": "Rosenwald 9 BX2080 .A2 1500b",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "catholic church",
+        "prayers and devotions",
+        "books of hours",
+        "illumination of books and manuscripts, flemish",
+        "devotional literature",
+        "washington (d.c.)",
+        "prayers",
+        "texts",
+        "manuscripts, latin (medieval and modern)",
+        "early works to 1800"
+      ],
+      "timestamp": "2026-10-07T13:01:15.101Z",
+      "title": "[Book of hours]",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/65058830/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/91201134",
+        "http://www.loc.gov/item/91201134/",
+        "https://search.catalog.loc.gov/instances/ea24ddc7-dd9c-5d84-ac3b-f1bd625781f4",
+        "https://hdl.loc.gov/loc.rbc/MedievalRen.01134",
+        "http://www.loc.gov/resource/rbc0001.2022medren01134/",
+        "https://hdl.loc.gov/loc.rbc/MedievalRen.59878",
+        "http://www.loc.gov/resource/rbc0001.2022medren59878/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "catholic church"
+      ],
+      "date": "1400",
+      "dates": [
+        "1400"
+      ],
+      "description": [
+        "Ms. Written probably at Paris early in the 15th cent. In Latin (excepting some Middle French texts on final leaves) Gift of Thomas J. Shahan. Former owners' inscriptions on endleaves: Donon (1613); Dumet (ca. 1810) Imperfect: Lacks several leaves, including some text and probably a series of traditional illustrations. Library of Congress.  Medieval and Renaissance ms. bks., 55 Ricci, S. de.  Medieval and Renaissance mss., p. 210, no. 56 Ricci, S. de.  Medieval and Renaissance mss. (suppl.), p. 118, no. 34 Cataloged as a manuscript. vj46 10-01-91"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-01-24T20:36:15.490Z",
+      "group": [
+        "catalog-split-05",
+        "catalog",
+        "rbc/scd",
+        "main-catalog-split-05",
+        "rare-book-scan-on-demand-new"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/91201134/",
+      "image_url": [],
+      "index": 28,
+      "language": [
+        "french, middle (ca.1400-1600)",
+        "latin"
+      ],
+      "location": [
+        "washington d.c."
+      ],
+      "number": [
+        "2026-01-15t14:29:48.600000",
+        "91201134"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "catalog",
+        "rare book and special collections division",
+        "rare book selections"
+      ],
+      "score": 49.11765,
+      "shelf_id": "BX2080 .A2 1400c",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "catholic church",
+        "prayers and devotions",
+        "books of hours",
+        "devotional literature",
+        "washington (d.c.)",
+        "prayers",
+        "texts",
+        "manuscripts, latin (medieval and modern)",
+        "early works to 1800"
+      ],
+      "timestamp": "2026-01-24T21:36:06.961Z",
+      "title": "[Book of hours]",
+      "type": [
+        "text"
+      ],
+      "url": "//lccn.loc.gov/91201134"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/91220179",
+        "http://www.loc.gov/item/91220179/",
+        "https://search.catalog.loc.gov/instances/427b313b-fcdd-5402-bfb8-4c364bf02a5a",
+        "https://hdl.loc.gov/loc.rbc/MedievalRen.2021659880",
+        "http://www.loc.gov/resource/rbc0001.2023medren20179/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "catholic church"
+      ],
+      "date": "1500",
+      "dates": [
+        "1500"
+      ],
+      "description": [
+        "Ms. Fragments of a Latin book of hours written in the Netherlands about l500, with mainly German additions written in Cologne in the 17th cent. The additions include Latin liturgical texts with music (leaves 145a-150a). Former owners: a community (or member of a community) of women at or near the church of Sankt Maria im Capitol in Cologne; Geheim-Justizrat Barnheim; Rev. Edwin A. Dalrymple. Library of Congress.  Medieval and Renaissance ms. bks., 64 Ricci, S. de.  Medieval and Renaissance mss., p. 230, no. 108 Ricci, S. de.  Medieval and Renaissance mss. (suppl.), p. 119, no. 80"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-01-24T20:37:41.439Z",
+      "group": [
+        "catalog-split-15",
+        "catalog",
+        "rbc/scd",
+        "main-catalog-split-15",
+        "rare-book-scan-on-demand-new"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/91220179/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:rbc:rbc0001:2023:2023medren20179:0001/full/pct:25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:rbc:rbc0001:2023:2023medren20179:0001/full/pct:25/0/default.jpg#h=427&w=345",
+        "https://tile.loc.gov/image-services/iiif/service:rbc:rbc0001:2023:2023medren20179:0001/full/pct:50/0/default.jpg#h=855&w=691",
+        "https://tile.loc.gov/image-services/iiif/service:rbc:rbc0001:2023:2023medren20179:0001/full/pct:100/0/default.jpg#h=1711&w=1383"
+      ],
+      "index": 29,
+      "language": [
+        "latin",
+        "german"
+      ],
+      "location": [
+        "washington d.c."
+      ],
+      "mime_type": [
+        "application/pdf",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "91220179",
+        "2026-01-15t21:58:59.500000"
+      ],
+      "online_format": [
+        "pdf",
+        "image"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "catalog",
+        "rare book and special collections division",
+        "rare book selections"
+      ],
+      "score": 49.11765,
+      "shelf_id": "BX2080 .A2 1500d",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "catholic church",
+        "prayers and devotions",
+        "books of hours",
+        "devotional literature",
+        "washington (d.c.)",
+        "prayers",
+        "texts",
+        "manuscripts, latin (medieval and modern)",
+        "illumination of books and manuscripts, dutch",
+        "manuscripts, german",
+        "early works to 1800"
+      ],
+      "timestamp": "2026-01-24T21:36:06.961Z",
+      "title": "[Book of hours : fragments]",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/91220179/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/91201623",
+        "http://www.loc.gov/item/91201623/",
+        "https://hdl.loc.gov/loc.rbc/MedievalRen.01623",
+        "http://www.loc.gov/resource/MedievalRen.01623/",
+        "http://www.loc.gov/resource/rbc0001.2023medren01623/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "catholic church",
+        "boucicaut master"
+      ],
+      "date": "1420",
+      "dates": [
+        "1420"
+      ],
+      "description": [
+        "Ms. written in Paris for a personage named Philippus. In Latin; calendar and most rubrics in French. Five large miniatures have been attributed to the workshop or to a follower of the Boucicaut Master. Purchased from J.M. Winkler, Baltimore, 1922. Formerly purchased at Charleston, S.C., in 1807 by Robert Gilmor, Jr., of Baltimore. Imperfect: One or more leaves following the leaves numbered in modern pencil 51, 54, 58, 73, 118 and 212 wanting, with a loss of text and illustration. Library of Congress.  Medieval and Renaissance ms. bks., 56 Ricci, S. de.  Medieval and Renaissance mss., p. 235, no. 120 Ricci, S. de.  Medieval and Renaissance mss. (suppl.), p. 120, no. 92 Cataloged as a manuscript. vj46 10-02-91"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-08-12T14:14:03.924Z",
+      "group": [
+        "rbc/scd",
+        "catalog-split-08",
+        "catalog",
+        "rare-book-scan-on-demand-new",
+        "main-catalog-split-08",
+        "main-catalog"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/91201623/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:rbc:rbc0001:2023:2023medren01623:0001/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:rbc:rbc0001:2023:2023medren01623:0001/full/pct:12.5/0/default.jpg#h=282&w=106",
+        "https://tile.loc.gov/image-services/iiif/service:rbc:rbc0001:2023:2023medren01623:0001/full/pct:25/0/default.jpg#h=565&w=212",
+        "https://tile.loc.gov/image-services/iiif/service:rbc:rbc0001:2023:2023medren01623:0001/full/pct:50/0/default.jpg#h=1130&w=425",
+        "https://tile.loc.gov/image-services/iiif/service:rbc:rbc0001:2023:2023medren01623:0001/full/pct:100/0/default.jpg#h=2260&w=850"
+      ],
+      "index": 30,
+      "language": [
+        "french, middle (ca.1400-1600)",
+        "latin"
+      ],
+      "location": [
+        "washington d.c."
+      ],
+      "mime_type": [
+        "application/pdf",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "91201623",
+        "2023-08-07t16:09:36"
+      ],
+      "online_format": [
+        "pdf",
+        "image"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "catalog",
+        "rare book and special collections division",
+        "rare book selections"
+      ],
+      "score": 44.685143,
+      "shelf_id": "BX2080 .A2 1420",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "catholic church",
+        "prayers and devotions",
+        "books of hours",
+        "active 15th century",
+        "washington (d.c.)",
+        "texts",
+        "manuscripts, latin (medieval and modern)",
+        "illumination of books and manuscripts, french",
+        "early works to 1800",
+        "boucicaut master"
+      ],
+      "timestamp": "2023-08-12T14:16:42.565Z",
+      "title": "[Book of hours]",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/91201623/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/91201901",
+        "http://www.loc.gov/item/91201901/",
+        "https://hdl.loc.gov/loc.rbc/MedievalRen.01901",
+        "http://www.loc.gov/resource/MedievalRen.01901/",
+        "http://www.loc.gov/resource/rbc0001.2023medren01901/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "catholic church"
+      ],
+      "date": "1400",
+      "dates": [
+        "1400"
+      ],
+      "description": [
+        "Ms. Written in France in the 15th cent. (at Tours? ca. 1470-1480?) In Latin. Previous owners: M.O. Huff (?); Miss Susan Minns, of Boston. Purchase, 1922. Library of Congress.  Medieval and Renaissance ms. bks., 57 Ricci, S. de.  Medieval and Renaissance mss., p. 235, no. 121 Ricci, S. de.  Medieval and Renaissance mss. (suppl.), p. 120, no. 93 Cataloged as a manuscript. vj46 10-02-91"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-08-12T14:14:03.924Z",
+      "group": [
+        "rbc/scd",
+        "catalog-split-07",
+        "catalog",
+        "rare-book-scan-on-demand-new",
+        "main-catalog-split-07",
+        "main-catalog"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/91201901/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:rbc:rbc0001:2023:2023medren01901:0001/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:rbc:rbc0001:2023:2023medren01901:0001/full/pct:12.5/0/default.jpg#h=420&w=106",
+        "https://tile.loc.gov/image-services/iiif/service:rbc:rbc0001:2023:2023medren01901:0001/full/pct:25/0/default.jpg#h=841&w=213",
+        "https://tile.loc.gov/image-services/iiif/service:rbc:rbc0001:2023:2023medren01901:0001/full/pct:50/0/default.jpg#h=1682&w=426",
+        "https://tile.loc.gov/image-services/iiif/service:rbc:rbc0001:2023:2023medren01901:0001/full/pct:100/0/default.jpg#h=3364&w=853"
+      ],
+      "index": 31,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "washington d.c."
+      ],
+      "mime_type": [
+        "application/pdf",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2023-08-07t14:34:58",
+        "91201901"
+      ],
+      "online_format": [
+        "pdf",
+        "image"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "catalog",
+        "rare book and special collections division",
+        "rare book selections"
+      ],
+      "score": 44.685143,
+      "shelf_id": "BX2080 .A2 1400b",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "catholic church",
+        "prayers and devotions",
+        "books of hours",
+        "washington (d.c.)",
+        "texts",
+        "manuscripts, latin (medieval and modern)",
+        "illumination of books and manuscripts, french",
+        "early works to 1800"
+      ],
+      "timestamp": "2023-08-12T14:16:42.565Z",
+      "title": "[Book of hours]",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/91201901/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "paprika-rbc",
+      "catalog-split-04",
+      "catalog",
+      "main-catalog-split-04",
+      "catalog-split-03",
+      "rbc/scd",
+      "main-catalog-split-03",
+      "rare-book-scan-on-demand-new",
+      "catalog-split-05",
+      "main-catalog-split-05",
+      "catalog-split-15",
+      "main-catalog-split-15",
+      "catalog-split-08",
+      "main-catalog-split-08",
+      "main-catalog",
+      "catalog-split-07",
+      "main-catalog-split-07",
+      "catalog-split-13",
+      "main-catalog-split-13",
+      "catalog-split-12",
+      "main-catalog-split-12",
+      "amed/plmp",
+      "catalog-split-11",
+      "paprika-amed",
+      "persian-language-rare-materials",
+      "main-catalog-split-11"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "rbc.2003rosen0014",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 3.6369574069976807,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/rbc.2003rosen0014/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json&sp=26",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ],
+      "sp": [
+        "26"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/rbc.2003rosen0014/?fo=json&sp=26",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": 26,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1796498431.6557589,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": "2521",
+      "info": "https://tile.loc.gov/image-services/iiif/public:rbc:2003rosen0014:026/info.json",
+      "levels": "6",
+      "mimetype": "image/jp2",
+      "other_name": "026.jp2",
+      "segment_title": "",
+      "size": 1322445,
+      "url": "https://tile.loc.gov/storage-services/public/rbc/2003rosen0014/026.jp2",
+      "width": "3500"
+    },
+    {
+      "height": 2521,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2003rosen0014:026/full/pct:100.0/0/default.jpg",
+      "width": 3500
+    },
+    {
+      "height": 1260,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2003rosen0014:026/full/pct:50.0/0/default.jpg",
+      "width": 1750
+    },
+    {
+      "height": 630,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2003rosen0014:026/full/pct:25.0/0/default.jpg",
+      "width": 875
+    },
+    {
+      "height": 315,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2003rosen0014:026/full/pct:12.5/0/default.jpg",
+      "width": 437
+    }
+  ],
+  "pagination": {
+    "current": 26,
+    "first": "https://www.loc.gov/resource/rbc.2003rosen0014/?fo=json&sp=1",
+    "from": 26,
+    "last": "https://www.loc.gov/resource/rbc.2003rosen0014/?fo=json&sp=28",
+    "next": "https://www.loc.gov/resource/rbc.2003rosen0014/?fo=json&sp=27",
+    "of": 125,
+    "page_list": [
+      {
+        "number": 1,
+        "url": "https://www.loc.gov/resource/rbc.2003rosen0014/?fo=json&sp=1"
+      },
+      {
+        "number": "...",
+        "url": "https://www.loc.gov/resource/rbc.2003rosen0014/?fo=json&sp=23"
+      },
+      {
+        "number": 24,
+        "url": "https://www.loc.gov/resource/rbc.2003rosen0014/?fo=json&sp=24"
+      },
+      {
+        "number": 25,
+        "url": "https://www.loc.gov/resource/rbc.2003rosen0014/?fo=json&sp=25"
+      },
+      {
+        "number": 26,
+        "url": null
+      },
+      {
+        "number": 27,
+        "url": "https://www.loc.gov/resource/rbc.2003rosen0014/?fo=json&sp=27"
+      },
+      {
+        "number": 28,
+        "url": "https://www.loc.gov/resource/rbc.2003rosen0014/?fo=json&sp=28"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": "https://www.loc.gov/resource/rbc.2003rosen0014/?fo=json&sp=25",
+    "results": "26 - 26",
+    "to": 26,
+    "total": 125
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/74206953",
+        "http://www.loc.gov/item/74206953/",
+        "https://search.catalog.loc.gov/instances/65021c7f-2ce0-5708-b42e-41f017ff3264",
+        "http://www.loc.gov/resource/rbc.2023rosen0015/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.0015"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lessing j. rosenwald collection (library of congress)",
+        "catholic church"
+      ],
+      "date": "1500",
+      "dates": [
+        "1500"
+      ],
+      "description": [
+        "Ms. Written and decorated in central France in the 1st half of the 16th cent. For detailed description see Medieval and renaissance manuscript books in the Library of Congress, by Svato Schutzner. Library of Congress. Lessing J. Rosenwald collection, 15 Schutzner, S. Medieval and Renaissance manuscript books in the Library of Congress, 54 Also available in digital form on the Library of Congress Web site. In Latin. 16th-cent. additions in French (leaves 173-181). LC copy: Gift of Lessing J. Rosenwald. Former owners: Mrs. Philip S. Collins; James S. Collins. Form AACR2: vj46 12-04-91 Formerly identified as Rosenwald ms. no. 33 LAC ddw 2023-03-14 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-10-07T12:40:56.997Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-04",
+        "catalog",
+        "rbc/scd",
+        "main-catalog-split-04",
+        "rare-book-scan-on-demand-new"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/74206953/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0015:0014/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0015:0014/full/pct:12.5/0/default.jpg#h=309&w=200",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0015:0014/full/pct:25.0/0/default.jpg#h=619&w=400",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0015:0014/full/pct:50.0/0/default.jpg#h=1239&w=801",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0015:0014/full/pct:100.0/0/default.jpg#h=2478&w=1602"
+      ],
+      "index": 26,
+      "language": [
+        "latin",
+        "french"
+      ],
+      "location": [
+        "washington d.c."
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2026-09-18t11:22:42.100000",
+        "http://www.loc.gov/resource/rbc0001.2023rosen0015",
+        "74206953"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "catalog",
+        "lessing j. rosenwald collection",
+        "rare book and special collections division",
+        "rare book selections"
+      ],
+      "score": 59.509842,
+      "shelf_id": "BX2080 .A2 1500c Rosenwald 15",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "catholic church",
+        "prayers and devotions",
+        "books of hours",
+        "devotional literature",
+        "washington (d.c.)",
+        "prayers",
+        "texts",
+        "manuscripts, latin (medieval and modern)",
+        "illumination of books and manuscripts, french",
+        "early works to 1800"
+      ],
+      "timestamp": "2026-10-07T13:01:44.670Z",
+      "title": "[Book of hours]",
+      "type": [
+        "manuscript"
+      ],
+      "url": "https://www.loc.gov/item/74206953/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/89213240",
+        "http://www.loc.gov/item/89213240/",
+        "https://search.catalog.loc.gov/instances/7aef3351-0fc0-529e-a311-610bc4ebb669",
+        "http://www.loc.gov/resource/rbc.2023rosen13240/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.13240"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "catholic church",
+        "rosenwald, edith goodkind"
+      ],
+      "date": "1340",
+      "dates": [
+        "1340"
+      ],
+      "description": [
+        "Ms., very probably of Parisian manufacture. In Latin. Title from spine of ca. 1800 binding. The book is in a slipcase lettered: Livre d'heures de la reine Jeanne de Naples. The slipcased book is in a case (15 x 7 x 4 cm.) with separate compartment for a magnifying glass. Lettered on case: To Edith from Lessing August 9, 1951. For detailed description see Schutzner. Schutzner, S. Medieval and Renaissance manuscript books in the Library of Congress, 45 Also available in digital form on the Library of Congress Web site. LC copy: Source: Gift of Edith G. Rosenwald, 1981. LAC ddw 2023-03-14 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-10-07T12:44:44.529Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-13",
+        "catalog",
+        "rbc/scd",
+        "main-catalog-split-13",
+        "rare-book-scan-on-demand-new"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/89213240/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen13240:0007/full/pct:25.0/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen13240:0007/full/pct:25.0/0/default.jpg#h=311&w=246",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen13240:0007/full/pct:50.0/0/default.jpg#h=623&w=493",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen13240:0007/full/pct:100.0/0/default.jpg#h=1247&w=987"
+      ],
+      "index": 27,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "paris",
+        "washington d.c.",
+        "france"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2026-09-18t11:22:43.400000",
+        "89213240",
+        "http://www.loc.gov/resource/rbc0001.2023rosen13240"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "catalog",
+        "lessing j. rosenwald collection",
+        "rare book and special collections division",
+        "rare book selections"
+      ],
+      "score": 50.504807,
+      "shelf_id": "Rosenwald A BX2080.A3 B66 1340",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "catholic church",
+        "prayers and devotions",
+        "books of hours",
+        "devotional literature",
+        "washington (d.c.)",
+        "prayers",
+        "texts",
+        "manuscripts, latin (medieval and modern)",
+        "france",
+        "paris",
+        "miniature books",
+        "early works to 1800",
+        "specimens",
+        "illumination of books and manuscripts, medieval"
+      ],
+      "timestamp": "2026-10-07T13:46:58.860Z",
+      "title": "Livre d'heures",
+      "type": [
+        "manuscript"
+      ],
+      "url": "https://www.loc.gov/item/89213240/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/62055622",
+        "http://www.loc.gov/item/62055622/",
+        "https://hdl.loc.gov/loc.rbc/MedievalRen.55622",
+        "http://www.loc.gov/resource/rbc0001.2023medren55622/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "catholic church"
+      ],
+      "date": "1400",
+      "dates": [
+        "1400"
+      ],
+      "description": [
+        "Ms. Written in the Netherlands. In Dutch. Former owners: Cornelia Theresa van Langhe?; Hermann and Clara Collitz. Bequest of Clara H. Collitz, 1947. For detailed description see Medieval and renaissance manuscript books in the Library of Congress, by Svato Schutzner. Library of Congress. Medieval and renaissance manuscript books in the Library of Congress, 63 De Ricci, p. 857, no. 4"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2024-03-08T14:07:04.574Z",
+      "group": [
+        "rbc/scd",
+        "rare-book-scan-on-demand-new"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/62055622/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:rbc:rbc0001:2023:2023medren55622:0001/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:rbc:rbc0001:2023:2023medren55622:0001/full/pct:12.5/0/default.jpg#h=334&w=91",
+        "https://tile.loc.gov/image-services/iiif/service:rbc:rbc0001:2023:2023medren55622:0001/full/pct:25/0/default.jpg#h=668&w=182",
+        "https://tile.loc.gov/image-services/iiif/service:rbc:rbc0001:2023:2023medren55622:0001/full/pct:50/0/default.jpg#h=1337&w=365",
+        "https://tile.loc.gov/image-services/iiif/service:rbc:rbc0001:2023:2023medren55622:0001/full/pct:100/0/default.jpg#h=2674&w=730"
+      ],
+      "index": 28,
+      "language": [
+        "flemish",
+        "dutch"
+      ],
+      "location": [
+        "washington d.c."
+      ],
+      "mime_type": [
+        "application/pdf",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2024-03-04t14:15:10",
+        "62055622"
+      ],
+      "online_format": [
+        "pdf",
+        "image"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "catalog",
+        "rare book and special collections division",
+        "rare book selections"
+      ],
+      "score": 32.55739,
+      "shelf_id": "BX2080.A5 F5 1500z",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "catholic church",
+        "prayers and devotions",
+        "books of hours",
+        "manuscripts, dutch",
+        "washington (d.c.)",
+        "texts",
+        "early works to 1800"
+      ],
+      "timestamp": "2024-03-08T15:25:07.054Z",
+      "title": "Die ghetide van Onser Lieuer Vrouwen",
+      "type": [
+        "manuscript"
+      ],
+      "url": "https://www.loc.gov/item/62055622/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/91150805",
+        "http://www.loc.gov/item/91150805/",
+        "https://hdl.loc.gov/loc.rbc/MedievalRen.50805",
+        "http://www.loc.gov/resource/rbc0001.2023medren50805/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "catholic church",
+        "medieval and renaissance manuscripts collection (library of congress)"
+      ],
+      "date": "1400",
+      "dates": [
+        "1400"
+      ],
+      "description": [
+        "Ms. Written in France. Most sections of the text are incomplete. In Latin. Modern binding has spine title: Psalterium. Library of Congress. Medieval and renaissance manuscript books in the Library of Congress, 47 Gift of Mrs. Carley Dawson, 1967."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2024-03-08T14:07:04.574Z",
+      "group": [
+        "rbc/scd",
+        "rare-book-scan-on-demand-new"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/91150805/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:rbc:rbc0001:2023:2023medren50805:0001/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:rbc:rbc0001:2023:2023medren50805:0001/full/pct:12.5/0/default.jpg#h=318&w=83",
+        "https://tile.loc.gov/image-services/iiif/service:rbc:rbc0001:2023:2023medren50805:0001/full/pct:25/0/default.jpg#h=636&w=167",
+        "https://tile.loc.gov/image-services/iiif/service:rbc:rbc0001:2023:2023medren50805:0001/full/pct:50/0/default.jpg#h=1273&w=334",
+        "https://tile.loc.gov/image-services/iiif/service:rbc:rbc0001:2023:2023medren50805:0001/full/pct:100/0/default.jpg#h=2547&w=669"
+      ],
+      "index": 29,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "washington d.c."
+      ],
+      "mime_type": [
+        "application/pdf",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "91150805",
+        "2024-02-12t14:26:49"
+      ],
+      "online_format": [
+        "pdf",
+        "image"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "catalog",
+        "rare book and special collections division",
+        "rare book selections"
+      ],
+      "score": 31.207378,
+      "shelf_id": "BX2080 .A2 1400f",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "catholic church",
+        "prayers and devotions",
+        "books of hours",
+        "washington (d.c.)",
+        "manuscripts, latin (medieval and modern)"
+      ],
+      "timestamp": "2024-03-08T15:25:53.636Z",
+      "title": "[Book of hours : fragments]",
+      "type": [
+        "manuscript"
+      ],
+      "url": "https://www.loc.gov/item/91150805/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/90210592",
+        "http://www.loc.gov/item/90210592/",
+        "https://search.catalog.loc.gov/instances/09e72023-6bf4-58cf-a8bd-727381162794",
+        "http://www.loc.gov/resource/rbc.2017medren10592/",
+        "http://www.loc.gov/resource/rbc.2003man075/",
+        "https://hdl.loc.gov/loc.rbc/man.075",
+        "https://hdl.loc.gov/loc.rbc/MedievalRen.10592.1"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "catholic church",
+        "medieval and renaissance manuscripts collection (library of congress)"
+      ],
+      "date": "1260",
+      "dates": [
+        "1260"
+      ],
+      "description": [
+        "Ms. Written in Paris. The primary contents, written probably in the 3rd quarter of the 13th cent., are on leaves 18-505 (as foliated in modern pencil). Additional matter added closer to 1300 is on leaves 6-15 and 507-562. In Latin. Imperfect: 4 leaves of the calendar (all after Apr. 30) and 4 leaves of the Psalter (4 beginnings of liturgical divisions) wanting. These 8 leaves are not included in the modern foliation. Library of Congress. Medieval and renaissance manuscript books in the Library of Congress, 15 Ricci, S. de. Medieval and Renaissance mss., p. 229, no. 103 Ricci, S. de. Medieval and Renaissance mss. (suppl.), p. 119, no. 75 Also available in digital form on the Library of Congress Web site."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-19T08:47:18.052Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-12",
+        "catalog",
+        "main-catalog-split-12"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/90210592/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2017medren10592:0026/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2017medren10592:0026/full/pct:6.25/0/default.jpg#h=203&w=268",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2017medren10592:0026/full/pct:12.5/0/default.jpg#h=407&w=536",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2017medren10592:0026/full/pct:25.0/0/default.jpg#h=815&w=1072",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2017medren10592:0026/full/pct:50.0/0/default.jpg#h=1630&w=2144",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2017medren10592:0026/full/pct:100.0/0/default.jpg#h=3260&w=4289"
+      ],
+      "index": 30,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "washington d.c."
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "90210592",
+        "http://www.loc.gov/resource/rbc0001.2003man075",
+        "http://www.loc.gov/resource/rbc0001.2017medren10592",
+        "2026-08-17t16:06:23.100000"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "catalog",
+        "manuscript division",
+        "rare book and special collections division",
+        "rare book selections"
+      ],
+      "score": 29.143919,
+      "shelf_id": "BX2000 .A2 1260z",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "liturgy",
+        "catholic church",
+        "washington (d.c.)",
+        "texts",
+        "manuscripts, latin (medieval and modern)",
+        "early works to 1800",
+        "breviaries"
+      ],
+      "timestamp": "2026-08-19T09:35:59.087Z",
+      "title": "[Breviary]",
+      "type": [
+        "manuscript"
+      ],
+      "url": "https://www.loc.gov/item/90210592/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2012498359",
+        "http://www.loc.gov/item/2012498359/",
+        "https://search.catalog.loc.gov/instances/44e9ca25-2015-54fa-8b73-2c1587f0870f",
+        "https://hdl.loc.gov/loc.amed/plmp.m086",
+        "https://hdl.loc.gov/loc.wdl/wdl.11245",
+        "http://www.loc.gov/resource/amed.amedlplmp-m086/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "ibn rustam khān ṣafī qulī"
+      ],
+      "date": "16??",
+      "dates": [
+        "1600"
+      ],
+      "description": [
+        "Shiite prayer book; consists of prayers to be said on the visitation of Caliph ʻAlī ibn Abī Ṭālib's tomb. This manuscript of Durrat al-tāj (The crown jewel) is a Shiite prayer book, consisting of prayers to be said when making a visitation to the tomb of Caliph ʻAlī ibn Abī Ṭālib (circa 601-61). 'Alī ibn Abī Ṭālib is one of the most revered religious and holy figures of Islam. In Iran, he is referred to by the honorary name Amir al-Muʼminin, which translates from Arabic as “Commander of the Faithful” and is used to refer to him in Persian. Written works by 'Alī ibn Abī Ṭālib and sayings attributed to him are sacred to the Shiite faithful, particularly among Persian speakers. The manuscript was probably written in Iran, possibly in the 17th century. The paper is of a thick, cream-colored polished Middle Eastern style, without distinctive chain or laid lines, and no watermark. The text is written in black ink in naskhī script, nine lines on each page, with gold decorations between lines. The borders of the written area are lined with black ink, with profuse decoration outside of the written area. The text is rubricated. The title was added by a later hand. There is no colophon. The binding is referred to as chahargusheh, meaning a frame binding made around a Kashmiri shawl dating from the first half of the 1700s (circa 1740s). World Digital Library."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-07-04T13:47:16.151Z",
+      "group": [
+        "amed/plmp",
+        "catalog-split-11",
+        "catalog",
+        "paprika-amed",
+        "persian-language-rare-materials",
+        "main-catalog-split-11"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2012498359/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m086:0020/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m086:0020/full/pct:6.25/0/default.jpg#h=355&w=226",
+        "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m086:0020/full/pct:12.5/0/default.jpg#h=710&w=453",
+        "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m086:0020/full/pct:25.0/0/default.jpg#h=1420&w=906",
+        "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m086:0020/full/pct:50.0/0/default.jpg#h=2840&w=1812",
+        "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m086:0020/full/pct:100.0/0/default.jpg#h=5681&w=3624"
+      ],
+      "index": 31,
+      "language": [
+        "persian",
+        "arabic"
+      ],
+      "location": [
+        "iran",
+        "washington d.c.",
+        "iraq",
+        "kūfah"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2026-06-15t14:44:38.700000",
+        "2012498359",
+        "http://www.loc.gov/resource/plmp.m086"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "other_title": [
+        "درة التاج"
+      ],
+      "partof": [
+        "persian language rare materials",
+        "persian manuscripts",
+        "catalog",
+        "african and middle eastern division",
+        "selections of prayer materials from africa, the middle east and central asia",
+        "world digital library"
+      ],
+      "score": 25.947588,
+      "shelf_id": "BP193.1 .I25 1600z",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "muslim pilgrims and pilgrimages",
+        "prayers and devotions",
+        "devotional literature",
+        "approximately 600-661",
+        "washington (d.c.)",
+        "prayers",
+        "tomb",
+        "manuscripts, persian",
+        "ʻalī ibn abī ṭālib",
+        "kūfah",
+        "iran",
+        "early works to 1800",
+        "shīʻah",
+        "customs and practices",
+        "iraq",
+        "caliph"
+      ],
+      "timestamp": "2026-07-04T13:48:27.639Z",
+      "title": "Durrat al-tāj",
+      "type": [
+        "manuscript"
+      ],
+      "url": "https://www.loc.gov/item/2012498359/"
+    }
+  ],
+  "resource": {
+    "former_urls": [
+      "https://www.loc.gov/resource/rbc0001.2003rosen0014"
+    ],
+    "iiif_manifest_url": "https://www.loc.gov/resource/rbc.2003rosen0014/manifest.json",
+    "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2003rosen0014:014/full/pct:12.5/0/default.jpg",
+    "paprika": {
+      "path": "/sets/rbc/2003rosen0014",
+      "schema_version": "v1",
+      "type": "image",
+      "version": 3
+    },
+    "pdf": "https://tile.loc.gov/storage-services/public/rbc/2003rosen0014/2003rosen0014.pdf",
+    "representative_index": 13,
+    "segment_count": 125,
+    "url": "https://www.loc.gov/resource/rbc.2003rosen0014/"
+  },
+  "resources": [
+    {
+      "former_urls": [
+        "https://www.loc.gov/resource/rbc0001.2003rosen0014"
+      ],
+      "iiif_manifest_url": "https://www.loc.gov/resource/rbc.2003rosen0014/manifest.json",
+      "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2003rosen0014:014/full/pct:12.5/0/default.jpg",
+      "paprika": {
+        "path": "/sets/rbc/2003rosen0014",
+        "schema_version": "v1",
+        "type": "image",
+        "version": 3
+      },
+      "pdf": "https://tile.loc.gov/storage-services/public/rbc/2003rosen0014/2003rosen0014.pdf",
+      "representative_index": 13,
+      "segment_count": 125,
+      "url": "https://www.loc.gov/resource/rbc.2003rosen0014/"
+    }
+  ],
+  "segments": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/resource/rbc.2003rosen0014/?sp=26"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "catholic church",
+        "bure, guillaume-françois de",
+        "beckford, william",
+        "tory, geoffroy",
+        "lessing j. rosenwald collection (library of congress)",
+        "bishop, cortlandt f. (cortlandt field)",
+        "derôme",
+        "hoe, robert",
+        "guyot de villeneuve, françois gustave adolphe"
+      ],
+      "date": "1524",
+      "dates": [
+        "1524"
+      ],
+      "description": [
+        ""
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-19T09:03:58.634Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-04",
+        "catalog",
+        "main-catalog-split-04"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/resource/rbc.2003rosen0014/?sp=26",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2003rosen0014:026/full/pct:12.5/0/default.jpg#h=315&w=437",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2003rosen0014:026/full/pct:25.0/0/default.jpg#h=630&w=875",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2003rosen0014:026/full/pct:50.0/0/default.jpg#h=1260&w=1750",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2003rosen0014:026/full/pct:100.0/0/default.jpg#h=2521&w=3500"
+      ],
+      "index": 26,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "washington d.c."
+      ],
+      "mime_type": [
+        "image/jp2",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg"
+      ],
+      "number": [
+        "2026-08-17t15:04:19.700000",
+        "50041712",
+        "0000000026"
+      ],
+      "number_lccn": [
+        "50041712"
+      ],
+      "number_page": [
+        "0000000026"
+      ],
+      "number_source_modified": [
+        "2026-08-17t15:04:19.700000"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "rare book and special collections division",
+        "rare book selections",
+        "catalog",
+        "lessing j. rosenwald collection",
+        "world digital library"
+      ],
+      "resources": [
+        {
+          "files": 1,
+          "url": "https://www.loc.gov/resource/rbc.2003rosen0014/?sp=26"
+        }
+      ],
+      "segmentof": [
+        "http://www.loc.gov/resource/rbc.2003rosen0014/"
+      ],
+      "shelf_id": "026",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "catholic church",
+        "prayers and devotions",
+        "books of hours",
+        "devotional literature",
+        "washington (d.c.)",
+        "prayers",
+        "texts",
+        "manuscripts, latin (medieval and modern)",
+        "illumination of books and manuscripts, french",
+        "early works to 1800"
+      ],
+      "timestamp": "2026-08-19T09:18:09.997Z",
+      "title": "Image 26 of [Book of hours] ",
+      "type": [
+        "segment"
+      ],
+      "url": "https://www.loc.gov/resource/rbc.2003rosen0014/?sp=26"
+    }
+  ],
+  "timestamp": 1796498435293,
+  "type": "zoom",
+  "viewer_pagination": {
+    "current": 26,
+    "first": "https://www.loc.gov/resource/rbc.2003rosen0014/?fo=json&sp=1",
+    "from": 26,
+    "last": "https://www.loc.gov/resource/rbc.2003rosen0014/?fo=json&sp=28",
+    "next": "https://www.loc.gov/resource/rbc.2003rosen0014/?fo=json&sp=27",
+    "of": 125,
+    "page_list": [
+      {
+        "number": 1,
+        "url": "https://www.loc.gov/resource/rbc.2003rosen0014/?fo=json&sp=1"
+      },
+      {
+        "number": "...",
+        "url": "https://www.loc.gov/resource/rbc.2003rosen0014/?fo=json&sp=23"
+      },
+      {
+        "number": 24,
+        "url": "https://www.loc.gov/resource/rbc.2003rosen0014/?fo=json&sp=24"
+      },
+      {
+        "number": 25,
+        "url": "https://www.loc.gov/resource/rbc.2003rosen0014/?fo=json&sp=25"
+      },
+      {
+        "number": 26,
+        "url": null
+      },
+      {
+        "number": 27,
+        "url": "https://www.loc.gov/resource/rbc.2003rosen0014/?fo=json&sp=27"
+      },
+      {
+        "number": 28,
+        "url": "https://www.loc.gov/resource/rbc.2003rosen0014/?fo=json&sp=28"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": "https://www.loc.gov/resource/rbc.2003rosen0014/?fo=json&sp=25",
+    "results": "26 - 26",
+    "to": 26,
+    "total": 125
+  },
+  "views": {
+    "brief": "https://www.loc.gov/resource/rbc.2003rosen0014/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/rbc.2003rosen0014/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/rbc.2003rosen0014/?fo=json&sp=1&st=gallery",
+    "grid": "https://www.loc.gov/resource/rbc.2003rosen0014/?fo=json&sp=1&st=grid",
+    "image": "https://www.loc.gov/resource/rbc.2003rosen0014/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/rbc.2003rosen0014/?fo=json&sp=2&st=list",
+    "pdf": "https://www.loc.gov/resource/rbc.2003rosen0014/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/rbc.2003rosen0014/?fo=json&sp=26",
+    "slideshow": "https://www.loc.gov/resource/rbc.2003rosen0014/?fo=json&sp=1&st=slideshow",
+    "text": "https://www.loc.gov/resource/rbc.2003rosen0014/?fo=json&sp=26&st=text"
+  }
+}

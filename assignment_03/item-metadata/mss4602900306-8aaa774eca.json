@@ -1,0 +1,1810 @@
+{
+  "articles_and_essays": [
+    {
+      "score": 6.4593534,
+      "title": "“Millions of women await your next message, Mr. President”: The Fight for Women’s Suffrage in Letters to President Wilson | Speaking Truth(s) to Presidents: Letters from Ordinary Americans To President Woodrow Wilson | Articles and Essays | Woodrow Wilson Papers | Digital Collections",
+      "url": "https://www.loc.gov/collections/woodrow-wilson-papers/articles-and-essays/letters-from-ordinary-americans/womens-suffrage/"
+    }
+  ],
+  "cite_this": {
+    "apa": "Wilson, W. (1917) <cite>Woodrow Wilson Papers: Series 4: Executive Office File, -1921; 89, 1917, Apr.-1920 , Oct</cite>. [Manuscript/Mixed Material] Retrieved from the Library of Congress, https://www.loc.gov/item/mss4602900306/.",
+    "chicago": "Wilson, Woodrow. <cite>Woodrow Wilson Papers: Series 4: Executive Office File, -1921; 89, 1917, Apr.-1920 , Oct</cite>. 1917. Manuscript/Mixed Material. https://www.loc.gov/item/mss4602900306/.",
+    "mla": "Wilson, Woodrow. <cite>Woodrow Wilson Papers: Series 4: Executive Office File, -1921; 89, 1917, Apr.-1920 , Oct</cite>. 1917. Manuscript/Mixed Material. Retrieved from the Library of Congress, &lt;www.loc.gov/item/mss4602900306/&gt;."
+  },
+  "fulltext_service": "https://tile.loc.gov/text-services/word-coordinates-service?segment=/service/gdc/gdccrowd/mss/mss46029/mss46029_210/0927.txt&format=plain_text&full_text=1",
+  "item": {
+    "_version_": 1815731525843419136,
+    "access_restricted": false,
+    "aka": [
+      "http://www.loc.gov/item/mss4602900306/",
+      "https://hdl.loc.gov/loc.mss/ms009194.mss46029.00306",
+      "http://www.loc.gov/resource/mss46029.mss46029-210_0018_1176/",
+      "http://www.loc.gov/item/mss46029.mss46029-210_0018_1176/"
+    ],
+    "call_number": [
+      "series: Series 4: Executive Office File, 1912-1921",
+      "mss46029, reel 210"
+    ],
+    "campaigns": [],
+    "contributor_names": [
+      "Wilson, Woodrow, 1856-1924"
+    ],
+    "contributors": [
+      {
+        "wilson, woodrow": "https://www.loc.gov/search/?fa=contributor:wilson,+woodrow&fo=json"
+      }
+    ],
+    "created_published": [
+      ""
+    ],
+    "date": "1917-04",
+    "dates": [
+      {
+        "1917": "https://www.loc.gov/search/?dates=1917/1917&fo=json"
+      }
+    ],
+    "description": [
+      ""
+    ],
+    "digital_id": [
+      "http://hdl.loc.gov/loc.mss/ms009194.mss46029.00306"
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2024-11-14T20:12:29.504Z",
+    "extract_urls": [
+      "https://dmtool.loc.gov/data-management-tool/export_group_xml/mss46029/mss4602900306.xml#mss46029"
+    ],
+    "format": [
+      {
+        "manuscript/mixed material": "https://www.loc.gov/search/?fa=original_format:manuscript/mixed+material&fo=json"
+      }
+    ],
+    "genre": [
+      "Manuscripts"
+    ],
+    "group": [
+      "mss46029",
+      "woodrow-wilson-papers"
+    ],
+    "hassegments": true,
+    "id": "http://www.loc.gov/item/mss4602900306/",
+    "image_url": [
+      "https://tile.loc.gov/image-services/iiif/service:mss:mss46029:mss46029_210:0020/full/pct:12.5/0/default.jpg#h=206&w=312",
+      "https://tile.loc.gov/image-services/iiif/service:mss:mss46029:mss46029_210:0020/full/pct:25/0/default.jpg#h=413&w=625",
+      "https://tile.loc.gov/image-services/iiif/service:mss:mss46029:mss46029_210:0020/full/pct:50/0/default.jpg#h=827&w=1250",
+      "https://tile.loc.gov/image-services/iiif/service:mss:mss46029:mss46029_210:0020/full/pct:100/0/default.jpg#h=1654&w=2501"
+    ],
+    "index": 910,
+    "item": {
+      "call_number": [
+        "series: Series 4: Executive Office File, 1912-1921",
+        "mss46029, reel 210"
+      ],
+      "contributors": [
+        "Wilson, Woodrow, 1856-1924"
+      ],
+      "created_published": [
+        ""
+      ],
+      "date": "19170400/19201000",
+      "digital_id": [
+        "http://hdl.loc.gov/loc.mss/ms009194.mss46029.00306"
+      ],
+      "format": "Manuscript",
+      "genre": [
+        "Manuscripts"
+      ],
+      "language": [
+        "eng"
+      ],
+      "location": [
+        "United States"
+      ],
+      "related_items": [
+        {
+          "title": "View Woodrow Wilson Papers Finding Aid",
+          "url": "http://hdl.loc.gov/loc.mss/ms009194.mss46029.00306_bak"
+        }
+      ],
+      "repository": "Manuscript Division",
+      "rights": "No known restrictions on use or reproduction.",
+      "source_collection": "Woodrow Wilson papers",
+      "subjects": [
+        "Presidents--United States.",
+        "World War, 1914-1918.",
+        "Bryan, William Jennings, 1860-1925--Correspondence.",
+        "Hoover, Herbert, 1874-1964--Correspondence.",
+        "Taft, William H. (William Howard), 1857-1930--Correspondence.",
+        "Wilson, Edith Bolling Galt, 1872-1961--Correspondence.",
+        "Paris Peace Conference (1919-1920)",
+        "World War, 1914-1918--Peace.",
+        "United States--Politics and government--1913-1921.",
+        "Educators.",
+        "Governors--New Jersey.",
+        "Princeton University",
+        "Manuscripts",
+        "United States"
+      ],
+      "title": "Woodrow Wilson Papers: Series 4: Executive Office File, 1912-1921; 89, 1917, Apr.-1920 , Oct."
+    },
+    "language": [
+      "english"
+    ],
+    "languages": [
+      {
+        "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+      }
+    ],
+    "location": [
+      "united states"
+    ],
+    "locations": [
+      {
+        "united states": "https://www.loc.gov/search/?fa=location:united+states&fo=json"
+      }
+    ],
+    "mime_type": [
+      "text/plain",
+      "image/tiff",
+      "image/jpeg",
+      "image/jp2"
+    ],
+    "online_format": [
+      "online text",
+      "image"
+    ],
+    "original_format": [
+      "manuscript/mixed material"
+    ],
+    "other_formats": [],
+    "partof": [
+      {
+        "count": 417,
+        "title": "woodrow wilson papers: series 4: executive office file, 1912-1921",
+        "url": "https://www.loc.gov/search/?fa=partof:woodrow+wilson+papers:+series+4:+executive+office+file,+1912-1921&fo=json"
+      },
+      {
+        "count": 1049,
+        "title": "woodrow wilson papers",
+        "url": "https://www.loc.gov/collections/woodrow-wilson-papers/?fo=json"
+      },
+      {
+        "count": 170680,
+        "title": "manuscript division",
+        "url": "https://www.loc.gov/search/?fa=partof:manuscript+division&fo=json"
+      }
+    ],
+    "related_items": [
+      {
+        "title": "View Woodrow Wilson Papers Finding Aid",
+        "url": "http://hdl.loc.gov/loc.mss/ms009194.mss46029.00306_bak"
+      }
+    ],
+    "repository": [
+      "Manuscript Division"
+    ],
+    "resources": [
+      {
+        "files": 1159,
+        "fulltext_file": "https://tile.loc.gov/storage-services/service/gdc/gdccrowd/mss/mss46029/mss46029_210/mss46029-210_0018_1176.txt",
+        "image": "https://tile.loc.gov/image-services/iiif/service:mss:mss46029:mss46029_210:0020/full/pct:12.5/0/default.jpg",
+        "representative_index": 2,
+        "url": "https://www.loc.gov/resource/mss46029.mss46029-210_0018_1176/",
+        "word_coordinates": "https://tile.loc.gov/text-services/word-coordinates-service"
+      }
+    ],
+    "rights": [
+      "<p>The Library of Congress believes that most of the papers in the Woodrow Wilson collection are in the public domain or have no known copyright restrictions. All manuscripts authored by President Wilson himself are in the public domain and are free to use and reuse. Researchers should watch for modern documents (for example, published in the United States less than 95 years ago, or unpublished and the author died less than 70 years ago) that may be copyrighted.</p>\r\n<p>Responsibility for making an independent legal assessment of an item and securing any necessary permission ultimately rests with persons desiring to use the item.</p>\r\n<p>More about <a href=\"/legal/\">Copyright and other Restrictions</a></p>\r\n<p>For guidance about compiling full citations consult <a href=\"https://www.loc.gov/teachers/usingprimarysources/citing.html\">Citing Primary Sources</a>.</p>\r\n<p>Credit Line: Library of Congress, Manuscript Division, Woodrow Wilson Papers.</p>\r\n"
+    ],
+    "score": 19.47925,
+    "shard": "00",
+    "shelf_id": "mss46029, reel 210",
+    "source_collection": "Woodrow Wilson papers",
+    "source_modified": "2000-01-01T12:00:00Z",
+    "subject": [
+      "paris peace conference",
+      "presidents",
+      "educators",
+      "united states",
+      "princeton university",
+      "world war",
+      "correspondence",
+      "new jersey",
+      "wilson, edith bolling galt",
+      "bryan, william jennings",
+      "manuscripts",
+      "politics and government",
+      "governors",
+      "hoover, herbert",
+      "peace",
+      "taft, william h. (william howard)"
+    ],
+    "subject_headings": [
+      "Presidents--United States",
+      "World War, 1914-1918",
+      "Bryan, William Jennings, 1860-1925--Correspondence",
+      "Hoover, Herbert, 1874-1964--Correspondence",
+      "Taft, William H. (William Howard), 1857-1930--Correspondence",
+      "Wilson, Edith Bolling Galt, 1872-1961--Correspondence",
+      "Paris Peace Conference (1919-1920)",
+      "World War, 1914-1918--Peace",
+      "United States--Politics and government--1913-1921",
+      "Educators",
+      "Governors--New Jersey",
+      "Princeton University",
+      "Manuscripts",
+      "United States"
+    ],
+    "subjects": [
+      {
+        "bryan, william jennings": "https://www.loc.gov/search/?fa=subject:bryan,+william+jennings&fo=json"
+      },
+      {
+        "correspondence": "https://www.loc.gov/search/?fa=subject:correspondence&fo=json"
+      },
+      {
+        "educators": "https://www.loc.gov/search/?fa=subject:educators&fo=json"
+      },
+      {
+        "governors": "https://www.loc.gov/search/?fa=subject:governors&fo=json"
+      },
+      {
+        "hoover, herbert": "https://www.loc.gov/search/?fa=subject:hoover,+herbert&fo=json"
+      },
+      {
+        "manuscripts": "https://www.loc.gov/search/?fa=subject:manuscripts&fo=json"
+      },
+      {
+        "new jersey": "https://www.loc.gov/search/?fa=subject:new+jersey&fo=json"
+      },
+      {
+        "paris peace conference": "https://www.loc.gov/search/?fa=subject:paris+peace+conference&fo=json"
+      },
+      {
+        "peace": "https://www.loc.gov/search/?fa=subject:peace&fo=json"
+      },
+      {
+        "politics and government": "https://www.loc.gov/search/?fa=subject:politics+and+government&fo=json"
+      },
+      {
+        "presidents": "https://www.loc.gov/search/?fa=subject:presidents&fo=json"
+      },
+      {
+        "princeton university": "https://www.loc.gov/search/?fa=subject:princeton+university&fo=json"
+      },
+      {
+        "taft, william h. (william howard)": "https://www.loc.gov/search/?fa=subject:taft,+william+h.+%28william+howard%29&fo=json"
+      },
+      {
+        "united states": "https://www.loc.gov/search/?fa=subject:united+states&fo=json"
+      },
+      {
+        "wilson, edith bolling galt": "https://www.loc.gov/search/?fa=subject:wilson,+edith+bolling+galt&fo=json"
+      },
+      {
+        "world war": "https://www.loc.gov/search/?fa=subject:world+war&fo=json"
+      }
+    ],
+    "timestamp": "2024-11-14T20:35:18.420Z",
+    "title": "Woodrow Wilson Papers: Series 4: Executive Office File, 1912-1921; 89, 1917, Apr.-1920 , Oct.",
+    "type": [
+      "Manuscript"
+    ],
+    "url": "https://www.loc.gov/item/mss4602900306/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://hdl.loc.gov/loc.mss/eadmss.ms009194",
+        "https://hdl.loc.gov/loc.mss/eadmss.ms009194",
+        "https://findingaids.loc.gov/db/search/xq/searchMfer02.xq?_id=loc.mss.eadmss.ms009194&_faSection=overview&_faSubsection=did&_dmdid="
+      ],
+      "campaigns": [],
+      "contributor": [
+        "wilson, woodrow"
+      ],
+      "date": "1786",
+      "dates": [
+        "[1786 TO 1957]"
+      ],
+      "description": [
+        "Lawyer, author, educator, president of Princeton University, governor of New Jersey, and president of the United States. Personal, family, and official correspondence, drafts and proofs of books, articles, speeches, academic lectures, scrapbooks, shorthand notes, and memorabilla relating chiefly to Wilson's presidental administrations."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-12-28T06:36:36.477Z",
+      "group": [
+        "findingaids"
+      ],
+      "hassegments": false,
+      "id": "http://hdl.loc.gov/loc.mss/eadmss.ms009194",
+      "image_url": [],
+      "index": 910,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "application/pdf",
+        "text/html"
+      ],
+      "online_format": [
+        "pdf",
+        "web page"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "manuscript division",
+        "finding aids"
+      ],
+      "score": 72.69641,
+      "shelf_id": "http://hdl.loc.gov/loc.mss/eadmss.ms009194",
+      "site": [
+        "findingaids"
+      ],
+      "subject": [
+        "axson family",
+        "colby, bainbridge",
+        "dodge, cleveland h. (cleveland hoadley)",
+        "baruch, bernard m. (bernard mannes)",
+        "brandeis, louis dembitz",
+        "baker, newton diehl",
+        "hoover, herbert",
+        "peace",
+        "burleson, albert sidney",
+        "presidents",
+        "united states",
+        "lawyers",
+        "tumulty, joseph p. (joseph patrick)",
+        "authors",
+        "page, walter hines",
+        "underwood, oscar w. (oscar wilder)",
+        "governors",
+        "newjersey",
+        "palmer, a. mitchell (alexander mitchell)",
+        "taft, william h. (william howard)",
+        "daniels, josephus",
+        "wilson, woodrow",
+        "paris peace conference",
+        "lane, franklin k.",
+        "houston, david franklin",
+        "world war",
+        "williams, john sharp",
+        "house, edward mandell",
+        "lansing, robert",
+        "wilson family",
+        "gregory, thomas watt",
+        "educators",
+        "redfield, william cox",
+        "wilson, william bauchop",
+        "correspondence",
+        "woodrow family",
+        "wilson, edith bolling galt",
+        "bryan, william jennings",
+        "bliss, tasker howard"
+      ],
+      "timestamp": "2025-12-28T07:23:08.999Z",
+      "title": "Woodrow Wilson papers, 1786-1957",
+      "type": [
+        "mixed material"
+      ],
+      "url": "//hdl.loc.gov/loc.mss/eadmss.ms009194"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://hdl.loc.gov/loc.mss/eadmss.ms010143",
+        "https://hdl.loc.gov/loc.mss/eadmss.ms010143",
+        "https://findingaids.loc.gov/db/search/xq/searchMfer02.xq?_id=loc.mss.eadmss.ms010143&_faSection=overview&_faSubsection=did&_dmdid="
+      ],
+      "campaigns": [],
+      "contributor": [
+        "garfield, harry augustus"
+      ],
+      "date": "1855",
+      "dates": [
+        "[1855 TO 1961]"
+      ],
+      "description": [
+        "Lawyer, educator, public official, and son of President James A. Garfield. Correspondence, diaries, family papers, legal files, subject files, writings, scrapbooks, financial matter, printed matter and other papers relating to Garfield's career as a lawyer, professor, and university administrator, and to his interest in politics and international affairs."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-12-28T06:43:29.137Z",
+      "group": [
+        "findingaids"
+      ],
+      "hassegments": false,
+      "id": "http://hdl.loc.gov/loc.mss/eadmss.ms010143",
+      "image_url": [],
+      "index": 911,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "application/pdf",
+        "text/html"
+      ],
+      "online_format": [
+        "pdf",
+        "web page"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "manuscript division",
+        "finding aids"
+      ],
+      "score": 48.62263,
+      "shelf_id": "http://hdl.loc.gov/loc.mss/eadmss.ms010143",
+      "site": [
+        "findingaids"
+      ],
+      "subject": [
+        "williams college",
+        "mckinley, william",
+        "united states. fuel administration",
+        "baker, newton diehl",
+        "hoover, herbert",
+        "williams college. institute of politics",
+        "cleveland",
+        "peace",
+        "political science",
+        "practice of law",
+        "united states",
+        "fuel supplies",
+        "garfield family",
+        "lawyers",
+        "hughes, charles evans",
+        "coolidge, calvin",
+        "international relations",
+        "garfield, lucretia rudolph",
+        "taft, william h. (william howard)",
+        "wilson, woodrow",
+        "hay, john",
+        "public officials",
+        "family",
+        "world war",
+        "diplomatic and consular service, american",
+        "cleveland (ohio)",
+        "municipal government",
+        "educators",
+        "ohio",
+        "roosevelt, franklin d. (franklin delano)",
+        "study and teaching",
+        "garfield, james a. (james abram)",
+        "princeton university",
+        "correspondence",
+        "bryan, william jennings"
+      ],
+      "timestamp": "2025-12-28T07:23:24.696Z",
+      "title": "Harry Augustus Garfield papers, 1855-1961",
+      "type": [
+        "mixed material"
+      ],
+      "url": "//hdl.loc.gov/loc.mss/eadmss.ms010143"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://hdl.loc.gov/loc.mss/eadmss.ms010130",
+        "https://hdl.loc.gov/loc.mss/eadmss.ms010130",
+        "https://findingaids.loc.gov/db/search/xq/searchMfer02.xq?_id=loc.mss.eadmss.ms010130&_faSection=overview&_faSubsection=did&_dmdid="
+      ],
+      "campaigns": [],
+      "contributor": [
+        "hoover, irwin hood"
+      ],
+      "date": "1909",
+      "dates": [
+        "[1909 TO 1933]"
+      ],
+      "description": [
+        "White House usher. Chiefly diaries and diary notes kept by Hoover as White House usher concerning presidents from Benjamin Harrison to Franklin D. Roosevelt and life in the White House"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-12-28T06:43:29.137Z",
+      "group": [
+        "findingaids"
+      ],
+      "hassegments": false,
+      "id": "http://hdl.loc.gov/loc.mss/eadmss.ms010130",
+      "image_url": [],
+      "index": 912,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "application/pdf",
+        "text/html"
+      ],
+      "online_format": [
+        "pdf",
+        "web page"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "manuscript division",
+        "finding aids"
+      ],
+      "score": 48.56852,
+      "shelf_id": "http://hdl.loc.gov/loc.mss/eadmss.ms010130",
+      "site": [
+        "findingaids"
+      ],
+      "subject": [
+        "harding, warren g. (warren gamaliel)",
+        "marriage",
+        "mckinley, william",
+        "ushers",
+        "electricians",
+        "harrison, benjamin",
+        "hoover, herbert",
+        "peace",
+        "hoover family",
+        "roosevelt, theodore",
+        "presidents",
+        "united states",
+        "coolidge, calvin",
+        "taft, william h. (william howard)",
+        "wilson, woodrow",
+        "paris peace conference",
+        "washington (d.c.)",
+        "world war",
+        "cleveland, grover",
+        "roosevelt, franklin d. (franklin delano)",
+        "europe",
+        "correspondence",
+        "wilson, edith bolling galt",
+        "white house (washington, d.c.)"
+      ],
+      "timestamp": "2025-12-28T07:23:24.696Z",
+      "title": "Irwin Hood Hoover papers, 1909-1933",
+      "type": [
+        "mixed material"
+      ],
+      "url": "//hdl.loc.gov/loc.mss/eadmss.ms010130"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://hdl.loc.gov/loc.mss/eadmss.ms010034",
+        "https://hdl.loc.gov/loc.mss/eadmss.ms010034",
+        "https://findingaids.loc.gov/db/search/xq/searchMfer02.xq?_id=loc.mss.eadmss.ms010034&_faSection=overview&_faSubsection=did&_dmdid="
+      ],
+      "campaigns": [],
+      "contributor": [
+        "morgenthau, henry"
+      ],
+      "date": "1795",
+      "dates": [
+        "[1795 TO 1941]"
+      ],
+      "description": [
+        "Businessman and diplomat. Diaries, correspondence, letterbooks, family papers, speeches and writings, subject files, printed matter, memorabilia, and other papers relating chiefly to Morgenthau's service as ambassador to Turkey, other diplomatic efforts, involvement in Democratic Party politics, and as a philanthropist."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-12-28T06:42:03.828Z",
+      "group": [
+        "findingaids"
+      ],
+      "hassegments": false,
+      "id": "http://hdl.loc.gov/loc.mss/eadmss.ms010034",
+      "image_url": [],
+      "index": 913,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "application/pdf",
+        "text/html"
+      ],
+      "online_format": [
+        "pdf",
+        "web page"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "manuscript division",
+        "finding aids"
+      ],
+      "score": 44.042896,
+      "shelf_id": "http://hdl.loc.gov/loc.mss/eadmss.ms010034",
+      "site": [
+        "findingaids"
+      ],
+      "subject": [
+        "elections",
+        "refugees",
+        "harbord, james g. (james guthrie)",
+        "bloomfield, meyer",
+        "dodge, cleveland h. (cleveland hoadley)",
+        "hoskins, franklin e. (franklin evans)",
+        "armenia",
+        "vickrey, charles vernon",
+        "jusserand, j. j. (jean jules)",
+        "long, breckinridge",
+        "baker, newton diehl",
+        "grayson, cary t. (cary travers)",
+        "hoover, herbert",
+        "peace",
+        "schiff, jacob h. (jacob henry)",
+        "economic policy",
+        "united states",
+        "marshall, louis",
+        "diplomats",
+        "barton, james l. (james levi)",
+        "tumulty, joseph p. (joseph patrick)",
+        "page, walter hines",
+        "jews",
+        "businessmen",
+        "greek refugee settlement commission",
+        "turkey",
+        "international relations",
+        "morgenthau, lazarus",
+        "bryce, james bryce, viscount",
+        "taft, william h. (william howard)",
+        "league to enforce peace (u.s.)",
+        "armenian refugee settlement commission",
+        "daniels, josephus",
+        "wilson, woodrow",
+        "paris peace conference",
+        "american jewish relief committee for sufferers from the war",
+        "societies, etc",
+        "wolf, lucien",
+        "world war",
+        "diplomatic and consular service, american",
+        "house, edward mandell",
+        "lansing, robert",
+        "paderewski, ignace jan",
+        "ruppin, arthur",
+        "gibbons, herbert adams",
+        "poland",
+        "zionism",
+        "monetary policy",
+        "roosevelt, franklin d. (franklin delano)",
+        "international economic relations",
+        "roosevelt, eleanor",
+        "international cooperation",
+        "palestine",
+        "correspondence",
+        "wilson, edith bolling galt",
+        "peet, william wheelock",
+        "elkus, abram i.",
+        "wise, stephen s. (stephen samuel)",
+        "democratic national committee (u.s.)",
+        "monetary and economic conference (1933 : london, england)",
+        "greece"
+      ],
+      "timestamp": "2025-12-28T07:23:19.587Z",
+      "title": "Henry Morgenthau papers, 1795-1941",
+      "type": [
+        "mixed material"
+      ],
+      "url": "//hdl.loc.gov/loc.mss/eadmss.ms010034"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/mss4602900601/",
+        "https://hdl.loc.gov/loc.mss/ms009194.mss46029.00601",
+        "http://www.loc.gov/resource/mss46029.mss46029-365_0018_1116/",
+        "http://www.loc.gov/item/mss46029.mss46029-365_0018_1116/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "wilson, woodrow"
+      ],
+      "date": "1917",
+      "dates": [
+        "[1917 TO 1920]"
+      ],
+      "description": [
+        ""
+      ],
+      "digitized": true,
+      "extract_timestamp": "2024-11-14T20:13:17.536Z",
+      "group": [
+        "mss46029",
+        "woodrow-wilson-papers"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/mss4602900601/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:mss:mss46029:mss46029_365:0020/full/pct:12.5/0/default.jpg#h=379&w=297",
+        "https://tile.loc.gov/image-services/iiif/service:mss:mss46029:mss46029_365:0020/full/pct:25/0/default.jpg#h=758&w=595",
+        "https://tile.loc.gov/image-services/iiif/service:mss:mss46029:mss46029_365:0020/full/pct:50/0/default.jpg#h=1516&w=1190",
+        "https://tile.loc.gov/image-services/iiif/service:mss:mss46029:mss46029_365:0020/full/pct:100/0/default.jpg#h=3033&w=2380"
+      ],
+      "index": 914,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "mime_type": [
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "woodrow wilson papers",
+        "manuscript division",
+        "woodrow wilson papers: series 4: executive office file, 1912-1921"
+      ],
+      "score": 41.155464,
+      "shelf_id": "mss46029, reel 365",
+      "subject": [
+        "paris peace conference",
+        "presidents",
+        "educators",
+        "united states",
+        "princeton university",
+        "world war",
+        "correspondence",
+        "new jersey",
+        "wilson, edith bolling galt",
+        "bryan, william jennings",
+        "manuscripts",
+        "politics and government",
+        "governors",
+        "hoover, herbert",
+        "peace",
+        "taft, william h. (william howard)"
+      ],
+      "timestamp": "2024-11-14T20:50:20.122Z",
+      "title": "Woodrow Wilson Papers: Series 4: Executive Office File, 1912-1921; 4261, 1917-1920 (cross references)",
+      "type": [
+        "Manuscript"
+      ],
+      "url": "https://www.loc.gov/item/mss4602900601/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/mss4602900602/",
+        "https://hdl.loc.gov/loc.mss/ms009194.mss46029.00602",
+        "http://www.loc.gov/resource/mss46029.mss46029-365_1117_1132/",
+        "http://www.loc.gov/item/mss46029.mss46029-365_1117_1132/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "wilson, woodrow"
+      ],
+      "date": "1912",
+      "dates": [
+        "[1912 TO 1921]"
+      ],
+      "description": [
+        ""
+      ],
+      "digitized": true,
+      "extract_timestamp": "2024-11-14T20:13:17.536Z",
+      "group": [
+        "mss46029",
+        "woodrow-wilson-papers"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/mss4602900602/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:mss:mss46029:mss46029_365:1119/full/pct:12.5/0/default.jpg#h=379&w=295",
+        "https://tile.loc.gov/image-services/iiif/service:mss:mss46029:mss46029_365:1119/full/pct:25/0/default.jpg#h=758&w=590",
+        "https://tile.loc.gov/image-services/iiif/service:mss:mss46029:mss46029_365:1119/full/pct:50/0/default.jpg#h=1516&w=1180",
+        "https://tile.loc.gov/image-services/iiif/service:mss:mss46029:mss46029_365:1119/full/pct:100/0/default.jpg#h=3032&w=2361"
+      ],
+      "index": 915,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "mime_type": [
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "woodrow wilson papers",
+        "manuscript division",
+        "woodrow wilson papers: series 4: executive office file, 1912-1921"
+      ],
+      "score": 41.155464,
+      "shelf_id": "mss46029, reel 365",
+      "subject": [
+        "paris peace conference",
+        "presidents",
+        "educators",
+        "united states",
+        "princeton university",
+        "world war",
+        "correspondence",
+        "new jersey",
+        "wilson, edith bolling galt",
+        "bryan, william jennings",
+        "manuscripts",
+        "politics and government",
+        "governors",
+        "hoover, herbert",
+        "peace",
+        "taft, william h. (william howard)"
+      ],
+      "timestamp": "2024-11-14T20:50:20.122Z",
+      "title": "Woodrow Wilson Papers: Series 4: Executive Office File, 1912-1921; 4340",
+      "type": [
+        "Manuscript"
+      ],
+      "url": "https://www.loc.gov/item/mss4602900602/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "mss46029",
+      "woodrow-wilson-papers",
+      "findingaids",
+      "ll/llserialset/mono",
+      "catalog-split-11",
+      "catalog",
+      "congressional-serial-set-document-level",
+      "main-catalog-split-11",
+      "catalog-split-14",
+      "main-catalog-split-14",
+      "hlas-annotations",
+      "paprika-music",
+      "catalog-split-15",
+      "main-catalog-split-15",
+      "gmd.mar",
+      "catalog-split-05",
+      "general-maps",
+      "main-catalog-split-05"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "mss46029.mss46029-210_0018_1176",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 9.470758199691772,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/mss46029.mss46029-210_0018_1176/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json&sp=910",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ],
+      "sp": [
+        "910"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/mss46029.mss46029-210_0018_1176/?fo=json&sp=910",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": 910,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1796498877.0544877,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": 387,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:mss:mss46029:mss46029_210:0927/full/pct:12.5/0/default.jpg",
+      "width": 312
+    },
+    {
+      "height": 775,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:mss:mss46029:mss46029_210:0927/full/pct:25/0/default.jpg",
+      "width": 625
+    },
+    {
+      "height": 1551,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:mss:mss46029:mss46029_210:0927/full/pct:50/0/default.jpg",
+      "width": 1251
+    },
+    {
+      "height": 3102,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:mss:mss46029:mss46029_210:0927/full/pct:100/0/default.jpg",
+      "width": 2503
+    },
+    {
+      "height": 3102,
+      "info": "https://tile.loc.gov/image-services/iiif/service:mss:mss46029:mss46029_210:0927/info.json",
+      "levels": 6,
+      "mimetype": "image/jp2",
+      "size": 785425,
+      "url": "https://tile.loc.gov/storage-services/service/mss/mss46029/mss46029_210/0927.jp2",
+      "width": 2503
+    },
+    {
+      "height": null,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 7764693,
+      "url": "https://tile.loc.gov/storage-services/master/mss/mss46029/mss46029_210/0927.tif",
+      "width": null
+    },
+    {
+      "height": null,
+      "levels": null,
+      "mimetype": "text/plain",
+      "size": 2834,
+      "url": "https://tile.loc.gov/storage-services/service/gdc/gdccrowd/mss/mss46029/mss46029_210/0927.txt",
+      "width": null
+    },
+    {
+      "fulltext_service": "https://tile.loc.gov/text-services/word-coordinates-service?segment=/service/gdc/gdccrowd/mss/mss46029/mss46029_210/0927.txt&format=plain_text&full_text=1",
+      "mimetype": "text/plain",
+      "use": "text"
+    }
+  ],
+  "pagination": {
+    "current": 910,
+    "first": "https://www.loc.gov/resource/mss46029.mss46029-210_0018_1176/?fo=json&sp=1",
+    "from": 910,
+    "last": "https://www.loc.gov/resource/mss46029.mss46029-210_0018_1176/?fo=json&sp=912",
+    "next": "https://www.loc.gov/resource/mss46029.mss46029-210_0018_1176/?fo=json&sp=911",
+    "of": 1159,
+    "page_list": [
+      {
+        "number": 1,
+        "url": "https://www.loc.gov/resource/mss46029.mss46029-210_0018_1176/?fo=json&sp=1"
+      },
+      {
+        "number": "...",
+        "url": "https://www.loc.gov/resource/mss46029.mss46029-210_0018_1176/?fo=json&sp=907"
+      },
+      {
+        "number": 908,
+        "url": "https://www.loc.gov/resource/mss46029.mss46029-210_0018_1176/?fo=json&sp=908"
+      },
+      {
+        "number": 909,
+        "url": "https://www.loc.gov/resource/mss46029.mss46029-210_0018_1176/?fo=json&sp=909"
+      },
+      {
+        "number": 910,
+        "url": null
+      },
+      {
+        "number": 911,
+        "url": "https://www.loc.gov/resource/mss46029.mss46029-210_0018_1176/?fo=json&sp=911"
+      },
+      {
+        "number": 912,
+        "url": "https://www.loc.gov/resource/mss46029.mss46029-210_0018_1176/?fo=json&sp=912"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": "https://www.loc.gov/resource/mss46029.mss46029-210_0018_1176/?fo=json&sp=909",
+    "results": "910 - 910",
+    "to": 910,
+    "total": 1159
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2026571389",
+        "http://www.loc.gov/item/2026571389/",
+        "https://search.catalog.loc.gov/instances/11b55376-9243-4aa8-87b8-7bc3d6ede13c",
+        "https://hdl.loc.gov/loc.law/llserialsetce.07611_00_00-038-0080-0000",
+        "http://www.loc.gov/resource/llserialsetce.07611_00_00-038-0080-0000/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "wilson, woodrow",
+        "united states congress. senate",
+        "united states. congress. senate",
+        "united states. president ( : wilson)",
+        "united states. government publishing office",
+        "woodrow wilson"
+      ],
+      "date": "1919",
+      "dates": [
+        "1919"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-07-26T14:54:43.941Z",
+      "group": [
+        "ll/llserialset/mono",
+        "catalog-split-11",
+        "catalog",
+        "congressional-serial-set-document-level",
+        "main-catalog-split-11"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2026571389/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:07:61:1_:00:_0:0:07611_00_00:07611_00_00-038-0080-0000:0715/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:07:61:1_:00:_0:0:07611_00_00:07611_00_00-038-0080-0000:0715/full/pct:12.5/0/default.jpg#h=439&w=271",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:07:61:1_:00:_0:0:07611_00_00:07611_00_00-038-0080-0000:0715/full/pct:25/0/default.jpg#h=879&w=543",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:07:61:1_:00:_0:0:07611_00_00:07611_00_00-038-0080-0000:0715/full/pct:50/0/default.jpg#h=1758&w=1086",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:07:61:1_:00:_0:0:07611_00_00:07611_00_00-038-0080-0000:0715/full/pct:100/0/default.jpg#h=3517&w=2173"
+      ],
+      "index": 910,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "france",
+        "paris"
+      ],
+      "mime_type": [
+        "application/pdf",
+        "text/plain",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "online resource",
+        "2026571389",
+        "2026-07-20t22:54:34.900000"
+      ],
+      "online_format": [
+        "pdf",
+        "online text",
+        "image"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Cited as: S. Doc. 66-80"
+      ],
+      "partof": [
+        "united states congressional serial set (bound house and senate documents and reports)",
+        "66th congress, 1st session",
+        "catalog",
+        "law library of congress",
+        "senate document",
+        "united states congressional serial set: serial no. 7611"
+      ],
+      "score": 15.962033,
+      "shelf_id": "KF12",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "paris peace conference",
+        "paris, france",
+        "united states",
+        "independent regulatiry commissions",
+        "travel costs",
+        "financial statements",
+        "revenue",
+        "world war",
+        "legislative materials",
+        "government publication",
+        "american commission to negotiate peace",
+        "factory and trade waste",
+        "presidential communications and messages",
+        "negotiation"
+      ],
+      "timestamp": "2026-07-26T21:43:14.213Z",
+      "title": "Expenses of the American Commission To Negotiate Peace. Message from the President of the United States, presenting the urgency for making a suitable appropriation to pay the expenses of the American Commission To Negotiate Peace incurred from July 1, 1919, to the close of its deliberations. August 23 (calendar day, August 28), 1919. -- Read ; referred to the Committee on Appropriations and ordered to be printed",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2026571389/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2026571322",
+        "http://www.loc.gov/item/2026571322/",
+        "https://search.catalog.loc.gov/instances/cad26ab3-77fb-49b4-bffb-d332f9e991db",
+        "https://hdl.loc.gov/loc.law/llserialsetce.07608_00_00-007-0050-0000",
+        "http://www.loc.gov/resource/llserialsetce.07608_00_00-007-0050-0000/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "wilson, woodrow",
+        "united states congress. senate",
+        "united states. congress. senate",
+        "united states. president ( : wilson)",
+        "pittman, key",
+        "united states. government publishing office",
+        "woodrow wilson"
+      ],
+      "date": "1919",
+      "dates": [
+        "1919"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-07-26T14:28:48.929Z",
+      "group": [
+        "ll/llserialset/mono",
+        "catalog-split-14",
+        "catalog",
+        "congressional-serial-set-document-level",
+        "main-catalog-split-14"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2026571322/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:07:60:8_:00:_0:0:07608_00_00:07608_00_00-007-0050-0000:0351/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:07:60:8_:00:_0:0:07608_00_00:07608_00_00-007-0050-0000:0351/full/pct:12.5/0/default.jpg#h=444&w=277",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:07:60:8_:00:_0:0:07608_00_00:07608_00_00-007-0050-0000:0351/full/pct:25/0/default.jpg#h=888&w=555",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:07:60:8_:00:_0:0:07608_00_00:07608_00_00-007-0050-0000:0351/full/pct:50/0/default.jpg#h=1776&w=1110",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:07:60:8_:00:_0:0:07608_00_00:07608_00_00-007-0050-0000:0351/full/pct:100/0/default.jpg#h=3552&w=2220"
+      ],
+      "index": 911,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "to 1949",
+        "france",
+        "germany",
+        "paris"
+      ],
+      "mime_type": [
+        "application/pdf",
+        "text/plain",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2026571322",
+        "online resource",
+        "2026-07-20t22:54:33.700000"
+      ],
+      "online_format": [
+        "pdf",
+        "online text",
+        "image"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Cited as: S. Doc. 66-50"
+      ],
+      "partof": [
+        "united states congressional serial set (bound house and senate documents and reports)",
+        "66th congress, 1st session",
+        "catalog",
+        "law library of congress",
+        "senate document",
+        "united states congressional serial set: serial no. 7608"
+      ],
+      "score": 15.507767,
+      "shelf_id": "KF12",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "germany (to 1949",
+        "paris peace conference",
+        "paris, france",
+        "treaties",
+        "treaties and conventions",
+        "world war",
+        "1990- )",
+        "legislative materials",
+        "government publication",
+        "speeches, addresses, etc",
+        "international organization",
+        "league of nations",
+        "presidential communications and messages"
+      ],
+      "timestamp": "2026-07-26T21:42:02.807Z",
+      "title": "Treaty of peace with Germany. Address of the President of the United States to the Senate of the United States relative to the treaty of peace with Germany, delivered on July 10, 1919",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2026571322/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/hlas-bi2002002692/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "mann, mary tyler peabody",
+        "whigham, thomas",
+        "museo histórico sarmiento",
+        "velleman, barry l."
+      ],
+      "date": "2001",
+      "dates": [
+        "2001"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-11T13:03:36.931Z",
+      "group": [
+        "hlas-annotations"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/hlas-bi2002002692/",
+      "image_url": [],
+      "index": 912,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "argentina"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "history--19th and 20th centuries--argentina (hlp7600)",
+        "handbook of latin american studies",
+        "hlas volume 62",
+        "latin american, caribbean, and european division"
+      ],
+      "score": 15.277669,
+      "shelf_id": "62:hlp7600:hlas-bi2002002692",
+      "site": [
+        "handbook of latin american studies"
+      ],
+      "subject": [
+        "educators",
+        "presidents",
+        "united states",
+        "intellectual life",
+        "argentina",
+        "sarmiento, domingo faustino",
+        "boston (mass.)",
+        "correspondence",
+        "history",
+        "mann, mary tyler peabody",
+        "intellectuals",
+        "19th century"
+      ],
+      "timestamp": "2026-08-11T13:46:52.222Z",
+      "title": "My dear sir: Mary Mann's letters to Sarmiento, 1865-1881. Compiled by Barry L. Velleman",
+      "type": [
+        "annotated"
+      ],
+      "url": "https://www.loc.gov/item/hlas-bi2002002692/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2013567788",
+        "http://www.loc.gov/item/2013567788/",
+        "http://www.loc.gov/resource/music.muswwism-200207795/",
+        "https://hdl.loc.gov/loc.music/2013567788",
+        "http://www.loc.gov/resource/2013567788/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "mccarron, chas. r. (charles r.)",
+        "morgan, carey",
+        "lewis, henry"
+      ],
+      "date": "1919",
+      "dates": [
+        "1919"
+      ],
+      "description": [
+        "For voice and piano. Also available in digital form on the Library of Congress Web site. Staff notation."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-06-10T07:44:50.467Z",
+      "group": [
+        "paprika-music",
+        "catalog-split-15",
+        "catalog",
+        "main-catalog-split-15"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2013567788/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:music:muswwism-200207795:0001/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:music:muswwism-200207795:0001/full/pct:6.25/0/default.jpg#h=321&w=246",
+        "https://tile.loc.gov/image-services/iiif/public:music:muswwism-200207795:0001/full/pct:12.5/0/default.jpg#h=642&w=492",
+        "https://tile.loc.gov/image-services/iiif/public:music:muswwism-200207795:0001/full/pct:25.0/0/default.jpg#h=1285&w=985",
+        "https://tile.loc.gov/image-services/iiif/public:music:muswwism-200207795:0001/full/pct:50.0/0/default.jpg#h=2570&w=1970",
+        "https://tile.loc.gov/image-services/iiif/public:music:muswwism-200207795:0001/full/pct:100.0/0/default.jpg#h=5140&w=3941"
+      ],
+      "index": 913,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2023-10-12t14:50:43",
+        "http://www.loc.gov/item/ihas.200207795",
+        "http://www.loc.gov/resource/ihas.200207795.0",
+        "http://www.loc.gov/item/2013567788",
+        "2013567788"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "notated music"
+      ],
+      "partof": [
+        "the library of congress celebrates the songs of america",
+        "world war i sheet music",
+        "catalog",
+        "music division"
+      ],
+      "score": 14.465203,
+      "shelf_id": "https://repo.loc.gov/access/public/music/muswwism-200207795/.resource.json",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "wilson, woodrow",
+        "united states",
+        "songs and music",
+        "world war",
+        "presidents' spouses",
+        "wilson, edith bolling galt",
+        "popular music"
+      ],
+      "timestamp": "2025-06-10T09:32:05.679Z",
+      "title": "Everywhere that Wilson goes",
+      "type": [
+        "notated music"
+      ],
+      "url": "https://www.loc.gov/item/2013567788/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/hlas-bi2022002761/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "elgueta, belarmino",
+        "figueroa, francisco",
+        "nuccetelli, susana"
+      ],
+      "date": "2017",
+      "dates": [
+        "2017"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-11T13:15:31.828Z",
+      "group": [
+        "hlas-annotations"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/hlas-bi2022002761/",
+      "image_url": [],
+      "index": 914,
+      "language": [
+        "spanish"
+      ],
+      "location": [
+        "chile"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "hlas volume 78",
+        "handbook of latin american studies",
+        "philosophy: latin american thought--chile (hws)",
+        "latin american, caribbean, and european division"
+      ],
+      "score": 14.422127,
+      "shelf_id": "78:hws:hlas-bi2022002761",
+      "site": [
+        "handbook of latin american studies"
+      ],
+      "subject": [
+        "political thought -- chile",
+        "educators",
+        "presidents",
+        "chile",
+        "socialism and socialist parties",
+        "socialism and socialist parties -- chile",
+        "educators -- chile",
+        "gonzález, eugenio",
+        "history",
+        "political thought",
+        "socialism",
+        "20th century",
+        "politics and government",
+        "universidad de chile",
+        "political and social views",
+        "biography",
+        "socialists"
+      ],
+      "timestamp": "2026-08-11T16:30:46.431Z",
+      "title": "Actualidad de Eugenio González Rojas",
+      "type": [
+        "annotated"
+      ],
+      "url": "https://www.loc.gov/item/hlas-bi2022002761/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/80695243",
+        "http://www.loc.gov/item/80695243/",
+        "https://search.catalog.loc.gov/instances/d811b4cb-2c36-572e-813c-79f50371d339",
+        "https://hdl.loc.gov/loc.gmd/g3814f.ct004139",
+        "http://www.loc.gov/resource/g3814p.ct004139/",
+        "http://www.loc.gov/resource/g3814f.ct004139/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "sincerbeaux, c. s."
+      ],
+      "date": "1908",
+      "dates": [
+        "1908"
+      ],
+      "description": [
+        "Manuscript; pen-and-ink and col. pencil. Relief shown by contours and spot heights. Cadastral map. \"Mar. 1980.\" Scale 1:720; 60ʹ = 1ʺ. Available also through the Library of Congress Web site as a raster image. AACR2"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:39:41.311Z",
+      "group": [
+        "gmd.mar",
+        "catalog-split-05",
+        "catalog",
+        "general-maps",
+        "main-catalog-split-05"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/80695243/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd381/g3814/g3814p/ct004139.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd381/g3814/g3814p/ct004139.gif#h=77&w=150",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd381:g3814:g3814p:ct004139/full/pct:12.5/0/default.jpg#h=1110&w=2160",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd381:g3814:g3814p:ct004139/full/pct:25/0/default.jpg#h=2220&w=4321"
+      ],
+      "index": 915,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "princeton university",
+        "united states",
+        "new jersey"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2021-09-13t13:32:08",
+        "80695243",
+        "2025-06-07t18:33:58.300000"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "geography and map division",
+        "catalog",
+        "cities and towns"
+      ],
+      "score": 14.033992,
+      "shelf_id": "G3814.P9:2P7 1908 .S5",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "united states",
+        "princeton university",
+        "topographic maps",
+        "manuscript maps",
+        "new jersey",
+        "maps"
+      ],
+      "timestamp": "2026-04-29T16:20:02.142Z",
+      "title": "Map of a part of the campus of Princeton University",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/80695243/"
+    }
+  ],
+  "resource": {
+    "caption": "",
+    "fulltext_attribution": "Transcribed and reviewed by contributors participating in the <em>By The People</em> project at <a target=\"_blank\" href=\"https://crowd.loc.gov\">crowd.loc.gov</a>.",
+    "fulltext_file": "https://tile.loc.gov/storage-services/service/gdc/gdccrowd/mss/mss46029/mss46029_210/mss46029-210_0018_1176.txt",
+    "iiif_manifest_url": "https://www.loc.gov/resource/mss46029.mss46029-210_0018_1176/manifest.json",
+    "image": "https://tile.loc.gov/image-services/iiif/service:mss:mss46029:mss46029_210:0020/full/pct:12.5/0/default.jpg",
+    "representative_index": 2,
+    "segment_count": 1159,
+    "url": "https://www.loc.gov/resource/mss46029.mss46029-210_0018_1176/",
+    "word_coordinates": "https://tile.loc.gov/text-services/word-coordinates-service"
+  },
+  "resources": [
+    {
+      "caption": "",
+      "fulltext_attribution": "Transcribed and reviewed by contributors participating in the <em>By The People</em> project at <a target=\"_blank\" href=\"https://crowd.loc.gov\">crowd.loc.gov</a>.",
+      "fulltext_file": "https://tile.loc.gov/storage-services/service/gdc/gdccrowd/mss/mss46029/mss46029_210/mss46029-210_0018_1176.txt",
+      "iiif_manifest_url": "https://www.loc.gov/resource/mss46029.mss46029-210_0018_1176/manifest.json",
+      "image": "https://tile.loc.gov/image-services/iiif/service:mss:mss46029:mss46029_210:0020/full/pct:12.5/0/default.jpg",
+      "representative_index": 2,
+      "segment_count": 1159,
+      "url": "https://www.loc.gov/resource/mss46029.mss46029-210_0018_1176/",
+      "word_coordinates": "https://tile.loc.gov/text-services/word-coordinates-service"
+    }
+  ],
+  "segment_id": "/service/gdc/gdccrowd/mss/mss46029/mss46029_210/0927.txt",
+  "segments": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/resource/mss46029.mss46029-210_0018_1176/?sp=910"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "wilson, woodrow"
+      ],
+      "date": "1917-04",
+      "dates": [
+        "[1917-04 TO 1920-10]"
+      ],
+      "description": [
+        "89 NATIONAL AMERICAN WOMAN SUFFRAGE ASSOCIATION BRANCH OF INTERNATIONAL WOMAN SUFFRAGE ALLIANCE AND OF NATIONAL COUNCIL OF WOMEN MRS CARRIE CHAPMAN CATT PRESIDENT DR ANNA HOWARD SHAW HONORARY PRESIDENT 1ST VICEPRESIDENT MRS STANLEY McCORMICK MASS 2ND VICEPRESIDENT MISS MARY GARRETT HAY NEW YORK 3D VICEPRESIDENT MRS GUILFORD DUDLEY TENN 4TH VICEPRESIDENT MRS RAYMOND BROWN NEW YORK 5TH VICEPRESIDENT MRS HELEN GARDENER WASHINGTON D C NATIONAL WOMAN SUFFRAGE PUBLISHING COMPANY INC MISS ESTHER G OGDEN PRESIDENT 171 MADISON AVENUE NEW YORK TREASURER MR HENRY WADE ROGERS CONN CORRESPONDING SECRETARY MRS FRANK J SHULER NEW YORK RECORDING SECRETARY MRS HALSEY W WILSON NEW YORK NATIONAL HEADQUARTERS 171 MADISON AVENUE NEW YORK TELEPHONE 4818 MURRAY HILL PRESS DEPARTMENT MISS ROSE YOUNG CHAIRMAN 171 MADISON AVENUE NEW YORK DIRECTORS MRS CHARLES H BROOKS KANSAS MRS T T COTHAM ARKANSAS MRS JAMES LEES LAIDLAW NEW YORK MRS ARTHUR L LIVERMORE NEW YORK MRS NONIE B MAHONEY TEXAS MISS ESTHER G OGDEN NEW YORK DR MARY SAFFORD FLORIDA MRS HORACE C STILWELL INDIANA CONGRESSIONAL COMMITTEE MRS MAUD WOOD PARK CHAIRMAN HEADQUARTERS 1626 RHODE ISLAND AVE WASHINGTON DC November 26 1918 To His Excellency President of the United States The White House Washington D C My dear"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2024-11-14T20:12:29.504Z",
+      "group": [
+        "mss46029",
+        "woodrow-wilson-papers"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/resource/mss46029.mss46029-210_0018_1176/?sp=910",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:mss:mss46029:mss46029_210:0927/full/pct:12.5/0/default.jpg#h=387&w=312",
+        "https://tile.loc.gov/image-services/iiif/service:mss:mss46029:mss46029_210:0927/full/pct:25/0/default.jpg#h=775&w=625",
+        "https://tile.loc.gov/image-services/iiif/service:mss:mss46029:mss46029_210:0927/full/pct:50/0/default.jpg#h=1551&w=1251",
+        "https://tile.loc.gov/image-services/iiif/service:mss:mss46029:mss46029_210:0927/full/pct:100/0/default.jpg#h=3102&w=2503",
+        "https://tile.loc.gov/text-services/word-coordinates-service?segment=/service/gdc/gdccrowd/mss/mss46029/mss46029_210/0927.txt&format=plain_text"
+      ],
+      "index": 910,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jp2",
+        "image/tiff",
+        "text/plain",
+        "text/plain"
+      ],
+      "number": [
+        "0000000910"
+      ],
+      "number_page": [
+        "0000000910"
+      ],
+      "online_format": [
+        "image",
+        "online text"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "woodrow wilson papers",
+        "manuscript division",
+        "woodrow wilson papers: series 4: executive office file, 1912-1921"
+      ],
+      "resources": [
+        {
+          "files": 1,
+          "url": "https://www.loc.gov/resource/mss46029.mss46029-210_0018_1176/?sp=910"
+        }
+      ],
+      "segmentof": [
+        "http://www.loc.gov/resource/mss46029.mss46029-210_0018_1176/"
+      ],
+      "shelf_id": "0910",
+      "subject": [
+        "paris peace conference",
+        "presidents",
+        "educators",
+        "united states",
+        "princeton university",
+        "world war",
+        "correspondence",
+        "new jersey",
+        "wilson, edith bolling galt",
+        "bryan, william jennings",
+        "manuscripts",
+        "politics and government",
+        "governors",
+        "hoover, herbert",
+        "peace",
+        "taft, william h. (william howard)"
+      ],
+      "timestamp": "2024-11-14T20:31:23.306Z",
+      "title": "Image 910 of Woodrow Wilson Papers: Series 4: Executive Office File, 1912-1921; 89, 1917, Apr.-1920 , Oct. ",
+      "type": [
+        "segment"
+      ],
+      "url": "https://www.loc.gov/resource/mss46029.mss46029-210_0018_1176/?sp=910"
+    }
+  ],
+  "timestamp": 1796498886525,
+  "type": "zoom",
+  "viewer_pagination": {
+    "current": 910,
+    "first": "https://www.loc.gov/resource/mss46029.mss46029-210_0018_1176/?fo=json&sp=1",
+    "from": 910,
+    "last": "https://www.loc.gov/resource/mss46029.mss46029-210_0018_1176/?fo=json&sp=912",
+    "next": "https://www.loc.gov/resource/mss46029.mss46029-210_0018_1176/?fo=json&sp=911",
+    "of": 1159,
+    "page_list": [
+      {
+        "number": 1,
+        "url": "https://www.loc.gov/resource/mss46029.mss46029-210_0018_1176/?fo=json&sp=1"
+      },
+      {
+        "number": "...",
+        "url": "https://www.loc.gov/resource/mss46029.mss46029-210_0018_1176/?fo=json&sp=907"
+      },
+      {
+        "number": 908,
+        "url": "https://www.loc.gov/resource/mss46029.mss46029-210_0018_1176/?fo=json&sp=908"
+      },
+      {
+        "number": 909,
+        "url": "https://www.loc.gov/resource/mss46029.mss46029-210_0018_1176/?fo=json&sp=909"
+      },
+      {
+        "number": 910,
+        "url": null
+      },
+      {
+        "number": 911,
+        "url": "https://www.loc.gov/resource/mss46029.mss46029-210_0018_1176/?fo=json&sp=911"
+      },
+      {
+        "number": 912,
+        "url": "https://www.loc.gov/resource/mss46029.mss46029-210_0018_1176/?fo=json&sp=912"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": "https://www.loc.gov/resource/mss46029.mss46029-210_0018_1176/?fo=json&sp=909",
+    "results": "910 - 910",
+    "to": 910,
+    "total": 1159
+  },
+  "views": {
+    "brief": "https://www.loc.gov/resource/mss46029.mss46029-210_0018_1176/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/mss46029.mss46029-210_0018_1176/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/mss46029.mss46029-210_0018_1176/?fo=json&sp=23&st=gallery",
+    "grid": "https://www.loc.gov/resource/mss46029.mss46029-210_0018_1176/?fo=json&sp=10&st=grid",
+    "image": "https://www.loc.gov/resource/mss46029.mss46029-210_0018_1176/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/mss46029.mss46029-210_0018_1176/?fo=json&sp=37&st=list",
+    "pdf": "https://www.loc.gov/resource/mss46029.mss46029-210_0018_1176/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/mss46029.mss46029-210_0018_1176/?fo=json&sp=910",
+    "slideshow": "https://www.loc.gov/resource/mss46029.mss46029-210_0018_1176/?fo=json&sp=10&st=slideshow",
+    "text": "https://www.loc.gov/resource/mss46029.mss46029-210_0018_1176/?fo=json&sp=910&st=text"
+  }
+}

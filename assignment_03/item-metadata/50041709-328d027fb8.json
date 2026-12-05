@@ -1,0 +1,1805 @@
+{
+  "articles_and_essays": [
+    {
+      "score": 7.642911,
+      "title": "Tower of Wisdom",
+      "url": "https://blogs.loc.gov/bibliomania/2026/07/08/tower-of-wisdom/"
+    }
+  ],
+  "cite_this": {
+    "apa": "Lessing J. Rosenwald Collection. (1410) <cite>Encyclopedic Manuscript Containing Allegorical and Medical Drawings</cite>. [South Germany] [Manuscript/Mixed Material] Retrieved from the Library of Congress, https://www.loc.gov/item/50041709/.",
+    "chicago": "Lessing J. Rosenwald Collection. <cite>Encyclopedic Manuscript Containing Allegorical and Medical Drawings</cite>. [South Germany, 1410] Manuscript/Mixed Material. https://www.loc.gov/item/50041709/.",
+    "mla": "Lessing J. Rosenwald Collection. <cite>Encyclopedic Manuscript Containing Allegorical and Medical Drawings</cite>. [South Germany, 1410] Manuscript/Mixed Material. Retrieved from the Library of Congress, &lt;www.loc.gov/item/50041709/&gt;."
+  },
+  "item": {
+    "_version_": 1874599809922367488,
+    "access_restricted": false,
+    "aka": [
+      "http://lccn.loc.gov/50041709",
+      "http://www.loc.gov/item/50041709/",
+      "https://search.catalog.loc.gov/instances/4fc1545e-0b91-51a0-9a73-d94e62d56eef",
+      "http://www.loc.gov/resource/rbc.2006rosen0004/",
+      "https://hdl.loc.gov/loc.rbc/rosenwald.0004"
+    ],
+    "call_number": [
+      "Rosenwald 4"
+    ],
+    "campaigns": [],
+    "contents": [
+      "leaf [1a] Earth and 7 planets.--leaf [1b] Zodiacal man.--leaf [2a-3b] Bloodletting charts of human body.--leaf [4a] Tower of wisdom (text in German).--leaf [4b] Drawing of man, called Microcosmus.--leaf [5b] Tree of virtue.--leaf [6a] Philosophy surrounded by the seven arts.--leaf [6a] Showing the evil power of women.--leaf [7a] Tree of Babylon (vice).--leaf [7b] Tower of wisdom (text in Latin)--leaf [8a] Continuation of leaf 6b.--leaf 8b Wheel of fortune."
+    ],
+    "contributor_names": [
+      "Lessing J. Rosenwald Collection (Library of Congress)"
+    ],
+    "contributors": [
+      {
+        "lessing j. rosenwald collection (library of congress)": "https://www.loc.gov/search/?fa=contributor:lessing+j.+rosenwald+collection+%28library+of+congress%29&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created_published": [
+      "[South Germany, ca. 1410]"
+    ],
+    "date": "1410",
+    "dates": [
+      {
+        "1410": "https://www.loc.gov/search/?dates=1410/1410&fo=json"
+      }
+    ],
+    "description": [
+      "An early parent to the modern almanac, these \"monthly rules\" are often found in astrologically focused medical manuscripts. In the Rosenwald copy, the twelve months of the year, titled in red ink for easy locating, border the central figure affectionally known to medievalists as \"Vein Man.\" Instructions pertaining to each vein surround the body in a system of circles that connect to the pertinent point of the body via conspicuous red lines. In the Middle Ages, medicine was very much intertwined with astrology and other nonscientific superstitions. This manuscript on vellum, produced in southern Germany around 1410, contains pen and ink drawings with explanatory texts in German and Latin. The first drawing shows the earth and seven planets. It is followed by Zodiac-man, a naked man shown with the 12 signs of the zodiac, each relating to a specific part of the body. Next are four bloodletting charts of the human body. Such bleeding charts or calendars were widely used in this period. They provided instructions on the optimum days on which to draw blood, and the body points from which to draw it. The very complexity of the instructions offered-they varied for different phases of the moon, different diseases, and different body points- lent a degree of credibility to an essentially worthless and often harmful act. The work concludes with drawings of the Tower of Wisdom (text in German); a man called Microcosmus; a man called Macrocosmus; the Tree of Virtue; Philosophy surrounded by the Seven Arts; stories showing the evil power of women; the Tree of Babylon (or vice); the Tower of Wisdom (text in Latin, on two leaves); and the Wheel of Fortune. This work is from the Rosenwald Collection at the Library of Congress. World Digital Library."
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2026-08-26T15:06:44.580Z",
+    "extract_urls": [
+      "https://repo.loc.gov/access/public/rbc/2006rosen0004/.resource.json#paprika-rbc",
+      "http://lccn.loc.gov/50041709#catalog-split-10"
+    ],
+    "format": [
+      {
+        "manuscript/mixed material": "https://www.loc.gov/search/?fa=original_format:manuscript/mixed+material&fo=json"
+      }
+    ],
+    "group": [
+      "paprika-rbc",
+      "catalog-split-10",
+      "catalog",
+      "main-catalog-split-10"
+    ],
+    "hassegments": true,
+    "id": "http://www.loc.gov/item/50041709/",
+    "image_url": [
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2006rosen0004:0007/full/pct:6.25/0/default.jpg",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2006rosen0004:0007/full/pct:6.25/0/default.jpg#h=288&w=230",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2006rosen0004:0007/full/pct:12.5/0/default.jpg#h=576&w=461",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2006rosen0004:0007/full/pct:25.0/0/default.jpg#h=1152&w=922",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2006rosen0004:0007/full/pct:50.0/0/default.jpg#h=2304&w=1845",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2006rosen0004:0007/full/pct:100.0/0/default.jpg#h=4609&w=3691"
+    ],
+    "index": 19,
+    "item": {
+      "call_number": [
+        "Rosenwald 4"
+      ],
+      "contents": [
+        "leaf [1a] Earth and 7 planets.--leaf [1b] Zodiacal man.--leaf [2a-3b] Bloodletting charts of human body.--leaf [4a] Tower of wisdom (text in German).--leaf [4b] Drawing of man, called Microcosmus.--leaf [5b] Tree of virtue.--leaf [6a] Philosophy surrounded by the seven arts.--leaf [6a] Showing the evil power of women.--leaf [7a] Tree of Babylon (vice).--leaf [7b] Tower of wisdom (text in Latin)--leaf [8a] Continuation of leaf 6b.--leaf 8b Wheel of fortune."
+      ],
+      "contributors": [
+        "Lessing J. Rosenwald Collection (Library of Congress)"
+      ],
+      "created_published": [
+        "[South Germany, ca. 1410]"
+      ],
+      "date": "1410",
+      "format": [
+        "manuscript"
+      ],
+      "language": [
+        "ger",
+        "lat"
+      ],
+      "medium": [
+        "[8] l. ; 42 cm."
+      ],
+      "notes": [
+        "For date and interpretation of the manuscript see the letter by F. Saxl, of April 5th, 1935, laid in. For other manuscripts of a similar type see his \"A spiritual encyclopaedia of the Middle Ages: in Journal of the Warburg and Courtauld Institute, v. 5 (1942), p. 82 ff.",
+        "Label on cover: Die Kunst Ciromantia von Doktor Hartlieb ...1448, does not refer to this manuscript.",
+        "Manuscript on vellum. Gothic script in black and red. Pen-and-ink drawings, some slightly colored, with explanatory text in German or Latin. Subject matter and form of presentation is similar to that in 15th century woodcuts and block books.",
+        "Library of Congress. Lessing J. Rosenwald collection, 4",
+        "Bond, W.H. Supplement to the Census of medieval and Renaissance manuscripts in the United States and Canada, 163",
+        "Library of Congress. Rosenwald Collection (1954), 3",
+        "Also available in digital form on the Library of Congress Web site.",
+        "LC copy has anonymous armorial bookplate and the visiting card of \"The Honble. Mr. Clifford\" mounted on front pastedown.",
+        "Formerly identified as Rosenwald ms. no. 3",
+        "LAC ddw 2023-03-14 update (1 card)"
+      ],
+      "subjects": [
+        "Drawing--15th century",
+        "[South Germany]"
+      ],
+      "summary": [
+        "An early parent to the modern almanac, these \"monthly rules\" are often found in astrologically focused medical manuscripts.  In the Rosenwald copy, the twelve months of the year, titled in red ink for easy locating, border the central figure affectionally known to medievalists as \"Vein Man.\"  Instructions pertaining to each vein surround the body in a system of circles that connect to the pertinent point of the body via conspicuous red lines.",
+        "In the Middle Ages, medicine was very much intertwined with astrology and other nonscientific superstitions. This manuscript on vellum, produced in southern Germany around 1410, contains pen and ink drawings with explanatory texts in German and Latin. The first drawing shows the earth and seven planets. It is followed by Zodiac-man, a naked man shown with the 12 signs of the zodiac, each relating to a specific part of the body. Next are four bloodletting charts of the human body. Such bleeding charts or calendars were widely used in this period. They provided instructions on the optimum days on which to draw blood, and the body points from which to draw it. The very complexity of the instructions offered-they varied for different phases of the moon, different diseases, and different body points- lent a degree of credibility to an essentially worthless and often harmful act. The work concludes with drawings of the Tower of Wisdom (text in German); a man called Microcosmus; a man called Macrocosmus; the Tree of Virtue; Philosophy surrounded by the Seven Arts; stories showing the evil power of women; the Tree of Babylon (or vice); the Tower of Wisdom (text in Latin, on two leaves); and the Wheel of Fortune. This work is from the Rosenwald Collection at the Library of Congress. World Digital Library."
+      ],
+      "title": "[Encyclopedic manuscript containing allegorical and medical drawings]"
+    },
+    "language": [
+      "latin",
+      "german"
+    ],
+    "languages": [
+      {
+        "german": "https://www.loc.gov/search/?fa=language:german&fo=json"
+      },
+      {
+        "latin": "https://www.loc.gov/search/?fa=language:latin&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "50041709",
+    "location": [
+      "[south germany]"
+    ],
+    "location_country": [
+      "[south germany]"
+    ],
+    "locations": [
+      {
+        "[south germany]": "https://www.loc.gov/search/?fa=location:%5Bsouth+germany%5D&fo=json"
+      }
+    ],
+    "locations_country": [
+      {
+        "[south germany]": "https://www.loc.gov/search/?fa=location_country:%5Bsouth+germany%5D&fo=json"
+      }
+    ],
+    "medium": [
+      "[8] l. ; 42 cm."
+    ],
+    "mime_type": [
+      "image/jpeg",
+      "application/pdf",
+      "image/jp2"
+    ],
+    "notes": [
+      "For date and interpretation of the manuscript see the letter by F. Saxl, of April 5th, 1935, laid in. For other manuscripts of a similar type see his \"A spiritual encyclopaedia of the Middle Ages: in Journal of the Warburg and Courtauld Institute, v. 5 (1942), p. 82 ff.",
+      "Label on cover: Die Kunst Ciromantia von Doktor Hartlieb ...1448, does not refer to this manuscript.",
+      "Manuscript on vellum. Gothic script in black and red. Pen-and-ink drawings, some slightly colored, with explanatory text in German or Latin. Subject matter and form of presentation is similar to that in 15th century woodcuts and block books.",
+      "Library of Congress. Lessing J. Rosenwald collection, 4",
+      "Bond, W.H. Supplement to the Census of medieval and Renaissance manuscripts in the United States and Canada, 163",
+      "Library of Congress. Rosenwald Collection (1954), 3",
+      "LC copy has anonymous armorial bookplate and the visiting card of \"The Honble. Mr. Clifford\" mounted on front pastedown.",
+      "Formerly identified as Rosenwald ms. no. 3",
+      "LAC ddw 2023-03-14 update (1 card)"
+    ],
+    "number": [
+      "50041709",
+      "http://www.loc.gov/resource/rbc0001.2006rosen0004",
+      "2026-08-24t17:27:03"
+    ],
+    "number_former_id": [
+      "http://www.loc.gov/resource/rbc0001.2006rosen0004"
+    ],
+    "number_lccn": [
+      "50041709"
+    ],
+    "number_source_modified": [
+      "2026-08-24t17:27:03"
+    ],
+    "online_format": [
+      "image",
+      "pdf"
+    ],
+    "original_format": [
+      "manuscript/mixed material"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/50041709/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/50041709/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/50041709/dc"
+      }
+    ],
+    "partof": [
+      {
+        "count": 2838,
+        "title": "lessing j. rosenwald collection",
+        "url": "https://www.loc.gov/collections/lessing-j-rosenwald/?fo=json"
+      },
+      {
+        "count": 6513,
+        "title": "rare book selections",
+        "url": "https://www.loc.gov/collections/rare-book-selections/?fo=json"
+      },
+      {
+        "count": 20945,
+        "title": "world digital library",
+        "url": "https://www.loc.gov/collections/world-digital-library/?fo=json"
+      },
+      {
+        "count": 29927,
+        "title": "rare book and special collections division",
+        "url": "https://www.loc.gov/search/?fa=partof:rare+book+and+special+collections+division&fo=json"
+      },
+      {
+        "count": 1902686,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "resources": [
+      {
+        "caption": "Rosenwald Collection copy",
+        "files": 22,
+        "former_urls": 1,
+        "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2006rosen0004:0007/full/pct:6.25/0/default.jpg",
+        "paprika": [
+          "path",
+          "version",
+          "type",
+          "schema_version"
+        ],
+        "pdf": "https://tile.loc.gov/storage-services/public/rbc/2006rosen0004/2006rosen0004.pdf",
+        "representative_index": 6,
+        "url": "https://www.loc.gov/resource/rbc.2006rosen0004/"
+      }
+    ],
+    "rights": [
+      "<p>The Library of Congress is not aware of any U.S. copyright or any other restrictions in the documents in this collection. However, some of the content may be protected by the U.S. Copyright Law (Title 17, U.S.C.) and/or by the copyright or neighboring-rights laws of other nations. Additionally, the reproduction of some materials may be restricted by privacy and/or publicity rights. The determination of the status of an item ultimately rests with the person desiring to reproduce or use the item.</p>\r\n<p>Transmission or reproduction of protected items beyond that allowed by fair use requires the written permission of the copyright owners.</p>\r\n<p>Credit Line: Library of Congress, Rare Book and Special Collections Division</p>\r\n<h2>Availability of Reproductions</h2>\r\n<p>To inquire about copies of Rare Book and Special Collections Division items, contact the <a href=\"https://www.loc.gov/duplicationservices/\">Photoduplication Service</a> (telephone: 202-707-5640). Orders are accepted by mail and by fax.</p>\r\n<p>The Photoduplication Service estimates that it takes 3-6 weeks to complete an order.</p>\r\n<h2>For Further Information</h2>\r\n<p>If you have comments or additional questions, please <a href=\"https://www.loc.gov/rr/rarebook/contact.html\">contact us</a>.</p>\r\n"
+    ],
+    "score": 15.978855,
+    "shard": "08",
+    "shelf_id": "Rosenwald 4",
+    "site": [
+      "catalog"
+    ],
+    "source_modified": "2000-01-01T12:00:00Z",
+    "subject": [
+      "15th century",
+      "[south germany]",
+      "drawing"
+    ],
+    "subject_headings": [
+      "Drawing--15th century",
+      "[South Germany]"
+    ],
+    "subjects": [
+      {
+        "15th century": "https://www.loc.gov/search/?fa=subject:15th+century&fo=json"
+      },
+      {
+        "[south germany]": "https://www.loc.gov/search/?fa=subject:%5Bsouth+germany%5D&fo=json"
+      },
+      {
+        "drawing": "https://www.loc.gov/search/?fa=subject:drawing&fo=json"
+      }
+    ],
+    "summary": [
+      "An early parent to the modern almanac, these \"monthly rules\" are often found in astrologically focused medical manuscripts.  In the Rosenwald copy, the twelve months of the year, titled in red ink for easy locating, border the central figure affectionally known to medievalists as \"Vein Man.\"  Instructions pertaining to each vein surround the body in a system of circles that connect to the pertinent point of the body via conspicuous red lines.",
+      "In the Middle Ages, medicine was very much intertwined with astrology and other nonscientific superstitions. This manuscript on vellum, produced in southern Germany around 1410, contains pen and ink drawings with explanatory texts in German and Latin. The first drawing shows the earth and seven planets. It is followed by Zodiac-man, a naked man shown with the 12 signs of the zodiac, each relating to a specific part of the body. Next are four bloodletting charts of the human body. Such bleeding charts or calendars were widely used in this period. They provided instructions on the optimum days on which to draw blood, and the body points from which to draw it. The very complexity of the instructions offered-they varied for different phases of the moon, different diseases, and different body points- lent a degree of credibility to an essentially worthless and often harmful act. The work concludes with drawings of the Tower of Wisdom (text in German); a man called Microcosmus; a man called Macrocosmus; the Tree of Virtue; Philosophy surrounded by the Seven Arts; stories showing the evil power of women; the Tree of Babylon (or vice); the Tower of Wisdom (text in Latin, on two leaves); and the Wheel of Fortune. This work is from the Rosenwald Collection at the Library of Congress. World Digital Library."
+    ],
+    "timestamp": "2026-08-26T15:21:31.686Z",
+    "title": "[Encyclopedic manuscript containing allegorical and medical drawings]",
+    "type": [
+      "manuscript"
+    ],
+    "url": "https://www.loc.gov/item/50041709/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/collections/lessing-j-rosenwald/about-this-collection/",
+        "http://www.loc.gov/collections/rosenwald/"
+      ],
+      "campaigns": [],
+      "count": 2838,
+      "description": [
+        "In 1943, at the height of WWII, Lessing J. Rosenwald (1891-1979) announced that he would donate the entirety of his graphic arts collection, as well as all future purchases, to both the Library of Congress and the National Gallery of Art. Then Librarian of Congress, Archibald MacLeish, noted the gravity of the gift and its timing. In an open letter to Mr. Rosenwald, MacLeish expressed \"appreciation of [his] generous and patriotic act in transferring to the Library of Congress for the citizens of this country the magnificent and critically selected collection of books...\" The Rosenwald collections came to the Library of Congress in a series of gifts, beginning in 1943 and culminating in 1980 when the entire collection was delivered to Washington after Mr. Rosenwald's death the previous year. The donation to the Library of Congress included 2,653 titles, supported by a reference library of over 5,000 books."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-05T06:21:46.217Z",
+      "group": [
+        "collections-portal"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/collections/lessing-j-rosenwald/about-this-collection/",
+      "image_url": [
+        "https://www.loc.gov/static/collections/lessing-j-rosenwald/500_500.jpg"
+      ],
+      "index": 19,
+      "items": "https://www.loc.gov/collections/lessing-j-rosenwald/",
+      "original_format": [
+        "collection",
+        "book",
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "digital collections",
+        "lessing j. rosenwald collection",
+        "rare book and special collections division"
+      ],
+      "score": 9.461339,
+      "shelf_id": "~/collections/lessing-j-rosenwald/about-this-collection/",
+      "subject": [
+        "illustrated books",
+        "history of science",
+        "manuscript",
+        "world cultures & history",
+        "graphic arts",
+        "william blake",
+        "decorative arts",
+        "history of printing",
+        "incunabula",
+        "lessing j. rosenwald"
+      ],
+      "timestamp": "2026-12-05T08:57:45.830Z",
+      "title": "Lessing J. Rosenwald Collection",
+      "type": [
+        "collection"
+      ],
+      "url": "https://www.loc.gov/collections/lessing-j-rosenwald/about-this-collection/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/49058401",
+        "http://www.loc.gov/item/49058401/",
+        "https://search.catalog.loc.gov/instances/09cf0692-4e48-5c12-9780-abca2ba465d7",
+        "http://www.loc.gov/resource/rbc.2007rosen0001/",
+        "https://hdl.loc.gov/loc.rbc/rosenwald.0001.1"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lessing j. rosenwald collection (library of congress)",
+        "kloster millstatt"
+      ],
+      "date": "1150",
+      "dates": [
+        "1150"
+      ],
+      "description": [
+        "Early bindings in their original appearance are quite scarce. This spectacular survivor is made of white deerskin over boards of thick leather, now buckled. The stamps are place in vertical rows, within a border of small cross circles on the upper cover and of narrow rectangular vine stamps on the lower. Not all the stamps are clearly enough impressed for identification, but several of them are of familiar type dragons, stags, etc."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:13:33.302Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-15",
+        "catalog",
+        "main-catalog-split-15"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/49058401/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2007rosen0001:001/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2007rosen0001:001/full/pct:12.5/0/default.jpg#h=382&w=299",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2007rosen0001:001/full/pct:25.0/0/default.jpg#h=764&w=599",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2007rosen0001:001/full/pct:50.0/0/default.jpg#h=1529&w=1198",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2007rosen0001:001/full/pct:100.0/0/default.jpg#h=3059&w=2397"
+      ],
+      "index": 20,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "washington d.c.",
+        "[germany]"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "49058401",
+        "http://www.loc.gov/resource/rbc0001.2007rosen0001",
+        "2026-08-24t17:27:05.300000"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "other_title": [
+        "Tractatus de spirituali aedificio"
+      ],
+      "partof": [
+        "catalog",
+        "lessing j. rosenwald collection",
+        "rare book and special collections division",
+        "rare book selections"
+      ],
+      "score": 8.714989,
+      "shelf_id": "Rosenwald 1",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "washington (d.c.)",
+        "manuscripts, latin (medieval and modern)",
+        "[germany]",
+        "history",
+        "mysticism",
+        "middle ages, 600"
+      ],
+      "timestamp": "2026-08-26T15:22:01.685Z",
+      "title": "Exposicio mistica super exod[um]",
+      "type": [
+        "manuscript"
+      ],
+      "url": "https://www.loc.gov/item/49058401/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/49040110",
+        "http://www.loc.gov/item/49040110/",
+        "https://search.catalog.loc.gov/instances/5435ff8e-4968-5cb2-b02d-0e5862fd696d",
+        "http://www.loc.gov/resource/rbc.2010rosen0008/",
+        "https://hdl.loc.gov/loc.rbc/rosenwald.0008"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lessing j. rosenwald collection (library of congress)",
+        "godefridus"
+      ],
+      "date": "1478",
+      "dates": [
+        "1478"
+      ],
+      "description": [
+        "Manuscript, on paper, 2 columns, rubricated. Leaves 1-12 misbound between leaves 25 and 26. Begins (leaf [1a]): Speculu[m] r[e]gu[m] co[m]pos[i]tu[m] p[er] Gotfridu[m] Viterbien[sem]; ends (leaf [16b]): Hic a Papa Hono[r]io in Basilica S[an]cti Petri coronat[us]. Et sic e[st] finis hui[us] op[er]is n[unc] laus Deo et o[mn]ib[us] s[an]ctis. Followed by the anonymous Tractatus de occultatione vitiorum sub specie virtutum, beginning (leaf [17a]): Incipit tractat[us] de occultac[i]on[e] vicio[rum] sub sp[eci]e virtutu[m]. Est via que videt[ur] hom[in]i r[e]cta nouissima; ending (leaf [26a]): De[us] prestare dignet[ur]. Explicit tractat[us] bon[us] et vtilis de occultac[i]on[e] vic[i]o[rum] sub sp[eci]e virtutu[m] anno D[omi]ni millesimo quadri[n]gentesimo septuagesimo octauo die Lune an[te] Do[min]ica[m] Palma[rum]. The commentarary to Godefridus' Speculum contains some variants and additions to the one published with the complete text in Monumenta Germaniae historica scriptorum, XXII, Hanover, 1872 (reprinted Leipzig, 1928), p. 21-93. Bound with Thomas Aquinas, Saint. Postilla in Job. [Esslingen] 1474. Copy 3. Library of Congress. Lessing J. Rosenwald collection, 8 Bond, W.H. Supplement to the Census of medieval and Renaissance manuscripts in the United States and Canada, 162 Library of Congress. Rosenwald Collection (1954), 7 Also available in digital form on the Library of Congress Web site. Gift of Lessing J. Rosenwald, 1943-1975. LAC ddw 2023-03-14 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:07:26.088Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-03",
+        "catalog",
+        "main-catalog-split-03"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/49040110/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2010rosen0008:0002/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2010rosen0008:0002/full/pct:6.25/0/default.jpg#h=338&w=243",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2010rosen0008:0002/full/pct:12.5/0/default.jpg#h=677&w=487",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2010rosen0008:0002/full/pct:25.0/0/default.jpg#h=1355&w=974",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2010rosen0008:0002/full/pct:50.0/0/default.jpg#h=2711&w=1949",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2010rosen0008:0002/full/pct:100.0/0/default.jpg#h=5422&w=3898"
+      ],
+      "index": 21,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "[germany.]"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2010rosen0008",
+        "49040110",
+        "2026-08-24t17:27:03.700000"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "catalog",
+        "lessing j. rosenwald collection",
+        "rare book and special collections division",
+        "rare book selections"
+      ],
+      "score": 8.714989,
+      "shelf_id": "Rosenwald 8 Incun. 1474 .T45 Copy 3",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "[germany.]"
+      ],
+      "timestamp": "2026-08-26T15:24:23.025Z",
+      "title": "Speculum regum. Partial text and commentary",
+      "type": [
+        "manuscript"
+      ],
+      "url": "https://www.loc.gov/item/49040110/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/49038723",
+        "http://www.loc.gov/item/49038723/",
+        "https://search.catalog.loc.gov/instances/3d516447-3bf6-5222-9258-40d1b93f7629",
+        "http://www.loc.gov/resource/rbc.2010rosen0018/",
+        "https://hdl.loc.gov/loc.rbc/rosenwald.0018.1"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lessing j. rosenwald collection (library of congress)"
+      ],
+      "date": "15??",
+      "dates": [
+        "1500"
+      ],
+      "description": [
+        "Manuscript on paper. Leaves [3]-[66] numb. 132-195. Leaves [1]-[2], and [67]-[70] on different paper, in different, apparently later, handwriting. Leaves [1]-[2]: Vorred auf das Schempartbuch (rhymed). Leaves [3]-[66]: 64 full page colored drawings of the participants in the Schembart Carnival in Nürnberg, 1449-1539, with their names, a description of their costumes, and, for some years, an account of the most important events. Leaves [67]-[70]: Gesellentechen vnd Tantz, 1539; Letzte Schönparts Gesellschaft vnd Metzgers Dantz, 1539; Bericht von der Metger vnd Messerer Tantz, auch Vrsprung der Schönbarts Gesellschaft; Schönbarts Krieg, 1503. LC copy bound with Copy 2 of: Solis, Virgil. Wappenbüchlein. [1555]. Library of Congress. Lessing J. Rosenwald collection, 18 Bond, W.H. Supplement to the Census of medieval and Renaissance manuscripts in the United States and Canada, 167 Library of Congress. Rosenwald Collection (1954), 13 Also available in digital form on the Library of Congress Web site. LAC knj 2019-09-25 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:12:12.448Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-04",
+        "catalog",
+        "main-catalog-split-04"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/49038723/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2010rosen0018:0702/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2010rosen0018:0702/full/pct:6.25/0/default.jpg#h=316&w=252",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2010rosen0018:0702/full/pct:12.5/0/default.jpg#h=632&w=505",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2010rosen0018:0702/full/pct:25.0/0/default.jpg#h=1264&w=1010",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2010rosen0018:0702/full/pct:50.0/0/default.jpg#h=2528&w=2020",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2010rosen0018:0702/full/pct:100.0/0/default.jpg#h=5056&w=4041"
+      ],
+      "index": 22,
+      "language": [
+        "german"
+      ],
+      "location": [
+        "nuremberg",
+        "germany"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2026-08-24t17:27:02.300000",
+        "49038723",
+        "http://www.loc.gov/resource/rbc0001.2010rosen0018"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "catalog",
+        "lessing j. rosenwald collection",
+        "rare book and special collections division",
+        "rare book selections"
+      ],
+      "score": 8.714989,
+      "shelf_id": "Rosenwald 18 NE654.S65 A47",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "social life and customs",
+        "costume",
+        "carnival",
+        "nuremberg (germany)",
+        "nuremberg",
+        "germany"
+      ],
+      "timestamp": "2026-08-26T15:24:23.025Z",
+      "title": "Schönbartbuch",
+      "type": [
+        "manuscript"
+      ],
+      "url": "https://www.loc.gov/item/49038723/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2011655080",
+        "http://www.loc.gov/item/2011655080/",
+        "https://search.catalog.loc.gov/instances/8f4ae90e-8ce1-53f4-b9fa-787ccc623a33",
+        "http://www.loc.gov/resource/rbc.2011rosen0006/",
+        "https://hdl.loc.gov/loc.rbc/rosenwald.0006.1"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "valturio, roberto",
+        "franck, peter",
+        "lessing j. rosenwald collection (library of congress)"
+      ],
+      "date": "14??",
+      "dates": [
+        "1400"
+      ],
+      "description": [
+        "Manuscript on paper. Signatures (with catchwords at end of each): [a-s¹⁰, t²⁺]. Humanistic script. Illuminated initials; headings in red; sepia drawings colored in part. Leaves [106]-[107] and a few leaves at end wanting. Leaf [Ia]: ELENCHVS ET INDEX RER[um] militarium; leaf [4a]: Ad MAGNANIMVM ET ILLVSTREM HEROA SIGISMVNDVM PANDVLFVM MALATESTAM ... ROBERTI VALTVRRII REI MILITARIS VOLVMINVM PREFATIO; leaf [181b]: (book 12, last chapter): plurima denq[ue] sacror[um] ethnicor[um]q[ue] libror[um] ac oium optimar[um] atrium ... Early inscription on leaf [Ia]: Fris Antonini Lopij Politiani; on same leaf, old classification mark: V.H. 7.; coat of arms on leaf [4a], representing a white tower on a blue shield with the letter R on the left (Valturio's device?). Radakiewicz, T. The editio princeps of R. Valturio's De re militari (In Maso Finiguerra, 18-19 (1940), p. 15-82). Library of Congress. Lessing J. Rosenwald collection, 6 Ricci, S. de. Census of medieval and Renaissance manuscripts in the United States and Canada v. 2, p. 1848, no. 12 Bond, W.H. Supplement to the Census of medieval and Renaissance manuscripts in the United States and Canada, 157 Library of Congress. Rosenwald Collection (1954), 6 Also available in digital form on the Library of Congress Web site. LC copy Binder's ticket on end leaf of Peter Franck, Hand Bookbinder, signed and dated August 7, 1945. Input from Rosenwald catalog; td12 2011-09-28 Formerly identified as Rosenwald ms. no. 14 LAC ddw 2023-03-14 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:14:19.354Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-12",
+        "catalog",
+        "main-catalog-split-12"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2011655080/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0006:0015/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0006:0015/full/pct:6.25/0/default.jpg#h=332&w=233",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0006:0015/full/pct:12.5/0/default.jpg#h=664&w=466",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0006:0015/full/pct:25.0/0/default.jpg#h=1329&w=932",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0006:0015/full/pct:50.0/0/default.jpg#h=2659&w=1865",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0006:0015/full/pct:100.0/0/default.jpg#h=5319&w=3730"
+      ],
+      "index": 23,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "[italy]"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2011655080",
+        "2026-08-24t17:27:03.400000",
+        "http://www.loc.gov/resource/rbc0001.2011rosen0006"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "catalog",
+        "lessing j. rosenwald collection",
+        "rare book and special collections division",
+        "rare book selections"
+      ],
+      "score": 8.714989,
+      "shelf_id": "Rosenwald 6",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "[italy]",
+        "military art and science",
+        "early works to 1800"
+      ],
+      "timestamp": "2026-08-26T15:24:23.025Z",
+      "title": "De re militari",
+      "type": [
+        "manuscript"
+      ],
+      "url": "https://www.loc.gov/item/2011655080/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2011655085",
+        "http://www.loc.gov/item/2011655085/",
+        "https://search.catalog.loc.gov/instances/1b030cd3-6701-5f83-8b86-debf340cc2e3",
+        "http://www.loc.gov/resource/rbc.2011rosen0007/",
+        "https://hdl.loc.gov/loc.rbc/rosenwald.0007.1"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "valturio, roberto",
+        "lessing j. rosenwald collection (library of congress)"
+      ],
+      "date": "14??",
+      "dates": [
+        "1400"
+      ],
+      "description": [
+        "When this military treatise was completed around 1460, the patron, Sigismondo Pandolfo Malatesta, distributed a number of manuscript copies to rulers such as Louis XI, Francesco Sforza, and Lorenzo de' Medici. Twenty-two handwritten copies survive. In 1472, the book appeared in print in this Latin edition, which was followed in 1483 by an Italian version. The novelty of the publication lay less in the machines portrayed than in the fact that the images of the machines achieved such wide distribution. Leonardo da Vinci knew the Italian edition well and drew inspiration from it for some of his drawings of military technology. The illustrations derive from those in other manuscript copies (probably the work of the architect, medalist, and miniaturist Matteo de' Pasti), yet are more rigorous and correct in their depiction of perspective, space, and human anatomy."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:17:56.734Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-01",
+        "catalog",
+        "main-catalog-split-01"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2011655085/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0007:0019/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0007:0019/full/pct:6.25/0/default.jpg#h=291&w=218",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0007:0019/full/pct:12.5/0/default.jpg#h=582&w=437",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0007:0019/full/pct:25.0/0/default.jpg#h=1164&w=875",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0007:0019/full/pct:50.0/0/default.jpg#h=2328&w=1750",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2011rosen0007:0019/full/pct:100.0/0/default.jpg#h=4657&w=3500"
+      ],
+      "index": 24,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "[north italy.]"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2011rosen0007",
+        "2026-08-24t17:27:04.200000",
+        "2011655085"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "catalog",
+        "lessing j. rosenwald collection",
+        "rare book and special collections division",
+        "rare book selections"
+      ],
+      "score": 8.714989,
+      "shelf_id": "Rosenwald 7",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "[north italy.]",
+        "military art and science",
+        "early works to 1800"
+      ],
+      "timestamp": "2026-08-26T15:24:29.956Z",
+      "title": "De re militari",
+      "type": [
+        "manuscript"
+      ],
+      "url": "https://www.loc.gov/item/2011655085/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "paprika-rbc",
+      "catalog-split-10",
+      "catalog",
+      "main-catalog-split-10",
+      "collections-portal",
+      "catalog-split-15",
+      "main-catalog-split-15",
+      "catalog-split-03",
+      "main-catalog-split-03",
+      "catalog-split-04",
+      "main-catalog-split-04",
+      "catalog-split-12",
+      "main-catalog-split-12",
+      "catalog-split-01",
+      "main-catalog-split-01",
+      "catalog-split-00",
+      "main-catalog-split-00",
+      "rbc/scd",
+      "rare-book-scan-on-demand-new",
+      "catalog-split-08",
+      "main-catalog-split-08",
+      "catalog-split-07",
+      "main-catalog-split-07"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "rbc.2006rosen0004",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 5.031087160110474,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/rbc.2006rosen0004/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json&sp=19",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ],
+      "sp": [
+        "19"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/rbc.2006rosen0004/?fo=json&sp=19",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": 19,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1796498424.6254103,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": "4633",
+      "info": "https://tile.loc.gov/image-services/iiif/public:rbc:2006rosen0004:0019/info.json",
+      "levels": "6",
+      "mimetype": "image/jp2",
+      "other_name": "0019.jp2",
+      "segment_title": "",
+      "size": 2563280,
+      "url": "https://tile.loc.gov/storage-services/public/rbc/2006rosen0004/0019.jp2",
+      "width": "3691"
+    },
+    {
+      "height": 4633,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2006rosen0004:0019/full/pct:100.0/0/default.jpg",
+      "width": 3691
+    },
+    {
+      "height": 2316,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2006rosen0004:0019/full/pct:50.0/0/default.jpg",
+      "width": 1845
+    },
+    {
+      "height": 1158,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2006rosen0004:0019/full/pct:25.0/0/default.jpg",
+      "width": 922
+    },
+    {
+      "height": 579,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2006rosen0004:0019/full/pct:12.5/0/default.jpg",
+      "width": 461
+    },
+    {
+      "height": 289,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2006rosen0004:0019/full/pct:6.25/0/default.jpg",
+      "width": 230
+    }
+  ],
+  "pagination": {
+    "current": 19,
+    "first": "https://www.loc.gov/resource/rbc.2006rosen0004/?fo=json&sp=1",
+    "from": 19,
+    "last": "https://www.loc.gov/resource/rbc.2006rosen0004/?fo=json&sp=21",
+    "next": "https://www.loc.gov/resource/rbc.2006rosen0004/?fo=json&sp=20",
+    "of": 22,
+    "page_list": [
+      {
+        "number": 1,
+        "url": "https://www.loc.gov/resource/rbc.2006rosen0004/?fo=json&sp=1"
+      },
+      {
+        "number": "...",
+        "url": "https://www.loc.gov/resource/rbc.2006rosen0004/?fo=json&sp=16"
+      },
+      {
+        "number": 17,
+        "url": "https://www.loc.gov/resource/rbc.2006rosen0004/?fo=json&sp=17"
+      },
+      {
+        "number": 18,
+        "url": "https://www.loc.gov/resource/rbc.2006rosen0004/?fo=json&sp=18"
+      },
+      {
+        "number": 19,
+        "url": null
+      },
+      {
+        "number": 20,
+        "url": "https://www.loc.gov/resource/rbc.2006rosen0004/?fo=json&sp=20"
+      },
+      {
+        "number": 21,
+        "url": "https://www.loc.gov/resource/rbc.2006rosen0004/?fo=json&sp=21"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": "https://www.loc.gov/resource/rbc.2006rosen0004/?fo=json&sp=18",
+    "results": "19 - 19",
+    "to": 19,
+    "total": 22
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/65059241",
+        "http://www.loc.gov/item/65059241/",
+        "https://search.catalog.loc.gov/instances/b303a210-905f-5851-9449-30bd037428f3",
+        "http://www.loc.gov/resource/rbc.2021rosen1268/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.1268"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lessing j. rosenwald collection (library of congress)",
+        "orden de santiago",
+        "fernández de la gama, juan"
+      ],
+      "date": "1503",
+      "dates": [
+        "1503"
+      ],
+      "description": [
+        "Colophon: El bachiller Johan Fernandez dela Gama que por mādamiento del Rey: d' la Reyna nuestros senores copilo esta obra, la fizo ymprimir enla ... cibdad de Seuilla por mano de Johanes Pegnicer de Nurenberga aleman. The woodcuts include the coat of arms of Ferdinand and Isabel and, printed in red, two seals of the order. Library of Congress. Lessing J. Rosenwald Collection, 1268 Also available in digital form on the Library of Congress Web site. LAC nsk 2019-09-19 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:15:04.539Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-00",
+        "catalog",
+        "main-catalog-split-00"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/65059241/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1268:0008/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1268:0008/full/pct:6.25/0/default.jpg#h=306&w=231",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1268:0008/full/pct:12.5/0/default.jpg#h=613&w=462",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1268:0008/full/pct:25.0/0/default.jpg#h=1227&w=924",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1268:0008/full/pct:50.0/0/default.jpg#h=2455&w=1848",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1268:0008/full/pct:100.0/0/default.jpg#h=4910&w=3697"
+      ],
+      "index": 19,
+      "language": [
+        "spanish"
+      ],
+      "location": [
+        "spain",
+        "seville"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "text/plain",
+        "application/json",
+        "application/pdf"
+      ],
+      "number": [
+        "65059241",
+        "http://www.loc.gov/resource/rbc0001.2021rosen1268",
+        "2026-08-24t13:45:52.100000"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Compilacion delos establecimientos dela Orden dela Caualleria de Santiago"
+      ],
+      "partof": [
+        "catalog",
+        "lessing j. rosenwald collection",
+        "rare book and special collections division",
+        "rare book selections"
+      ],
+      "score": 15.117844,
+      "shelf_id": "NE1162 .O7",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "wood-engraving, spanish",
+        "16th century",
+        "spain",
+        "seville",
+        "15th century",
+        "illustrated books"
+      ],
+      "timestamp": "2026-08-26T16:15:09.623Z",
+      "title": "Copilaciō delos establecimientos dela Orden dela Caualleria de Sātiago del Espada",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/65059241/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/52002244",
+        "http://www.loc.gov/item/52002244/",
+        "https://search.catalog.loc.gov/instances/afdf9efa-2e7a-5040-912b-184ee96cde1a",
+        "http://www.loc.gov/resource/rbc.2023rosen0343/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.0343"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lessing j. rosenwald collection (library of congress)",
+        "pacini, piero",
+        "libri, bartolommeo di"
+      ],
+      "date": "1490",
+      "dates": [
+        "1490"
+      ],
+      "description": [
+        "Library of Congress. Lessing J. Rosenwald collection, 343 Goff, F.R. Incunabula in American libraries, L-78 Reichling, D. Appendices ad Hainii-Copingeri Repertorium bibliographicum, 9939 Sander, M. Livre à figures italien depuis 1467 jusqu'à 1530, 3877"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-10-07T12:44:09.479Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-03",
+        "catalog",
+        "rbc/scd",
+        "main-catalog-split-03",
+        "rare-book-scan-on-demand-new"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/52002244/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0343:0008/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0343:0008/full/pct:12.5/0/default.jpg#h=445&w=303",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0343:0008/full/pct:25.0/0/default.jpg#h=891&w=606",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0343:0008/full/pct:50.0/0/default.jpg#h=1782&w=1212",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0343:0008/full/pct:100.0/0/default.jpg#h=3564&w=2424"
+      ],
+      "index": 20,
+      "language": [
+        "italian"
+      ],
+      "location": [
+        "italy",
+        "florence"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "text/plain",
+        "application/json",
+        "application/pdf"
+      ],
+      "number": [
+        "2026-09-18t11:22:38.400000",
+        "52002244",
+        "http://www.loc.gov/resource/rbc0001.2023rosen0343"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "catalog",
+        "lessing j. rosenwald collection",
+        "rare book and special collections division",
+        "rare book selections"
+      ],
+      "score": 15.117844,
+      "shelf_id": "Incun. X .L6",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "to 1400",
+        "florence",
+        "religious poetry, italian",
+        "italy",
+        "15th century",
+        "italian poetry",
+        "incunabula"
+      ],
+      "timestamp": "2026-10-07T13:26:01.948Z",
+      "title": "Libro di laude; laude facte & composte da piu persone spirituali a honore dello omnipotente Dio & della gloriosa uergine mado[n]na sancta Maria & di molti altri sancti",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/52002244/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/11019888",
+        "http://www.loc.gov/item/11019888/",
+        "https://search.catalog.loc.gov/instances/a6fd624b-9631-5257-af37-c70bf62253d6",
+        "http://www.loc.gov/resource/rbc.2022rosen2517v01/",
+        "http://www.loc.gov/resource/rbc.2022rosen2517v02/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.2517v01",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.2517v02"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lessing j. rosenwald collection (library of congress)",
+        "levis, howard coppuck",
+        "dougall, john"
+      ],
+      "date": "1821",
+      "dates": [
+        "1821"
+      ],
+      "description": [
+        "Vol. 2: plates. LC copy imperfect : plate 1 wanting, plate 4 duplicated. The 1st edition was edited by Thomas Hodson. LAC ddw 2022-06-02 update (1 card) Rosenwald collection copy listed without call number or copy number in Rosenwald bibliography. LAC ddw 2022-06-02"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-19T09:03:01.728Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-04",
+        "catalog",
+        "main-catalog-split-04"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/11019888/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2022rosen2517v01:0010/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2022rosen2517v01:0010/full/pct:6.25/0/default.jpg#h=317&w=259",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2022rosen2517v01:0010/full/pct:12.5/0/default.jpg#h=635&w=519",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2022rosen2517v01:0010/full/pct:25.0/0/default.jpg#h=1270&w=1039",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2022rosen2517v01:0010/full/pct:50.0/0/default.jpg#h=2540&w=2078",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2022rosen2517v01:0010/full/pct:100.0/0/default.jpg#h=5080&w=4157"
+      ],
+      "index": 21,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "application/pdf",
+        "application/json",
+        "text/plain"
+      ],
+      "number": [
+        "4314696",
+        "2026-08-07t17:41:01.200000",
+        "http://www.loc.gov/resource/rbc0001.2022rosen2517v01",
+        "http://www.loc.gov/resource/rbc0001.2022rosen2517v02",
+        "11019888"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "catalog",
+        "lessing j. rosenwald collection",
+        "rare book and special collections division",
+        "rare book selections"
+      ],
+      "score": 13.86561,
+      "shelf_id": "NC710 .D7 1821 NC710 .D7 1821 Copy 2",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "engraving",
+        "painting",
+        "drawing"
+      ],
+      "timestamp": "2026-08-19T10:27:09.045Z",
+      "title": "The cabinet of the arts; being a new and universal drawing book, forming a complete system of drawing, painting ... etching, engraving, perspective, projection, & surveying ... containing the whole theory and practice of the fine arts in general",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/11019888/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/49039025",
+        "http://www.loc.gov/item/49039025/",
+        "https://search.catalog.loc.gov/instances/47f469e7-e07e-5c7c-8aad-971f33866279",
+        "http://www.loc.gov/resource/rbc.2021rosen1538b/",
+        "http://www.loc.gov/resource/rbc.2021rosen1538a/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.1538A",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.1538B"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "levis, howard coppuck",
+        "syston park library (lincolnshire, england)",
+        "newman, dorman",
+        "lessing j. rosenwald collection (library of congress)",
+        "dürer, albrecht",
+        "beaufoy, henry benjamin hanbury",
+        "thorold, john hayford",
+        "storr, r. (roger)"
+      ],
+      "date": "1688",
+      "dates": [
+        "1688"
+      ],
+      "description": [
+        "Signatures: A⁸ ²A⁸ B-H⁸. Frontispiece illustration has imprint: London Printed for Rich. Jones & Dorman Newman and are to be sold at their shops at the Golden Lyon and Chrurgions Armes in Little Brittaine. Library of Congress. Lessing J. Rosenwald collection, 1538 National Union Catalog (NUC pre-1956) NE 0218254 (Vol. 164, p. 484) English Short Title Catalogue (ESTC) R11233 A digital reproduction of the copy of this title found at the University of Illinois (Urbana-Champaign Campus) is available from Early English Books Online (EEBO). A digital reproduction of the copy of this title found at the Getty Research Institute is available from Hathi-Trust Digital Library. LC copy has engraved armorial bookplate of Syston Park with additional monogram bookplate \"JHT\" [Sir John Hayford Thorold] on front pastedown and bookplate of Howard C. Levis on front decorated free endpaper. Has binder's ticket mounted on back paste-down: \"Bound by R. Storr, Grantham.\" Rosenwald 1538a LC copies marked: NC705.E9 1688 Copy 1 and NC705.E9 1688 Copy 2. Shelved in RBSCD Rosenwald Collection under Rosenwald 1538a and Rosenwald 1538b LAC scc 2019-09-17 no edits (2 cards) LAC ddw 2022-03-03 no edits (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-19T08:51:23.708Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-00",
+        "catalog",
+        "main-catalog-split-00"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/49039025/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1538a:0012/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1538a:0012/full/pct:12.5/0/default.jpg#h=343&w=208",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1538a:0012/full/pct:25.0/0/default.jpg#h=686&w=416",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1538a:0012/full/pct:50.0/0/default.jpg#h=1373&w=833",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1538a:0012/full/pct:100.0/0/default.jpg#h=2746&w=1667"
+      ],
+      "index": 22,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "london",
+        "great britain",
+        "england"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "application/pdf",
+        "application/json",
+        "text/plain"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2021rosen1538b",
+        "http://www.loc.gov/resource/rbc0001.2021rosen1538a",
+        "49039025",
+        "2026-08-07t17:40:58.200000"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Pen and pencil"
+      ],
+      "partof": [
+        "catalog",
+        "lessing j. rosenwald collection",
+        "rare book and special collections division",
+        "rare book selections"
+      ],
+      "score": 13.86561,
+      "shelf_id": "NC705 .E9 1688 NC705 .E9 1688 Copy 2",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "study and teaching",
+        "great britain",
+        "england",
+        "london",
+        "technique",
+        "early works to 1800",
+        "drawing",
+        "art"
+      ],
+      "timestamp": "2026-08-19T10:03:24.401Z",
+      "title": "The excellency of the pen and pencil : exemplifying the uses of them in the most exquisite and mysterious arts of drawing, etching, engraving, limning, painting in oyl, washing of maps & pictures : also the way to cleanse any old painting, and to preserve the colours : collected from the writings of the ablest masters both ancient and modern, as Albert Durer, P. Lomantius, and divers others ; furnished with divers cuts in copper, being copied from the best masters, and are here inserted for examples to the learner to practice by : a work very useful for all gentlemen, and other ingenious spirits, either artificers or others",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/49039025/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/49038646",
+        "http://www.loc.gov/item/49038646/",
+        "https://search.catalog.loc.gov/instances/e1b42bb4-b52d-5cc7-b8e8-0cb151dbec4d",
+        "http://www.loc.gov/resource/rbc.2009rosen1480/",
+        "https://hdl.loc.gov/loc.rbc/rosenwald.1480.1"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "jackson, john",
+        "levis, howard coppuck",
+        "mab, ralph",
+        "lessing j. rosenwald collection (library of congress)",
+        "bate, john",
+        "harper, thomas"
+      ],
+      "date": "1634",
+      "dates": [
+        "1634"
+      ],
+      "description": [
+        "Title page engraved. Books 2-4 have special title pages that state printing was by Thomas Harper. Library of Congress. Lessing J. Rosenwald collection, 1480 English Short Title Catalogue, S122341 Also available in digital form on the Library of Congress Web site. LC copy has bookplate of Howard C. Levis. LAC tnb 2020-09-15 update (1 card) LAC ddw 2022-02-24 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:09:26.706Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-08",
+        "catalog",
+        "main-catalog-split-08"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/49038646/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen1480:0005/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen1480:0005/full/pct:12.5/0/default.jpg#h=288&w=225",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen1480:0005/full/pct:25.0/0/default.jpg#h=576&w=451",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen1480:0005/full/pct:50.0/0/default.jpg#h=1153&w=903",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen1480:0005/full/pct:100.0/0/default.jpg#h=2307&w=1806"
+      ],
+      "index": 23,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "london",
+        "england"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "3593300",
+        "2026-08-24t17:27:02.300000",
+        "http://www.loc.gov/resource/rbc0001.2009rosen1480",
+        "49038646"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Mysteryes of natvre and art"
+      ],
+      "partof": [
+        "rare book and special collections division",
+        "american memory",
+        "rare book selections",
+        "catalog",
+        "lessing j. rosenwald collection"
+      ],
+      "score": 13.86561,
+      "shelf_id": "Q155 .B32 1634",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "england",
+        "london",
+        "science",
+        "waterworks",
+        "hydraulic machinery",
+        "art",
+        "early works to 1800",
+        "fireworks",
+        "watercolor painting",
+        "drawing"
+      ],
+      "timestamp": "2026-08-26T15:24:23.025Z",
+      "title": "The mysteries of nature and art, conteined in 4 severall tretises",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/49038646/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/49038726",
+        "http://www.loc.gov/item/49038726/",
+        "https://search.catalog.loc.gov/instances/72c7b6e3-4155-5202-ab46-2916bf7bdd7f",
+        "http://www.loc.gov/resource/rbc.2009rosen1512/",
+        "https://hdl.loc.gov/loc.rbc/rosenwald.1512.1"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "levis, howard coppuck",
+        "walton, robert",
+        "lessing j. rosenwald collection (library of congress)",
+        "lillicrap, peter",
+        "t. p."
+      ],
+      "date": "1666",
+      "dates": [
+        "1666"
+      ],
+      "description": [
+        "\"To the ingenious reader\" signed: T.P. English Short Title Catalogue (ESTC) R173132 Library of Congress. Lessing J. Rosenwald collection, 1512 Also available in digital form on the Library of Congress Web site. LC copy has bookplate of Howard C. Levis. LAC scc 2019-09-17 update (1 card) LAC ddw 2022-02-28 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:15:04.539Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-07",
+        "catalog",
+        "main-catalog-split-07"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/49038726/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen1512:0005/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen1512:0005/full/pct:12.5/0/default.jpg#h=412&w=282",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen1512:0005/full/pct:25.0/0/default.jpg#h=825&w=565",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen1512:0005/full/pct:50.0/0/default.jpg#h=1650&w=1130",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen1512:0005/full/pct:100.0/0/default.jpg#h=3300&w=2260"
+      ],
+      "index": 24,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "london",
+        "england"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "49038726",
+        "http://www.loc.gov/resource/rbc0001.2009rosen1512",
+        "2026-08-24t17:27:01.700000"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "catalog",
+        "lessing j. rosenwald collection",
+        "rare book and special collections division",
+        "rare book selections"
+      ],
+      "score": 13.86561,
+      "shelf_id": "NC730 .A25",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "study and teaching",
+        "england",
+        "london",
+        "early works to 1800",
+        "drawing"
+      ],
+      "timestamp": "2026-08-26T15:24:23.025Z",
+      "title": "Academia italica, the publick school of drawing, or the gentlemans accomplishment",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/49038726/"
+    }
+  ],
+  "resource": {
+    "caption": "Rosenwald Collection copy",
+    "former_urls": [
+      "https://www.loc.gov/resource/rbc0001.2006rosen0004"
+    ],
+    "iiif_manifest_url": "https://www.loc.gov/resource/rbc.2006rosen0004/manifest.json",
+    "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2006rosen0004:0007/full/pct:6.25/0/default.jpg",
+    "paprika": {
+      "path": "/sets/rbc/2006rosen0004",
+      "schema_version": "v1",
+      "type": "image",
+      "version": 2
+    },
+    "pdf": "https://tile.loc.gov/storage-services/public/rbc/2006rosen0004/2006rosen0004.pdf",
+    "representative_index": 6,
+    "segment_count": 22,
+    "url": "https://www.loc.gov/resource/rbc.2006rosen0004/"
+  },
+  "resources": [
+    {
+      "caption": "Rosenwald Collection copy",
+      "former_urls": [
+        "https://www.loc.gov/resource/rbc0001.2006rosen0004"
+      ],
+      "iiif_manifest_url": "https://www.loc.gov/resource/rbc.2006rosen0004/manifest.json",
+      "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2006rosen0004:0007/full/pct:6.25/0/default.jpg",
+      "paprika": {
+        "path": "/sets/rbc/2006rosen0004",
+        "schema_version": "v1",
+        "type": "image",
+        "version": 2
+      },
+      "pdf": "https://tile.loc.gov/storage-services/public/rbc/2006rosen0004/2006rosen0004.pdf",
+      "representative_index": 6,
+      "segment_count": 22,
+      "url": "https://www.loc.gov/resource/rbc.2006rosen0004/"
+    }
+  ],
+  "segments": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/resource/rbc.2006rosen0004/?sp=19"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lessing j. rosenwald collection (library of congress)"
+      ],
+      "date": "1410",
+      "dates": [
+        "1410"
+      ],
+      "description": [
+        ""
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:06:44.580Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-10",
+        "catalog",
+        "main-catalog-split-10"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/resource/rbc.2006rosen0004/?sp=19",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2006rosen0004:0019/full/pct:6.25/0/default.jpg#h=289&w=230",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2006rosen0004:0019/full/pct:12.5/0/default.jpg#h=579&w=461",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2006rosen0004:0019/full/pct:25.0/0/default.jpg#h=1158&w=922",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2006rosen0004:0019/full/pct:50.0/0/default.jpg#h=2316&w=1845",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2006rosen0004:0019/full/pct:100.0/0/default.jpg#h=4633&w=3691"
+      ],
+      "index": 19,
+      "language": [
+        "latin",
+        "german"
+      ],
+      "location": [
+        "[south germany]"
+      ],
+      "location_country": [
+        "[south germany]"
+      ],
+      "mime_type": [
+        "image/jp2",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg"
+      ],
+      "number": [
+        "2026-08-24t17:27:03",
+        "50041709",
+        "0000000019"
+      ],
+      "number_lccn": [
+        "50041709"
+      ],
+      "number_page": [
+        "0000000019"
+      ],
+      "number_source_modified": [
+        "2026-08-24t17:27:03"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "rare book and special collections division",
+        "rare book selections",
+        "catalog",
+        "lessing j. rosenwald collection",
+        "world digital library"
+      ],
+      "resources": [
+        {
+          "files": 1,
+          "url": "https://www.loc.gov/resource/rbc.2006rosen0004/?sp=19"
+        }
+      ],
+      "segmentof": [
+        "http://www.loc.gov/resource/rbc.2006rosen0004/"
+      ],
+      "shelf_id": "19",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "15th century",
+        "[south germany]",
+        "drawing"
+      ],
+      "timestamp": "2026-08-26T15:21:25.816Z",
+      "title": "Image 19 of Rosenwald Collection copy ",
+      "type": [
+        "segment"
+      ],
+      "url": "https://www.loc.gov/resource/rbc.2006rosen0004/?sp=19"
+    }
+  ],
+  "timestamp": 1796498429656,
+  "type": "zoom",
+  "viewer_pagination": {
+    "current": 19,
+    "first": "https://www.loc.gov/resource/rbc.2006rosen0004/?fo=json&sp=1",
+    "from": 19,
+    "last": "https://www.loc.gov/resource/rbc.2006rosen0004/?fo=json&sp=21",
+    "next": "https://www.loc.gov/resource/rbc.2006rosen0004/?fo=json&sp=20",
+    "of": 22,
+    "page_list": [
+      {
+        "number": 1,
+        "url": "https://www.loc.gov/resource/rbc.2006rosen0004/?fo=json&sp=1"
+      },
+      {
+        "number": "...",
+        "url": "https://www.loc.gov/resource/rbc.2006rosen0004/?fo=json&sp=16"
+      },
+      {
+        "number": 17,
+        "url": "https://www.loc.gov/resource/rbc.2006rosen0004/?fo=json&sp=17"
+      },
+      {
+        "number": 18,
+        "url": "https://www.loc.gov/resource/rbc.2006rosen0004/?fo=json&sp=18"
+      },
+      {
+        "number": 19,
+        "url": null
+      },
+      {
+        "number": 20,
+        "url": "https://www.loc.gov/resource/rbc.2006rosen0004/?fo=json&sp=20"
+      },
+      {
+        "number": 21,
+        "url": "https://www.loc.gov/resource/rbc.2006rosen0004/?fo=json&sp=21"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": "https://www.loc.gov/resource/rbc.2006rosen0004/?fo=json&sp=18",
+    "results": "19 - 19",
+    "to": 19,
+    "total": 22
+  },
+  "views": {
+    "brief": "https://www.loc.gov/resource/rbc.2006rosen0004/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/rbc.2006rosen0004/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/rbc.2006rosen0004/?fo=json&sp=1&st=gallery",
+    "grid": "https://www.loc.gov/resource/rbc.2006rosen0004/?fo=json&sp=1&st=grid",
+    "image": "https://www.loc.gov/resource/rbc.2006rosen0004/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/rbc.2006rosen0004/?fo=json&sp=1&st=list",
+    "pdf": "https://www.loc.gov/resource/rbc.2006rosen0004/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/rbc.2006rosen0004/?fo=json&sp=19",
+    "slideshow": "https://www.loc.gov/resource/rbc.2006rosen0004/?fo=json&sp=1&st=slideshow",
+    "text": "https://www.loc.gov/resource/rbc.2006rosen0004/?fo=json&sp=19&st=text"
+  }
+}

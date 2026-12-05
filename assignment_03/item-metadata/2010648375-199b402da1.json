@@ -1,0 +1,1663 @@
+{
+  "articles_and_essays": [
+    {
+      "score": 7.642911,
+      "title": "Union Case Five - The Last Full Measure: Civil War Photographs from the Liljenquist Family Collection",
+      "url": "https://www.loc.gov/exhibits/civil-war-photographs/union5.html"
+    },
+    {
+      "score": 7.4697413,
+      "title": "Looking back at Letter Writing",
+      "url": "https://blogs.loc.gov/picturethis/2018/10/looking-back-at-letter-writing/"
+    },
+    {
+      "score": 7.4697413,
+      "title": "Exploring Primary Sources by Creating Classroom Archives",
+      "url": "https://blogs.loc.gov/teachers/2014/05/exploring-primary-sources-by-creating-classroom-archives/"
+    }
+  ],
+  "cite_this": {
+    "apa": "() <cite>Two Unidentified Women Reading Letters</cite>. ,. [Photograph] Retrieved from the Library of Congress, https://www.loc.gov/item/2010648375/.",
+    "chicago": "<cite>Two Unidentified Women Reading Letters</cite>. ,. Photograph. https://www.loc.gov/item/2010648375/.",
+    "mla": "<cite>Two Unidentified Women Reading Letters</cite>. Photograph. Retrieved from the Library of Congress, &lt;www.loc.gov/item/2010648375/&gt;."
+  },
+  "item": {
+    "_version_": 1731501097064857600,
+    "access_advisory": "Use digital images. Original served by appointment only because material requires special handling. For more information see: (http:\\\\www.loc.gov\\rr\\print\\info\\617_apptonly.html)",
+    "access_restricted": false,
+    "aka": [
+      "https://www.loc.gov/pictures/item/2010648375/",
+      "http://www.loc.gov/item/2010648375/",
+      "http://www.loc.gov/pictures/item/2010648375/",
+      "https://www.loc.gov/pictures/collection/lilj/item/2010648375/",
+      "http://www.loc.gov/pictures/collection/lilj/item/2010648375/",
+      "https://hdl.loc.gov/loc.pnp/ppmsca.26461",
+      "https://hdl.loc.gov/loc.pnp/ppmsca.36461",
+      "https://hdl.loc.gov/loc.pnp/ppss.00055",
+      "http://www.loc.gov/resource/ppmsca.36461/",
+      "http://www.loc.gov/resource/ppmsca.26461/",
+      "http://www.loc.gov/resource/ppss.00055/",
+      "http://lccn.loc.gov/2010648375"
+    ],
+    "call_number": "AMB/TIN no. 2075 [P&P]",
+    "campaigns": [],
+    "control_number": "",
+    "created": "2017-10-03T03:43:42Z",
+    "created_published": [
+      "[between 1860 and 1870]"
+    ],
+    "created_published_date": "[between 1860 and 1870]",
+    "date": "1860-01-01",
+    "dates": [
+      {
+        "1860": "https://www.loc.gov/search/?dates=1860/1860&fo=json"
+      }
+    ],
+    "description": [
+      "1 photograph : approximate ninth-plate ambrotype, hand-colored ; 7.4 x 6 cm (case)"
+    ],
+    "digital_id": [
+      "ppmsca 36461 //hdl.loc.gov/loc.pnp/ppmsca.36461",
+      "ppmsca 26461 //hdl.loc.gov/loc.pnp/ppmsca.26461",
+      "ppss 00055 //hdl.loc.gov/loc.pnp/ppss.00055"
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2021-09-01T22:06:28.944Z",
+    "extract_urls": [
+      "http://www.loc.gov/pictures/collection/lilj/item/2010648375/#lilj",
+      "http://lccn.loc.gov/2010648375#catalog-split-04"
+    ],
+    "format": [
+      {
+        "photo, print, drawing": "https://www.loc.gov/search/?fa=original_format:photo,+print,+drawing&fo=json"
+      }
+    ],
+    "format_headings": [
+      "Ambrotypes--1860-1870.",
+      "Group portraits--1860-1870.",
+      "Portrait photographs--1860-1870."
+    ],
+    "genre": [
+      "Portrait photographs--1860-1870",
+      "Group portraits--1860-1870",
+      "Ambrotypes--1860-1870"
+    ],
+    "group": [
+      "lilj",
+      "catalog-split-04",
+      "catalog",
+      "liljenquist-civil-war",
+      "main-catalog-split-04",
+      "main-catalog"
+    ],
+    "hassegments": false,
+    "id": "http://www.loc.gov/item/2010648375/",
+    "image_url": [
+      "https://tile.loc.gov/storage-services/service/pnp/ppmsca/36400/36461_150px.jpg#h=150&w=126",
+      "https://tile.loc.gov/storage-services/service/pnp/ppmsca/36400/36461t.gif#h=150&w=126",
+      "https://tile.loc.gov/storage-services/service/pnp/ppmsca/36400/36461r.jpg#h=640&w=540",
+      "https://tile.loc.gov/storage-services/service/pnp/ppmsca/36400/36461v.jpg#h=1024&w=863"
+    ],
+    "index": 1,
+    "item": {
+      "access_advisory": "Use digital images. Original served by appointment only because material requires special handling. For more information see: (http:\\\\www.loc.gov\\rr\\print\\info\\617_apptonly.html)",
+      "call_number": "AMB/TIN no. 2075 [P&P]",
+      "control_number": "2010648375",
+      "created": "2017-10-03T03:43:42Z",
+      "created_published": "[between 1860 and 1870]",
+      "created_published_date": "[between 1860 and 1870]",
+      "date": "[between 1860 and 1870]",
+      "digital_id": [
+        "ppmsca 36461 //hdl.loc.gov/loc.pnp/ppmsca.36461",
+        "ppmsca 26461 //hdl.loc.gov/loc.pnp/ppmsca.26461",
+        "ppss 00055 //hdl.loc.gov/loc.pnp/ppss.00055"
+      ],
+      "display_offsite": true,
+      "format": [
+        "still image"
+      ],
+      "formats": [
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=format&q=Ambrotypes--1860-1870.&co=lilj",
+          "title": "Ambrotypes--1860-1870."
+        },
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=format&q=Group%20portraits--1860-1870.&co=lilj",
+          "title": "Group portraits--1860-1870."
+        },
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=format&q=Portrait%20photographs--1860-1870.&co=lilj",
+          "title": "Portrait photographs--1860-1870."
+        }
+      ],
+      "genre": [
+        "Portrait photographs--1860-1870",
+        "Group portraits--1860-1870",
+        "Ambrotypes--1860-1870"
+      ],
+      "id": "2010648375",
+      "language": [
+        "eng"
+      ],
+      "link": "https://www.loc.gov/pictures/item/2010648375/",
+      "marc": "https://www.loc.gov/pictures/item/2010648375/marc/",
+      "medium": [
+        "1 photograph : approximate ninth-plate ambrotype, hand-colored ; 7.4 x 6 cm (case)"
+      ],
+      "medium_brief": "1 photograph :",
+      "mediums": [
+        "1 photograph : approximate ninth-plate ambrotype, hand-colored ; 7.4 x 6 cm (case)"
+      ],
+      "modified": "2017-10-03T03:43:43Z",
+      "notes": [
+        "Case: Rinhart, no. 65 variant.",
+        "Title devised by Library staff.",
+        "Women are probably related.",
+        "Digital photo with mat removed by Mike O'Donnell.",
+        "Gift; Tom Liljenquist; 2010; (DLC/PP-2010:105).",
+        "More information about this collection is available at http://hdl.loc.gov/loc.pnp/pp.lilj",
+        "Forms part of: Liljenquist Family Collection of Civil War Photographs (Library of Congress).",
+        "Exhibited: \"The Last Full Measure : Civil War Photographs from the Liljenquist Family Collection\" at the Library of Congress, Washington, D.C., 2011.",
+        "pp/liljwoch"
+      ],
+      "other_control_numbers": [
+        "16253410"
+      ],
+      "part_of": "Ambrotype/Tintype filing series (Library of Congress)\nLiljenquist Family collection (Library of Congress)",
+      "repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print",
+      "reproduction_number": "LC-DIG-ppmsca-36461 (digital file from original, tonality adjusted)\nLC-DIG-ppmsca-26461 (digital file from original item)",
+      "resource_links": [
+        "//hdl.loc.gov/loc.pnp/ppmsca.36461",
+        "//hdl.loc.gov/loc.pnp/ppmsca.26461",
+        "//hdl.loc.gov/loc.pnp/ppss.00055"
+      ],
+      "restriction": "Use digital images. Original served by appointment only because material requires special handling. For more information see: (http:\\\\www.loc.gov\\rr\\print\\info\\617_apptonly.html)",
+      "rights_advisory": "No known restrictions on publication.",
+      "rights_information": "No known restrictions on publication.",
+      "service_low": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/36400/36461_150px.jpg",
+      "service_medium": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/36400/36461r.jpg",
+      "sort_date": "1860",
+      "source_collection": [
+        "Ambrotype/Tintype filing series (Library of Congress)",
+        "Liljenquist Family collection (Library of Congress)"
+      ],
+      "source_created": "2010-05-26T00:00:00Z",
+      "source_modified": "2017-09-27T21:27:05Z",
+      "subject_headings": [
+        "Women--1870-1880.",
+        "Families--1870-1880.",
+        "Reading--1870-1880."
+      ],
+      "subjects": [
+        "Women--1870-1880",
+        "Families--1870-1880",
+        "Reading--1870-1880"
+      ],
+      "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/36400/36461_150px.jpg",
+      "title": "[Two unidentified women reading letters]"
+    },
+    "language": [
+      "english"
+    ],
+    "languages": [
+      {
+        "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "2010648375",
+    "link": "https://www.loc.gov/pictures/item/2010648375/",
+    "marc": "https://www.loc.gov/pictures/item/2010648375/marc/",
+    "medium": [
+      "1 photograph : approximate ninth-plate ambrotype, hand-colored ; 7.4 x 6 cm (case)"
+    ],
+    "medium_brief": "1 photograph :",
+    "mime_type": [
+      "image/gif",
+      "image/jpg",
+      "image/tif"
+    ],
+    "modified": "2017-10-03T03:43:43Z",
+    "notes": [
+      "Case: Rinhart, no. 65 variant.",
+      "Title devised by Library staff.",
+      "Women are probably related.",
+      "Digital photo with mat removed by Mike O'Donnell.",
+      "Gift; Tom Liljenquist; 2010; (DLC/PP-2010:105).",
+      "More information about this collection is available at http://hdl.loc.gov/loc.pnp/pp.lilj",
+      "Forms part of: Liljenquist Family Collection of Civil War Photographs (Library of Congress).",
+      "Exhibited: \"The Last Full Measure : Civil War Photographs from the Liljenquist Family Collection\" at the Library of Congress, Washington, D.C., 2011.",
+      "pp/liljwoch"
+    ],
+    "number": [
+      "2010648375",
+      "http://www.loc.gov/item/16253410",
+      "2017-09-27t21:27:05"
+    ],
+    "number_former_id": [
+      "http://www.loc.gov/item/16253410"
+    ],
+    "number_lccn": [
+      "2010648375"
+    ],
+    "number_source_modified": [
+      "2017-09-27t21:27:05"
+    ],
+    "online_format": [
+      "image"
+    ],
+    "original_format": [
+      "photo, print, drawing"
+    ],
+    "other_control_numbers": [
+      "16253410"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/2010648375/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/2010648375/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/2010648375/dc"
+      }
+    ],
+    "partof": [
+      {
+        "count": 9326,
+        "title": "liljenquist family collection of civil war photographs",
+        "url": "https://www.loc.gov/collections/liljenquist-civil-war-photographs/?fo=json"
+      },
+      {
+        "count": 908303,
+        "title": "prints & photographs online catalog (library of congress)",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+%26+photographs+online+catalog+%28library+of+congress%29&fo=json"
+      },
+      {
+        "count": 1163601,
+        "title": "prints and photographs division",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+and+photographs+division&fo=json"
+      },
+      {
+        "count": 1902686,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "related": {
+      "neighbors": "https://www.loc.gov/pictures/related/?&co=lilj&pk=2010648375&st=gallery&sb=call_number#focus"
+    },
+    "repository": [
+      "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print"
+    ],
+    "reproduction_number": "LC-DIG-ppmsca-36461 (digital file from original, tonality adjusted)\nLC-DIG-ppmsca-26461 (digital file from original item)",
+    "reproductions": [],
+    "resource_links": [
+      "//hdl.loc.gov/loc.pnp/ppmsca.36461",
+      "//hdl.loc.gov/loc.pnp/ppmsca.26461",
+      "//hdl.loc.gov/loc.pnp/ppss.00055"
+    ],
+    "resources": [
+      {
+        "caption": "digital file from original item, tonality adjusted",
+        "files": 1,
+        "image": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/36400/36461_150px.jpg",
+        "url": "https://www.loc.gov/resource/ppmsca.36461/"
+      },
+      {
+        "caption": "digital file from original item",
+        "files": 1,
+        "image": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/26400/26461_150px.jpg",
+        "url": "https://www.loc.gov/resource/ppmsca.26461/"
+      },
+      {
+        "caption": "digital file from original item, mat removed",
+        "files": 1,
+        "image": "https://tile.loc.gov/storage-services/service/pnp/ppss/00000/00055_150px.jpg",
+        "url": "https://www.loc.gov/resource/ppss.00055/"
+      }
+    ],
+    "restriction": "Use digital images. Original served by appointment only because material requires special handling. For more information see: (http:\\\\www.loc.gov\\rr\\print\\info\\617_apptonly.html)",
+    "rights": [
+      "<p>The Library of Congress does not&nbsp;own rights to material  in its collections. Therefore, it does not license or charge permission fees  for use of such material and cannot grant or deny permission to publish or  otherwise distribute the material. </p>\n<p>Ultimately, it is the researcher's obligation to assess copyright or other use restrictions and  obtain permission from third parties when necessary before publishing or  otherwise distributing materials found in the Library's collections. </p>\n<p>For information about reproducing,  publishing, and citing material from this collection, as well as access to the  original items, see: <a href=\"https://www.loc.gov/rr/print/res/636_lilj.html\">Liljenquist Family Collection of Civil War Photographs - Rights and Restrictions Information</a> </p>\n\n"
+    ],
+    "rights_advisory": "No known restrictions on publication.",
+    "rights_information": "No known restrictions on publication.",
+    "score": 19.47925,
+    "shard": "00",
+    "shelf_id": "AMB/TIN no. 2075 [P&P]",
+    "site": [
+      "pictures",
+      "catalog"
+    ],
+    "sort_date": "1860",
+    "source_collection": "Ambrotype/Tintype filing series (Library of Congress)\nLiljenquist Family collection (Library of Congress)",
+    "source_created": "2010-05-26T00:00:00Z",
+    "source_modified": "2017-09-27T21:27:05Z",
+    "subject": [
+      "reading",
+      "women",
+      "group portraits",
+      "families",
+      "portrait photographs",
+      "ambrotypes"
+    ],
+    "subject_headings": [
+      "Women--1870-1880",
+      "Families--1870-1880",
+      "Reading--1870-1880"
+    ],
+    "subjects": [
+      {
+        "ambrotypes": "https://www.loc.gov/search/?fa=subject:ambrotypes&fo=json"
+      },
+      {
+        "families": "https://www.loc.gov/search/?fa=subject:families&fo=json"
+      },
+      {
+        "group portraits": "https://www.loc.gov/search/?fa=subject:group+portraits&fo=json"
+      },
+      {
+        "portrait photographs": "https://www.loc.gov/search/?fa=subject:portrait+photographs&fo=json"
+      },
+      {
+        "reading": "https://www.loc.gov/search/?fa=subject:reading&fo=json"
+      },
+      {
+        "women": "https://www.loc.gov/search/?fa=subject:women&fo=json"
+      }
+    ],
+    "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/36400/36461_150px.jpg",
+    "timestamp": "2022-04-30T03:08:45.019Z",
+    "title": "[Two unidentified women reading letters]",
+    "unrestricted": true,
+    "url": "https://www.loc.gov/item/2010648375/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": true,
+      "aka": [
+        "https://hdl.loc.gov/loc.pnp/ppmsca.02908",
+        "http://www.loc.gov/resource/ppmsca.02908/",
+        "http://www.loc.gov/item/2002719339/",
+        "http://lccn.loc.gov/2002719339",
+        "https://www.loc.gov/pictures/item/2002719339/",
+        "http://www.loc.gov/pictures/item/2002719339/",
+        "https://www.loc.gov/pictures/collection/cph/item/2002719339/",
+        "http://www.loc.gov/pictures/collection/cph/item/2002719339/"
+      ],
+      "campaigns": [],
+      "date": "1906-01-01",
+      "dates": [
+        "1906"
+      ],
+      "description": [
+        "Lucretia Garfield seated outdoors with her grandchildren, Mentor, Ohio."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2020-09-19T11:20:40.810Z",
+      "group": [
+        "awhbib",
+        "cph",
+        "catalog-split-04",
+        "catalog",
+        "american-womens-history",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-04",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2002719339/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/02900/02908_150px.jpg#h=87&w=150"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "ohio",
+        "mentor"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/12931226",
+        "2002719339",
+        "2009-08-28t11:23:25"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "american women: a gateway to library of congress resources for the study of women's history and culture in the united states",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "miscellaneous items in high demand"
+      ],
+      "score": 34.02322,
+      "shelf_id": "Item in MSS Coll.",
+      "site": [
+        "catalog",
+        "pictures"
+      ],
+      "subject": [
+        "women",
+        "domestic life",
+        "group portraits",
+        "mentor",
+        "photographic prints",
+        "garfield, james a.",
+        "james abram)",
+        "ohio",
+        "families",
+        "portrait photographs",
+        "family",
+        "garfield, lucretia rudolph"
+      ],
+      "timestamp": "2022-12-10T04:46:40.769Z",
+      "title": "[Lucretia Garfield with thirteen of her sixteen grandchildren at Lawnfield]",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2002719339/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2011661674/",
+        "http://www.loc.gov/item/2011661674/",
+        "http://www.loc.gov/pictures/item/2011661674/",
+        "https://www.loc.gov/pictures/collection/lilj/item/2011661674/",
+        "http://www.loc.gov/pictures/collection/lilj/item/2011661674/",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.32140",
+        "http://www.loc.gov/resource/ppmsca.32140/",
+        "http://lccn.loc.gov/2011661674"
+      ],
+      "campaigns": [],
+      "date": "1861-01-01",
+      "dates": [
+        "1861"
+      ],
+      "description": [
+        "1 photograph : quarter-plate ambrotype ; 9.1 x 11.7 cm (case)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T22:06:33.487Z",
+      "group": [
+        "lilj",
+        "catalog-split-02",
+        "catalog",
+        "liljenquist-civil-war",
+        "main-catalog-split-02",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2011661674/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/32100/32140_150px.jpg#h=118&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/32100/32140t.gif#h=118&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/32100/32140r.jpg#h=503&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/32100/32140v.jpg#h=804&w=1024"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/17085193",
+        "2017-11-05t13:03:58",
+        "2011661674"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "civil war",
+        "liljenquist family collection of civil war photographs"
+      ],
+      "score": 30.632633,
+      "shelf_id": "AMB/TIN no. 2817 [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "saxhorns",
+        "soldiers",
+        "union",
+        "people",
+        "women",
+        "girls",
+        "group portraits",
+        "military uniforms",
+        "army",
+        "civil war",
+        "military personnel",
+        "families",
+        "united states",
+        "portrait photographs",
+        "ambrotypes",
+        "history",
+        "musicians"
+      ],
+      "timestamp": "2022-04-30T03:25:26.652Z",
+      "title": "[Unidentified soldier in Union uniform with wife and daughters holding saxhorn]",
+      "url": "https://www.loc.gov/item/2011661674/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2020632351/",
+        "http://www.loc.gov/item/2020632351/",
+        "http://www.loc.gov/pictures/item/2020632351/",
+        "https://www.loc.gov/pictures/collection/lilj/item/2020632351/",
+        "http://www.loc.gov/pictures/collection/lilj/item/2020632351/",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.68851",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.68851",
+        "http://www.loc.gov/resource/ppmsca.68851/",
+        "http://lccn.loc.gov/2020632351"
+      ],
+      "campaigns": [],
+      "date": "1861",
+      "dates": [
+        "1861"
+      ],
+      "description": [
+        "1 photograph : hand-colored ambrotype ; sixth plate format, case 10 x 9 cm."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-08-05T12:33:22.703Z",
+      "group": [
+        "lilj",
+        "catalog-split-08",
+        "catalog",
+        "liljenquist-civil-war",
+        "main-catalog-split-08",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2020632351/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/68800/68851_150px.jpg#h=150&w=131",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/68800/68851r.jpg#h=640&w=560",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/68800/68851v.jpg#h=1024&w=895"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/21491351",
+        "2023-07-28t09:36:47",
+        "2020632351"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "civil war",
+        "liljenquist family collection of civil war photographs"
+      ],
+      "score": 30.632633,
+      "shelf_id": "AMB/TIN no. 3474 [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "union",
+        "people",
+        "women",
+        "group portraits",
+        "military uniforms",
+        "sailors",
+        "civil war",
+        "families",
+        "military personnel",
+        "hand-colored",
+        "united states",
+        "portrait photographs",
+        "ambrotypes",
+        "history",
+        "navy"
+      ],
+      "timestamp": "2023-08-05T12:34:02.190Z",
+      "title": "[Unidentified sailor in Union uniform with wife or sister]",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2020632351/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2021653142/",
+        "http://www.loc.gov/item/2021653142/",
+        "http://www.loc.gov/pictures/item/2021653142/",
+        "https://www.loc.gov/pictures/collection/lilj/item/2021653142/",
+        "http://www.loc.gov/pictures/collection/lilj/item/2021653142/",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.73354",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.73354",
+        "http://www.loc.gov/resource/ppmsca.73354/",
+        "http://lccn.loc.gov/2021653142"
+      ],
+      "campaigns": [],
+      "date": "1861",
+      "dates": [
+        "1861"
+      ],
+      "description": [
+        "1 photograph : hand-colored ambrotype ; plate 82 x 70 mm (sixth plate format), case 95 x 84 mm."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-06-10T12:34:10.941Z",
+      "group": [
+        "lilj",
+        "catalog-split-10",
+        "catalog",
+        "liljenquist-civil-war",
+        "main-catalog-split-10",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2021653142/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/73300/73354_150px.jpg#h=150&w=132",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/73300/73354r.jpg#h=640&w=562",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/73300/73354v.jpg#h=1024&w=899"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2021653142",
+        "http://www.loc.gov/item/22287869",
+        "2023-06-04t21:38:43"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "civil war",
+        "liljenquist family collection of civil war photographs"
+      ],
+      "score": 30.632633,
+      "shelf_id": "AMB/TIN no. 3596 [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "soldiers",
+        "union",
+        "people",
+        "women",
+        "children",
+        "group portraits",
+        "military uniforms",
+        "army",
+        "civil war",
+        "military personnel",
+        "families",
+        "hand-colored",
+        "united states",
+        "portrait photographs",
+        "ambrotypes",
+        "history"
+      ],
+      "timestamp": "2023-06-10T12:36:47.539Z",
+      "title": "[Unidentified soldier in Union uniform with his wife and daughter]",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2021653142/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2018648161/",
+        "http://www.loc.gov/item/2018648161/",
+        "http://www.loc.gov/pictures/item/2018648161/",
+        "https://www.loc.gov/pictures/collection/lilj/item/2018648161/",
+        "http://www.loc.gov/pictures/collection/lilj/item/2018648161/",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.55758",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.55758",
+        "http://www.loc.gov/resource/ppmsca.55758/",
+        "http://lccn.loc.gov/2018648161"
+      ],
+      "campaigns": [],
+      "date": "1861",
+      "dates": [
+        "1861"
+      ],
+      "description": [
+        "1 photograph : hand-colored ambrotype ; plate 108 x 82 mm (quarter plate format), case 124 x 100 mm + manuscript fragment. | Photograph shows identified soldier and his wife."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-06-10T12:35:21.888Z",
+      "group": [
+        "lilj",
+        "catalog-split-05",
+        "catalog",
+        "liljenquist-civil-war",
+        "main-catalog-split-05",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2018648161/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/55700/55758_150px.jpg#h=150&w=120",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/55700/55758r.jpg#h=640&w=510",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/55700/55758v.jpg#h=1024&w=817"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2023-06-04t20:19:35",
+        "http://www.loc.gov/item/20499089",
+        "2018648161"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "civil war",
+        "liljenquist family collection of civil war photographs"
+      ],
+      "score": 30.632633,
+      "shelf_id": "AMB/TIN no. 3347 [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "soldiers",
+        "union",
+        "people",
+        "massachusetts infantry regiment, 49th",
+        "women",
+        "bailey, lucy a.",
+        "group portraits",
+        "military uniforms",
+        "army",
+        "civil war",
+        "military personnel",
+        "bailey, william h.",
+        "families",
+        "hand-colored",
+        "united states",
+        "portrait photographs",
+        "ambrotypes",
+        "history"
+      ],
+      "timestamp": "2023-06-10T12:36:18.316Z",
+      "title": "[Private William H. Bailey of Co. A, 49th Massachusetts Infantry Regiment in uniform with bayoneted rifle and his wife, Lucy A. Bailey]",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2018648161/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2020632368/",
+        "http://www.loc.gov/item/2020632368/",
+        "http://www.loc.gov/pictures/item/2020632368/",
+        "https://www.loc.gov/pictures/collection/lilj/item/2020632368/",
+        "http://www.loc.gov/pictures/collection/lilj/item/2020632368/",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.68868",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.68868",
+        "http://www.loc.gov/resource/ppmsca.68868/",
+        "http://lccn.loc.gov/2020632368"
+      ],
+      "campaigns": [],
+      "date": "1861",
+      "dates": [
+        "1861"
+      ],
+      "description": [
+        "1 photograph : hand-colored ruby ambrotype ; sixth plate format, case 10 x 9 cm. | Photograph shows unidentified man and woman with short hair parted on the side."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-06-10T12:33:18.189Z",
+      "group": [
+        "lilj",
+        "catalog-split-00",
+        "catalog",
+        "liljenquist-civil-war",
+        "main-catalog-split-00",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2020632368/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/68800/68868_150px.jpg#h=150&w=132",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/68800/68868r.jpg#h=640&w=563",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/68800/68868v.jpg#h=1024&w=900"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2023-06-04t21:22:30",
+        "2020632368",
+        "http://www.loc.gov/item/21499323"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "civil war",
+        "liljenquist family collection of civil war photographs"
+      ],
+      "score": 30.632633,
+      "shelf_id": "AMB/TIN no. 3489 [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "soldiers",
+        "union",
+        "people",
+        "women",
+        "group portraits",
+        "military uniforms",
+        "army",
+        "civil war",
+        "military personnel",
+        "families",
+        "hand-colored",
+        "united states",
+        "portrait photographs",
+        "ambrotypes",
+        "history"
+      ],
+      "timestamp": "2023-06-10T12:36:25.572Z",
+      "title": "[Unidentified soldier in Union uniform and wife]",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2020632368/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "lilj",
+      "catalog-split-04",
+      "catalog",
+      "liljenquist-civil-war",
+      "main-catalog-split-04",
+      "main-catalog",
+      "awhbib",
+      "cph",
+      "american-womens-history",
+      "miscellaneous-items-high-demand",
+      "catalog-split-02",
+      "main-catalog-split-02",
+      "catalog-split-08",
+      "main-catalog-split-08",
+      "catalog-split-10",
+      "main-catalog-split-10",
+      "catalog-split-05",
+      "main-catalog-split-05",
+      "catalog-split-00",
+      "main-catalog-split-00",
+      "wdlpartner",
+      "catalog-split-03",
+      "world-digital-library-partners",
+      "main-catalog-split-03",
+      "collections-portal",
+      "afccal",
+      "american-english-dialect-recordings",
+      "gdc/scd",
+      "catalog-split-14",
+      "general-collections-scan-on-demand-new",
+      "main-catalog-split-14"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "ppmsca.36461",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 4.60598349571228,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/ppmsca.36461/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/ppmsca.36461/?fo=json",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": null,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1796498702.9404058,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": 0,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 88572684,
+      "url": "https://tile.loc.gov/storage-services/master/pnp/ppmsca/36400/36461u.tif",
+      "width": 0
+    },
+    {
+      "height": 150,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 22496,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/36400/36461_150px.jpg",
+      "width": 126
+    },
+    {
+      "height": 150,
+      "levels": 1,
+      "mimetype": "image/gif",
+      "size": 18886,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/36400/36461t.gif",
+      "width": 126
+    },
+    {
+      "height": 640,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 107407,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/36400/36461r.jpg",
+      "width": 540
+    },
+    {
+      "height": 1024,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 505940,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/36400/36461v.jpg",
+      "width": 863
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": null,
+    "previous": null,
+    "total": 1
+  },
+  "related": {
+    "group_record": null,
+    "lot_link": null,
+    "neighbors": "https://www.loc.gov/pictures/related/?&co=lilj&pk=2010648375&st=gallery&sb=call_number#focus",
+    "survey_link": null
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2021666642",
+        "https://hdl.loc.gov/loc.wdl/wdl.3083",
+        "http://www.loc.gov/item/2021666642/",
+        "http://www.loc.gov/resource/gdcwdl.wdl_03083/",
+        "http://www.loc.gov/resource/wdl.3083/",
+        "http://www.loc.gov/resource/gdcwdl.wdl_03083_001/",
+        "http://www.loc.gov/resource/gdcwdl.wdl_03083_002/",
+        "http://www.loc.gov/resource/gdcwdl.wdl_03083_003/",
+        "http://www.loc.gov/resource/gdcwdl.wdl_03083_004/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "thomson, john"
+      ],
+      "date": "1873-01-01",
+      "dates": [
+        "1873"
+      ],
+      "description": [
+        "John Thomson (1837-1921) was the first known photographer to document the people and landscape of China for publication and dissemination to the Western world. Between 1868 and 1872, he traveled over 6,500 kilometers with his camera, equipment, and darkroom, capturing all aspects of Chinese life. The photographs in these four volumes show the many sides of China: sweeping landscapes, royalty and ruling classes, merchants and economic activity, everyday life, and the faces of men, women, and children. Thomson was born in Edinburgh, Scotland, the son of a tobacco spinner and seller. He was apprenticed to an optician and scientific instrument maker in 1851, and attended evening classes to study science. In April 1862, he set out for Singapore, where his older brother William was a watchmaker and photographer. While jointly operating with his brother a business making chronometers and optical and nautical instruments, Thomson began using Singapore as a base from which to travel extensively throughout Asia, taking photographs and recording his observations. In 1868, he moved to Hong Kong and began his project to photograph the people of China. After a decade in Asia, he returned to Britain, where he published the results of his travels and operated a portrait studio in London."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-07-23T21:52:26.111Z",
+      "group": [
+        "wdlpartner",
+        "catalog-split-03",
+        "catalog",
+        "world-digital-library-partners",
+        "main-catalog-split-03",
+        "main-catalog"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2021666642/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:03:08:3_:00:1:wdl_03083_001:1128672/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:03:08:3_:00:1:wdl_03083_001:1128672/full/pct:6.25/0/default.jpg#h=493&w=366",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:03:08:3_:00:1:wdl_03083_001:1128672/full/pct:12.5/0/default.jpg#h=986&w=733",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:03:08:3_:00:1:wdl_03083_001:1128672/full/pct:25/0/default.jpg#h=1972&w=1466",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:03:08:3_:00:1:wdl_03083_001:1128672/full/pct:50/0/default.jpg#h=3944&w=2933",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:03:08:3_:00:1:wdl_03083_001:1128672/full/pct:100/0/default.jpg#h=7889&w=5867"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "china"
+      ],
+      "mime_type": [
+        "application/zip",
+        "application/pdf",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2021666642",
+        "2021-05-27t08:38:00"
+      ],
+      "online_format": [
+        "compressed data",
+        "pdf",
+        "image"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "yale university library",
+        "world digital library - partner items",
+        "world digital library",
+        "catalog"
+      ],
+      "score": 13.466027,
+      "shelf_id": "http://lccn.loc.gov/2021666642",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "clothing and dress",
+        "china",
+        "1873 to 1874",
+        "group portraits",
+        "cities and towns",
+        "street scenes",
+        "portrait photographs",
+        "description and travel"
+      ],
+      "timestamp": "2022-09-11T21:11:40.650Z",
+      "title": "Illustrations of China and Its People: A Series of Two Hundred Photographs, with Letterpress Descriptive of the Places and People Represented.",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2021666642/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/collections/federal-theatre-project-1935-to-1939/about-this-collection/",
+        "http://www.loc.gov/collections/ftp/",
+        "https://lccn.loc.gov/99401005",
+        "https://www.loc.gov/item/99401005",
+        "http://lccn.loc.gov/99401005",
+        "http://www.loc.gov/item/99401005/",
+        "https://search.catalog.loc.gov/instances/db5ad2a6-8b6a-56eb-b6d8-582880baf661",
+        "https://hdl.loc.gov/loc.music/collmus.mu000005"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "gottlieb, william p."
+      ],
+      "count": 9289,
+      "date": "1938",
+      "dates": [
+        "1938"
+      ],
+      "description": [
+        "This online presentation includes items selected from the Federal Theatre Project Collection at the Library of Congress. Featured here are stage and costume designs, photographs, posters, playbills, programs, and playscripts, including productions of Macbeth and The Tragical History of Dr. Faustus as staged by Orson Welles, and Power, a topical drama of the period. Selected administrative documents from the project are also available."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-05T06:18:21.798Z",
+      "group": [
+        "collections-portal"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/collections/federal-theatre-project-1935-to-1939/about-this-collection/",
+      "image_url": [
+        "https://www.loc.gov/static/collections/federal-theatre-project-1935-to-1939/500_500.jpg"
+      ],
+      "index": 2,
+      "items": "https://www.loc.gov/collections/federal-theatre-project-1935-to-1939/",
+      "language": [
+        "english"
+      ],
+      "number": [
+        "99401005",
+        "http://www.loc.gov/item/11727143",
+        "sheet",
+        "2026-07-15t19:03:08.800000",
+        "http://www.loc.gov/item/99401005"
+      ],
+      "original_format": [
+        "collection",
+        "manuscript/mixed material"
+      ],
+      "other_title": [
+        "Gottlieb photograph collection",
+        "William P. Gottlieb / Ira and Leonore S. Gershwin Fund Collection"
+      ],
+      "partof": [
+        "federal theatre project, 1935 to 1939",
+        "music division",
+        "digital collections"
+      ],
+      "score": 13.466027,
+      "shelf_id": "~/collections/federal-theatre-project-1935-to-1939/about-this-collection/",
+      "subject": [
+        "photojournalism",
+        "gelatin silver prints",
+        "acetate negatives",
+        "nitrate negatives",
+        "film transparencies",
+        "art & architecture",
+        "cityscape photographs",
+        "portrait photographs",
+        "group portraits",
+        "photographic prints",
+        "film negatives",
+        "color",
+        "contact prints",
+        "performing arts"
+      ],
+      "timestamp": "2026-12-05T08:57:29.557Z",
+      "title": "Federal Theatre Project, 1935 to 1939",
+      "type": [
+        "collection"
+      ],
+      "url": "https://www.loc.gov/collections/federal-theatre-project-1935-to-1939/about-this-collection/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/afccal000087/",
+        "https://hdl.loc.gov/loc.afc/afc1986022.sr13a03",
+        "http://www.loc.gov/resource/afc1986022.afc1986022_sr13a03/",
+        "http://www.loc.gov/item/afc1986022.afc1986022_sr13a03/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "unidentified",
+        "kingsbury, stewart a."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-03-02T16:29:57.734Z",
+      "group": [
+        "afccal",
+        "american-english-dialect-recordings"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/afccal000087/",
+      "image_url": [],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "michigan",
+        "herman",
+        "united states"
+      ],
+      "mime_type": [
+        "audio/wav",
+        "application/x-audio"
+      ],
+      "online_format": [
+        "audio"
+      ],
+      "original_format": [
+        "sound recording"
+      ],
+      "partof": [
+        "american folklife center",
+        "center for applied linguistics collection",
+        "american english dialect recordings: the center for applied linguistics collection",
+        "american memory"
+      ],
+      "score": 11.594313,
+      "shelf_id": "AFC 1986/022:  AFS 24,311 a03",
+      "subject": [
+        "reading",
+        "women",
+        "herman",
+        "language surveys",
+        "michigan",
+        "language",
+        "finnish americans",
+        "interviews",
+        "dialects",
+        "english language"
+      ],
+      "timestamp": "2023-03-10T20:59:17.490Z",
+      "title": "Reading samples of 58 year old female, Herman, Michigan",
+      "type": [
+        "sound recording"
+      ],
+      "url": "https://www.loc.gov/item/afccal000087/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/afccal000089/",
+        "https://hdl.loc.gov/loc.afc/afc1986022.sr13a05",
+        "http://www.loc.gov/resource/afc1986022.afc1986022_sr13a05/",
+        "http://www.loc.gov/item/afc1986022.afc1986022_sr13a05/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "unidentified",
+        "kingsbury, stewart a."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-03-02T16:29:57.734Z",
+      "group": [
+        "afccal",
+        "american-english-dialect-recordings"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/afccal000089/",
+      "image_url": [],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "bessemer",
+        "michigan",
+        "united states"
+      ],
+      "mime_type": [
+        "audio/wav",
+        "application/x-audio"
+      ],
+      "online_format": [
+        "audio"
+      ],
+      "original_format": [
+        "sound recording"
+      ],
+      "partof": [
+        "american folklife center",
+        "center for applied linguistics collection",
+        "american english dialect recordings: the center for applied linguistics collection",
+        "american memory"
+      ],
+      "score": 11.594313,
+      "shelf_id": "AFC 1986/022:  AFS 24,311 a05",
+      "subject": [
+        "reading",
+        "women",
+        "language surveys",
+        "michigan",
+        "language",
+        "finnish americans",
+        "interviews",
+        "dialects",
+        "english language",
+        "bessemer"
+      ],
+      "timestamp": "2023-03-10T20:59:17.490Z",
+      "title": "Reading samples of 26 year old female, Bessemer, Michigan",
+      "type": [
+        "sound recording"
+      ],
+      "url": "https://www.loc.gov/item/afccal000089/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/afccal000091/",
+        "https://hdl.loc.gov/loc.afc/afc1986022.sr13a07",
+        "http://www.loc.gov/resource/afc1986022.afc1986022_sr13a07/",
+        "http://www.loc.gov/item/afc1986022.afc1986022_sr13a07/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "unidentified",
+        "kingsbury, stewart a."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-03-02T16:29:57.734Z",
+      "group": [
+        "afccal",
+        "american-english-dialect-recordings"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/afccal000091/",
+      "image_url": [],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "michigan",
+        "united states"
+      ],
+      "mime_type": [
+        "audio/wav",
+        "application/x-audio"
+      ],
+      "online_format": [
+        "audio"
+      ],
+      "original_format": [
+        "sound recording"
+      ],
+      "partof": [
+        "american folklife center",
+        "center for applied linguistics collection",
+        "american english dialect recordings: the center for applied linguistics collection",
+        "american memory"
+      ],
+      "score": 11.594313,
+      "shelf_id": "AFC 1986/022:  AFS 24,311 a07",
+      "subject": [
+        "reading",
+        "women",
+        "women college students",
+        "language surveys",
+        "michigan",
+        "language",
+        "finnish americans",
+        "interviews",
+        "dialects",
+        "english language"
+      ],
+      "timestamp": "2023-03-10T20:59:17.490Z",
+      "title": "Reading samples of 36 year old female, Michigan",
+      "type": [
+        "sound recording"
+      ],
+      "url": "https://www.loc.gov/item/afccal000091/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/resource/gdcebookspublic.2019452968/",
+        "https://hdl.loc.gov/loc.gdc/gdcebookspublic.2019452968",
+        "http://www.loc.gov/item/2019452968/",
+        "http://lccn.loc.gov/2019452968"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "schiller, friedrich",
+        "paulin, roger",
+        "open book publishers",
+        "kimmich, flora"
+      ],
+      "date": "2019-01-01",
+      "dates": [
+        "2019"
+      ],
+      "description": [
+        "\"Schiller's play Kabale und Liebe, usually translated into English as Love and Intrigue, represents the disastrous consequences that follow when social constraint, youthful passion, and ruthless scheming collide in a narrow setting. Written between 1782 and 1784, the play bears the marks of life at the court of the despotic Duke of Württemberg, from which Schiller had just fled, and of a fraught liaison he entered shortly after his flight. It tells the tale of a love affair that crosses the boundaries of class, between a fiery and rebellious young nobleman and the beautiful and dutiful daughter of a musician. Their affair becomes entangled in the competing purposes of malign and not-so-malign figures present at an obscure and sordid princely court somewhere in Germany. It all leads to a climactic murder-suicide. Love and Intrigue, the third of Schiller's canonical plays (after The Robbers and Fiesco's Conspiracy at Genoa), belongs to the genre of domestic tragedy, with a small cast and an action indoors. It takes place as the highly conventional world of the late eighteenth century stands poised to erupt, and these tensions pervade its setting and emerge in its action. This lively play brims with comedy and tragedy expressed in a colorful, highly colloquial, sometimes scandalous prose well captured in Flora Kimmich's skilled and informed translation. An authoritative essay by Roger Paulin introduces the reader to the play. As with all books in the Open Book Classics series, this translation is supported by an introduction and notes that situate an old text in its period and help both the student and the general reader read it with ease and with pleasure.\"--Publisher's website."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-01-03T00:34:20.625Z",
+      "group": [
+        "gdc/scd",
+        "catalog-split-14",
+        "catalog",
+        "general-collections-scan-on-demand-new",
+        "main-catalog-split-14",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2019452968/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/45/29/68/2019452968/2019452968.gif",
+        "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/45/29/68/2019452968/2019452968.gif#h=465&w=310"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "germany"
+      ],
+      "mime_type": [
+        "image/gif",
+        "application/pdf"
+      ],
+      "number": [
+        "online resource",
+        "2019452968",
+        "2020-12-18t08:23:45"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "general collections",
+        "open access books",
+        "lc online resource",
+        "catalog"
+      ],
+      "score": 10.177674,
+      "shelf_id": "PT2468.K2",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "electronic books",
+        "kabale und liebe",
+        "german drama (tragedy)",
+        "women",
+        "germany",
+        "translations into english",
+        "drama",
+        "schiller, friedrich",
+        "literature and society",
+        "families",
+        "german drama",
+        "history",
+        "middle class in literature",
+        "18th century"
+      ],
+      "timestamp": "2022-12-10T08:52:56.582Z",
+      "title": "Love and intrigue : a bourgeois tragedy",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2019452968/"
+    }
+  ],
+  "reproductions": "<p>\nFor preservation reasons, original ambrotypes and tintypes in the Liljenquist\n Family Collection of Civil War Photographs are not used for producing \n photographic copies. The Library arranged to digitize the photographs at a\n  high resolution that is sufficient for most publication purposes. \n</p>\n<p>\nYou can download images yourself. Alternatively, you can purchase copies of \nvarious types through Library of Congress Duplication Services. Use the \n<strong>Reproduction Number</strong> listed above.\n</p>",
+  "resource": {
+    "caption": "digital file from original item, tonality adjusted",
+    "image": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/36400/36461_150px.jpg",
+    "segment_count": 1,
+    "url": "https://www.loc.gov/resource/ppmsca.36461/"
+  },
+  "resources": [
+    {
+      "caption": "digital file from original item, tonality adjusted",
+      "image": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/36400/36461_150px.jpg",
+      "segment_count": 1,
+      "url": "https://www.loc.gov/resource/ppmsca.36461/"
+    }
+  ],
+  "thesaurus_entry": null,
+  "timestamp": 1796498707546,
+  "type": "legacyzoom",
+  "unrestricted": true,
+  "views": {
+    "brief": "https://www.loc.gov/resource/ppmsca.36461/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/ppmsca.36461/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/ppmsca.36461/?fo=json&st=gallery",
+    "grid": "https://www.loc.gov/resource/ppmsca.36461/?fo=json&st=grid",
+    "image": "https://www.loc.gov/resource/ppmsca.36461/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/ppmsca.36461/?fo=json&st=list",
+    "pdf": "https://www.loc.gov/resource/ppmsca.36461/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/ppmsca.36461/?fo=json",
+    "slideshow": "https://www.loc.gov/resource/ppmsca.36461/?fo=json&st=slideshow",
+    "text": "https://www.loc.gov/resource/ppmsca.36461/?fo=json&st=text"
+  }
+}

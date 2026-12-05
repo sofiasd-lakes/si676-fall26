@@ -1,0 +1,1601 @@
+{
+  "articles_and_essays": null,
+  "cite_this": {
+    "apa": "Sousa, J. P. (1918) <cite>Wedding March</cite>. [Cleveland: Sam Fox Pub. Co] [Notated Music] Retrieved from the Library of Congress, https://www.loc.gov/item/2018563922/.",
+    "chicago": "Sousa, John Philip. <cite>Wedding March</cite>. [Cleveland: Sam Fox Pub. Co, 1918] Notated Music. https://www.loc.gov/item/2018563922/.",
+    "mla": "Sousa, John Philip. <cite>Wedding March</cite>. [Cleveland: Sam Fox Pub. Co, 1918] Notated Music. Retrieved from the Library of Congress, &lt;www.loc.gov/item/2018563922/&gt;."
+  },
+  "item": {
+    "_version_": 1838169675974836224,
+    "access_restricted": false,
+    "aka": [
+      "http://lccn.loc.gov/2018563922",
+      "http://www.loc.gov/item/2018563922/",
+      "http://www.loc.gov/resource/music.musihas-200028401/",
+      "https://hdl.loc.gov/loc.music/ihas.200028401"
+    ],
+    "call_number": [
+      "M28 .S"
+    ],
+    "campaigns": [],
+    "contributor_names": [
+      "Sousa, John Philip, 1854-1932"
+    ],
+    "contributors": [
+      {
+        "sousa, john philip": "https://www.loc.gov/search/?fa=contributor:sousa,+john+philip&fo=json&st=single"
+      }
+    ],
+    "control_number": "",
+    "created_published": [
+      "Cleveland : Sam Fox Pub. Co., [1918]"
+    ],
+    "date": "1918",
+    "dates": [
+      {
+        "1918": "https://www.loc.gov/search/?dates=1918/1918&fo=json&st=single"
+      }
+    ],
+    "description": [
+      "E439189 U.S. Copyright Office 19181226 For piano 2 hands. Also available in digital form on the Library of Congress Web site. Staff notation."
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2025-07-20T12:13:52.631Z",
+    "extract_urls": [
+      "https://repo.loc.gov/access/public/music/musihas-200028401/.resource.json#paprika-music",
+      "http://lccn.loc.gov/2018563922#catalog-split-06"
+    ],
+    "format": [
+      {
+        "notated music": "https://www.loc.gov/search/?fa=original_format:notated+music&fo=json&st=single"
+      }
+    ],
+    "genre": [
+      "Marches (Music)",
+      "Wedding music"
+    ],
+    "group": [
+      "paprika-music",
+      "catalog-split-06",
+      "catalog",
+      "main-catalog-split-06"
+    ],
+    "hassegments": true,
+    "id": "http://www.loc.gov/item/2018563922/",
+    "image_url": [
+      "https://tile.loc.gov/image-services/iiif/public:music:musihas-200028401:musihas-200028401.0001/full/pct:12.5/0/default.jpg",
+      "https://tile.loc.gov/image-services/iiif/public:music:musihas-200028401:musihas-200028401.0001/full/pct:12.5/0/default.jpg#h=382&w=297",
+      "https://tile.loc.gov/image-services/iiif/public:music:musihas-200028401:musihas-200028401.0001/full/pct:25.0/0/default.jpg#h=764&w=594",
+      "https://tile.loc.gov/image-services/iiif/public:music:musihas-200028401:musihas-200028401.0001/full/pct:50.0/0/default.jpg#h=1529&w=1188",
+      "https://tile.loc.gov/image-services/iiif/public:music:musihas-200028401:musihas-200028401.0001/full/pct:100.0/0/default.jpg#h=3059&w=2376"
+    ],
+    "index": 1,
+    "item": {
+      "call_number": [
+        "M28 .S"
+      ],
+      "contributors": [
+        "Sousa, John Philip, 1854-1932"
+      ],
+      "created_published": [
+        "Cleveland : Sam Fox Pub. Co., [1918]"
+      ],
+      "date": "1918",
+      "format": [
+        "notated music"
+      ],
+      "genre": [
+        "Marches (Music)",
+        "Wedding music"
+      ],
+      "language": [
+        "zxx"
+      ],
+      "medium": [
+        "1 score (8 pages) ; 32 cm"
+      ],
+      "notes": [
+        "E439189 U.S. Copyright Office 19181226",
+        "For piano 2 hands.",
+        "Also available in digital form on the Library of Congress Web site.",
+        "Staff notation."
+      ],
+      "number_former_id": [
+        "https://www.loc.gov/item/2018563922",
+        "https://www.loc.gov/item/sousa.200028401"
+      ],
+      "subjects": [
+        "Marches (Piano)",
+        "Wedding music"
+      ],
+      "title": "Wedding march"
+    },
+    "language": [
+      "not applicable",
+      "no linguistic content"
+    ],
+    "languages": [
+      {
+        "no linguistic content": "https://www.loc.gov/search/?fa=language:no+linguistic+content&fo=json&st=single"
+      },
+      {
+        "not applicable": "https://www.loc.gov/search/?fa=language:not+applicable&fo=json&st=single"
+      }
+    ],
+    "library_of_congress_control_number": "2018563922",
+    "medium": [
+      "1 score (8 pages) ; 32 cm"
+    ],
+    "mime_type": [
+      "image/jpeg",
+      "application/pdf",
+      "image/jp2"
+    ],
+    "notes": [
+      "E439189 U.S. Copyright Office 19181226",
+      "For piano 2 hands.",
+      "Staff notation."
+    ],
+    "number": [
+      "2024-03-19t11:41:09",
+      "http://www.loc.gov/item/sousa.200028401",
+      "2018563922",
+      "http://www.loc.gov/item/2018563922",
+      "http://www.loc.gov/resource/sousa.200028401.0"
+    ],
+    "number_former_id": [
+      "http://www.loc.gov/resource/sousa.200028401.0",
+      "http://www.loc.gov/item/2018563922",
+      "http://www.loc.gov/item/sousa.200028401"
+    ],
+    "number_lccn": [
+      "2018563922"
+    ],
+    "number_source_modified": [
+      "2024-03-19t11:41:09"
+    ],
+    "online_format": [
+      "image",
+      "pdf"
+    ],
+    "original_format": [
+      "notated music"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/2018563922/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/2018563922/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/2018563922/dc"
+      }
+    ],
+    "partof": [
+      {
+        "count": 678,
+        "title": "the march king: john philip sousa",
+        "url": "https://www.loc.gov/collections/john-philip-sousa/?fo=json&st=single"
+      },
+      {
+        "count": 51848,
+        "title": "the library of congress celebrates the songs of america",
+        "url": "https://www.loc.gov/collections/songs-of-america/?fo=json&st=single"
+      },
+      {
+        "count": 184469,
+        "title": "music division",
+        "url": "https://www.loc.gov/search/?fa=partof:music+division&fo=json&st=single"
+      },
+      {
+        "count": 1902686,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json&st=single"
+      }
+    ],
+    "resources": [
+      {
+        "files": 8,
+        "image": "https://tile.loc.gov/image-services/iiif/public:music:musihas-200028401:musihas-200028401.0001/full/pct:12.5/0/default.jpg",
+        "paprika_resource_path": "/sets/music/musihas-200028401",
+        "pdf": "https://tile.loc.gov/storage-services/public/music/musihas-200028401/musihas-200028401.pdf",
+        "schemaVersion": "v1",
+        "url": "https://www.loc.gov/resource/music.musihas-200028401/",
+        "version": 5
+      }
+    ],
+    "rights": [
+      "<p>The Library of  Congress is providing access to these materials for educational and research  purposes and makes no warranty with regard to their use for other purposes. The  written permission of the copyright owners and/or other rights holders (such as  holders of publicity and/or privacy rights) is required for distribution,  reproduction, or other use of protected items beyond that allowed by fair use  or other statutory exemptions. There may be content that is protected as  &quot;works for hire&quot; (copyright may be held by the party that  commissioned the original work) and/or under the copyright or neighboring-rights  laws of other nations.</p>\n<p>Responsibility  for making an independent legal assessment of an item and securing any  necessary permission ultimately rests with persons desiring to use the item.  Users should consult the bibliographic information that accompanies each item  for specific information. This catalog data provides the details known to the  Library of Congress regarding the corresponding items and may assist users in  making independent assessments of the legal status of these items as related to  their desired uses.</p>\n<p>Items included  here with the permission of the rights holders are indicated as such in the  bibliographic record for each item.</p>\n<p>Thanks go to the <a href=\"https://www.marineband.marines.mil/About/For-Researchers/\" target=\"_blank\">U.S. Marine Band Library <i class=\"icon icon-external-link\"><span>External</span></i></a>, for permission  to reprint copies of Sousa Band tour books and to Paul E. Bierley for  permission to reprint his biographical note and bibliography.</p>\n<p>In some cases,  the Library was unable to identify a possible rights holder and has elected to  place some of those items online as an exercise of fair use for strictly  non-commercial educational uses. The Library of Congress would like to learn  more about these materials and would like to hear from individuals or  institutions that have any additional information or know of their history.  Please contact: &nbsp;<a href=\"https://www.loc.gov/rr/perform/\">Performing Arts  Reading Room</a>.</p>\n<p><em>Suggested credit  line:</em> Library of Congress, Music Division.</p>\n"
+    ],
+    "score": 15.978855,
+    "shard": "08",
+    "shelf_id": "https://repo.loc.gov/access/public/music/musihas-200028401/.resource.json",
+    "site": [
+      "catalog"
+    ],
+    "source_modified": "2000-01-01T12:00:00Z",
+    "subject": [
+      "marches (music)",
+      "wedding music",
+      "marches (piano)"
+    ],
+    "subject_headings": [
+      "Marches (Piano)",
+      "Wedding music"
+    ],
+    "subjects": [
+      {
+        "marches (music)": "https://www.loc.gov/search/?fa=subject:marches+%28music%29&fo=json&st=single"
+      },
+      {
+        "marches (piano)": "https://www.loc.gov/search/?fa=subject:marches+%28piano%29&fo=json&st=single"
+      },
+      {
+        "wedding music": "https://www.loc.gov/search/?fa=subject:wedding+music&fo=json&st=single"
+      }
+    ],
+    "timestamp": "2025-07-20T12:40:08.584Z",
+    "title": "Wedding march",
+    "type": [
+      "notated music"
+    ],
+    "url": "https://www.loc.gov/item/2018563922/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/collections/john-philip-sousa/about-this-collection/",
+        "http://www.loc.gov/collections/sousa/",
+        "https://lccn.loc.gov/2006579404",
+        "https://www.loc.gov/item/2006579404",
+        "http://lccn.loc.gov/2006579404",
+        "http://www.loc.gov/item/2006579404/",
+        "https://search.catalog.loc.gov/instances/c80bbeb7-6d9d-596d-b642-9098317c8828"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "sousa, john philip"
+      ],
+      "count": 678,
+      "date": "1849",
+      "dates": [
+        "[1854 TO 1932]",
+        "1849"
+      ],
+      "description": [
+        "Painting of Sousa during US Marine Band era, [n.d.]. Performing Arts Reading Room."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-05T06:16:38.131Z",
+      "group": [
+        "collections-portal"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/collections/john-philip-sousa/about-this-collection/",
+      "image_url": [
+        "https://www.loc.gov/static/collections/john-philip-sousa/500_500.jpg"
+      ],
+      "index": 1,
+      "items": "https://www.loc.gov/collections/john-philip-sousa/",
+      "language": [
+        "english",
+        "french"
+      ],
+      "location": [
+        "united states"
+      ],
+      "number": [
+        "2006579404",
+        "2025-06-07t01:29:44.600000"
+      ],
+      "original_format": [
+        "collection",
+        "notated music",
+        "sound recording",
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "the march king: john philip sousa",
+        "digital collections",
+        "music division"
+      ],
+      "score": 27.643784,
+      "shelf_id": "~/collections/john-philip-sousa/about-this-collection/",
+      "subject": [
+        "music manuscripts",
+        "military music",
+        "business correspondence",
+        "performing arts",
+        "contracts",
+        "arrangements (music)",
+        "songs",
+        "photographs",
+        "music",
+        "writings (documents)",
+        "programs (publications)",
+        "financial records",
+        "personal correspondence",
+        "sousa, john philip",
+        "autographs (manuscripts)",
+        "posters",
+        "parts (music)",
+        "scores",
+        "arts and culture",
+        "marches (music)",
+        "operas",
+        "marches and military music",
+        "sousa band",
+        "dance music",
+        "periodicals",
+        "recordings",
+        "advertisements",
+        "popular music",
+        "musical sketches",
+        "drafts (documents)",
+        "royalty statements",
+        "incidental music",
+        "suites",
+        "excerpts",
+        "art"
+      ],
+      "timestamp": "2026-12-05T08:57:45.830Z",
+      "title": "The March King: John Philip Sousa",
+      "type": [
+        "collection"
+      ],
+      "url": "https://www.loc.gov/collections/john-philip-sousa/about-this-collection/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2018563908",
+        "http://www.loc.gov/item/2018563908/",
+        "http://www.loc.gov/resource/music.musihas-200028038/",
+        "https://hdl.loc.gov/loc.music/ihas.200028038"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "sousa, john philip"
+      ],
+      "date": "1894",
+      "dates": [
+        "1894"
+      ],
+      "description": [
+        "For piano 2 hands. \"Revised ed. by L.K.\" Also available in digital form on the Library of Congress Web site. Staff notation."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-08-07T07:13:25.144Z",
+      "group": [
+        "paprika-music",
+        "catalog-split-10",
+        "catalog",
+        "main-catalog-split-10"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2018563908/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:music:musihas-200028038:musihas-200028038.0001/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:music:musihas-200028038:musihas-200028038.0001/full/pct:12.5/0/default.jpg#h=432&w=333",
+        "https://tile.loc.gov/image-services/iiif/public:music:musihas-200028038:musihas-200028038.0001/full/pct:25.0/0/default.jpg#h=864&w=666",
+        "https://tile.loc.gov/image-services/iiif/public:music:musihas-200028038:musihas-200028038.0001/full/pct:50.0/0/default.jpg#h=1728&w=1332",
+        "https://tile.loc.gov/image-services/iiif/public:music:musihas-200028038:musihas-200028038.0001/full/pct:100.0/0/default.jpg#h=3456&w=2664"
+      ],
+      "index": 2,
+      "language": [
+        "not applicable",
+        "no linguistic content"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "http://www.loc.gov/item/2018563908",
+        "2024-03-19t11:26:23",
+        "2018563908",
+        "http://www.loc.gov/resource/sousa.200028038.0",
+        "http://www.loc.gov/item/sousa.200028038"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "notated music"
+      ],
+      "other_title": [
+        "Revival march and Salvation Army rally"
+      ],
+      "partof": [
+        "catalog",
+        "the march king: john philip sousa",
+        "music division",
+        "the library of congress celebrates the songs of america"
+      ],
+      "score": 25.771376,
+      "shelf_id": "https://repo.loc.gov/access/public/music/musihas-200028038/.resource.json",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "marches (music)",
+        "marches (piano)"
+      ],
+      "timestamp": "2025-08-07T07:33:56.009Z",
+      "title": "The great Revival march and Salvation Army rally : introducing the \"Sweet by-and-by\"",
+      "type": [
+        "notated music"
+      ],
+      "url": "https://www.loc.gov/item/2018563908/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2018563854",
+        "http://www.loc.gov/item/2018563854/",
+        "http://www.loc.gov/resource/music.musihas-200028327/",
+        "https://hdl.loc.gov/loc.music/ihas.200028327"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "sousa, john philip"
+      ],
+      "date": "1899",
+      "dates": [
+        "1899"
+      ],
+      "description": [
+        "29115 U.S. Copyright Office 18990414 For piano 2 hands. Also available in digital form on the Library of Congress Web site. Staff notation. LC copy imperfect: tear at center of the title page and brittle."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-08-07T07:15:06.114Z",
+      "group": [
+        "paprika-music",
+        "catalog-split-10",
+        "catalog",
+        "main-catalog-split-10"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2018563854/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:music:musihas-200028327:musihas-200028327.0001/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:music:musihas-200028327:musihas-200028327.0001/full/pct:12.5/0/default.jpg#h=459&w=363",
+        "https://tile.loc.gov/image-services/iiif/public:music:musihas-200028327:musihas-200028327.0001/full/pct:25.0/0/default.jpg#h=918&w=726",
+        "https://tile.loc.gov/image-services/iiif/public:music:musihas-200028327:musihas-200028327.0001/full/pct:50.0/0/default.jpg#h=1836&w=1452",
+        "https://tile.loc.gov/image-services/iiif/public:music:musihas-200028327:musihas-200028327.0001/full/pct:100.0/0/default.jpg#h=3672&w=2904"
+      ],
+      "index": 3,
+      "language": [
+        "not applicable",
+        "no linguistic content"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "http://www.loc.gov/item/sousa.200028329",
+        "http://www.loc.gov/item/sousa.200028327",
+        "http://www.loc.gov/item/2018563854",
+        "2018563854",
+        "2024-03-19t11:17:35",
+        "http://www.loc.gov/item/sousa.200028332",
+        "http://www.loc.gov/resource/sousa.200028327.0"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "notated music"
+      ],
+      "partof": [
+        "catalog",
+        "the march king: john philip sousa",
+        "music division",
+        "the library of congress celebrates the songs of america"
+      ],
+      "score": 25.771376,
+      "shelf_id": "https://repo.loc.gov/access/public/music/musihas-200028327/.resource.json",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "marches (music)",
+        "marches (piano)"
+      ],
+      "timestamp": "2025-08-07T07:33:56.009Z",
+      "title": "Hands across the sea : march",
+      "type": [
+        "notated music"
+      ],
+      "url": "https://www.loc.gov/item/2018563854/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2018563846",
+        "http://www.loc.gov/item/2018563846/",
+        "http://www.loc.gov/resource/music.musihas-200028313/",
+        "https://hdl.loc.gov/loc.music/ihas.200028313"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "sousa, john philip"
+      ],
+      "date": "1886",
+      "dates": [
+        "1886"
+      ],
+      "description": [
+        "30552 U.S. Copyright Office 18861229 For piano 2 hands. Also available in digital form on the Library of Congress Web site. Staff notation."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-07-20T12:26:24.916Z",
+      "group": [
+        "paprika-music",
+        "catalog-split-11",
+        "catalog",
+        "main-catalog-split-11"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2018563846/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:music:musihas-200028313:musihas-200028313.0001/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:music:musihas-200028313:musihas-200028313.0001/full/pct:12.5/0/default.jpg#h=459&w=362",
+        "https://tile.loc.gov/image-services/iiif/public:music:musihas-200028313:musihas-200028313.0001/full/pct:25.0/0/default.jpg#h=919&w=725",
+        "https://tile.loc.gov/image-services/iiif/public:music:musihas-200028313:musihas-200028313.0001/full/pct:50.0/0/default.jpg#h=1839&w=1451",
+        "https://tile.loc.gov/image-services/iiif/public:music:musihas-200028313:musihas-200028313.0001/full/pct:100.0/0/default.jpg#h=3679&w=2902"
+      ],
+      "index": 4,
+      "language": [
+        "not applicable",
+        "no linguistic content"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2018563846",
+        "http://www.loc.gov/item/sousa.200028313",
+        "http://www.loc.gov/resource/sousa.200028313.0",
+        "2024-03-19t11:31:22",
+        "http://www.loc.gov/item/2018563846"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "notated music"
+      ],
+      "other_title": [
+        "March : the Gladiator"
+      ],
+      "partof": [
+        "catalog",
+        "the march king: john philip sousa",
+        "music division",
+        "the library of congress celebrates the songs of america"
+      ],
+      "score": 25.771376,
+      "shelf_id": "https://repo.loc.gov/access/public/music/musihas-200028313/.resource.json",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "gladiators",
+        "marches (music)",
+        "songs and music",
+        "marches (piano)"
+      ],
+      "timestamp": "2025-07-20T12:40:08.584Z",
+      "title": "The Gladiator : march",
+      "type": [
+        "notated music"
+      ],
+      "url": "https://www.loc.gov/item/2018563846/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2018563847",
+        "http://www.loc.gov/item/2018563847/",
+        "http://www.loc.gov/resource/music.musihas-200028316/",
+        "https://hdl.loc.gov/loc.music/ihas.200028316"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "sousa, john philip"
+      ],
+      "date": "1909",
+      "dates": [
+        "1909"
+      ],
+      "description": [
+        "For piano 2 hands. Also available in digital form on the Library of Congress Web site. Staff notation."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-07-20T12:13:52.631Z",
+      "group": [
+        "paprika-music",
+        "catalog-split-12",
+        "catalog",
+        "main-catalog-split-12"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2018563847/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:music:musihas-200028316:musihas-200028316.0001/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:music:musihas-200028316:musihas-200028316.0001/full/pct:12.5/0/default.jpg#h=399&w=309",
+        "https://tile.loc.gov/image-services/iiif/public:music:musihas-200028316:musihas-200028316.0001/full/pct:25.0/0/default.jpg#h=798&w=618",
+        "https://tile.loc.gov/image-services/iiif/public:music:musihas-200028316:musihas-200028316.0001/full/pct:50.0/0/default.jpg#h=1596&w=1236",
+        "https://tile.loc.gov/image-services/iiif/public:music:musihas-200028316:musihas-200028316.0001/full/pct:100.0/0/default.jpg#h=3192&w=2472"
+      ],
+      "index": 5,
+      "language": [
+        "not applicable",
+        "no linguistic content"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "http://www.loc.gov/item/2018563847",
+        "http://www.loc.gov/resource/sousa.200028316.0",
+        "http://www.loc.gov/item/sousa.200028316",
+        "2024-03-19t11:43:33",
+        "2018563847"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "notated music"
+      ],
+      "other_title": [
+        "Glory of the Yankee Navy"
+      ],
+      "partof": [
+        "catalog",
+        "the march king: john philip sousa",
+        "music division",
+        "the library of congress celebrates the songs of america"
+      ],
+      "score": 25.771376,
+      "shelf_id": "https://repo.loc.gov/access/public/music/musihas-200028316/.resource.json",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "songs and music",
+        "navy",
+        "united states",
+        "marches (piano)",
+        "marches (music)"
+      ],
+      "timestamp": "2025-07-20T12:40:08.584Z",
+      "title": "Famous marches by John Philip Sousa, the March King. Glory of the Yankee Navy",
+      "type": [
+        "notated music"
+      ],
+      "url": "https://www.loc.gov/item/2018563847/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2018563850",
+        "http://www.loc.gov/item/2018563850/",
+        "http://www.loc.gov/resource/music.musihas-200028318/",
+        "https://hdl.loc.gov/loc.music/ihas.200028318"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "sousa, john philip"
+      ],
+      "date": "1919",
+      "dates": [
+        "1919"
+      ],
+      "description": [
+        "E 443841 U.S. Copyright Office 19190320 For piano solo. Also available in digital form on the Library of Congress Web site. Staff notation."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-07-20T12:06:28.117Z",
+      "group": [
+        "paprika-music",
+        "catalog-split-06",
+        "catalog",
+        "main-catalog-split-06"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2018563850/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:music:musihas-200028318:musihas-200028318.0001/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:music:musihas-200028318:musihas-200028318.0001/full/pct:12.5/0/default.jpg#h=402&w=307",
+        "https://tile.loc.gov/image-services/iiif/public:music:musihas-200028318:musihas-200028318.0001/full/pct:25.0/0/default.jpg#h=804&w=614",
+        "https://tile.loc.gov/image-services/iiif/public:music:musihas-200028318:musihas-200028318.0001/full/pct:50.0/0/default.jpg#h=1608&w=1228",
+        "https://tile.loc.gov/image-services/iiif/public:music:musihas-200028318:musihas-200028318.0001/full/pct:100.0/0/default.jpg#h=3217&w=2456"
+      ],
+      "index": 6,
+      "language": [
+        "not applicable",
+        "no linguistic content"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2024-03-19t11:16:10",
+        "http://www.loc.gov/resource/sousa.200028318.0",
+        "http://www.loc.gov/item/sousa.200028318",
+        "2018563850",
+        "http://www.loc.gov/item/2018563850"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "notated music"
+      ],
+      "partof": [
+        "catalog",
+        "the march king: john philip sousa",
+        "music division",
+        "the library of congress celebrates the songs of america"
+      ],
+      "score": 25.771376,
+      "shelf_id": "https://repo.loc.gov/access/public/music/musihas-200028318/.resource.json",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "marches (music)",
+        "world war",
+        "songs and music",
+        "marches (piano)"
+      ],
+      "timestamp": "2025-07-20T12:40:08.584Z",
+      "title": "The golden star : a memorial march",
+      "type": [
+        "notated music"
+      ],
+      "url": "https://www.loc.gov/item/2018563850/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "paprika-music",
+      "catalog-split-06",
+      "catalog",
+      "main-catalog-split-06",
+      "collections-portal",
+      "catalog-split-10",
+      "main-catalog-split-10",
+      "catalog-split-11",
+      "main-catalog-split-11",
+      "catalog-split-12",
+      "main-catalog-split-12",
+      "catalog-split-07",
+      "main-catalog-split-07",
+      "rael",
+      "juan-b-rael-collection",
+      "afcflwpa",
+      "florida-folklife"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "music.musihas-200028401",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 11.161969900131226,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/music.musihas-200028401/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json&st=single",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ],
+      "st": [
+        "single"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/music.musihas-200028401/?fo=json&st=single",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": null,
+    "style": "single",
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1796498991.1535056,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": "3059",
+      "info": "https://tile.loc.gov/image-services/iiif/public:music:musihas-200028401:musihas-200028401.0001/info.json",
+      "levels": "6",
+      "mimetype": "image/jp2",
+      "other_name": "musihas-200028401.0001.jp2",
+      "size": 1453563,
+      "url": "https://tile.loc.gov/storage-services/public/music/musihas-200028401/musihas-200028401.0001.jp2",
+      "width": "2376"
+    },
+    {
+      "height": 3059,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:music:musihas-200028401:musihas-200028401.0001/full/pct:100.0/0/default.jpg",
+      "width": 2376
+    },
+    {
+      "height": 1529,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:music:musihas-200028401:musihas-200028401.0001/full/pct:50.0/0/default.jpg",
+      "width": 1188
+    },
+    {
+      "height": 764,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:music:musihas-200028401:musihas-200028401.0001/full/pct:25.0/0/default.jpg",
+      "width": 594
+    },
+    {
+      "height": 382,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:music:musihas-200028401:musihas-200028401.0001/full/pct:12.5/0/default.jpg",
+      "width": 297
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "first": null,
+    "from": 1,
+    "last": "https://www.loc.gov/resource/music.musihas-200028401/?fo=json&sp=4&st=single",
+    "next": "https://www.loc.gov/resource/music.musihas-200028401/?fo=json&sp=2&st=single",
+    "of": 8,
+    "page_list": [
+      {
+        "number": 1,
+        "url": null
+      },
+      {
+        "number": 2,
+        "url": "https://www.loc.gov/resource/music.musihas-200028401/?fo=json&sp=2&st=single"
+      },
+      {
+        "number": 3,
+        "url": "https://www.loc.gov/resource/music.musihas-200028401/?fo=json&sp=3&st=single"
+      },
+      {
+        "number": "...",
+        "url": "https://www.loc.gov/resource/music.musihas-200028401/?fo=json&sp=4&st=single"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      50,
+      100,
+      150,
+      200
+    ],
+    "previous": null,
+    "results": "1 - 1",
+    "to": 1,
+    "total": 8
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/m59002055",
+        "http://www.loc.gov/item/m59002055/",
+        "http://www.loc.gov/resource/music.musihas-200031176/",
+        "https://hdl.loc.gov/loc.music/ihas.200031176"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "sousa, john philip"
+      ],
+      "date": "1890",
+      "dates": [
+        "1890"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-07-20T11:50:05.211Z",
+      "group": [
+        "paprika-music",
+        "catalog-split-07",
+        "catalog",
+        "main-catalog-split-07"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/m59002055/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:music:musihas-200031176:musihas-200031176.0001/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:music:musihas-200031176:musihas-200031176.0001/full/pct:12.5/0/default.jpg#h=401&w=510",
+        "https://tile.loc.gov/image-services/iiif/public:music:musihas-200031176:musihas-200031176.0001/full/pct:25.0/0/default.jpg#h=802&w=1020",
+        "https://tile.loc.gov/image-services/iiif/public:music:musihas-200031176:musihas-200031176.0001/full/pct:50.0/0/default.jpg#h=1605&w=2041",
+        "https://tile.loc.gov/image-services/iiif/public:music:musihas-200031176:musihas-200031176.0001/full/pct:100.0/0/default.jpg#h=3210&w=4082"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "http://www.loc.gov/item/m59002055",
+        "2024-03-19t11:51:50",
+        "http://www.loc.gov/item/sousa.200031176",
+        "m59002055",
+        "http://www.loc.gov/resource/sousa.200031176.0"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "catalog",
+        "the march king: john philip sousa",
+        "music division"
+      ],
+      "score": 17.630184,
+      "shelf_id": "https://repo.loc.gov/access/public/music/musihas-200031176/.resource.json",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "marches (piano)"
+      ],
+      "timestamp": "2025-07-20T12:42:56.220Z",
+      "title": "The march past of the Corcoran Cadets",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/m59002055/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/raelbib000066/",
+        "https://hdl.loc.gov/loc.afc/afcrael.3922a1",
+        "http://www.loc.gov/resource/afc1940002.afc1940002_3922a1/",
+        "http://www.loc.gov/item/afc1940002.afc1940002_3922a1/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "chávez, adolfo",
+        "trujillo, amado",
+        "rael, juan bautista",
+        "chávez, adelaido"
+      ],
+      "date": "1940-08-04",
+      "dates": [
+        "1940-08-04"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-01-03T16:21:43.987Z",
+      "group": [
+        "rael",
+        "juan-b-rael-collection"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/raelbib000066/",
+      "image_url": [],
+      "index": 2,
+      "language": [
+        "spanish"
+      ],
+      "location": [
+        "colorado",
+        "antonito",
+        "united states"
+      ],
+      "mime_type": [
+        "audio/mp3",
+        "audio/wav",
+        "application/pdf",
+        "application/xml"
+      ],
+      "online_format": [
+        "audio",
+        "pdf",
+        "online text"
+      ],
+      "original_format": [
+        "sound recording"
+      ],
+      "partof": [
+        "the library of congress celebrates the songs of america",
+        "hispano music and culture of the northern rio grande: the juan b. rael collection",
+        "performing arts encyclopedia",
+        "american memory",
+        "american folklife center"
+      ],
+      "score": 15.351757,
+      "shelf_id": "AFC 1940/002: AFS 3922a1",
+      "subject": [
+        "songs",
+        "marriage customs and rites",
+        "field recordings",
+        "wedding music",
+        "rites and ceremonies",
+        "instrumental music"
+      ],
+      "timestamp": "2023-01-03T17:39:25.348Z",
+      "title": "Entrega de novios (Delivery of the Newlyweds) [Audio]",
+      "type": [
+        "sound recording"
+      ],
+      "url": "https://www.loc.gov/item/raelbib000066/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/raelbib000072/",
+        "https://hdl.loc.gov/loc.afc/afcrael.3923a2",
+        "http://www.loc.gov/resource/afc1940002.afc1940002_3923a2/",
+        "http://www.loc.gov/item/afc1940002.afc1940002_3923a2/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "chávez, adolfo",
+        "mares, remigio",
+        "rael, juan bautista",
+        "chávez, adelaido"
+      ],
+      "date": "1940-08-04",
+      "dates": [
+        "1940-08-04"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-01-03T16:21:43.987Z",
+      "group": [
+        "rael",
+        "juan-b-rael-collection"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/raelbib000072/",
+      "image_url": [],
+      "index": 3,
+      "language": [
+        "spanish"
+      ],
+      "location": [
+        "colorado",
+        "antonito",
+        "united states"
+      ],
+      "mime_type": [
+        "audio/mp3",
+        "audio/wav",
+        "application/pdf",
+        "application/xml"
+      ],
+      "online_format": [
+        "audio",
+        "pdf",
+        "online text"
+      ],
+      "original_format": [
+        "sound recording"
+      ],
+      "partof": [
+        "the library of congress celebrates the songs of america",
+        "hispano music and culture of the northern rio grande: the juan b. rael collection",
+        "performing arts encyclopedia",
+        "american memory",
+        "american folklife center"
+      ],
+      "score": 15.351757,
+      "shelf_id": "AFC 1940/002: AFS 3923a2",
+      "subject": [
+        "songs",
+        "marriage customs and rites",
+        "field recordings",
+        "wedding music",
+        "rites and ceremonies",
+        "instrumental music"
+      ],
+      "timestamp": "2023-01-03T17:39:25.348Z",
+      "title": "Entrega de novios, Part 1 of 3 (Delivery of the Newlyweds, Part 1 of 3) [Audio]",
+      "type": [
+        "sound recording"
+      ],
+      "url": "https://www.loc.gov/item/raelbib000072/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/raelbib000073/",
+        "https://hdl.loc.gov/loc.afc/afcrael.3923b1",
+        "http://www.loc.gov/resource/afc1940002.afc1940002_3923b1/",
+        "http://www.loc.gov/item/afc1940002.afc1940002_3923b1/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "chávez, adolfo",
+        "mares, remigio",
+        "rael, juan bautista",
+        "chávez, adelaido"
+      ],
+      "date": "1940-08-04",
+      "dates": [
+        "1940-08-04"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-01-03T16:21:43.987Z",
+      "group": [
+        "rael",
+        "juan-b-rael-collection"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/raelbib000073/",
+      "image_url": [],
+      "index": 4,
+      "language": [
+        "spanish"
+      ],
+      "location": [
+        "colorado",
+        "antonito",
+        "united states"
+      ],
+      "mime_type": [
+        "audio/mp3",
+        "audio/wav",
+        "application/pdf",
+        "application/xml"
+      ],
+      "online_format": [
+        "audio",
+        "pdf",
+        "online text"
+      ],
+      "original_format": [
+        "sound recording"
+      ],
+      "partof": [
+        "the library of congress celebrates the songs of america",
+        "hispano music and culture of the northern rio grande: the juan b. rael collection",
+        "performing arts encyclopedia",
+        "american memory",
+        "american folklife center"
+      ],
+      "score": 15.351757,
+      "shelf_id": "AFC 1940/002: AFS 3923b1",
+      "subject": [
+        "songs",
+        "marriage customs and rites",
+        "field recordings",
+        "wedding music",
+        "rites and ceremonies",
+        "instrumental music"
+      ],
+      "timestamp": "2023-01-03T17:39:25.348Z",
+      "title": "Entrega de novios, Part 2 of 3 (Delivery of the Newlyweds, Part 2 of 3) [Audio]",
+      "type": [
+        "sound recording"
+      ],
+      "url": "https://www.loc.gov/item/raelbib000073/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/raelbib000074/",
+        "https://hdl.loc.gov/loc.afc/afcrael.3923b2",
+        "http://www.loc.gov/resource/afc1940002.afc1940002_3923b2/",
+        "http://www.loc.gov/item/afc1940002.afc1940002_3923b2/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "chávez, adolfo",
+        "mares, remigio",
+        "rael, juan bautista",
+        "chávez, adelaido"
+      ],
+      "date": "1940-08-04",
+      "dates": [
+        "1940-08-04"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-01-03T16:21:43.987Z",
+      "group": [
+        "rael",
+        "juan-b-rael-collection"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/raelbib000074/",
+      "image_url": [],
+      "index": 5,
+      "language": [
+        "spanish"
+      ],
+      "location": [
+        "colorado",
+        "antonito",
+        "united states"
+      ],
+      "mime_type": [
+        "audio/mp3",
+        "audio/wav",
+        "application/pdf",
+        "application/xml"
+      ],
+      "online_format": [
+        "audio",
+        "pdf",
+        "online text"
+      ],
+      "original_format": [
+        "sound recording"
+      ],
+      "partof": [
+        "the library of congress celebrates the songs of america",
+        "hispano music and culture of the northern rio grande: the juan b. rael collection",
+        "performing arts encyclopedia",
+        "american memory",
+        "american folklife center"
+      ],
+      "score": 15.351757,
+      "shelf_id": "AFC 1940/002: AFS 3923b2",
+      "subject": [
+        "songs",
+        "marriage customs and rites",
+        "field recordings",
+        "wedding music",
+        "rites and ceremonies",
+        "instrumental music"
+      ],
+      "timestamp": "2023-01-03T17:39:25.348Z",
+      "title": "Entrega de novios, Part 3 of 3 (Delivery of the Newlyweds, Part 3 of 3) [Audio]",
+      "type": [
+        "sound recording"
+      ],
+      "url": "https://www.loc.gov/item/raelbib000074/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/flwpa000301/",
+        "https://hdl.loc.gov/loc.afc/afcflwpa.3546b1",
+        "http://www.loc.gov/resource/afc1939026.3546b1/",
+        "http://www.loc.gov/item/afc1939026.3546b1/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "sarris, xeni",
+        "tsangaris, haiclice",
+        "morris, alton chester",
+        "corse, carita doggett"
+      ],
+      "date": "1939-09-27",
+      "dates": [
+        "1939-09-27"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-11-13T14:51:12.040Z",
+      "group": [
+        "afcflwpa",
+        "florida-folklife"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/flwpa000301/",
+      "image_url": [],
+      "index": 6,
+      "language": [
+        "greek"
+      ],
+      "location": [
+        "st. johns county",
+        "st. augustine",
+        "united states",
+        "florida"
+      ],
+      "mime_type": [
+        "audio/mp3",
+        "application/x-audio"
+      ],
+      "online_format": [
+        "audio"
+      ],
+      "original_format": [
+        "sound recording"
+      ],
+      "partof": [
+        "the library of congress celebrates the songs of america",
+        "alton c. morris florida wpa recordings",
+        "performing arts encyclopedia",
+        "american memory",
+        "american folklife center",
+        "florida folklife from the wpa collections, 1937-1942"
+      ],
+      "score": 15.351757,
+      "shelf_id": "AFC 1939/026: AFS 03546 B01",
+      "subject": [
+        "greek americans",
+        "wedding music",
+        "songs",
+        "music"
+      ],
+      "timestamp": "2023-11-13T14:51:58.313Z",
+      "title": "Greek Folksong, Usually Sung After a Wedding (Part 1 of 2)",
+      "type": [
+        "sound recording"
+      ],
+      "url": "https://www.loc.gov/item/flwpa000301/"
+    }
+  ],
+  "resource": {
+    "caption": null,
+    "iiif_manifest_url": "https://www.loc.gov/resource/music.musihas-200028401/manifest.json",
+    "image": "https://tile.loc.gov/image-services/iiif/public:music:musihas-200028401:musihas-200028401.0001/full/pct:12.5/0/default.jpg",
+    "item_display_type": null,
+    "paprika_resource_path": "/sets/music/musihas-200028401",
+    "pdf": "https://tile.loc.gov/storage-services/public/music/musihas-200028401/musihas-200028401.pdf",
+    "representative_index": 0,
+    "schemaVersion": "v1",
+    "segment_count": 8,
+    "url": "https://www.loc.gov/resource/music.musihas-200028401/",
+    "version": 5
+  },
+  "resources": [
+    {
+      "caption": null,
+      "iiif_manifest_url": "https://www.loc.gov/resource/music.musihas-200028401/manifest.json",
+      "image": "https://tile.loc.gov/image-services/iiif/public:music:musihas-200028401:musihas-200028401.0001/full/pct:12.5/0/default.jpg",
+      "item_display_type": null,
+      "paprika_resource_path": "/sets/music/musihas-200028401",
+      "pdf": "https://tile.loc.gov/storage-services/public/music/musihas-200028401/musihas-200028401.pdf",
+      "representative_index": 0,
+      "schemaVersion": "v1",
+      "segment_count": 8,
+      "url": "https://www.loc.gov/resource/music.musihas-200028401/",
+      "version": 5
+    }
+  ],
+  "segments": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/resource/music.musihas-200028401/?sp=1"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "sousa, john philip"
+      ],
+      "date": "1918",
+      "dates": [
+        "1918"
+      ],
+      "description": [
+        ""
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-07-20T12:13:52.631Z",
+      "group": [
+        "paprika-music",
+        "catalog-split-06",
+        "catalog",
+        "main-catalog-split-06"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/resource/music.musihas-200028401/?sp=1",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:music:musihas-200028401:musihas-200028401.0001/full/pct:12.5/0/default.jpg#h=382&w=297",
+        "https://tile.loc.gov/image-services/iiif/public:music:musihas-200028401:musihas-200028401.0001/full/pct:25.0/0/default.jpg#h=764&w=594",
+        "https://tile.loc.gov/image-services/iiif/public:music:musihas-200028401:musihas-200028401.0001/full/pct:50.0/0/default.jpg#h=1529&w=1188",
+        "https://tile.loc.gov/image-services/iiif/public:music:musihas-200028401:musihas-200028401.0001/full/pct:100.0/0/default.jpg#h=3059&w=2376"
+      ],
+      "index": 1,
+      "language": [
+        "not applicable",
+        "no linguistic content"
+      ],
+      "mime_type": [
+        "image/jp2",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg"
+      ],
+      "number": [
+        "0000000001",
+        "2024-03-19t11:41:09",
+        "2018563922"
+      ],
+      "number_lccn": [
+        "2018563922"
+      ],
+      "number_page": [
+        "0000000001"
+      ],
+      "number_source_modified": [
+        "2024-03-19t11:41:09"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "notated music"
+      ],
+      "partof": [
+        "catalog",
+        "the march king: john philip sousa",
+        "music division",
+        "the library of congress celebrates the songs of america"
+      ],
+      "resources": [
+        {
+          "files": 1,
+          "url": "https://www.loc.gov/resource/music.musihas-200028401/?sp=1"
+        }
+      ],
+      "segmentof": [
+        "http://www.loc.gov/resource/music.musihas-200028401/"
+      ],
+      "shelf_id": "1",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "marches (music)",
+        "wedding music",
+        "marches (piano)"
+      ],
+      "timestamp": "2025-07-20T12:39:46.210Z",
+      "title": "Image 1 of Wedding march ",
+      "type": [
+        "segment"
+      ],
+      "url": "https://www.loc.gov/resource/music.musihas-200028401/?sp=1"
+    }
+  ],
+  "timestamp": 1796499002315,
+  "type": "zoom",
+  "viewer_pagination": {
+    "current": 1,
+    "first": null,
+    "from": 1,
+    "last": "https://www.loc.gov/resource/music.musihas-200028401/?fo=json&sp=4&st=single",
+    "next": "https://www.loc.gov/resource/music.musihas-200028401/?fo=json&sp=2&st=single",
+    "of": 8,
+    "page_list": [
+      {
+        "number": 1,
+        "url": null
+      },
+      {
+        "number": 2,
+        "url": "https://www.loc.gov/resource/music.musihas-200028401/?fo=json&sp=2&st=single"
+      },
+      {
+        "number": 3,
+        "url": "https://www.loc.gov/resource/music.musihas-200028401/?fo=json&sp=3&st=single"
+      },
+      {
+        "number": "...",
+        "url": "https://www.loc.gov/resource/music.musihas-200028401/?fo=json&sp=4&st=single"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      50,
+      100,
+      150,
+      200
+    ],
+    "previous": null,
+    "results": "1 - 1",
+    "to": 1,
+    "total": 8
+  },
+  "views": {
+    "brief": "https://www.loc.gov/resource/music.musihas-200028401/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/music.musihas-200028401/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/music.musihas-200028401/?fo=json&st=gallery",
+    "grid": "https://www.loc.gov/resource/music.musihas-200028401/?fo=json&st=grid",
+    "image": "https://www.loc.gov/resource/music.musihas-200028401/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/music.musihas-200028401/?fo=json&st=list",
+    "pdf": "https://www.loc.gov/resource/music.musihas-200028401/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/music.musihas-200028401/?fo=json",
+    "slideshow": "https://www.loc.gov/resource/music.musihas-200028401/?fo=json&st=slideshow",
+    "text": "https://www.loc.gov/resource/music.musihas-200028401/?fo=json&st=text"
+  }
+}

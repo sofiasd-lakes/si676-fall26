@@ -1,0 +1,1888 @@
+{
+  "articles_and_essays": null,
+  "cite_this": {
+    "apa": "United States Congress. House, Girty, G. H., United States Government Publishing Office, P., United States Congress. House, A. &amp; Geological Survey, U. S. (1914) <cite>Fauna of the Wewoka formation of Oklahoma. By George H. Girty. U.S. Geological Survey Bulletin 544</cite>. [Washington, D.C.: U.S. Government Printing Office] [Pdf] Retrieved from the Library of Congress, https://www.loc.gov/item/2024891255/.",
+    "chicago": "United States Congress. House, George Herbert Girty, Publisher United States Government Publishing Office, Author United States Congress. House, and U.S Geological Survey. <cite>Fauna of the Wewoka formation of Oklahoma. By George H. Girty. U.S. Geological Survey Bulletin 544</cite>. [Washington, D.C.: U.S. Government Printing Office, 1914] Pdf. https://www.loc.gov/item/2024891255/.",
+    "mla": "United States Congress. House, et al. <cite>Fauna of the Wewoka formation of Oklahoma. By George H. Girty. U.S. Geological Survey Bulletin 544</cite>. [Washington, D.C.: U.S. Government Printing Office, 1914] Pdf. Retrieved from the Library of Congress, &lt;www.loc.gov/item/2024891255/&gt;."
+  },
+  "fulltext_service": "https://tile.loc.gov/text-services/word-coordinates-service?segment=/service/ll/llserialsetce/06/64/0_/00/_0/0/06640_00_00/06640_00_00-003-0310-0000/0481.xml&format=alto_xml&full_text=1",
+  "item": {
+    "_version_": 1855918056387117056,
+    "access_restricted": false,
+    "aka": [
+      "http://lccn.loc.gov/2024891255",
+      "http://www.loc.gov/item/2024891255/",
+      "https://search.catalog.loc.gov/instances/3954e4b4-a188-48f3-abaf-2e3d7256d731",
+      "https://hdl.loc.gov/loc.law/llserialsetce.06640_00_00-003-0310-0000",
+      "http://www.loc.gov/resource/llserialsetce.06640_00_00-003-0310-0000/"
+    ],
+    "call_number": [
+      "KF12",
+      "63-2:H.DOC.310",
+      "Y 1.1/2:SERIAL 6640"
+    ],
+    "campaigns": [],
+    "contributor_names": [
+      "United States Congress. House",
+      "Girty, George Herbert",
+      "United States. Government Publishing Office, publisher, distributor",
+      "United States. Congress. House, author",
+      "Geological Survey (U.S.)"
+    ],
+    "contributors": [
+      {
+        "geological survey (u.s.)": "https://www.loc.gov/search/?fa=contributor:geological+survey+%28u.s.%29&fo=json"
+      },
+      {
+        "girty, george herbert": "https://www.loc.gov/search/?fa=contributor:girty,+george+herbert&fo=json"
+      },
+      {
+        "united states congress. house": "https://www.loc.gov/search/?fa=contributor:united+states+congress.+house&fo=json"
+      },
+      {
+        "united states. congress. house": "https://www.loc.gov/search/?fa=contributor:united+states.+congress.+house&fo=json"
+      },
+      {
+        "united states. government publishing office": "https://www.loc.gov/search/?fa=contributor:united+states.+government+publishing+office&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created_published": [
+      "[Washington, D.C.]: U.S. Government Printing Office, 1914."
+    ],
+    "date": "1914",
+    "dates": [
+      {
+        "1914": "https://www.loc.gov/search/?dates=1914/1914&fo=json"
+      }
+    ],
+    "digital_id": [
+      "https://hdl.loc.gov/loc.law/llserialsetce.06640_00_00-003-0310-0000"
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2026-02-01T08:39:39.034Z",
+    "extract_urls": [
+      "http://lccn.loc.gov/2024891255#ll/llserialset/mono",
+      "http://lccn.loc.gov/2024891255#catalog-split-06"
+    ],
+    "format": [
+      {
+        "book": "https://www.loc.gov/search/?fa=original_format:book&fo=json"
+      }
+    ],
+    "genre": [
+      "Government publication",
+      "Legislative materials"
+    ],
+    "group": [
+      "ll/llserialset/mono",
+      "catalog-split-06",
+      "catalog",
+      "congressional-serial-set-document-level",
+      "main-catalog-split-06"
+    ],
+    "hassegments": true,
+    "id": "http://www.loc.gov/item/2024891255/",
+    "image_url": [
+      "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:06:64:0_:00:_0:0:06640_00_00:06640_00_00-003-0310-0000:0163/full/pct:12.5/0/default.jpg",
+      "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:06:64:0_:00:_0:0:06640_00_00:06640_00_00-003-0310-0000:0163/full/pct:12.5/0/default.jpg#h=449&w=269",
+      "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:06:64:0_:00:_0:0:06640_00_00:06640_00_00-003-0310-0000:0163/full/pct:25/0/default.jpg#h=898&w=538",
+      "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:06:64:0_:00:_0:0:06640_00_00:06640_00_00-003-0310-0000:0163/full/pct:50/0/default.jpg#h=1797&w=1077",
+      "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:06:64:0_:00:_0:0:06640_00_00:06640_00_00-003-0310-0000:0163/full/pct:100/0/default.jpg#h=3595&w=2155"
+    ],
+    "index": 319,
+    "item": {
+      "call_number": [
+        "KF12",
+        "63-2:H.DOC.310",
+        "Y 1.1/2:SERIAL 6640"
+      ],
+      "contributors": [
+        "United States Congress. House",
+        "Girty, George Herbert",
+        "United States. Government Publishing Office, publisher, distributor",
+        "United States. Congress. House, author",
+        "Geological Survey (U.S.)"
+      ],
+      "created_published": [
+        "[Washington, D.C.]: U.S. Government Printing Office, 1914."
+      ],
+      "date": "1914",
+      "digital_id": [
+        "https://hdl.loc.gov/loc.law/llserialsetce.06640_00_00-003-0310-0000"
+      ],
+      "format": [
+        "text"
+      ],
+      "genre": [
+        "Government publication",
+        "Legislative materials"
+      ],
+      "language": [
+        "eng"
+      ],
+      "medium": [
+        "1 online resource (353 pages). illustrations, tables."
+      ],
+      "other_title": [
+        "Cited as: H. Doc. 63-310"
+      ],
+      "subjects": [
+        "Crustacea",
+        "Fossils",
+        "Geological surveys",
+        "Geology",
+        "Mollusks",
+        "Paleontology",
+        "Sponges",
+        "Stratigraphy, Event",
+        "Animals",
+        "Wildlife artists"
+      ],
+      "title": "Fauna of the Wewoka formation of Oklahoma. By George H. Girty. [U.S. Geological Survey Bulletin 544.]"
+    },
+    "language": [
+      "english"
+    ],
+    "languages": [
+      {
+        "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "2024891255",
+    "medium": [
+      "1 online resource (353 pages). illustrations, tables."
+    ],
+    "mime_type": [
+      "application/pdf",
+      "text/plain",
+      "image/jpeg",
+      "image/jp2"
+    ],
+    "number": [
+      "2024891255",
+      "online resource",
+      "2026-01-26t21:49:45"
+    ],
+    "number_carrier_type": [
+      "online resource"
+    ],
+    "number_lccn": [
+      "2024891255"
+    ],
+    "number_source_modified": [
+      "2026-01-26t21:49:45"
+    ],
+    "online_format": [
+      "pdf",
+      "online text",
+      "image"
+    ],
+    "original_format": [
+      "book"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/2024891255/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/2024891255/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/2024891255/dc"
+      }
+    ],
+    "other_title": [
+      "Cited as: H. Doc. 63-310"
+    ],
+    "partof": [
+      {
+        "count": 4,
+        "title": "united states congressional serial set: serial no. 6640",
+        "url": "https://www.loc.gov/search/?fa=partof:united+states+congressional+serial+set:+serial+no.+6640&fo=json"
+      },
+      {
+        "count": 1641,
+        "title": "63th congress, 2nd session",
+        "url": "https://www.loc.gov/search/?fa=partof:63th+congress,+2nd+session&fo=json"
+      },
+      {
+        "count": 29368,
+        "title": "house document",
+        "url": "https://www.loc.gov/search/?fa=partof:house+document&fo=json"
+      },
+      {
+        "count": 196571,
+        "title": "united states congressional serial set (bound house and senate documents and reports)",
+        "url": "https://www.loc.gov/collections/united-states-congressional-serial-set/?fo=json"
+      },
+      {
+        "count": 662407,
+        "title": "law library of congress",
+        "url": "https://www.loc.gov/search/?fa=partof:law+library+of+congress&fo=json"
+      },
+      {
+        "count": 1902686,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "resources": [
+      {
+        "files": 357,
+        "fulltext_file": "page level only",
+        "image": "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:06:64:0_:00:_0:0:06640_00_00:06640_00_00-003-0310-0000:0163/full/pct:12.5/0/default.jpg",
+        "pdf": "https://tile.loc.gov/storage-services/service/ll/llserialsetpdf/06/64/0_/00/_0/0/06640_00_00/06640_00_00-003-0310-0000/SERIALSET-06640_00_00-003-0310-0000.pdf",
+        "url": "https://www.loc.gov/resource/llserialsetce.06640_00_00-003-0310-0000/"
+      }
+    ],
+    "rights": [
+      "<p>The vast majority of the U.S. Congressional Serial Set is a work of the U.S. Government not subject to copyright in the United States and free to use or reuse. However, where the U.S. Congressional Serial Set reprints copyrighted material (for example, published in the United States less than 95 years ago, or unpublished and the author died less than 70 years ago), copyright protections may apply. For those instances, you’ll need to assess the risks of using the material for the purposes you intend.</p>\n<p>More about <a href=\"/legal/\">Copyright and other Restrictions</a>.</p>\n<p>For guidance about compiling full citations consult <a href=\"/programs/teachers/getting-started-with-primary-sources/citing/\">Citing Primary Sources</a>.</p>\n"
+    ],
+    "score": 17.123657,
+    "shard": "01",
+    "shelf_id": "KF12",
+    "site": [
+      "catalog"
+    ],
+    "source_modified": "2000-01-01T12:00:00Z",
+    "subject": [
+      "fossils",
+      "mollusks",
+      "government publication",
+      "wildlife artists",
+      "legislative materials",
+      "paleontology",
+      "geological surveys",
+      "sponges",
+      "stratigraphy, event",
+      "crustacea",
+      "animals",
+      "geology"
+    ],
+    "subject_headings": [
+      "Crustacea",
+      "Fossils",
+      "Geological surveys",
+      "Geology",
+      "Mollusks",
+      "Paleontology",
+      "Sponges",
+      "Stratigraphy, Event",
+      "Animals",
+      "Wildlife artists"
+    ],
+    "subjects": [
+      {
+        "animals": "https://www.loc.gov/search/?fa=subject:animals&fo=json"
+      },
+      {
+        "crustacea": "https://www.loc.gov/search/?fa=subject:crustacea&fo=json"
+      },
+      {
+        "fossils": "https://www.loc.gov/search/?fa=subject:fossils&fo=json"
+      },
+      {
+        "geological surveys": "https://www.loc.gov/search/?fa=subject:geological+surveys&fo=json"
+      },
+      {
+        "geology": "https://www.loc.gov/search/?fa=subject:geology&fo=json"
+      },
+      {
+        "government publication": "https://www.loc.gov/search/?fa=subject:government+publication&fo=json"
+      },
+      {
+        "legislative materials": "https://www.loc.gov/search/?fa=subject:legislative+materials&fo=json"
+      },
+      {
+        "mollusks": "https://www.loc.gov/search/?fa=subject:mollusks&fo=json"
+      },
+      {
+        "paleontology": "https://www.loc.gov/search/?fa=subject:paleontology&fo=json"
+      },
+      {
+        "sponges": "https://www.loc.gov/search/?fa=subject:sponges&fo=json"
+      },
+      {
+        "stratigraphy, event": "https://www.loc.gov/search/?fa=subject:stratigraphy,+event&fo=json"
+      },
+      {
+        "wildlife artists": "https://www.loc.gov/search/?fa=subject:wildlife+artists&fo=json"
+      }
+    ],
+    "timestamp": "2026-02-01T10:22:56.071Z",
+    "title": "Fauna of the Wewoka formation of Oklahoma. By George H. Girty. [U.S. Geological Survey Bulletin 544.]",
+    "type": [
+      "text"
+    ],
+    "url": "https://www.loc.gov/item/2024891255/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2024878188",
+        "http://www.loc.gov/item/2024878188/",
+        "https://search.catalog.loc.gov/instances/a92fd556-ad68-4c60-8826-25ecfd833d82",
+        "https://hdl.loc.gov/loc.law/llserialsetce.08308_00_00-002-0074-0000",
+        "http://www.loc.gov/resource/llserialsetce.08308_00_00-002-0074-0000/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "miser, hugh d. (hugh dinsmore)",
+        "longwell, chester r. (chester ray)",
+        "united states. congress. house",
+        "moore, raymond c.",
+        "clarke, frank wigglesworth",
+        "bradley, wilmot h. (wilmot hyde)",
+        "bascom, f. (florence)",
+        "united states congress. house",
+        "bryan, kirk",
+        "reeside, john b. (john bernard)",
+        "sears, julian d. (julian ducker)",
+        "smith, walter r.",
+        "dall, william healey",
+        "united states. government publishing office",
+        "berry, edward wilber",
+        "geological survey (u.s.)",
+        "thiessen, reinhardt",
+        "paige, sidney"
+      ],
+      "date": "1924",
+      "dates": [
+        "1924"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-02-28T22:02:36.360Z",
+      "group": [
+        "catalog-split-00",
+        "catalog",
+        "ll/llserialset/mono",
+        "main-catalog-split-00",
+        "congressional-serial-set-document-level"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2024878188/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:08:30:8_:00:_0:0:08308_00_00:08308_00_00-002-0074-0000:0003/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:08:30:8_:00:_0:0:08308_00_00:08308_00_00-002-0074-0000:0003/full/pct:6.25/0/default.jpg#h=285&w=217",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:08:30:8_:00:_0:0:08308_00_00:08308_00_00-002-0074-0000:0003/full/pct:12.5/0/default.jpg#h=571&w=435",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:08:30:8_:00:_0:0:08308_00_00:08308_00_00-002-0074-0000:0003/full/pct:25/0/default.jpg#h=1142&w=870",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:08:30:8_:00:_0:0:08308_00_00:08308_00_00-002-0074-0000:0003/full/pct:50/0/default.jpg#h=2284&w=1740",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:08:30:8_:00:_0:0:08308_00_00:08308_00_00-002-0074-0000:0003/full/pct:100/0/default.jpg#h=4569&w=3481"
+      ],
+      "index": 319,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "snake river valley",
+        "green river",
+        "idaho",
+        "montana",
+        "wyoming",
+        "utah",
+        "alaska",
+        "colorado",
+        "aniakchak crater",
+        "arizona",
+        "alaska territory",
+        "texas",
+        "colorado plateau"
+      ],
+      "mime_type": [
+        "application/pdf",
+        "text/plain",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2024878188",
+        "online resource",
+        "2026-02-18t15:32:11.800000"
+      ],
+      "online_format": [
+        "pdf",
+        "online text",
+        "image"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Cited as: H. Doc. 68-74"
+      ],
+      "partof": [
+        "catalog",
+        "68th congress, 1st session",
+        "law library of congress",
+        "house document",
+        "united states congressional serial set: serial no. 8308",
+        "united states congressional serial set (bound house and senate documents and reports)"
+      ],
+      "score": 48.452366,
+      "shelf_id": "KF12",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "oil-shales",
+        "legislative materials",
+        "utah",
+        "paleobotany",
+        "plants",
+        "fossils",
+        "snake river valley (idaho)",
+        "wildlife artists",
+        "wyoming",
+        "stratigraphy, event",
+        "geology",
+        "alaska territory",
+        "coal",
+        "green river, utah",
+        "montana",
+        "chemical elements",
+        "colorado",
+        "animals",
+        "arizona",
+        "texas",
+        "executive department publications",
+        "green river, wyoming",
+        "government publication",
+        "paleontology",
+        "monographs",
+        "geological surveys",
+        "gravel",
+        "aniakchak crater (alaska)",
+        "volcanoes",
+        "colorado plateau"
+      ],
+      "timestamp": "2026-03-04T03:47:48.992Z",
+      "title": "Shorter contributions to general geology, 1923-1924, [by] W.C. Mendenhall, chief geologist. [U.S. Geological Survey Professional Paper 132.]",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2024878188/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2024862530",
+        "http://www.loc.gov/item/2024862530/",
+        "https://search.catalog.loc.gov/instances/be26b257-6a66-4fd5-9a87-0994addcfb25",
+        "https://hdl.loc.gov/loc.law/llserialsetce.04511_00_00-002-0479-0000",
+        "http://www.loc.gov/resource/llserialsetce.04511_00_00-002-0479-0000/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "girty, george herbert",
+        "united states. congress. house",
+        "united states congress. house",
+        "united states. government publishing office",
+        "geological survey (u.s.)"
+      ],
+      "date": "1903",
+      "dates": [
+        "1903"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-02-15T14:00:16.369Z",
+      "group": [
+        "ll/llserialset/mono",
+        "catalog-split-00",
+        "catalog",
+        "congressional-serial-set-document-level",
+        "main-catalog-split-00"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2024862530/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:04:51:1_:00:_0:0:04511_00_00:04511_00_00-002-0479-0000:0094/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:04:51:1_:00:_0:0:04511_00_00:04511_00_00-002-0479-0000:0094/full/pct:6.25/0/default.jpg#h=280&w=208",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:04:51:1_:00:_0:0:04511_00_00:04511_00_00-002-0479-0000:0094/full/pct:12.5/0/default.jpg#h=560&w=416",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:04:51:1_:00:_0:0:04511_00_00:04511_00_00-002-0479-0000:0094/full/pct:25/0/default.jpg#h=1121&w=832",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:04:51:1_:00:_0:0:04511_00_00:04511_00_00-002-0479-0000:0094/full/pct:50/0/default.jpg#h=2243&w=1664",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:04:51:1_:00:_0:0:04511_00_00:04511_00_00-002-0479-0000:0094/full/pct:100/0/default.jpg#h=4486&w=3328"
+      ],
+      "index": 320,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "application/pdf",
+        "text/plain",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2026-02-03t19:12:39.700000",
+        "online resource",
+        "2024862530"
+      ],
+      "online_format": [
+        "pdf",
+        "online text",
+        "image"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Cited as: H. Doc. 57-479"
+      ],
+      "partof": [
+        "catalog",
+        "united states congressional serial set: serial no. 4511",
+        "law library of congress",
+        "house document",
+        "57th congress, 2nd session",
+        "united states congressional serial set (bound house and senate documents and reports)"
+      ],
+      "score": 47.639618,
+      "shelf_id": "KF12",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "fossils",
+        "government publication",
+        "legislative materials",
+        "paleontology",
+        "geological surveys",
+        "stratigraphy, event",
+        "animals",
+        "geology"
+      ],
+      "timestamp": "2026-02-15T15:55:22.477Z",
+      "title": "Carboniferous formations and faunas of Colorado by George H. Girty. [U.S. Geological Survey Professional Paper No. 16. Series C, Systematic geology and paleontology, 63.]",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2024862530/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2024890604",
+        "http://www.loc.gov/item/2024890604/",
+        "https://search.catalog.loc.gov/instances/dc3e2b72-8bda-407c-9331-b9523b8239fe",
+        "https://hdl.loc.gov/loc.law/llserialsetce.05755_00_00-006-0983-0000",
+        "http://www.loc.gov/resource/llserialsetce.05755_00_00-006-0983-0000/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "girty, george herbert",
+        "united states. congress. house",
+        "united states congress. house",
+        "united states. government publishing office",
+        "geological survey (u.s.)"
+      ],
+      "date": "1910",
+      "dates": [
+        "1910"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-02-01T06:30:43.935Z",
+      "group": [
+        "ll/llserialset/mono",
+        "catalog-split-03",
+        "catalog",
+        "congressional-serial-set-document-level",
+        "main-catalog-split-03"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2024890604/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:05:75:5_:00:_0:0:05755_00_00:05755_00_00-006-0983-0000:0546/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:05:75:5_:00:_0:0:05755_00_00:05755_00_00-006-0983-0000:0546/full/pct:12.5/0/default.jpg#h=441&w=259",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:05:75:5_:00:_0:0:05755_00_00:05755_00_00-006-0983-0000:0546/full/pct:25/0/default.jpg#h=883&w=519",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:05:75:5_:00:_0:0:05755_00_00:05755_00_00-006-0983-0000:0546/full/pct:50/0/default.jpg#h=1766&w=1038",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:05:75:5_:00:_0:0:05755_00_00:05755_00_00-006-0983-0000:0546/full/pct:100/0/default.jpg#h=3533&w=2076"
+      ],
+      "index": 321,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "application/pdf",
+        "text/plain",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2024890604",
+        "2026-01-22t23:00:22.900000",
+        "online resource"
+      ],
+      "online_format": [
+        "pdf",
+        "online text",
+        "image"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Cited as: H. Doc. 61-983"
+      ],
+      "partof": [
+        "catalog",
+        "law library of congress",
+        "united states congressional serial set: serial no. 5755",
+        "house document",
+        "61th congress, 2nd session",
+        "united states congressional serial set (bound house and senate documents and reports)"
+      ],
+      "score": 43.648815,
+      "shelf_id": "KF12",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "fossils",
+        "mollusks",
+        "government publication",
+        "shellfish",
+        "legislative materials",
+        "geological surveys",
+        "animals",
+        "geology"
+      ],
+      "timestamp": "2026-02-01T09:38:55.815Z",
+      "title": "Fauna of the Moorefield shale of Arkansas, by George H. Girty. [U.S. Geological Survey Bulletin 439.]",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2024890604/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2024888476",
+        "http://www.loc.gov/item/2024888476/",
+        "https://search.catalog.loc.gov/instances/d1d1c45f-a9ca-4ff5-94b8-95a6d6e9e760",
+        "https://hdl.loc.gov/loc.law/llserialsetce.05577_00_00-003-0095-0000",
+        "http://www.loc.gov/resource/llserialsetce.05577_00_00-003-0095-0000/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "united states. congress. house",
+        "united states congress. house",
+        "united states. government publishing office",
+        "arnold, ralph",
+        "geological survey (u.s.)"
+      ],
+      "date": "1909",
+      "dates": [
+        "1909"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-02-21T22:29:08.810Z",
+      "group": [
+        "catalog-split-01",
+        "catalog",
+        "ll/llserialset/mono",
+        "main-catalog-split-01",
+        "congressional-serial-set-document-level"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2024888476/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:05:57:7_:00:_0:0:05577_00_00:05577_00_00-003-0095-0000:0049/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:05:57:7_:00:_0:0:05577_00_00:05577_00_00-003-0095-0000:0049/full/pct:12.5/0/default.jpg#h=437&w=267",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:05:57:7_:00:_0:0:05577_00_00:05577_00_00-003-0095-0000:0049/full/pct:25/0/default.jpg#h=874&w=534",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:05:57:7_:00:_0:0:05577_00_00:05577_00_00-003-0095-0000:0049/full/pct:50/0/default.jpg#h=1748&w=1069",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:05:57:7_:00:_0:0:05577_00_00:05577_00_00-003-0095-0000:0049/full/pct:100/0/default.jpg#h=3496&w=2138"
+      ],
+      "index": 322,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "application/pdf",
+        "text/plain",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2026-02-10t23:07:09.500000",
+        "online resource",
+        "2024888476"
+      ],
+      "online_format": [
+        "pdf",
+        "online text",
+        "image"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Cited as: H. Doc. 61-95"
+      ],
+      "partof": [
+        "catalog",
+        "law library of congress",
+        "house document",
+        "61th congress, 1st session",
+        "united states congressional serial set: serial no. 5577",
+        "united states congressional serial set (bound house and senate documents and reports)"
+      ],
+      "score": 43.07216,
+      "shelf_id": "KF12",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "fossils",
+        "government publication",
+        "wildlife artists",
+        "legislative materials",
+        "paleontology",
+        "geological surveys",
+        "animals",
+        "geology"
+      ],
+      "timestamp": "2026-02-28T08:45:42.937Z",
+      "title": "Paleontology of the Coalinga district, Fresno and Kings Counties, California, by Ralph Arnold. [U.S. Geological Survey Bulletin 396.]",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2024888476/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2024780467",
+        "http://www.loc.gov/item/2024780467/",
+        "https://hdl.loc.gov/loc.law/llserialsetce.04870_00_00-001-0410-0000",
+        "http://www.loc.gov/resource/llserialsetce.04870_00_00-001-0410-0000/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "girty, george herbert",
+        "united states. congress. house",
+        "united states congress. house",
+        "boutwell, j. m. (john mason)",
+        "united states. government publishing office",
+        "keith, arthur",
+        "emmons, samuel franklin",
+        "geological survey (u.s.)"
+      ],
+      "date": "1905",
+      "dates": [
+        "1905"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-05-15T12:44:32.643Z",
+      "group": [
+        "ll/llserialset/mono",
+        "catalog-split-08",
+        "catalog",
+        "congressional-serial-set-document-level",
+        "main-catalog-split-08"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2024780467/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/ll/llserialsetce/04/87/0_/00/_0/0/04870_00_00/04870_00_00-001-0410-0000/0001.gif",
+        "https://tile.loc.gov/storage-services/service/ll/llserialsetce/04/87/0_/00/_0/0/04870_00_00/04870_00_00-001-0410-0000/0001.gif#h=150&w=114",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:04:87:0_:00:_0:0:04870_00_00:04870_00_00-001-0410-0000:0001/full/pct:6.25/0/default.jpg#h=279&w=212",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:04:87:0_:00:_0:0:04870_00_00:04870_00_00-001-0410-0000:0001/full/pct:12.5/0/default.jpg#h=558&w=424",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:04:87:0_:00:_0:0:04870_00_00:04870_00_00-001-0410-0000:0001/full/pct:25/0/default.jpg#h=1117&w=848",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:04:87:0_:00:_0:0:04870_00_00:04870_00_00-001-0410-0000:0001/full/pct:50/0/default.jpg#h=2235&w=1697",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:04:87:0_:00:_0:0:04870_00_00:04870_00_00-001-0410-0000:0001/full/pct:100/0/default.jpg#h=4470&w=3394"
+      ],
+      "index": 323,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "application/pdf",
+        "text/plain",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "online resource",
+        "2025-03-24t09:06:59",
+        "2024780467"
+      ],
+      "online_format": [
+        "image",
+        "pdf",
+        "online text"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Cited as: H. Doc. 58-410"
+      ],
+      "partof": [
+        "catalog",
+        "58th congress, 3rd session",
+        "law library of congress",
+        "house document",
+        "united states congressional serial set: serial no. 4870",
+        "united states congressional serial set (bound house and senate documents and reports)"
+      ],
+      "score": 42.761337,
+      "shelf_id": "KF12",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "fossils",
+        "copper",
+        "government publication",
+        "legislative materials",
+        "quartz",
+        "paleontology",
+        "lead",
+        "geological surveys",
+        "limestone",
+        "gold",
+        "mineral lands",
+        "silver",
+        "geology",
+        "stratigraphy, event",
+        "mines and mineral resources",
+        "petrology"
+      ],
+      "timestamp": "2025-05-17T09:12:44.684Z",
+      "title": "Economic geology of the Bingham Mining District, Utah, by John Mason Boutwell, with a section on areal geology by Arthur Keith, and an introduction on general geology by Samuel Franklin Emmons. [U.S. Geological Survey Professional Paper No. 38. Series A, Economic geology, 47. Series B, Descriptive geology, 59.]",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2024780467/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2024862509",
+        "http://www.loc.gov/item/2024862509/",
+        "https://search.catalog.loc.gov/instances/a15ffb79-1df1-44ee-9e12-feaa981e33ec",
+        "https://hdl.loc.gov/loc.law/llserialsetce.04505_00_00-002-0435-0000",
+        "http://www.loc.gov/resource/llserialsetce.04505_00_00-002-0435-0000/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "white, david",
+        "girty, george herbert",
+        "united states. congress. house",
+        "united states congress. house",
+        "adams, george i. (george irving)",
+        "united states. government publishing office",
+        "geological survey (u.s.)"
+      ],
+      "date": "1903",
+      "dates": [
+        "1903"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-02-15T14:06:55.762Z",
+      "group": [
+        "ll/llserialset/mono",
+        "catalog-split-06",
+        "catalog",
+        "congressional-serial-set-document-level",
+        "main-catalog-split-06"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2024862509/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:04:50:5_:00:_0:0:04505_00_00:04505_00_00-002-0435-0000:0155/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:04:50:5_:00:_0:0:04505_00_00:04505_00_00-002-0435-0000:0155/full/pct:12.5/0/default.jpg#h=436&w=266",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:04:50:5_:00:_0:0:04505_00_00:04505_00_00-002-0435-0000:0155/full/pct:25/0/default.jpg#h=872&w=533",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:04:50:5_:00:_0:0:04505_00_00:04505_00_00-002-0435-0000:0155/full/pct:50/0/default.jpg#h=1744&w=1067",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:04:50:5_:00:_0:0:04505_00_00:04505_00_00-002-0435-0000:0155/full/pct:100/0/default.jpg#h=3489&w=2134"
+      ],
+      "index": 324,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "application/pdf",
+        "text/plain",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2024862509",
+        "online resource",
+        "2026-02-03t19:12:40.600000"
+      ],
+      "online_format": [
+        "pdf",
+        "online text",
+        "image"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Cited as: H. Doc. 57-435"
+      ],
+      "partof": [
+        "catalog",
+        "law library of congress",
+        "house document",
+        "united states congressional serial set: serial no. 4505",
+        "57th congress, 2nd session",
+        "united states congressional serial set (bound house and senate documents and reports)"
+      ],
+      "score": 42.761337,
+      "shelf_id": "KF12",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "fossils",
+        "government publication",
+        "legislative materials",
+        "paleontology",
+        "geological surveys",
+        "limestone",
+        "cartography",
+        "shale",
+        "stratigraphy, event",
+        "geology",
+        "topographical surveying",
+        "geological mapping"
+      ],
+      "timestamp": "2026-02-15T15:55:22.477Z",
+      "title": "Stratigraphy and paleonotology of the upper carboniferous rocks of the Kansas section, by George I. Adams, George H. Girty, and David White. [U.S. Geological Survey Bulletin No. 211. Series C, Systematic Geology and Paleontology, 62.]",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2024862509/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "ll/llserialset/mono",
+      "catalog-split-06",
+      "catalog",
+      "congressional-serial-set-document-level",
+      "main-catalog-split-06",
+      "catalog-split-00",
+      "main-catalog-split-00",
+      "catalog-split-03",
+      "main-catalog-split-03",
+      "catalog-split-01",
+      "main-catalog-split-01",
+      "catalog-split-08",
+      "main-catalog-split-08",
+      "serialset",
+      "congressional-serial-set",
+      "usc1",
+      "us-code",
+      "catalog-split-09",
+      "main-catalog-split-09",
+      "main-catalog",
+      "cph",
+      "catalog-split-04",
+      "miscellaneous-items-high-demand",
+      "main-catalog-split-04",
+      "coll",
+      "catalog-split-12",
+      "groups-of-images",
+      "main-catalog-split-12",
+      "serialset_serials",
+      "congressional-serial-set-document-level-non-marc"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "llserialsetce.06640_00_00-003-0310-0000",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 12.901036500930786,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/llserialsetce.06640_00_00-003-0310-0000/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json&r=-0.791,-0.054,2.582,1.542,0&sp=319",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "-0.791,-0.054,2.582,1.542,0",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ],
+      "r": [
+        "-0.791,-0.054,2.582,1.542,0"
+      ],
+      "sp": [
+        "319"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/llserialsetce.06640_00_00-003-0310-0000/?fo=json&r=-0.791,-0.054,2.582,1.542,0&sp=319",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": 319,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1796498654.8559923,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": 449,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:06:64:0_:00:_0:0:06640_00_00:06640_00_00-003-0310-0000:0481/full/pct:12.5/0/default.jpg",
+      "width": 269
+    },
+    {
+      "height": 898,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:06:64:0_:00:_0:0:06640_00_00:06640_00_00-003-0310-0000:0481/full/pct:25/0/default.jpg",
+      "width": 539
+    },
+    {
+      "height": 1797,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:06:64:0_:00:_0:0:06640_00_00:06640_00_00-003-0310-0000:0481/full/pct:50/0/default.jpg",
+      "width": 1079
+    },
+    {
+      "height": 3595,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:06:64:0_:00:_0:0:06640_00_00:06640_00_00-003-0310-0000:0481/full/pct:100/0/default.jpg",
+      "width": 2159
+    },
+    {
+      "height": 3595,
+      "info": "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:06:64:0_:00:_0:0:06640_00_00:06640_00_00-003-0310-0000:0481/info.json",
+      "levels": 6,
+      "mimetype": "image/jp2",
+      "size": 385751,
+      "url": "https://tile.loc.gov/storage-services/service/ll/llserialsetce/06/64/0_/00/_0/0/06640_00_00/06640_00_00-003-0310-0000/0481.jp2",
+      "width": 2159
+    },
+    {
+      "fulltext_service": "https://tile.loc.gov/text-services/word-coordinates-service?segment=/service/ll/llserialsetce/06/64/0_/00/_0/0/06640_00_00/06640_00_00-003-0310-0000/0481.xml&format=alto_xml&full_text=1",
+      "height": null,
+      "levels": 1,
+      "mimetype": "text/plain",
+      "size": 4216,
+      "url": "https://tile.loc.gov/storage-services/service/ll/llserialsetce/06/64/0_/00/_0/0/06640_00_00/06640_00_00-003-0310-0000/0481.xml",
+      "use": "text",
+      "width": null
+    }
+  ],
+  "pagination": {
+    "current": 319,
+    "first": "https://www.loc.gov/resource/llserialsetce.06640_00_00-003-0310-0000/?fo=json&sp=1",
+    "from": 319,
+    "last": "https://www.loc.gov/resource/llserialsetce.06640_00_00-003-0310-0000/?fo=json&sp=321",
+    "next": "https://www.loc.gov/resource/llserialsetce.06640_00_00-003-0310-0000/?fo=json&sp=320",
+    "of": 357,
+    "page_list": [
+      {
+        "number": 1,
+        "url": "https://www.loc.gov/resource/llserialsetce.06640_00_00-003-0310-0000/?fo=json&sp=1"
+      },
+      {
+        "number": "...",
+        "url": "https://www.loc.gov/resource/llserialsetce.06640_00_00-003-0310-0000/?fo=json&sp=316"
+      },
+      {
+        "number": 317,
+        "url": "https://www.loc.gov/resource/llserialsetce.06640_00_00-003-0310-0000/?fo=json&sp=317"
+      },
+      {
+        "number": 318,
+        "url": "https://www.loc.gov/resource/llserialsetce.06640_00_00-003-0310-0000/?fo=json&sp=318"
+      },
+      {
+        "number": 319,
+        "url": null
+      },
+      {
+        "number": 320,
+        "url": "https://www.loc.gov/resource/llserialsetce.06640_00_00-003-0310-0000/?fo=json&sp=320"
+      },
+      {
+        "number": 321,
+        "url": "https://www.loc.gov/resource/llserialsetce.06640_00_00-003-0310-0000/?fo=json&sp=321"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": "https://www.loc.gov/resource/llserialsetce.06640_00_00-003-0310-0000/?fo=json&sp=318",
+    "results": "319 - 319",
+    "to": 319,
+    "total": 357
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/06640_00_00/",
+        "https://hdl.loc.gov/loc.law/llserialsetpdf.06640_00_00",
+        "http://www.loc.gov/resource/llserialsetpdf.06640_00_00/",
+        "http://www.loc.gov/item/llserialsetpdf.06640_00_00/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "united states. government printing office",
+        "united states. congress"
+      ],
+      "date": "1913",
+      "dates": [
+        "[1913 TO 1915]"
+      ],
+      "description": [
+        ""
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-10-19T11:19:00.073Z",
+      "group": [
+        "serialset",
+        "congressional-serial-set"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/06640_00_00/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetpdf:06:64:0_:00:_0:0:06640_00_00:SERIALSET-06640_00_00/full/pct:25/0/default.jpg"
+      ],
+      "index": 319,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "application/pdf"
+      ],
+      "online_format": [
+        "pdf"
+      ],
+      "original_format": [
+        "periodical"
+      ],
+      "partof": [
+        "law library of congress",
+        "63th congress, 2nd session",
+        "house document",
+        "united states congressional serial set: serial no. 6640",
+        "united states congressional serial set (bound house and senate documents and reports)"
+      ],
+      "score": 15.697269,
+      "shelf_id": "06640_00_00",
+      "subject": [
+        "law library",
+        "law",
+        "united states",
+        "government",
+        "congress",
+        "periodical"
+      ],
+      "timestamp": "2026-10-19T11:53:48.154Z",
+      "title": "United States Congressional Serial Set No. 6640, 63rd Congress",
+      "type": [
+        "periodical"
+      ],
+      "url": "https://www.loc.gov/item/06640_00_00/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/uscode1952-002016011/",
+        "http://www.loc.gov/resource/uscode.uscode1952-002016011/",
+        "http://www.loc.gov/item/uscode.uscode1952-002016011/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "u.s. congress"
+      ],
+      "date": "1952-01-01",
+      "dates": [
+        "1952"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2020-09-23T07:26:07.982Z",
+      "group": [
+        "usc1",
+        "us-code"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/uscode1952-002016011/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/ll/uscode/uscode1952-00201/uscode1952-002016011/uscode1952-002016011.gif#h=150&w=106"
+      ],
+      "index": 320,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "application/pdf"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "periodical"
+      ],
+      "partof": [
+        "u.s. code: title 16: conservation",
+        "law library of congress",
+        "u.s. code"
+      ],
+      "score": 13.977476,
+      "shelf_id": "Call Number: KF62 Series: Title 16: Conservation Edition: 1952",
+      "subject": [
+        "bills and resolutions",
+        "law library",
+        "u.s. code",
+        "law",
+        "united states",
+        "enacted law",
+        "government",
+        "statutes and legislation",
+        "straits of florida",
+        "legislative bodies",
+        "congress",
+        "sponges",
+        "animals",
+        "gulf of mexico",
+        "periodical",
+        "conservation",
+        "government documents"
+      ],
+      "timestamp": "2022-03-30T02:08:22.663Z",
+      "title": "United States Code: Regulation of Landing, Curing, and Sale of Sponges Taken from Gulf of Mexico and Straits of Florida, 16 U.S.C. §§ 781-785 (1952)",
+      "url": "https://www.loc.gov/item/uscode1952-002016011/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2009578406",
+        "http://worldcat.org/oclc/45855044/viewonline",
+        "http://www.loc.gov/item/2009578406/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "meek, f. b. (fielding bradford)",
+        "mckinney, kevin c.",
+        "newberry, j. s. (john strong)",
+        "macomb, j. n. (john n.)",
+        "geological survey (u.s.)"
+      ],
+      "date": "2000",
+      "dates": [
+        "2000"
+      ],
+      "description": [
+        "CD contains reproductions of 2 \"archival treasures of the 19th Century.\" Macomb's shaded relief map was published in 1860. Newberry's accompanying text, delayed by Civil War, was published in 1876. It details day to day rigors of period exploration on horseback, remarkable paleontologic discoveries, and stratigraphic observations; as well as gives routes of former explorations."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-06-02T20:43:32.505Z",
+      "group": [
+        "catalog-split-09",
+        "catalog",
+        "main-catalog-split-09",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://lccn.loc.gov/2009578406",
+      "image_url": [],
+      "index": 321,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "new mexico"
+      ],
+      "number": [
+        "2009578406",
+        "45855044",
+        "2013-06-04t12:29:19"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "other_title": [
+        "Geological report and map from the Exploring Expedition in 1859",
+        "Digital archive, the Exploring Expedition of 1859"
+      ],
+      "partof": [
+        "catalog"
+      ],
+      "score": 13.548511,
+      "shelf_id": "G4321.S12 2000 .D5",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "discovery and exploration",
+        "paleontology",
+        "new mexico",
+        "geology"
+      ],
+      "timestamp": "2023-07-08T18:47:20.515Z",
+      "title": "Digital archive Geological report by J.S. Newberry and map by J.N. Macomb from the Exploring Expedition in 1859",
+      "type": [
+        "cartographic"
+      ],
+      "url": "//lccn.loc.gov/2009578406"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/92518137/",
+        "http://www.loc.gov/item/92518137/",
+        "http://www.loc.gov/pictures/item/92518137/",
+        "https://www.loc.gov/pictures/collection/cph/item/92518137/",
+        "http://www.loc.gov/pictures/collection/cph/item/92518137/",
+        "http://www.loc.gov/resource/cph.3b41453/",
+        "http://lccn.loc.gov/92518137",
+        "https://hdl.loc.gov/loc.pnp/cph.3b41453"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "coutant, l. (jean louis denis)",
+        "coutant, l. (jean louis denis),approximately 1831"
+      ],
+      "date": "1825-01-01",
+      "dates": [
+        "1825"
+      ],
+      "description": [
+        "1 print : engraving. | Fossil skeleton of sloth discovered in South America that proved species could become extinct."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-08-25T15:18:39.559Z",
+      "group": [
+        "cph",
+        "catalog-split-04",
+        "catalog",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-04",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/92518137/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b41000/3b41400/3b41453_150px.jpg#h=96&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b41000/3b41400/3b41453t.gif#h=96&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b41000/3b41400/3b41453r.jpg#h=409&w=640"
+      ],
+      "index": 322,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "south america",
+        "france",
+        "paris"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/92518137",
+        "http://www.loc.gov/item/11608384",
+        "92518137",
+        "2013-07-01t13:41:34"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "miscellaneous items in high demand",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 12.371914,
+      "shelf_id": "Illus. in QE710.C97 [General Collections]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "south america",
+        "fossils",
+        "paleontology",
+        "france",
+        "engravings",
+        "scientific illustrations",
+        "paris"
+      ],
+      "timestamp": "2022-05-02T11:57:24.903Z",
+      "title": "Osteologie du megatherium",
+      "url": "https://www.loc.gov/item/92518137/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2005678781/",
+        "http://www.loc.gov/item/2005678781/",
+        "http://www.loc.gov/pictures/item/2005678781/",
+        "https://www.loc.gov/pictures/collection/coll/item/2005678781/",
+        "http://www.loc.gov/pictures/collection/coll/item/2005678781/",
+        "http://lcweb2.loc.gov/pp/cphquery.html",
+        "http://lccn.loc.gov/2005678781"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "göring, hermann",
+        "third reich collection (library of congress)",
+        "third reich collection (library of congress) dlc",
+        "göring, hermann,, dlc"
+      ],
+      "date": "1934",
+      "dates": [
+        "1934"
+      ],
+      "description": [
+        "1 album (14 photographic prints) ; 28 x 41 cm. (album) | Presentation album from the city of Halle, Germany to Hermann Goering on occasion of his visit on July 20, 1934. Views of prehistoric fossils found in the Geisel River valley outside of Halle, Germany. Includes pictures of fossilized beetles, lizard, crocodile, Lophiodon-Bull, Anthracobunodon vergelti Heller and Paläohipide. Also includes views of brown coal mines operated by the Werscher-Weisenfelser Braunkohlen-A.G. near Halle."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-10-31T13:01:59.112Z",
+      "group": [
+        "coll",
+        "catalog-split-12",
+        "catalog",
+        "groups-of-images",
+        "main-catalog-split-12"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2005678781/",
+      "image_url": [
+        "https://www.loc.gov/static/images/original-format/group-of-images.svg"
+      ],
+      "index": 323,
+      "language": [
+        "german",
+        "english"
+      ],
+      "location": [
+        "germany",
+        "geisel river valley"
+      ],
+      "number": [
+        "2009-10-13t10:42:42",
+        "http://www.loc.gov/item/13892682",
+        "2005678781"
+      ],
+      "original_format": [
+        "photo, print, drawing",
+        "collection"
+      ],
+      "partof": [
+        "groups of images (lots)",
+        "lot 3849",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 12.371914,
+      "shelf_id": "LOT 3849 (G) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "fossils",
+        "archaeological sites",
+        "coal mining",
+        "germany",
+        "geisel river valley",
+        "paleontology",
+        "eocene",
+        "photographic prints",
+        "presentation albums"
+      ],
+      "timestamp": "2026-10-31T14:16:38.580Z",
+      "title": "Album of photographs of fossilized bones of prehistoric animals found in the North German coal areas",
+      "type": [
+        "still image"
+      ],
+      "url": "//lccn.loc.gov/2005678781"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/06703_00_00-002-0885-0000/",
+        "https://hdl.loc.gov/loc.law/llserialsetce.06703_00_00-002-0885-0000",
+        "http://www.loc.gov/resource/llserialsetce.06703_00_00-002-0885-0000/",
+        "http://www.loc.gov/item/llserialsetce.06703_00_00-002-0885-0000/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "united states. congress",
+        "united states government publishing office"
+      ],
+      "date": "1915",
+      "dates": [
+        "1915"
+      ],
+      "description": [
+        ""
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-11-30T14:44:27.008Z",
+      "group": [
+        "serialset_serials",
+        "congressional-serial-set-document-level-non-marc"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/06703_00_00-002-0885-0000/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:06:70:3_:00:_0:0:06703_00_00:06703_00_00-002-0885-0000:0003/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:06:70:3_:00:_0:0:06703_00_00:06703_00_00-002-0885-0000:0003/full/pct:6.25/0/default.jpg#h=257&w=177",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:06:70:3_:00:_0:0:06703_00_00:06703_00_00-002-0885-0000:0003/full/pct:12.5/0/default.jpg#h=515&w=355",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:06:70:3_:00:_0:0:06703_00_00:06703_00_00-002-0885-0000:0003/full/pct:25/0/default.jpg#h=1031&w=711",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:06:70:3_:00:_0:0:06703_00_00:06703_00_00-002-0885-0000:0003/full/pct:50/0/default.jpg#h=2062&w=1422",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:06:70:3_:00:_0:0:06703_00_00:06703_00_00-002-0885-0000:0003/full/pct:100/0/default.jpg#h=4125&w=2845"
+      ],
+      "index": 324,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "mime_type": [
+        "application/pdf",
+        "application/xml",
+        "text/plain",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "online_format": [
+        "pdf",
+        "online text",
+        "image"
+      ],
+      "original_format": [
+        "periodical"
+      ],
+      "other_title": [
+        "Cited as: H. Doc. 63-885"
+      ],
+      "partof": [
+        "united states congressional serial set: bulletins of the u.s. fish commission",
+        "law library of congress",
+        "63th congress, 2nd session",
+        "house document",
+        "united states congressional serial set: serial no. 6703",
+        "united states congressional serial set (bound house and senate documents and reports)"
+      ],
+      "score": 11.820848,
+      "shelf_id": "series: Bulletins of the U.S. Fish Commission",
+      "subject": [
+        "government publication",
+        "law library",
+        "legislative materials",
+        "law",
+        "united states",
+        "government",
+        "congress",
+        "fish culture",
+        "fisheries",
+        "periodical"
+      ],
+      "timestamp": "2026-11-30T17:32:38.560Z",
+      "title": "Bulletin of the United States Bureau of Fisheries: v. 33, 1913",
+      "type": [
+        "periodical"
+      ],
+      "url": "https://www.loc.gov/item/06703_00_00-002-0885-0000/"
+    }
+  ],
+  "resource": {
+    "download_restricted": false,
+    "fulltext_file": "page level only",
+    "iiif_manifest_url": "https://www.loc.gov/resource/llserialsetce.06640_00_00-003-0310-0000/manifest.json",
+    "image": "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:06:64:0_:00:_0:0:06640_00_00:06640_00_00-003-0310-0000:0163/full/pct:12.5/0/default.jpg",
+    "pdf": "https://tile.loc.gov/storage-services/service/ll/llserialsetpdf/06/64/0_/00/_0/0/06640_00_00/06640_00_00-003-0310-0000/SERIALSET-06640_00_00-003-0310-0000.pdf",
+    "resource_items": false,
+    "segment_count": 357,
+    "url": "https://www.loc.gov/resource/llserialsetce.06640_00_00-003-0310-0000/"
+  },
+  "resources": [
+    {
+      "download_restricted": false,
+      "fulltext_file": "page level only",
+      "iiif_manifest_url": "https://www.loc.gov/resource/llserialsetce.06640_00_00-003-0310-0000/manifest.json",
+      "image": "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:06:64:0_:00:_0:0:06640_00_00:06640_00_00-003-0310-0000:0163/full/pct:12.5/0/default.jpg",
+      "pdf": "https://tile.loc.gov/storage-services/service/ll/llserialsetpdf/06/64/0_/00/_0/0/06640_00_00/06640_00_00-003-0310-0000/SERIALSET-06640_00_00-003-0310-0000.pdf",
+      "resource_items": false,
+      "segment_count": 357,
+      "url": "https://www.loc.gov/resource/llserialsetce.06640_00_00-003-0310-0000/"
+    }
+  ],
+  "segment_id": "/service/ll/llserialsetce/06/64/0_/00/_0/0/06640_00_00/06640_00_00-003-0310-0000/0481.xml",
+  "segments": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/resource/llserialsetce.06640_00_00-003-0310-0000/?sp=319"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "girty, george herbert",
+        "united states. congress. house",
+        "united states congress. house",
+        "united states. government publishing office",
+        "geological survey (u.s.)"
+      ],
+      "date": "1914",
+      "dates": [
+        "1914"
+      ],
+      "description": [
+        "U 8 GEOLOGICAL SURVEY BULLETIN 544 PLATE XXI FOSSILS OF THE WEWOKA FORMATION OF OKLAHOMA GASTROPODA"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-02-01T08:39:39.034Z",
+      "group": [
+        "ll/llserialset/mono",
+        "catalog-split-06",
+        "catalog",
+        "congressional-serial-set-document-level",
+        "main-catalog-split-06"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/resource/llserialsetce.06640_00_00-003-0310-0000/?sp=319",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:06:64:0_:00:_0:0:06640_00_00:06640_00_00-003-0310-0000:0481/full/pct:12.5/0/default.jpg#h=449&w=269",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:06:64:0_:00:_0:0:06640_00_00:06640_00_00-003-0310-0000:0481/full/pct:25/0/default.jpg#h=898&w=539",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:06:64:0_:00:_0:0:06640_00_00:06640_00_00-003-0310-0000:0481/full/pct:50/0/default.jpg#h=1797&w=1079",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:06:64:0_:00:_0:0:06640_00_00:06640_00_00-003-0310-0000:0481/full/pct:100/0/default.jpg#h=3595&w=2159",
+        "https://tile.loc.gov/text-services/word-coordinates-service?segment=/service/ll/llserialsetce/06/64/0_/00/_0/0/06640_00_00/06640_00_00-003-0310-0000/0481.xml&format=alto_xml"
+      ],
+      "index": 319,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jp2",
+        "text/plain"
+      ],
+      "number": [
+        "2024891255",
+        "0000000319",
+        "2026-01-26t21:49:45",
+        "online resource"
+      ],
+      "number_carrier_type": [
+        "online resource"
+      ],
+      "number_lccn": [
+        "2024891255"
+      ],
+      "number_page": [
+        "0000000319"
+      ],
+      "number_source_modified": [
+        "2026-01-26t21:49:45"
+      ],
+      "online_format": [
+        "image",
+        "online text"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Cited as: H. Doc. 63-310"
+      ],
+      "partof": [
+        "catalog",
+        "law library of congress",
+        "63th congress, 2nd session",
+        "house document",
+        "united states congressional serial set: serial no. 6640",
+        "united states congressional serial set (bound house and senate documents and reports)"
+      ],
+      "resources": [
+        {
+          "files": 1,
+          "url": "https://www.loc.gov/resource/llserialsetce.06640_00_00-003-0310-0000/?sp=319"
+        }
+      ],
+      "segmentof": [
+        "http://www.loc.gov/resource/llserialsetce.06640_00_00-003-0310-0000/"
+      ],
+      "shelf_id": "319",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "fossils",
+        "mollusks",
+        "government publication",
+        "wildlife artists",
+        "legislative materials",
+        "paleontology",
+        "geological surveys",
+        "sponges",
+        "stratigraphy, event",
+        "crustacea",
+        "animals",
+        "geology"
+      ],
+      "timestamp": "2026-02-01T10:18:08.883Z",
+      "title": "Image 319 of Fauna of the Wewoka formation of Oklahoma. By George H. Girty. [U.S. Geological Survey Bulletin 544.] ",
+      "type": [
+        "segment"
+      ],
+      "url": "https://www.loc.gov/resource/llserialsetce.06640_00_00-003-0310-0000/?sp=319"
+    }
+  ],
+  "timestamp": 1796498667757,
+  "type": "zoom",
+  "viewer_pagination": {
+    "current": 319,
+    "first": "https://www.loc.gov/resource/llserialsetce.06640_00_00-003-0310-0000/?fo=json&sp=1",
+    "from": 319,
+    "last": "https://www.loc.gov/resource/llserialsetce.06640_00_00-003-0310-0000/?fo=json&sp=321",
+    "next": "https://www.loc.gov/resource/llserialsetce.06640_00_00-003-0310-0000/?fo=json&sp=320",
+    "of": 357,
+    "page_list": [
+      {
+        "number": 1,
+        "url": "https://www.loc.gov/resource/llserialsetce.06640_00_00-003-0310-0000/?fo=json&sp=1"
+      },
+      {
+        "number": "...",
+        "url": "https://www.loc.gov/resource/llserialsetce.06640_00_00-003-0310-0000/?fo=json&sp=316"
+      },
+      {
+        "number": 317,
+        "url": "https://www.loc.gov/resource/llserialsetce.06640_00_00-003-0310-0000/?fo=json&sp=317"
+      },
+      {
+        "number": 318,
+        "url": "https://www.loc.gov/resource/llserialsetce.06640_00_00-003-0310-0000/?fo=json&sp=318"
+      },
+      {
+        "number": 319,
+        "url": null
+      },
+      {
+        "number": 320,
+        "url": "https://www.loc.gov/resource/llserialsetce.06640_00_00-003-0310-0000/?fo=json&sp=320"
+      },
+      {
+        "number": 321,
+        "url": "https://www.loc.gov/resource/llserialsetce.06640_00_00-003-0310-0000/?fo=json&sp=321"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": "https://www.loc.gov/resource/llserialsetce.06640_00_00-003-0310-0000/?fo=json&sp=318",
+    "results": "319 - 319",
+    "to": 319,
+    "total": 357
+  },
+  "views": {
+    "brief": "https://www.loc.gov/resource/llserialsetce.06640_00_00-003-0310-0000/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/llserialsetce.06640_00_00-003-0310-0000/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/llserialsetce.06640_00_00-003-0310-0000/?fo=json&sp=8&st=gallery",
+    "grid": "https://www.loc.gov/resource/llserialsetce.06640_00_00-003-0310-0000/?fo=json&sp=4&st=grid",
+    "image": "https://www.loc.gov/resource/llserialsetce.06640_00_00-003-0310-0000/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/llserialsetce.06640_00_00-003-0310-0000/?fo=json&sp=13&st=list",
+    "pdf": "https://www.loc.gov/resource/llserialsetce.06640_00_00-003-0310-0000/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/llserialsetce.06640_00_00-003-0310-0000/?fo=json&sp=319",
+    "slideshow": "https://www.loc.gov/resource/llserialsetce.06640_00_00-003-0310-0000/?fo=json&sp=4&st=slideshow",
+    "text": "https://www.loc.gov/resource/llserialsetce.06640_00_00-003-0310-0000/?fo=json&sp=319&st=text"
+  }
+}

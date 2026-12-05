@@ -1,0 +1,1719 @@
+{
+  "articles_and_essays": null,
+  "cite_this": {
+    "apa": "Collier, J., photographer. (1943) <cite>Questa, New Mexico. Grade school</cite>. Questa United States New Mexico Taos County, 1943. Jan. [Photograph] Retrieved from the Library of Congress, https://www.loc.gov/item/2017846152/.",
+    "chicago": "Collier, John, Jr, photographer. <cite>Questa, New Mexico. Grade school</cite>. Questa United States New Mexico Taos County, 1943. Jan. Photograph. https://www.loc.gov/item/2017846152/.",
+    "mla": "Collier, John, Jr, photographer. <cite>Questa, New Mexico. Grade school</cite>. Jan. Photograph. Retrieved from the Library of Congress, &lt;www.loc.gov/item/2017846152/&gt;."
+  },
+  "item": {
+    "_version_": 1731153693280043008,
+    "access_restricted": false,
+    "aka": [
+      "http://www.loc.gov/pictures/collection/fsa/item/2017846152/",
+      "http://www.loc.gov/item/2017846152/",
+      "http://www.loc.gov/pictures/item/2017846152/",
+      "https://hdl.loc.gov/loc.pnp/fsa.8d25964",
+      "http://www.loc.gov/resource/fsa.8d25964/",
+      "http://lccn.loc.gov/2017846152"
+    ],
+    "call_number": "LC-USW3- 018136-E [P&P] LOT 874 (Location of corresponding print.) (corresponding photographic print)",
+    "campaigns": [],
+    "contributor_names": [
+      "Collier, John, Jr., 1913-1992, photographer"
+    ],
+    "contributors": [
+      {
+        "collier, john": "https://www.loc.gov/search/?fa=contributor:collier,+john&fo=json"
+      },
+      {
+        "collier, john, jr.": "https://www.loc.gov/search/?fa=contributor:collier,+john,+jr.&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created": "2017-09-26T04:28:57Z",
+    "created_published": [
+      "1943 Jan."
+    ],
+    "created_published_date": "1943 Jan.",
+    "date": "1943-01-01",
+    "dates": [
+      {
+        "1943": "https://www.loc.gov/search/?dates=1943/1943&fo=json"
+      }
+    ],
+    "description": [
+      "1 negative : nitrate ; 2 1/4 x 2 1/4 inches or smaller."
+    ],
+    "digital_id": [
+      "fsa 8d25964 //hdl.loc.gov/loc.pnp/fsa.8d25964"
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2021-09-01T20:20:38.089Z",
+    "extract_urls": [
+      "http://www.loc.gov/pictures/collection/fsa/item/2017846152/#fsa",
+      "http://lccn.loc.gov/2017846152#catalog-split-04"
+    ],
+    "format": [
+      {
+        "photo, print, drawing": "https://www.loc.gov/search/?fa=original_format:photo,+print,+drawing&fo=json"
+      }
+    ],
+    "format_headings": [
+      "Nitrate negatives."
+    ],
+    "genre": [
+      "Nitrate negatives"
+    ],
+    "group": [
+      "fsa",
+      "catalog-split-04",
+      "catalog",
+      "fsa-owi-black-and-white-negatives",
+      "main-catalog-split-04",
+      "main-catalog"
+    ],
+    "hassegments": false,
+    "id": "http://www.loc.gov/item/2017846152/",
+    "image_url": [
+      "https://tile.loc.gov/storage-services/service/pnp/fsa/8d25000/8d25900/8d25964_150px.jpg#h=150&w=138",
+      "https://tile.loc.gov/storage-services/service/pnp/fsa/8d25000/8d25900/8d25964t.gif#h=146&w=150",
+      "https://tile.loc.gov/storage-services/service/pnp/fsa/8d25000/8d25900/8d25964r.jpg#h=640&w=588",
+      "https://tile.loc.gov/storage-services/service/pnp/fsa/8d25000/8d25900/8d25964v.jpg#h=1024&w=941"
+    ],
+    "index": 1,
+    "item": {
+      "call_number": "LC-USW3- 018136-E [P&P] LOT 874 (Location of corresponding print.) (corresponding photographic print)",
+      "contributors": [
+        "Collier, John, Jr., 1913-1992, photographer."
+      ],
+      "control_number": "2017846152",
+      "created": "2017-09-26T04:28:57Z",
+      "created_published": "1943 Jan.",
+      "created_published_date": "1943 Jan.",
+      "creators": [
+        {
+          "link": "//www.loc.gov/pictures/related/?fi=name&q=Collier%2C%20John%2C%20Jr.%2C%201913-1992&co=fsa",
+          "role": "photographer",
+          "title": "Collier, John, Jr., 1913-1992"
+        }
+      ],
+      "date": "1943 Jan.",
+      "digital_id": [
+        "fsa 8d25964 //hdl.loc.gov/loc.pnp/fsa.8d25964"
+      ],
+      "display_offsite": true,
+      "format": [
+        "still image"
+      ],
+      "formats": [
+        {
+          "link": "//www.loc.gov/pictures/related/?fi=format&q=Nitrate%20negatives.&co=fsa",
+          "title": "Nitrate negatives."
+        }
+      ],
+      "genre": [
+        "Nitrate negatives"
+      ],
+      "id": "2017846152",
+      "language": [
+        "eng"
+      ],
+      "link": "//www.loc.gov/pictures/item/2017846152/",
+      "marc": "//www.loc.gov/pictures/item/2017846152/marc/",
+      "medium": [
+        "1 negative : nitrate ; 2 1/4 x 2 1/4 inches or smaller."
+      ],
+      "medium_brief": "1 negative :",
+      "mediums": [
+        "1 negative : nitrate ; 2 1/4 x 2 1/4 inches or smaller."
+      ],
+      "modified": "2017-09-26T04:28:57Z",
+      "notes": [
+        "Title and other information from caption card.",
+        "Transfer; United States. Office of War Information. Overseas Picture Division. Washington Division; 1944.",
+        "More information about the FSA/OWI Collection is available at http://hdl.loc.gov/loc.pnp/pp.fsaowi",
+        "Temp. note: owibatch3",
+        "Film copy on SIS roll 12, frame 1896."
+      ],
+      "number_former_id": [
+        "https://www.loc.gov/item/2017846152",
+        "https://www.loc.gov/item/owi2001019882/PP"
+      ],
+      "other_control_numbers": [
+        "20021417",
+        "owi2001019882/PP"
+      ],
+      "other_number": "H 3756",
+      "part_of": "Farm Security Administration - Office of War Information photograph collection (Library of Congress)",
+      "place": [
+        {
+          "latitude": "",
+          "link": "//www.loc.gov/pictures/related/?fi=place&q=New%20Mexico--Taos%20County--Questa&co=fsa",
+          "longitude": "",
+          "title": "New Mexico--Taos County--Questa"
+        }
+      ],
+      "repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print",
+      "reproduction_number": "LC-DIG-fsa-8d25964 (digital file from original neg.)\nLC-USW3-018136-E (b&w film nitrate neg.)",
+      "resource_links": [
+        "//hdl.loc.gov/loc.pnp/fsa.8d25964"
+      ],
+      "rights_advisory": "No known restrictions. For information, see U.S. Farm Security Administration/Office of War Information Black & White Photographs https://www.loc.gov/rr/print/res/071_fsab.html",
+      "rights_information": "No known restrictions. For information, see U.S. Farm Security Administration/Office of War Information Black & White Photographs https://www.loc.gov/rr/print/res/071_fsab.html",
+      "service_low": "https://tile.loc.gov/storage-services/service/pnp/fsa/8d25000/8d25900/8d25964_150px.jpg",
+      "service_medium": "https://tile.loc.gov/storage-services/service/pnp/fsa/8d25000/8d25900/8d25964r.jpg",
+      "sort_date": "1943",
+      "source_collection": [
+        "Farm Security Administration - Office of War Information photograph collection (Library of Congress)"
+      ],
+      "source_created": "2001-08-03T00:00:00Z",
+      "source_modified": "2017-09-21T12:40:47Z",
+      "subject_headings": [
+        "United States--New Mexico--Taos County--Questa.",
+        "New Mexico--Taos County--Questa"
+      ],
+      "subjects": [
+        "United States--New Mexico--Taos County--Questa"
+      ],
+      "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/fsa/8d25000/8d25900/8d25964_150px.jpg",
+      "title": "Questa, New Mexico. Grade school"
+    },
+    "language": [
+      "english"
+    ],
+    "languages": [
+      {
+        "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "2017846152",
+    "link": "//www.loc.gov/pictures/item/2017846152/",
+    "location": [
+      "questa",
+      "united states",
+      "new mexico",
+      "taos county"
+    ],
+    "location_city": [
+      "questa"
+    ],
+    "location_country": [
+      "united states"
+    ],
+    "location_county": [
+      "taos county"
+    ],
+    "location_state": [
+      "new mexico"
+    ],
+    "locations": [
+      {
+        "new mexico": "https://www.loc.gov/search/?fa=location:new+mexico&fo=json"
+      },
+      {
+        "questa": "https://www.loc.gov/search/?fa=location:questa&fo=json"
+      },
+      {
+        "taos county": "https://www.loc.gov/search/?fa=location:taos+county&fo=json"
+      },
+      {
+        "united states": "https://www.loc.gov/search/?fa=location:united+states&fo=json"
+      }
+    ],
+    "locations_city": [
+      {
+        "questa": "https://www.loc.gov/search/?fa=location_city:questa&fo=json"
+      }
+    ],
+    "locations_country": [
+      {
+        "united states": "https://www.loc.gov/search/?fa=location_country:united+states&fo=json"
+      }
+    ],
+    "locations_county": [
+      {
+        "taos county": "https://www.loc.gov/search/?fa=location_county:taos+county&fo=json"
+      }
+    ],
+    "locations_state": [
+      {
+        "new mexico": "https://www.loc.gov/search/?fa=location_state:new+mexico&fo=json"
+      }
+    ],
+    "marc": "//www.loc.gov/pictures/item/2017846152/marc/",
+    "medium": [
+      "1 negative : nitrate ; 2 1/4 x 2 1/4 inches or smaller."
+    ],
+    "medium_brief": "1 negative :",
+    "mime_type": [
+      "image/gif",
+      "image/jpg",
+      "image/tif"
+    ],
+    "modified": "2017-09-26T04:28:57Z",
+    "notes": [
+      "Title and other information from caption card.",
+      "Transfer; United States. Office of War Information. Overseas Picture Division. Washington Division; 1944.",
+      "More information about the FSA/OWI Collection is available at http://hdl.loc.gov/loc.pnp/pp.fsaowi",
+      "Temp. note: owibatch3",
+      "Film copy on SIS roll 12, frame 1896."
+    ],
+    "number": [
+      "2017-09-21t12:40:47",
+      "http://www.loc.gov/item/owi2001019882/pp",
+      "http://www.loc.gov/item/20021417",
+      "http://www.loc.gov/item/2017846152",
+      "2017846152"
+    ],
+    "number_former_id": [
+      "http://www.loc.gov/item/20021417",
+      "http://www.loc.gov/item/owi2001019882/pp",
+      "http://www.loc.gov/item/2017846152"
+    ],
+    "number_lccn": [
+      "2017846152"
+    ],
+    "number_source_modified": [
+      "2017-09-21t12:40:47"
+    ],
+    "online_format": [
+      "image"
+    ],
+    "original_format": [
+      "photo, print, drawing"
+    ],
+    "other_control_numbers": [
+      "20021417",
+      "owi2001019882/PP"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/2017846152/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/2017846152/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/2017846152/dc"
+      }
+    ],
+    "other_number": "H 3756",
+    "partof": [
+      {
+        "count": 54,
+        "title": "lot 874",
+        "url": "https://www.loc.gov/search/?fa=partof:lot+874&fo=json"
+      },
+      {
+        "count": 171515,
+        "title": "farm security administration/office of war information black-and-white negatives",
+        "url": "https://www.loc.gov/collections/fsa-owi-black-and-white-negatives/?fo=json"
+      },
+      {
+        "count": 419428,
+        "title": "american memory",
+        "url": "https://www.loc.gov/search/?fa=partof:american+memory&fo=json"
+      },
+      {
+        "count": 908303,
+        "title": "prints & photographs online catalog (library of congress)",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+%26+photographs+online+catalog+%28library+of+congress%29&fo=json"
+      },
+      {
+        "count": 1163601,
+        "title": "prints and photographs division",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+and+photographs+division&fo=json"
+      },
+      {
+        "count": 1902686,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "place": [
+      {
+        "latitude": "",
+        "link": "//www.loc.gov/pictures/related/?fi=place&q=New%20Mexico--Taos%20County--Questa&co=fsa",
+        "longitude": "",
+        "title": "New Mexico--Taos County--Questa"
+      }
+    ],
+    "related": {
+      "group_record": "//www.loc.gov/pictures/search/?q=LOT 874&fi=number&op=PHRASE&va=exact&co=coll&sg=true",
+      "neighbors": "//www.loc.gov/pictures/related/?&co=fsa&pk=2017846152&st=gallery&sb=call_number#focus"
+    },
+    "repository": [
+      "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print"
+    ],
+    "reproduction_number": "LC-DIG-fsa-8d25964 (digital file from original neg.)\nLC-USW3-018136-E (b&w film nitrate neg.)",
+    "reproductions": [
+      "<p> If an image is displaying, you can download it yourself. (Some images display only as thumbnails outside the Library of Congress because of rights considerations, but you have access to larger size images on site.) </p>\n<p> Alternatively, you can purchase copies of various types through Library  of Congress Duplication Services. </p>\n<ol class=\"margin-bottom-single-li\">\n\t<li> <strong>If a digital image is displaying:</strong> The qualities of the digital image partially depend on whether it was made from the original or an intermediate such as a copy negative or transparency. If the Reproduction Number field above includes a reproduction number that starts with LC-DIG..., then there is a digital image that was made directly from the original and is of sufficient resolution for most publication    purposes. </li>\n\t<li> <strong>If there is information listed in the Reproduction Number field above:</strong> You can use the reproduction number to purchase a copy from Duplication Services.  It will be made from the source listed in the parentheses after  the number.\n\t\t If only black-and-white (\"b&amp;w\") sources are listed and you desire a copy showing color or tint (assuming the original has any), you can generally purchase a quality copy of the original in color by citing the Call Number listed above and including the catalog record (\"About This Item\") with your request.\n\t</li>\n\t<li> <strong>If there is no information listed in the Reproduction Number field above:</strong> You can generally purchase a quality copy through Duplication Services. Cite the Call Number listed above and include the catalog record (\"About This Item\") with your request. </li>\n</ol>\n<p> Price lists, contact information, and order forms are available on the <a href=\"https://lcweb.loc.gov/preserv/pds/\">Duplication Services Web site</a>. </p>\n<h4>Expect Delays in Service of Nitrate Negatives </h4>\n<p>Reproductions of all types are available, but Duplication Services anticipates an  8-10 week turnaround in completing orders, as all negatives must be reproduced at  their off-site, cold storage facility. </p>\n<p> Clues that an FSA/OWI/OEM image may be affected are:<br />\n\t<strong>Medium</strong> field says \"1 negative : nitrate\" OR <br />\n\t<strong>Reproduction Number</strong> field begins with: LC-USF33- </p>\n<p> If either is the case, you may wish to consult with Prints and Photographs Division reference staff (202-707-6394). In certain instances, duplicate negatives are available for copying. </p>\n"
+    ],
+    "resource_links": [
+      "//hdl.loc.gov/loc.pnp/fsa.8d25964"
+    ],
+    "resources": [
+      {
+        "caption": "digital file from original neg.",
+        "files": 1,
+        "image": "https://tile.loc.gov/storage-services/service/pnp/fsa/8d25000/8d25900/8d25964_150px.jpg",
+        "url": "https://www.loc.gov/resource/fsa.8d25964/"
+      }
+    ],
+    "rights": [
+      "<p>The contents of the Library of Congress Farm Security Administration/Office of War Information Black-and-White Negatives are in the public domain and are free to use and reuse.</p>\r\n<p> Credit Line: Library of Congress, Prints &amp; Photographs Division, Farm Security Administration/Office of War Information Black-and-White Negatives.</p>\r\n<p>For information about reproducing, publishing, and citing material from this collection, as well as access to the original items, see: <a href=\"https://www.loc.gov/rr/print/res/071_fsab.html\">U.S. Farm Security Administration/Office of War Information Black &amp; White Photographs - Rights and Restrictions Information</a>\r\n</p>\r\n<p>More about <a href=\"/legal/\">Copyright and other Restrictions</a> </p>\r\n<p>For guidance about compiling full citations consult <a href=\"https://www.loc.gov/teachers/usingprimarysources/citing.html\">Citing Primary Sources</a>.</p>"
+    ],
+    "rights_advisory": "No known restrictions. For information, see U.S. Farm Security Administration/Office of War Information Black & White Photographs https://www.loc.gov/rr/print/res/071_fsab.html",
+    "rights_information": "No known restrictions. For information, see U.S. Farm Security Administration/Office of War Information Black & White Photographs https://www.loc.gov/rr/print/res/071_fsab.html",
+    "score": 19.47925,
+    "shard": "00",
+    "shelf_id": "LC-USW3- 018136-E [P&P] LOT 874 (Location of corresponding print.) (corresponding photographic print)",
+    "site": [
+      "pictures",
+      "catalog"
+    ],
+    "sort_date": "1943",
+    "source_collection": "Farm Security Administration - Office of War Information photograph collection (Library of Congress)",
+    "source_created": "2001-08-03T00:00:00Z",
+    "source_modified": "2017-09-21T12:40:47Z",
+    "subject": [
+      "questa",
+      "united states",
+      "taos county",
+      "new mexico",
+      "nitrate negatives"
+    ],
+    "subject_headings": [
+      "United States--New Mexico--Taos County--Questa"
+    ],
+    "subjects": [
+      {
+        "new mexico": "https://www.loc.gov/search/?fa=subject:new+mexico&fo=json"
+      },
+      {
+        "nitrate negatives": "https://www.loc.gov/search/?fa=subject:nitrate+negatives&fo=json"
+      },
+      {
+        "questa": "https://www.loc.gov/search/?fa=subject:questa&fo=json"
+      },
+      {
+        "taos county": "https://www.loc.gov/search/?fa=subject:taos+county&fo=json"
+      },
+      {
+        "united states": "https://www.loc.gov/search/?fa=subject:united+states&fo=json"
+      }
+    ],
+    "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/fsa/8d25000/8d25900/8d25964_150px.jpg",
+    "timestamp": "2022-04-26T07:06:54.958Z",
+    "title": "Questa, New Mexico. Grade school",
+    "unrestricted": true,
+    "url": "https://www.loc.gov/item/2017846152/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/fsa/item/2017846133/",
+        "http://www.loc.gov/item/2017846133/",
+        "http://www.loc.gov/pictures/item/2017846133/",
+        "https://hdl.loc.gov/loc.pnp/fsa.8d25945",
+        "http://www.loc.gov/resource/fsa.8d25945/",
+        "http://lccn.loc.gov/2017846133"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "collier, john",
+        "collier, john, jr."
+      ],
+      "date": "1943-01-01",
+      "dates": [
+        "1943"
+      ],
+      "description": [
+        "1 negative : nitrate ; 2 1/4 x 2 1/4 inches or smaller."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T20:20:38.089Z",
+      "group": [
+        "fsa",
+        "catalog-split-03",
+        "catalog",
+        "fsa-owi-black-and-white-negatives",
+        "main-catalog-split-03",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2017846133/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8d25000/8d25900/8d25945_150px.jpg#h=150&w=142",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8d25000/8d25900/8d25945t.gif#h=150&w=148",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8d25000/8d25900/8d25945r.jpg#h=640&w=604",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8d25000/8d25900/8d25945v.jpg#h=1024&w=967"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "questa",
+        "united states",
+        "new mexico",
+        "taos county"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/2017846133",
+        "http://www.loc.gov/item/20021397",
+        "2017-09-21t12:40:30",
+        "http://www.loc.gov/item/owi2001019863/pp",
+        "2017846133"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)",
+        "farm security administration/office of war information black-and-white negatives",
+        "american memory",
+        "lot 874"
+      ],
+      "score": 64.39285,
+      "shelf_id": "LC-USW3- 018117-E [P&P] LOT 874 (Location of corresponding print.) (corresponding photographic print)",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "questa",
+        "united states",
+        "taos county",
+        "new mexico",
+        "nitrate negatives"
+      ],
+      "timestamp": "2022-04-26T07:06:54.958Z",
+      "title": "Questa, New Mexico. Grade school children",
+      "url": "https://www.loc.gov/item/2017846133/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/fsa/item/2017846135/",
+        "http://www.loc.gov/item/2017846135/",
+        "http://www.loc.gov/pictures/item/2017846135/",
+        "https://hdl.loc.gov/loc.pnp/fsa.8d25947",
+        "http://www.loc.gov/resource/fsa.8d25947/",
+        "http://lccn.loc.gov/2017846135"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "collier, john",
+        "collier, john, jr."
+      ],
+      "date": "1943-01-01",
+      "dates": [
+        "1943"
+      ],
+      "description": [
+        "1 negative : nitrate ; 2 1/4 x 2 1/4 inches or smaller."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T20:20:38.089Z",
+      "group": [
+        "fsa",
+        "catalog-split-05",
+        "catalog",
+        "fsa-owi-black-and-white-negatives",
+        "main-catalog-split-05",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2017846135/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8d25000/8d25900/8d25947_150px.jpg#h=150&w=141",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8d25000/8d25900/8d25947t.gif#h=149&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8d25000/8d25900/8d25947r.jpg#h=640&w=600",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8d25000/8d25900/8d25947v.jpg#h=1024&w=960"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "questa",
+        "united states",
+        "new mexico",
+        "taos county"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/owi2001019865/pp",
+        "http://www.loc.gov/item/20021400",
+        "http://www.loc.gov/item/2017846135",
+        "2017-09-21t12:40:32",
+        "2017846135"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)",
+        "farm security administration/office of war information black-and-white negatives",
+        "american memory",
+        "lot 874"
+      ],
+      "score": 64.39285,
+      "shelf_id": "LC-USW3- 018119-E [P&P] LOT 874 (Location of corresponding print.) (corresponding photographic print)",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "questa",
+        "united states",
+        "taos county",
+        "new mexico",
+        "nitrate negatives"
+      ],
+      "timestamp": "2022-04-26T07:06:54.958Z",
+      "title": "Questa, New Mexico. Grade school children",
+      "url": "https://www.loc.gov/item/2017846135/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/fsa/item/2017846136/",
+        "http://www.loc.gov/item/2017846136/",
+        "http://www.loc.gov/pictures/item/2017846136/",
+        "https://hdl.loc.gov/loc.pnp/fsa.8d25948",
+        "http://www.loc.gov/resource/fsa.8d25948/",
+        "http://lccn.loc.gov/2017846136"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "collier, john",
+        "collier, john, jr."
+      ],
+      "date": "1943-01-01",
+      "dates": [
+        "1943"
+      ],
+      "description": [
+        "1 negative : nitrate ; 2 1/4 x 2 1/4 inches or smaller."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T20:20:38.089Z",
+      "group": [
+        "fsa",
+        "catalog-split-06",
+        "catalog",
+        "fsa-owi-black-and-white-negatives",
+        "main-catalog-split-06",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2017846136/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8d25000/8d25900/8d25948_150px.jpg#h=150&w=138",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8d25000/8d25900/8d25948t.gif#h=147&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8d25000/8d25900/8d25948r.jpg#h=640&w=589",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8d25000/8d25900/8d25948v.jpg#h=1024&w=943"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "questa",
+        "united states",
+        "new mexico",
+        "taos county"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/2017846136",
+        "2017-09-21t12:40:33",
+        "http://www.loc.gov/item/20021401",
+        "http://www.loc.gov/item/owi2001019866/pp",
+        "2017846136"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)",
+        "farm security administration/office of war information black-and-white negatives",
+        "american memory",
+        "lot 874"
+      ],
+      "score": 64.39285,
+      "shelf_id": "LC-USW3- 018120-E [P&P] LOT 874 (Location of corresponding print.) (corresponding photographic print)",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "questa",
+        "united states",
+        "taos county",
+        "new mexico",
+        "nitrate negatives"
+      ],
+      "timestamp": "2022-04-26T07:06:54.958Z",
+      "title": "Questa, New Mexico. Grade school children",
+      "url": "https://www.loc.gov/item/2017846136/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/fsa/item/2017846137/",
+        "http://www.loc.gov/item/2017846137/",
+        "http://www.loc.gov/pictures/item/2017846137/",
+        "https://hdl.loc.gov/loc.pnp/fsa.8d25949",
+        "http://www.loc.gov/resource/fsa.8d25949/",
+        "http://lccn.loc.gov/2017846137"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "collier, john",
+        "collier, john, jr."
+      ],
+      "date": "1943-01-01",
+      "dates": [
+        "1943"
+      ],
+      "description": [
+        "1 negative : nitrate ; 2 1/4 x 2 1/4 inches or smaller."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T20:20:38.089Z",
+      "group": [
+        "fsa",
+        "catalog-split-07",
+        "catalog",
+        "fsa-owi-black-and-white-negatives",
+        "main-catalog-split-07",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2017846137/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8d25000/8d25900/8d25949_150px.jpg#h=150&w=140",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8d25000/8d25900/8d25949t.gif#h=150&w=148",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8d25000/8d25900/8d25949r.jpg#h=640&w=598",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8d25000/8d25900/8d25949v.jpg#h=1024&w=956"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "questa",
+        "united states",
+        "new mexico",
+        "taos county"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/2017846137",
+        "http://www.loc.gov/item/20021402",
+        "2017-09-21t12:40:34",
+        "2017846137",
+        "http://www.loc.gov/item/owi2001019867/pp"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)",
+        "farm security administration/office of war information black-and-white negatives",
+        "american memory",
+        "lot 874"
+      ],
+      "score": 64.39285,
+      "shelf_id": "LC-USW3- 018121-E [P&P] LOT 874 (Location of corresponding print.) (corresponding photographic print)",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "questa",
+        "united states",
+        "taos county",
+        "new mexico",
+        "nitrate negatives"
+      ],
+      "timestamp": "2022-04-26T07:06:54.958Z",
+      "title": "Questa, New Mexico. Grade school children",
+      "url": "https://www.loc.gov/item/2017846137/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/fsa/item/2017846155/",
+        "http://www.loc.gov/item/2017846155/",
+        "http://www.loc.gov/pictures/item/2017846155/",
+        "https://hdl.loc.gov/loc.pnp/fsa.8d25967",
+        "http://www.loc.gov/resource/fsa.8d25967/",
+        "http://lccn.loc.gov/2017846155"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "collier, john",
+        "collier, john, jr."
+      ],
+      "date": "1943-01-01",
+      "dates": [
+        "1943"
+      ],
+      "description": [
+        "1 negative : nitrate ; 2 1/4 x 2 1/4 inches or smaller."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T20:20:38.089Z",
+      "group": [
+        "fsa",
+        "catalog-split-07",
+        "catalog",
+        "fsa-owi-black-and-white-negatives",
+        "main-catalog-split-07",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2017846155/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8d25000/8d25900/8d25967_150px.jpg#h=150&w=139",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8d25000/8d25900/8d25967t.gif#h=146&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8d25000/8d25900/8d25967r.jpg#h=640&w=592",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8d25000/8d25900/8d25967v.jpg#h=1024&w=948"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "questa",
+        "united states",
+        "new mexico",
+        "taos county"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2017846155",
+        "http://www.loc.gov/item/2017846155",
+        "2017-09-21t12:40:49",
+        "http://www.loc.gov/item/20021420",
+        "http://www.loc.gov/item/owi2001019885/pp"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)",
+        "farm security administration/office of war information black-and-white negatives",
+        "american memory",
+        "lot 874"
+      ],
+      "score": 64.39285,
+      "shelf_id": "LC-USW3- 018139-E [P&P] LOT 874 (Location of corresponding print.) (corresponding photographic print)",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "questa",
+        "united states",
+        "taos county",
+        "new mexico",
+        "nitrate negatives"
+      ],
+      "timestamp": "2022-04-26T07:06:54.958Z",
+      "title": "Questa, New Mexico. Grade school",
+      "url": "https://www.loc.gov/item/2017846155/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/fsa/item/2017846156/",
+        "http://www.loc.gov/item/2017846156/",
+        "http://www.loc.gov/pictures/item/2017846156/",
+        "https://hdl.loc.gov/loc.pnp/fsa.8d25968",
+        "http://www.loc.gov/resource/fsa.8d25968/",
+        "http://lccn.loc.gov/2017846156"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "collier, john",
+        "collier, john, jr."
+      ],
+      "date": "1943-01-01",
+      "dates": [
+        "1943"
+      ],
+      "description": [
+        "1 negative : nitrate ; 2 1/4 x 2 1/4 inches or smaller."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T20:20:38.089Z",
+      "group": [
+        "fsa",
+        "catalog-split-08",
+        "catalog",
+        "fsa-owi-black-and-white-negatives",
+        "main-catalog-split-08",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2017846156/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8d25000/8d25900/8d25968_150px.jpg#h=150&w=135",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8d25000/8d25900/8d25968t.gif#h=146&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8d25000/8d25900/8d25968r.jpg#h=640&w=577",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8d25000/8d25900/8d25968v.jpg#h=1024&w=923"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "questa",
+        "united states",
+        "new mexico",
+        "taos county"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2017-09-21t12:40:50",
+        "2017846156",
+        "http://www.loc.gov/item/2017846156",
+        "http://www.loc.gov/item/owi2001019886/pp",
+        "http://www.loc.gov/item/20021421"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)",
+        "farm security administration/office of war information black-and-white negatives",
+        "american memory",
+        "lot 874"
+      ],
+      "score": 64.39285,
+      "shelf_id": "LC-USW3- 018140-E [P&P] LOT 874 (Location of corresponding print.) (corresponding photographic print)",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "questa",
+        "united states",
+        "taos county",
+        "new mexico",
+        "nitrate negatives"
+      ],
+      "timestamp": "2022-04-26T07:06:54.958Z",
+      "title": "Questa, New Mexico. Spanish-American girl who is in the first grade in school",
+      "url": "https://www.loc.gov/item/2017846156/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "fsa",
+      "catalog-split-04",
+      "catalog",
+      "fsa-owi-black-and-white-negatives",
+      "main-catalog-split-04",
+      "main-catalog",
+      "catalog-split-03",
+      "main-catalog-split-03",
+      "catalog-split-05",
+      "main-catalog-split-05",
+      "catalog-split-06",
+      "main-catalog-split-06",
+      "catalog-split-07",
+      "main-catalog-split-07",
+      "catalog-split-08",
+      "main-catalog-split-08",
+      "ndnp/newspapers",
+      "united-states-newspaper-directory",
+      "newspaper-titles",
+      "catalog-split-09",
+      "main-catalog-split-09"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "fsa.8d25964",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 0.8543062210083008,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/fsa.8d25964/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/fsa.8d25964/?fo=json",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": null,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1796498708.843758,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": 0,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 24942920,
+      "url": "https://tile.loc.gov/storage-services/master/pnp/fsa/8d25000/8d25900/8d25964u.tif",
+      "width": 0
+    },
+    {
+      "height": 0,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 49801534,
+      "url": "https://tile.loc.gov/storage-services/master/pnp/fsa/8d25000/8d25900/8d25964a.tif",
+      "width": 0
+    },
+    {
+      "height": 150,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 5560,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/fsa/8d25000/8d25900/8d25964_150px.jpg",
+      "width": 138
+    },
+    {
+      "height": 146,
+      "levels": 1,
+      "mimetype": "image/gif",
+      "size": 23552,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/fsa/8d25000/8d25900/8d25964t.gif",
+      "width": 150
+    },
+    {
+      "height": 640,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 45715,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/fsa/8d25000/8d25900/8d25964r.jpg",
+      "width": 588
+    },
+    {
+      "height": 1024,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 259440,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/fsa/8d25000/8d25900/8d25964v.jpg",
+      "width": 941
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": null,
+    "previous": null,
+    "total": 1
+  },
+  "related": {
+    "group_record": "//www.loc.gov/pictures/search/?q=LOT 874&fi=number&op=PHRASE&va=exact&co=coll&sg=true",
+    "lot_link": null,
+    "neighbors": "//www.loc.gov/pictures/related/?&co=fsa&pk=2017846152&st=gallery&sb=call_number#focus",
+    "survey_link": null
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/2014218716/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "montaner, jose"
+      ],
+      "date": "190?",
+      "dates": [
+        "[1900 TO 1905]"
+      ],
+      "description": [
+        "Weekly Ceased with año 4, no. 2 (14 de enero de 1905). Editor: Jose Montaner, <January 7>-14, 1905. In Spanish. Description based on: Año IV, [no. 1] (7 de enero de 1905); title from masthead Latest issue consulted: Año 4, no. 2 (14 de enero de 1905) Revista de Taos and the Taos cresset (1905) 2375-7396 (DLC) 2014218717 (OCoLC)893979722"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-05-19T21:37:28.190Z",
+      "group": [
+        "ndnp/newspapers",
+        "united-states-newspaper-directory"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2014218716/",
+      "image_url": [],
+      "index": 1,
+      "language": [
+        "spanish"
+      ],
+      "location": [
+        "taos",
+        "united states",
+        "new mexico",
+        "taos county"
+      ],
+      "number": [
+        "2375-7361",
+        "2014218716",
+        "online resource",
+        "2026-04-13t21:30:13",
+        "2014218717",
+        "893979298"
+      ],
+      "original_format": [
+        "newspaper"
+      ],
+      "partof": [
+        "serial and government publications division",
+        "directory of u.s. newspapers in american libraries",
+        "la revista de taos and the taos valley news (taos, nuevo méxico) 190?-1905 [online resource]"
+      ],
+      "publication_frequency": [
+        "weekly"
+      ],
+      "score": 26.35311,
+      "shelf_id": "ISSN RECORD",
+      "site": [
+        "usnd"
+      ],
+      "subject": [
+        "hispanic americans",
+        "newspapers",
+        "taos county (n.m.)",
+        "united states",
+        "taos county",
+        "latin american",
+        "taos",
+        "new mexico",
+        "taos (n.m.)"
+      ],
+      "timestamp": "2026-05-26T20:50:45.370Z",
+      "title": "La revista de Taos and the Taos Valley news",
+      "type": [
+        "title"
+      ],
+      "url": "https://www.loc.gov/item/2014218716/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/2014218717/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "montaner, jose"
+      ],
+      "date": "1905",
+      "dates": [
+        "[1905 TO 1905]"
+      ],
+      "description": [
+        "Weekly Began with año IV, no. 3 (21 de enero de 1905); ceased with año IV, no. 44 (4 de noviembre de 1905). Editor: Jose Montaner, January 21-November 4, 1905. In English and Spanish. Description based on: Año IV, no. 3 (21 de enero de 1905); title from masthead (Chroniclingamerica.loc.gov, viewed October 29, 2014). Latest issue consulted: Año IV, no. 44 (4 de noviembre de 1905) (Chroniclingamerica.loc.gov, viewed October 29, 2014). Revista de Taos (1905) 2375-7418 (DLC) 2014218718 (OCoLC)893980169"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-05-19T21:37:28.190Z",
+      "group": [
+        "ndnp/newspapers",
+        "united-states-newspaper-directory"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2014218717/",
+      "image_url": [],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "nouveau",
+        "united states",
+        "taos county",
+        "taos",
+        "new mexico",
+        "mexique"
+      ],
+      "number": [
+        "893979722",
+        "2014218716",
+        "2014218718",
+        "online resource",
+        "2026-04-13t21:30:13",
+        "2014218717",
+        "2375-7396"
+      ],
+      "original_format": [
+        "newspaper"
+      ],
+      "partof": [
+        "serial and government publications division",
+        "directory of u.s. newspapers in american libraries",
+        "la revista de taos and the taos cresset (taos, nuevo méxico) 1905-1905 [online resource]"
+      ],
+      "publication_frequency": [
+        "weekly"
+      ],
+      "score": 26.35311,
+      "shelf_id": "ISSN RECORD",
+      "site": [
+        "usnd"
+      ],
+      "subject": [
+        "hispanic americans",
+        "nouveau-mexique",
+        "américains d'origine latino-américaine",
+        "newspapers",
+        "taos county (n.m.)",
+        "united states",
+        "taos county",
+        "latin american",
+        "taos",
+        "new mexico",
+        "journaux",
+        "taos (n.m.)"
+      ],
+      "timestamp": "2026-05-26T20:50:45.370Z",
+      "title": "La Revista de Taos and the Taos cresset",
+      "type": [
+        "title"
+      ],
+      "url": "https://www.loc.gov/item/2014218717/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/2014218718/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "montaner, jose"
+      ],
+      "date": "1905",
+      "dates": [
+        "[1905 TO 1922]"
+      ],
+      "description": [
+        "Weekly Began with año IV, no. 45 (11 de noviembre de 1905); ceased with año XXI, no. 40 (6 de octubre de 1922). Editor: Jose Montaner: November 11, 1905-October 11, 1918. Publisher: Taos Printing & Publishing Company, <October 6, 1922>. In Spanish with some text in English. Description based on: Año IV, no. 45 (11 de noviembre de 1905); title from masthead (Chroniclingamerica.loc.gov, viewed October 29, 2014). Latest issue consulted: Año XXI, no. 40 (6 de octubre de 1922) (Chroniclingamerica.loc.gov, viewed October 29, 2014). Revista popular de Nuevo México"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-05-19T21:37:28.190Z",
+      "group": [
+        "ndnp/newspapers",
+        "united-states-newspaper-directory"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2014218718/",
+      "image_url": [],
+      "index": 3,
+      "language": [
+        "spanish"
+      ],
+      "location": [
+        "nouveau",
+        "united states",
+        "taos county",
+        "taos",
+        "new mexico",
+        "mexique"
+      ],
+      "number": [
+        "2375-7418",
+        "2014218718",
+        "893980169",
+        "online resource",
+        "2026-04-13t21:30:13"
+      ],
+      "original_format": [
+        "newspaper"
+      ],
+      "partof": [
+        "la revista de taos (taos, nuevo mexico) 1905-1922 [online resource]",
+        "directory of u.s. newspapers in american libraries",
+        "serial and government publications division"
+      ],
+      "publication_frequency": [
+        "weekly"
+      ],
+      "score": 26.35311,
+      "shelf_id": "ISSN RECORD",
+      "site": [
+        "usnd"
+      ],
+      "subject": [
+        "hispanic americans",
+        "nouveau-mexique",
+        "américains d'origine latino-américaine",
+        "newspapers",
+        "taos county (n.m.)",
+        "united states",
+        "taos county",
+        "latin american",
+        "taos",
+        "new mexico",
+        "journaux",
+        "taos (n.m.)"
+      ],
+      "timestamp": "2026-05-26T20:50:45.370Z",
+      "title": "La revista de Taos",
+      "type": [
+        "title"
+      ],
+      "url": "https://www.loc.gov/item/2014218718/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/2013218906/"
+      ],
+      "campaigns": [],
+      "date": "1900",
+      "dates": [
+        "[1900 TO 1909]"
+      ],
+      "description": [
+        "Weekly Began in 1900; ceased in 1908? Description based on: Vol. 1, no. 36 (April 25, 1901); title from masthead (Chroniclingamerica.loc.gov, viewed August 7, 2013). Latest issue consulted: Vol. VI, no. 51 (July 25, 1907) (Chroniclingamerica.loc.gov, viewed August 7, 2013)."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-05-19T21:37:22.594Z",
+      "group": [
+        "ndnp/newspapers",
+        "united-states-newspaper-directory"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2013218906/",
+      "image_url": [],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "red river",
+        "united states",
+        "taos county",
+        "taos",
+        "new mexico"
+      ],
+      "number": [
+        "2330-3492",
+        "855187401",
+        "2013218906",
+        "online resource",
+        "2026-04-13t21:30:13"
+      ],
+      "original_format": [
+        "newspaper"
+      ],
+      "partof": [
+        "serial and government publications division",
+        "directory of u.s. newspapers in american libraries",
+        "red river prospector (red river, taos county, new mexico) 1900-190? [online resource]"
+      ],
+      "publication_frequency": [
+        "weekly"
+      ],
+      "score": 26.35311,
+      "shelf_id": "ISSN RECORD",
+      "site": [
+        "usnd"
+      ],
+      "subject": [
+        "red river",
+        "newspapers",
+        "taos county (n.m.)",
+        "red river (n.m.)",
+        "united states",
+        "taos county",
+        "taos",
+        "new mexico"
+      ],
+      "timestamp": "2026-05-26T20:48:24.858Z",
+      "title": "Red River prospector",
+      "type": [
+        "title"
+      ],
+      "url": "https://www.loc.gov/item/2013218906/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/sn83045398",
+        "http://www.loc.gov/item/sn83045398/"
+      ],
+      "batch": [
+        "nmu_coyote_ver02"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "montaner, jose"
+      ],
+      "date": "1905",
+      "description": [
+        "Weekly Año 4, no. 45 (11 de nov. de 1905)-año 21, no. 40 (6 de oct. de 1922). Archived issues are available in digital format from the Library of Congress Chronicling America online collection. In Spanish with some text in English. Revista popular de Nuevo México (DLC)sn 93061742"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-11-30T21:36:22.220Z",
+      "group": [
+        "newspaper-titles",
+        "catalog-split-09",
+        "catalog",
+        "ndnp/newspapers",
+        "main-catalog-split-09",
+        "united-states-newspaper-directory"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/sn83045398/",
+      "image_url": [],
+      "index": 5,
+      "language": [
+        "english",
+        "spanish"
+      ],
+      "latlong": [
+        36.4072455,
+        -105.5733784
+      ],
+      "location": [
+        "taos",
+        "united states",
+        "new mexico",
+        "taos county"
+      ],
+      "location_str": "",
+      "lonlat": [
+        -105.5733784,
+        36.4072455
+      ],
+      "number": [
+        "sn93061743",
+        "2025-06-27t06:58:02",
+        "9449309",
+        "2026-04-13t21:30:13",
+        "http://www.loc.gov/item/sn83045398/1922-10-06/ed-1/",
+        "new mexico state record ctr & arch",
+        "sn93061742",
+        "2020-08-31t09:12:27.956470",
+        "taos pub libr",
+        "microfilm service copy",
+        "2375-740x",
+        "new mexico state libr",
+        "sn83045398",
+        "original",
+        "594",
+        "1",
+        "http://www.loc.gov/item/sn83045398/1905-11-11/ed-1/",
+        "online resource",
+        "museum of new mexico libr",
+        "center for res libr, newsp proj"
+      ],
+      "original_format": [
+        "newspaper"
+      ],
+      "partof": [
+        "catalog",
+        "chronicling america",
+        "serial and government publications division",
+        "directory of u.s. newspapers in american libraries",
+        "la revista de taos (taos, nuevo méxico) 1905-1922"
+      ],
+      "publication_frequency": [
+        "weekly"
+      ],
+      "score": 26.35311,
+      "shelf_id": "Newspaper",
+      "site": [
+        "chroniclingamerica",
+        "catalog",
+        "usnd"
+      ],
+      "subject": [
+        "hispanic americans",
+        "newspapers",
+        "taos county (n.m.)",
+        "united states",
+        "taos county",
+        "latin american",
+        "taos",
+        "new mexico",
+        "taos (n.m.)"
+      ],
+      "timestamp": "2026-12-05T12:41:05.563Z",
+      "title": "La revista de Taos.",
+      "type": [
+        "title"
+      ],
+      "url": "https://www.loc.gov/item/sn83045398/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/sn94056834/",
+        "http://lccn.loc.gov/sn94056834",
+        "https://search.catalog.loc.gov/instances/a364274b-7ee1-50d1-8b0d-269f95863d29"
+      ],
+      "batch": [
+        "nmu_coyote_ver02"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "montaner, jose"
+      ],
+      "date": "190?",
+      "description": [
+        "Weekly -año 4, no. 2 (14 de enero de 1905). Archived issues are available in digital format from the Library of Congress Chronicling America online collection. Description based on: Año 4, no. 1 (7 de enero de 1905). Revista de Taos and the Taos cresset (1905) 2375-7388 (DLC)sn 93061743 (OCoLC)29516822"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-11-30T21:36:22.848Z",
+      "group": [
+        "newspaper-titles",
+        "catalog-split-08",
+        "catalog",
+        "ndnp/newspapers",
+        "main-catalog-split-08",
+        "united-states-newspaper-directory"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/sn94056834/",
+      "image_url": [],
+      "index": 6,
+      "language": [
+        "spanish"
+      ],
+      "latlong": [
+        36.4072455,
+        -105.5733784
+      ],
+      "location": [
+        "taos",
+        "united states",
+        "new mexico",
+        "taos county"
+      ],
+      "location_str": "",
+      "lonlat": [
+        -105.5733784,
+        36.4072455
+      ],
+      "number": [
+        "sn93061743",
+        "http://www.loc.gov/item/sn94056834/1905-01-14/ed-1/",
+        "2375-7345",
+        "http://www.loc.gov/item/sn94056834/1905-01-07/ed-1/",
+        "original",
+        "sn93061755",
+        "2020-08-31t09:12:27.956470",
+        "taos pub libr",
+        "microfilm service copy",
+        "2",
+        "29950094",
+        "new mexico newsp proj, counties",
+        "online resource",
+        "2025-11-07t12:20:38.800000",
+        "2026-04-13t21:30:13",
+        "sn94056834",
+        "1"
+      ],
+      "original_format": [
+        "newspaper"
+      ],
+      "partof": [
+        "catalog",
+        "chronicling america",
+        "serial and government publications division",
+        "la revista de taos and the taos valley news (taos, nuevo méxico) 190?-1905",
+        "directory of u.s. newspapers in american libraries"
+      ],
+      "publication_frequency": [
+        "weekly"
+      ],
+      "score": 26.35311,
+      "shelf_id": "Newspaper",
+      "site": [
+        "chroniclingamerica",
+        "catalog",
+        "usnd"
+      ],
+      "subject": [
+        "hispanic americans",
+        "newspapers",
+        "taos county (n.m.)",
+        "united states",
+        "taos county",
+        "latin american",
+        "taos",
+        "new mexico",
+        "taos (n.m.)"
+      ],
+      "timestamp": "2026-12-05T13:25:21.786Z",
+      "title": "La revista de Taos and the Taos Valley news.",
+      "type": [
+        "title"
+      ],
+      "url": "https://www.loc.gov/item/sn94056834/"
+    }
+  ],
+  "reproductions": "<p>\n    If an image is displaying, you can download it yourself. (Some images \n    display only as thumbnails outside the Library of Congress because of rights \n    considerations, but you have access to larger size images on site.)\n</p>\n<p>\nAlternatively, you can purchase copies of various types through Library \nof Congress Duplication Services</a>.\n</p>\n<p>\n    <ol>\n        <p>\n            <li>\n                <strong>If a digital image is displaying:</strong>\n                The qualities of the digital image \n                partially depend on whether it was made from the original or an  \n                intermediate such as a copy negative or transparency. If the Reproduction \n                Number field above includes a reproduction number that starts with  \n                LC-DIG..., then there is a digital image that was made directly \n                from the original and is of sufficient resolution for most publication\n                purposes.\n            </li>\n        </p>\n        <li>\n            <strong>If there is information listed in the Reproduction Number field above:</strong>\n            You can use the reproduction number to purchase a copy from Duplication \n            Services.  It will be made from the source listed in the parentheses after  \n            the number. \n            <table width=\"75%\" border=\"1\" align=\"center\" cellpadding=\"1\" bordercolor=\"#993333\">\n                <tr>\n                    <td>\n                        <p>\n                            <strong>\n                                <center>\n                                    Expect\n                                    Delays in Service of Nitrate Negatives\n                                </center>\n                            </strong>\n                        </p>\n\t\t\t\t\t\t\n<p>\t\t\t\t\t\t\nReproductions of all types are available, but Duplication Services anticipates an \n8-10 week turnaround in completing orders, as all negatives must be reproduced at \ntheir off-site, cold storage facility.\n</p>\n<p>\nClues that an FSA/OWI/OEM image may be affected are:<br />\n<strong>Medium</strong> field says \"1 negative : nitrate\" OR <br />\n<strong>Reproduction Number</strong> field begins with: LC-USF33- \n</p>\n              \n                        <p>\n                            If either is the case, you may wish to consult\n                            with Prints and Photographs Division reference staff\n                            (202-707-6394). In certain instances, duplicate\n                            negatives are available for copying.\n                        </p>\n                    </td>\n                </tr>\n            </table>\n            <p>\n                If only black-and-white (&quot;b&w&quot;) sources are listed and you \n                desire a copy showing color or tint (assuming the original has any),  \n                you can generally purchase a quality copy of the original in color by \n                citing the Call Number listed above and including the catalog record \n                (&quot;About This Item&quot;) with your request.\n            </p>\n        </li>\n        <li>\n            <strong>If there is no information listed in the Reproduction Number field \n                above:</strong>\n            You can generally purchase a quality copy through \n            Duplication Services. Cite the Call Number listed above and include the catalog record (&quot;About This Item&quot;) with \n            your request.\n        </li>\n    </ol>\n</p>\n<p>\n    Price lists, contact information, and order forms are available on the<a href=\"//lcweb.loc.gov/preserv/pds/\">Duplication Services Web site</a>. \n</p>\n",
+  "resource": {
+    "caption": "digital file from original neg.",
+    "image": "https://tile.loc.gov/storage-services/service/pnp/fsa/8d25000/8d25900/8d25964_150px.jpg",
+    "segment_count": 1,
+    "url": "https://www.loc.gov/resource/fsa.8d25964/"
+  },
+  "resources": [
+    {
+      "caption": "digital file from original neg.",
+      "image": "https://tile.loc.gov/storage-services/service/pnp/fsa/8d25000/8d25900/8d25964_150px.jpg",
+      "segment_count": 1,
+      "url": "https://www.loc.gov/resource/fsa.8d25964/"
+    }
+  ],
+  "thesaurus_entry": null,
+  "timestamp": 1796498709698,
+  "type": "legacyzoom",
+  "unrestricted": true,
+  "views": {
+    "brief": "https://www.loc.gov/resource/fsa.8d25964/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/fsa.8d25964/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/fsa.8d25964/?fo=json&st=gallery",
+    "grid": "https://www.loc.gov/resource/fsa.8d25964/?fo=json&st=grid",
+    "image": "https://www.loc.gov/resource/fsa.8d25964/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/fsa.8d25964/?fo=json&st=list",
+    "pdf": "https://www.loc.gov/resource/fsa.8d25964/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/fsa.8d25964/?fo=json",
+    "slideshow": "https://www.loc.gov/resource/fsa.8d25964/?fo=json&st=slideshow",
+    "text": "https://www.loc.gov/resource/fsa.8d25964/?fo=json&st=text"
+  }
+}

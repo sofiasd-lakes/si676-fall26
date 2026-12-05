@@ -1,0 +1,1542 @@
+{
+  "articles_and_essays": [
+    {
+      "score": 8.226746,
+      "title": "School and Family Charts: Nurturing the Perceptive Faculties",
+      "url": "https://blogs.loc.gov/picturethis/2026/09/school-and-family-charts-nurturing-the-perceptive-faculties/"
+    }
+  ],
+  "cite_this": {
+    "apa": "Willson, M. &amp; Calkins, N. A. (1890) <cite>School and family charts, accompanied by a manual of object lessons and elementary instruction. No. XVIII. Zoological: class III. Reptiles, class IV fishes / by Marcius Willson and N.A. Calkins</cite>. , 1890. [New York: publisher not transcribed] [Photograph] Retrieved from the Library of Congress, https://www.loc.gov/item/2018694999/.",
+    "chicago": "Willson, Marcius, and Norman A Calkins. <cite>School and family charts, accompanied by a manual of object lessons and elementary instruction. No. XVIII. Zoological: class III. Reptiles, class IV fishes / by Marcius Willson and N.A. Calkins</cite>. , 1890. [New York: publisher not transcribed] Photograph. https://www.loc.gov/item/2018694999/.",
+    "mla": "Willson, Marcius, and Norman A Calkins. <cite>School and family charts, accompanied by a manual of object lessons and elementary instruction. No. XVIII. Zoological: class III. Reptiles, class IV fishes / by Marcius Willson and N.A. Calkins</cite>. [New York: publisher not transcribed] Photograph. Retrieved from the Library of Congress, &lt;www.loc.gov/item/2018694999/&gt;."
+  },
+  "item": {
+    "_version_": 1803198961531486208,
+    "access_advisory": "Served only by appointment because the material requires special handling. For more information, see: Materials Designated \"Served by Appointment Only,\" https://www.loc.gov/rr/print/info/617_apptonly.html",
+    "access_restricted": false,
+    "aka": [
+      "https://www.loc.gov/pictures/item/2018694999/",
+      "http://www.loc.gov/item/2018694999/",
+      "http://www.loc.gov/pictures/item/2018694999/",
+      "https://www.loc.gov/pictures/collection/pga/item/2018694999/",
+      "http://www.loc.gov/pictures/collection/pga/item/2018694999/",
+      "https://hdl.loc.gov/loc.pnp/ppmsca.44347",
+      "https://hdl.loc.gov/loc.pnp/ppmsca.44347",
+      "http://www.loc.gov/resource/ppmsca.44347/",
+      "http://lccn.loc.gov/2018694999"
+    ],
+    "call_number": "PAGA 7, no. 947 (E size) [P&P]",
+    "campaigns": [],
+    "contributor_names": [
+      "Willson, Marcius, 1813-1905.",
+      "Calkins, Norman A. (Norman Allison), 1822-1895."
+    ],
+    "contributors": [
+      {
+        "calkins, norman a. (norman allison)": "https://www.loc.gov/search/?fa=contributor:calkins,+norman+a.+%28norman+allison%29&fo=json"
+      },
+      {
+        "willson, marcius": "https://www.loc.gov/search/?fa=contributor:willson,+marcius&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created": "2024-06-25T06:06:47Z",
+    "created_published": [
+      "New York : [publisher not transcribed], 1890."
+    ],
+    "created_published_date": "1890.",
+    "date": "1890",
+    "dates": [
+      {
+        "1890": "https://www.loc.gov/search/?dates=1890/1890&fo=json"
+      }
+    ],
+    "description": [
+      "1 print : wood engraving with letterpress,  hand-colored ; sheet 92 x 122 cm. or less."
+    ],
+    "digital_id": [
+      "ppmsca 44347 https://hdl.loc.gov/loc.pnp/ppmsca.44347"
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2024-06-29T12:34:59.428Z",
+    "extract_urls": [
+      "http://www.loc.gov/pictures/collection/pga/item/2018694999/#pga",
+      "http://lccn.loc.gov/2018694999#catalog-split-09"
+    ],
+    "format": [
+      {
+        "photo, print, drawing": "https://www.loc.gov/search/?fa=original_format:photo,+print,+drawing&fo=json"
+      }
+    ],
+    "format_headings": [
+      "Prints."
+    ],
+    "genre": [
+      "Prints"
+    ],
+    "group": [
+      "pga",
+      "catalog-split-09",
+      "catalog",
+      "popular-graphic-arts",
+      "main-catalog-split-09"
+    ],
+    "hassegments": false,
+    "id": "http://www.loc.gov/item/2018694999/",
+    "image_url": [
+      "https://tile.loc.gov/storage-services/service/pnp/ppmsca/44300/44347_150px.jpg#h=150&w=106",
+      "https://tile.loc.gov/storage-services/service/pnp/ppmsca/44300/44347r.jpg#h=640&w=450",
+      "https://tile.loc.gov/storage-services/service/pnp/ppmsca/44300/44347v.jpg#h=1024&w=721"
+    ],
+    "index": 1,
+    "item": {
+      "access_advisory": "Served only by appointment because the material requires special handling. For more information, see: Materials Designated \"Served by Appointment Only,\" https://www.loc.gov/rr/print/info/617_apptonly.html",
+      "call_number": "PAGA 7, no. 947 (E size) [P&P]",
+      "contributor_names": [
+        "Calkins, Norman A. (Norman Allison), 1822-1895.,  "
+      ],
+      "contributors": [
+        "Willson, Marcius, 1813-1905",
+        "Calkins, Norman A. (Norman Allison), 1822-1895"
+      ],
+      "control_number": "2018694999",
+      "created": "2024-06-25T06:06:47Z",
+      "created_published": "New York : [publisher not transcribed], 1890.",
+      "created_published_date": "1890.",
+      "creators": [
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=name&q=Willson%2C%20Marcius%2C%201813-1905.&co=pga",
+          "role": "",
+          "title": "Willson, Marcius, 1813-1905."
+        },
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=name&q=Calkins%2C%20Norman%20A.%20%28Norman%20Allison%29%2C%201822-1895.&co=pga",
+          "role": "",
+          "title": "Calkins, Norman A. (Norman Allison), 1822-1895."
+        }
+      ],
+      "date": "1890.",
+      "digital_id": [
+        "ppmsca 44347 https://hdl.loc.gov/loc.pnp/ppmsca.44347"
+      ],
+      "display_offsite": true,
+      "format": [
+        "still image"
+      ],
+      "formats": [
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=format&q=Prints.&co=pga",
+          "title": "Prints."
+        }
+      ],
+      "genre": [
+        "Prints"
+      ],
+      "id": "2018694999",
+      "language": [
+        "eng"
+      ],
+      "link": "https://www.loc.gov/pictures/item/2018694999/",
+      "marc": "https://www.loc.gov/pictures/item/2018694999/marc/",
+      "medium": [
+        "1 print : wood engraving with letterpress,  hand-colored ; sheet 92 x 122 cm. or less."
+      ],
+      "medium_brief": "1 print :",
+      "mediums": [
+        "1 print : wood engraving with letterpress,  hand-colored ; sheet 92 x 122 cm. or less."
+      ],
+      "modified": "2024-06-25T06:06:48Z",
+      "notes": [
+        "11433 U.S. Copyright Office.",
+        "General information about the Popular and Applied Graphic Art print materials is available at: https://hdl.loc.gov/loc.pnp/pp.pga",
+        "Title information compiled by Junior Fellows, 2005-2017.",
+        "Willson, Marcius, copyright claimant.",
+        "Calkins, N. A., copyright claimant.",
+        "Harper & Brothers, publisher.",
+        "Category designation on original folder: Charts.",
+        "Product advertised: Chart."
+      ],
+      "other_control_numbers": [
+        "21002309"
+      ],
+      "part_of": "Popular and applied graphic art print filing series (Library of Congress)",
+      "raw_collections": [
+        "diof",
+        "pga",
+        "pp"
+      ],
+      "repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA https://hdl.loc.gov/loc.pnp/pp.print",
+      "reproduction_number": "LC-DIG-ppmsca-44347 (digital file from original item)",
+      "resource_links": [
+        "https://hdl.loc.gov/loc.pnp/ppmsca.44347"
+      ],
+      "restriction": "Served only by appointment because the material requires special handling. For more information, see: Materials Designated \"Served by Appointment Only,\" https://www.loc.gov/rr/print/info/617_apptonly.html",
+      "rights_advisory": "No known restrictions on publication. For information see: \"Popular Graphic Arts,\" https://hdl.loc.gov/loc.pnp/res.248.pga",
+      "rights_information": "No known restrictions on publication. For information see: \"Popular Graphic Arts,\" https://hdl.loc.gov/loc.pnp/res.248.pga",
+      "service_low": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/44300/44347_150px.jpg",
+      "service_medium": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/44300/44347r.jpg",
+      "sort_date": "1890",
+      "source_collection": [
+        "Popular and applied graphic art print filing series (Library of Congress)"
+      ],
+      "source_created": "2019-02-14T00:00:00Z",
+      "source_modified": "2024-06-19T10:27:07Z",
+      "stmt_of_responsibility": "by Marcius Willson and N.A. Calkins.",
+      "subject_headings": [
+        "Reptiles",
+        "Fish",
+        "education"
+      ],
+      "subjects": [
+        "Reptiles",
+        "Fish",
+        "Education"
+      ],
+      "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/44300/44347_150px.jpg",
+      "title": "School and family charts, accompanied by a manual of object lessons and elementary instruction. No. XVIII. Zoological: class III. Reptiles, class IV fishes"
+    },
+    "language": [
+      "english"
+    ],
+    "languages": [
+      {
+        "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "2018694999",
+    "link": "https://www.loc.gov/pictures/item/2018694999/",
+    "marc": "https://www.loc.gov/pictures/item/2018694999/marc/",
+    "medium": [
+      "1 print : wood engraving with letterpress,  hand-colored ; sheet 92 x 122 cm. or less."
+    ],
+    "medium_brief": "1 print :",
+    "mime_type": [
+      "image/gif",
+      "image/jpg",
+      "image/tif"
+    ],
+    "modified": "2024-06-25T06:06:48Z",
+    "notes": [
+      "11433 U.S. Copyright Office.",
+      "General information about the Popular and Applied Graphic Art print materials is available at: https://hdl.loc.gov/loc.pnp/pp.pga",
+      "Title information compiled by Junior Fellows, 2005-2017.",
+      "Willson, Marcius, copyright claimant.",
+      "Calkins, N. A., copyright claimant.",
+      "Harper & Brothers, publisher.",
+      "Category designation on original folder: Charts.",
+      "Product advertised: Chart."
+    ],
+    "number": [
+      "2024-06-19t10:27:07",
+      "sheet",
+      "http://www.loc.gov/item/21002309",
+      "2018694999"
+    ],
+    "number_carrier_type": [
+      "sheet"
+    ],
+    "number_former_id": [
+      "http://www.loc.gov/item/21002309"
+    ],
+    "number_lccn": [
+      "2018694999"
+    ],
+    "number_source_modified": [
+      "2024-06-19t10:27:07"
+    ],
+    "online_format": [
+      "image"
+    ],
+    "original_format": [
+      "photo, print, drawing"
+    ],
+    "other_control_numbers": [
+      "21002309"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/2018694999/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/2018694999/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/2018694999/dc"
+      }
+    ],
+    "partof": [
+      {
+        "count": 18943,
+        "title": "popular graphic arts",
+        "url": "https://www.loc.gov/collections/popular-graphic-arts/?fo=json"
+      },
+      {
+        "count": 1163601,
+        "title": "prints and photographs division",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+and+photographs+division&fo=json"
+      },
+      {
+        "count": 1902686,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "raw_collections": [
+      "diof",
+      "pga",
+      "pp"
+    ],
+    "related": {
+      "neighbors": "https://www.loc.gov/pictures/related/?&co=pga&pk=2018694999&st=gallery&sb=call_number#focus"
+    },
+    "repository": [
+      "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA https://hdl.loc.gov/loc.pnp/pp.print"
+    ],
+    "reproduction_number": "LC-DIG-ppmsca-44347 (digital file from original item)",
+    "reproductions": [],
+    "resource_links": [
+      "https://hdl.loc.gov/loc.pnp/ppmsca.44347"
+    ],
+    "resources": [
+      {
+        "caption": "digital file from original item",
+        "files": 1,
+        "image": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/44300/44347_150px.jpg",
+        "url": "https://www.loc.gov/resource/ppmsca.44347/"
+      }
+    ],
+    "restriction": "Served only by appointment because the material requires special handling. For more information, see: Materials Designated \"Served by Appointment Only,\" https://www.loc.gov/rr/print/info/617_apptonly.html",
+    "rights": [
+      "<p>The Library of Congress does not&nbsp;own rights to material  in its collections. Therefore, it does not license or charge permission fees  for use of such material and cannot grant or deny permission to publish or  otherwise distribute the material. </p>\n<p>Ultimately, it is the researcher's obligation to assess copyright or other use restrictions and  obtain permission from third parties when necessary before publishing or  otherwise distributing materials found in the Library's collections. </p>\n<p>For information about reproducing,  publishing, and citing material from this collection, as well as access to the  original items, see: <a href=\"https://www.loc.gov/rr/print/res/248_pga.html\">Popular Graphic Arts Collection - Rights and Restrictions Information</a> </p>\n\n"
+    ],
+    "rights_advisory": "No known restrictions on publication. For information see: \"Popular Graphic Arts,\" https://hdl.loc.gov/loc.pnp/res.248.pga",
+    "rights_information": "No known restrictions on publication. For information see: \"Popular Graphic Arts,\" https://hdl.loc.gov/loc.pnp/res.248.pga",
+    "score": 18.89556,
+    "shard": "00",
+    "shelf_id": "PAGA 7, no. 947 (E size) [P&P]",
+    "site": [
+      "pictures",
+      "catalog"
+    ],
+    "sort_date": "1890",
+    "source_collection": "Popular and applied graphic art print filing series (Library of Congress)",
+    "source_created": "2019-02-14T00:00:00Z",
+    "source_modified": "2000-01-01T12:00:00Z",
+    "stmt_of_responsibility": "by Marcius Willson and N.A. Calkins.",
+    "subject": [
+      "education",
+      "reptiles",
+      "prints",
+      "fish"
+    ],
+    "subject_headings": [
+      "Reptiles",
+      "Fish",
+      "Education"
+    ],
+    "subjects": [
+      {
+        "education": "https://www.loc.gov/search/?fa=subject:education&fo=json"
+      },
+      {
+        "fish": "https://www.loc.gov/search/?fa=subject:fish&fo=json"
+      },
+      {
+        "prints": "https://www.loc.gov/search/?fa=subject:prints&fo=json"
+      },
+      {
+        "reptiles": "https://www.loc.gov/search/?fa=subject:reptiles&fo=json"
+      }
+    ],
+    "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/44300/44347_150px.jpg",
+    "timestamp": "2024-06-29T12:35:36.948Z",
+    "title": "School and family charts, accompanied by a manual of object lessons and elementary instruction. No. XVIII. Zoological: class III. Reptiles, class IV fishes / by Marcius Willson and N.A. Calkins.",
+    "type": [
+      "still image"
+    ],
+    "unrestricted": true,
+    "url": "https://www.loc.gov/item/2018694999/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2018695002/",
+        "http://www.loc.gov/item/2018695002/",
+        "http://www.loc.gov/pictures/item/2018695002/",
+        "https://www.loc.gov/pictures/collection/pga/item/2018695002/",
+        "http://www.loc.gov/pictures/collection/pga/item/2018695002/",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.44350",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.44350",
+        "http://www.loc.gov/resource/ppmsca.44350/",
+        "http://lccn.loc.gov/2018695002"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "willson, marcius",
+        "calkins, norman a. (norman allison)"
+      ],
+      "date": "1890",
+      "dates": [
+        "1890"
+      ],
+      "description": [
+        "1 print : wood engraving with letterpress,  hand-colored ; sheet 84.2 x 58 cm"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-02-01T13:34:30.434Z",
+      "group": [
+        "pga",
+        "catalog-split-01",
+        "catalog",
+        "popular-graphic-arts",
+        "main-catalog-split-01"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2018695002/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/44300/44350_150px.jpg#h=150&w=105",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/44300/44350r.jpg#h=640&w=450",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/44300/44350v.jpg#h=1024&w=719"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2018695002",
+        "sheet",
+        "2025-01-27t14:13:34",
+        "http://www.loc.gov/item/21002312"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "prints and photographs division",
+        "popular graphic arts",
+        "catalog"
+      ],
+      "score": 28.430271,
+      "shelf_id": "PAGA 7, no. 950 (E size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "education",
+        "animals",
+        "charts",
+        "prints"
+      ],
+      "timestamp": "2025-02-01T13:35:05.295Z",
+      "title": "School and family charts, accompanied by a manual of object lessons and elementary instruction. No. XV. Zoological: economical uses of animals",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2018695002/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2018695015/",
+        "http://www.loc.gov/item/2018695015/",
+        "http://www.loc.gov/pictures/item/2018695015/",
+        "https://www.loc.gov/pictures/collection/pga/item/2018695015/",
+        "http://www.loc.gov/pictures/collection/pga/item/2018695015/",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.44363",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.44363",
+        "http://www.loc.gov/resource/ppmsca.44363/",
+        "http://lccn.loc.gov/2018695015"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "willson, marcius",
+        "calkins, norman a. (norman allison)"
+      ],
+      "date": "1890",
+      "dates": [
+        "1890"
+      ],
+      "description": [
+        "1 print : wood engraving with letterpress,  hand-colored ; sheet 84.4 x 58.7 cm"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-02-01T13:34:30.434Z",
+      "group": [
+        "pga",
+        "catalog-split-05",
+        "catalog",
+        "popular-graphic-arts",
+        "main-catalog-split-05"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2018695015/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/44300/44363_150px.jpg#h=150&w=106",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/44300/44363r.jpg#h=640&w=453",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/44300/44363v.jpg#h=1024&w=725"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "sheet",
+        "2018695015",
+        "2025-01-27t14:17:18",
+        "http://www.loc.gov/item/21002325"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "prints and photographs division",
+        "popular graphic arts",
+        "catalog"
+      ],
+      "score": 28.430271,
+      "shelf_id": "PAGA 7, no. 963 (E size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "education",
+        "charts",
+        "prints",
+        "geometric shapes"
+      ],
+      "timestamp": "2025-02-01T13:35:05.295Z",
+      "title": "School and family charts, accompanied by a manual of object lessons and elementary instruction. No. XII. Forms and solids",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2018695015/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2018694995/",
+        "http://www.loc.gov/item/2018694995/",
+        "http://www.loc.gov/pictures/item/2018694995/",
+        "https://www.loc.gov/pictures/collection/pga/item/2018694995/",
+        "http://www.loc.gov/pictures/collection/pga/item/2018694995/",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.44343",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.44343",
+        "http://www.loc.gov/resource/ppmsca.44343/",
+        "http://lccn.loc.gov/2018694995"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "willson, marcius",
+        "calkins, norman a. (norman allison)"
+      ],
+      "date": "1890",
+      "dates": [
+        "1890"
+      ],
+      "description": [
+        "1 print : wood engraving with letterpress,  hand-colored ; sheet 92 x 122 cm. or less."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2024-06-29T12:34:59.428Z",
+      "group": [
+        "pga",
+        "catalog-split-05",
+        "catalog",
+        "popular-graphic-arts",
+        "main-catalog-split-05"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2018694995/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/44300/44343_150px.jpg#h=150&w=107",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/44300/44343r.jpg#h=640&w=458",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/44300/44343v.jpg#h=1024&w=732"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "sheet",
+        "2018694995",
+        "http://www.loc.gov/item/21002305",
+        "2024-06-19t10:45:22"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "prints and photographs division",
+        "popular graphic arts",
+        "catalog"
+      ],
+      "score": 28.430271,
+      "shelf_id": "PAGA 7, no. 943 (E size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "education",
+        "prints",
+        "food"
+      ],
+      "timestamp": "2024-06-29T12:35:36.948Z",
+      "title": "School and family charts, accompanied by a manual of object lessons and elementary instruction. No. XXI. Botany: economical uses of plants",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2018694995/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2018694996/",
+        "http://www.loc.gov/item/2018694996/",
+        "http://www.loc.gov/pictures/item/2018694996/",
+        "https://www.loc.gov/pictures/collection/pga/item/2018694996/",
+        "http://www.loc.gov/pictures/collection/pga/item/2018694996/",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.44344",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.44344",
+        "http://www.loc.gov/resource/ppmsca.44344/",
+        "http://lccn.loc.gov/2018694996"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "willson, marcius",
+        "calkins, norman a. (norman allison)"
+      ],
+      "date": "1890",
+      "dates": [
+        "1890"
+      ],
+      "description": [
+        "1 print : wood engraving with letterpress,  hand-colored ; sheet 92 x 122 cm. or less."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2024-06-29T12:34:59.428Z",
+      "group": [
+        "pga",
+        "catalog-split-06",
+        "catalog",
+        "popular-graphic-arts",
+        "main-catalog-split-06"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2018694996/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/44300/44344_150px.jpg#h=150&w=105",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/44300/44344r.jpg#h=640&w=450",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/44300/44344v.jpg#h=1024&w=720"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "sheet",
+        "2018694996",
+        "http://www.loc.gov/item/21002306",
+        "2024-06-19t10:26:03"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "prints and photographs division",
+        "popular graphic arts",
+        "catalog"
+      ],
+      "score": 28.430271,
+      "shelf_id": "PAGA 7, no. 944 (E size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "farm produce",
+        "education",
+        "prints"
+      ],
+      "timestamp": "2024-06-29T12:35:36.948Z",
+      "title": "School and family charts, accompanied by a manual of object lessons and elementary instruction. No. XXII. Botanical: economical uses of plants-continued",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2018694996/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2018694997/",
+        "http://www.loc.gov/item/2018694997/",
+        "http://www.loc.gov/pictures/item/2018694997/",
+        "https://www.loc.gov/pictures/collection/pga/item/2018694997/",
+        "http://www.loc.gov/pictures/collection/pga/item/2018694997/",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.44345",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.44345",
+        "http://www.loc.gov/resource/ppmsca.44345/",
+        "http://lccn.loc.gov/2018694997"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "willson, marcius",
+        "calkins, norman a. (norman allison)"
+      ],
+      "date": "1890",
+      "dates": [
+        "1890"
+      ],
+      "description": [
+        "1 print : wood engraving with letterpress,  hand-colored ; sheet 92 x 122 cm. or less."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2024-06-29T12:34:59.428Z",
+      "group": [
+        "pga",
+        "catalog-split-07",
+        "catalog",
+        "popular-graphic-arts",
+        "main-catalog-split-07"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2018694997/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/44300/44345_150px.jpg#h=150&w=107",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/44300/44345r.jpg#h=640&w=456",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/44300/44345v.jpg#h=1024&w=730"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2024-06-19t10:43:55",
+        "sheet",
+        "2018694997",
+        "http://www.loc.gov/item/21002307"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "prints and photographs division",
+        "popular graphic arts",
+        "catalog"
+      ],
+      "score": 28.430271,
+      "shelf_id": "PAGA 7, no. 945 (E size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "education",
+        "prints"
+      ],
+      "timestamp": "2024-06-29T12:35:36.948Z",
+      "title": "School and family charts, accompanied by a manual of object lessons and elementary instruction. No. I. Elementary: familiar objects represented by words and pictures",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2018694997/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2018694998/",
+        "http://www.loc.gov/item/2018694998/",
+        "http://www.loc.gov/pictures/item/2018694998/",
+        "https://www.loc.gov/pictures/collection/pga/item/2018694998/",
+        "http://www.loc.gov/pictures/collection/pga/item/2018694998/",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.44346",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.44346",
+        "http://www.loc.gov/resource/ppmsca.44346/",
+        "http://lccn.loc.gov/2018694998"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "willson, marcius",
+        "calkins, norman a. (norman allison)"
+      ],
+      "date": "1890",
+      "dates": [
+        "1890"
+      ],
+      "description": [
+        "1 print : wood engraving with letterpress,  hand-colored ; sheet 92 x 122 cm. or less."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2024-06-29T12:34:59.428Z",
+      "group": [
+        "pga",
+        "catalog-split-08",
+        "catalog",
+        "popular-graphic-arts",
+        "main-catalog-split-08"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2018694998/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/44300/44346_150px.jpg#h=150&w=106",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/44300/44346r.jpg#h=640&w=453",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/44300/44346v.jpg#h=1024&w=724"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "sheet",
+        "http://www.loc.gov/item/21002308",
+        "2018694998",
+        "2024-06-19t10:43:09"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "prints and photographs division",
+        "popular graphic arts",
+        "catalog"
+      ],
+      "score": 28.430271,
+      "shelf_id": "PAGA 7, no. 946 (E size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "education",
+        "prints"
+      ],
+      "timestamp": "2024-06-29T12:35:36.948Z",
+      "title": "School and family charts, accompanied by a manual of object lessons and elementary instruction. No. II. Reading: first lessons",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2018694998/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "pga",
+      "catalog-split-09",
+      "catalog",
+      "popular-graphic-arts",
+      "main-catalog-split-09",
+      "catalog-split-01",
+      "main-catalog-split-01",
+      "catalog-split-05",
+      "main-catalog-split-05",
+      "catalog-split-06",
+      "main-catalog-split-06",
+      "catalog-split-07",
+      "main-catalog-split-07",
+      "catalog-split-08",
+      "main-catalog-split-08",
+      "gdc/webcasts",
+      "catalog-split-13",
+      "cataloged-event-videos",
+      "main-catalog-split-13",
+      "catalog-split-14",
+      "main-catalog-split-14",
+      "paprika-iabooks",
+      "catalog-split-12",
+      "main-catalog-split-12",
+      "catalog-split-10",
+      "main-catalog-split-10",
+      "cms",
+      "managed-content",
+      "catalog-split-15",
+      "main-catalog-split-15"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "ppmsca.44347",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 3.397799491882324,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/ppmsca.44347/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/ppmsca.44347/?fo=json",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": null,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1796498698.2069237,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": 0,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 215896680,
+      "url": "https://tile.loc.gov/storage-services/master/pnp/ppmsca/44300/44347u.tif",
+      "width": 0
+    },
+    {
+      "height": 150,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 32924,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/44300/44347_150px.jpg",
+      "width": 106
+    },
+    {
+      "height": 640,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 98092,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/44300/44347r.jpg",
+      "width": 450
+    },
+    {
+      "height": 1024,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 458151,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/44300/44347v.jpg",
+      "width": 721
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": null,
+    "previous": null,
+    "total": 1
+  },
+  "related": {
+    "group_record": null,
+    "lot_link": null,
+    "neighbors": "https://www.loc.gov/pictures/related/?&co=pga&pk=2018694999&st=gallery&sb=call_number#focus",
+    "survey_link": null
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2021689791",
+        "http://www.loc.gov/item/2021689791/",
+        "https://hdl.loc.gov/loc.gdc/gdcwebcasts.150523osi1100",
+        "http://www.loc.gov/resource/gdcwebcasts.150523osi1100/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "library of congress"
+      ],
+      "date": "2015",
+      "dates": [
+        "2015"
+      ],
+      "description": [
+        "Some of the most powerful primary sources in the collections of the Library of Congress are visual images. Learn about the millions of photographs that are available on the Library's website."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-04-28T19:52:16.963Z",
+      "group": [
+        "gdc/webcasts",
+        "catalog-split-13",
+        "catalog",
+        "cataloged-event-videos",
+        "main-catalog-split-13"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2021689791/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gdc/gdcwebcasts/15/05/23/os/i1/10/0/150523osi1100/150523osi1100_94.0_thumb.jpg"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "video/mp4",
+        "image/jpeg",
+        "application/xml"
+      ],
+      "number": [
+        "http://www.loc.gov/item/webcast-7033",
+        "online resource",
+        "2022-11-09t14:48:05",
+        "2021689791"
+      ],
+      "online_format": [
+        "video",
+        "image",
+        "online text"
+      ],
+      "original_format": [
+        "film, video"
+      ],
+      "partof": [
+        "topics for teachers",
+        "catalog",
+        "event videos",
+        "professional development - awareness",
+        "general collections"
+      ],
+      "score": 10.211085,
+      "shelf_id": "http://lccn.loc.gov/2021689791",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "teaching",
+        "prints",
+        "photographs",
+        "research",
+        "primary resources",
+        "education"
+      ],
+      "timestamp": "2025-05-09T16:12:50.839Z",
+      "title": "Teacher Resource: The Power of Images",
+      "type": [
+        "moving image"
+      ],
+      "url": "https://www.loc.gov/item/2021689791/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2021689792",
+        "http://www.loc.gov/item/2021689792/",
+        "https://hdl.loc.gov/loc.gdc/gdcwebcasts.150523osi1300",
+        "http://www.loc.gov/resource/gdcwebcasts.150523osi1300/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "library of congress"
+      ],
+      "date": "2015",
+      "dates": [
+        "2015"
+      ],
+      "description": [
+        "This short film will show you shortcuts on how to access photographs from the Library of Congress including how to find, view and save."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-04-28T19:52:16.963Z",
+      "group": [
+        "gdc/webcasts",
+        "catalog-split-14",
+        "catalog",
+        "cataloged-event-videos",
+        "main-catalog-split-14"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2021689792/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gdc/gdcwebcasts/15/05/23/os/i1/30/0/150523osi1300/150523osi1300_80.0_thumb.jpg"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "video/mp4",
+        "image/jpeg",
+        "application/xml"
+      ],
+      "number": [
+        "http://www.loc.gov/item/webcast-7032",
+        "online resource",
+        "2022-11-09t14:48:05",
+        "2021689792"
+      ],
+      "online_format": [
+        "video",
+        "image",
+        "online text"
+      ],
+      "original_format": [
+        "film, video"
+      ],
+      "partof": [
+        "topics for teachers",
+        "catalog",
+        "event videos",
+        "professional development - awareness",
+        "general collections"
+      ],
+      "score": 10.211085,
+      "shelf_id": "http://lccn.loc.gov/2021689792",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "teaching",
+        "prints",
+        "photographs",
+        "research",
+        "primary resources",
+        "education"
+      ],
+      "timestamp": "2025-05-09T16:12:50.839Z",
+      "title": "Teacher Resource: Working with Photos & Prints",
+      "type": [
+        "moving image"
+      ],
+      "url": "https://www.loc.gov/item/2021689792/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/f12000111",
+        "http://www.loc.gov/item/f12000111/",
+        "http://www.loc.gov/resource/gdcmassbookdig.artificialpropag00seag/",
+        "https://hdl.loc.gov/loc.gdc/scd0001.00028661897",
+        "http://www.loc.gov/resource/scd0001.00028661897/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "seagle, george a."
+      ],
+      "date": "1896",
+      "dates": [
+        "1896"
+      ],
+      "description": [
+        "Also available in digital form."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-07-18T06:39:16.099Z",
+      "group": [
+        "paprika-iabooks",
+        "catalog-split-12",
+        "catalog",
+        "main-catalog-split-12"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/f12000111/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:artificialpropag00seag:artificialpropag00seag_0003/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:artificialpropag00seag:artificialpropag00seag_0003/full/pct:12.5/0/default.jpg#h=409&w=273",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:artificialpropag00seag:artificialpropag00seag_0003/full/pct:25.0/0/default.jpg#h=819&w=547",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:artificialpropag00seag:artificialpropag00seag_0003/full/pct:50.0/0/default.jpg#h=1639&w=1094",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:artificialpropag00seag:artificialpropag00seag_0003/full/pct:100.0/0/default.jpg#h=3278&w=2188"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "text/plain",
+        "application/json",
+        "application/pdf"
+      ],
+      "number": [
+        "f12000111",
+        "2019-01-25t10:00:58"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "general collections",
+        "catalog",
+        "selected digitized books"
+      ],
+      "score": 8.481286,
+      "shelf_id": "https://repo.loc.gov/access/public/gdcmassbookdig/artificialpropag00seag/.resource.json",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "culture",
+        "rainbow trout",
+        "fish"
+      ],
+      "timestamp": "2025-07-18T08:50:47.852Z",
+      "title": "The artificial propagation of the rainbow trout.",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/f12000111/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/12017375",
+        "http://www.loc.gov/item/12017375/",
+        "http://www.loc.gov/resource/gdcmassbookdig.fishculturecompa00roos/",
+        "https://hdl.loc.gov/loc.gdc/scd0001.00028603186",
+        "http://www.loc.gov/resource/scd0001.00028603186/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "congressional speech collection (library of congress)",
+        "roosevelt, robert barnwell"
+      ],
+      "date": "1872",
+      "dates": [
+        "1872"
+      ],
+      "description": [
+        "Also available in digital form. LAC tnb 2023-03-22 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-07-24T06:34:17.542Z",
+      "group": [
+        "paprika-iabooks",
+        "catalog-split-10",
+        "catalog",
+        "main-catalog-split-10"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/12017375/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:fishculturecompa00roos:fishculturecompa00roos_0003/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:fishculturecompa00roos:fishculturecompa00roos_0003/full/pct:12.5/0/default.jpg#h=432&w=269",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:fishculturecompa00roos:fishculturecompa00roos_0003/full/pct:25.0/0/default.jpg#h=864&w=539",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:fishculturecompa00roos:fishculturecompa00roos_0003/full/pct:50.0/0/default.jpg#h=1728&w=1078",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:fishculturecompa00roos:fishculturecompa00roos_0003/full/pct:100.0/0/default.jpg#h=3457&w=2157"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "text/plain",
+        "application/json",
+        "application/pdf"
+      ],
+      "number": [
+        "12017375",
+        "2023-03-22t19:28:50"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "general collections",
+        "catalog",
+        "selected digitized books"
+      ],
+      "score": 8.481286,
+      "shelf_id": "https://repo.loc.gov/access/public/gdcmassbookdig/fishculturecompa00roos/.resource.json",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "fish culture",
+        "fish"
+      ],
+      "timestamp": "2025-07-24T09:08:30.088Z",
+      "title": "Fish culture compared in importance with agriculture. Speech...May 13, 1872",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/12017375/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/collections/popular-graphic-arts/about-this-collection/rights-and-access/"
+      ],
+      "campaigns": [],
+      "description": [
+        "The Library of Congress does not own rights to material in its collections. Therefore, it does not license or charge permission fees for use of such material and cannot grant or deny permission to publish or otherwise distribute the material."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-05T07:14:29.595Z",
+      "group": [
+        "cms",
+        "managed-content"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/collections/popular-graphic-arts/about-this-collection/rights-and-access/",
+      "image_url": [
+        "https://www.loc.gov/static/collections/popular-graphic-arts/500_500.jpg"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/jpg"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "web page"
+      ],
+      "partof": [
+        "popular graphic arts"
+      ],
+      "score": 8.148632,
+      "shelf_id": "~/collections/popular-graphic-arts/about-this-collection/rights-and-access/",
+      "site": [
+        "cms"
+      ],
+      "timestamp": "2026-12-05T08:59:52.657Z",
+      "title": "Rights and Access | About this Collection | Popular Graphic Arts | Digital Collections",
+      "type": [
+        "web page"
+      ],
+      "url": "https://www.loc.gov/collections/popular-graphic-arts/about-this-collection/rights-and-access/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2021689102",
+        "http://www.loc.gov/item/2021689102/",
+        "https://hdl.loc.gov/loc.gdc/gdcwebcasts.130501pnp1200",
+        "http://www.loc.gov/resource/gdcwebcasts.130501pnp1200/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "library of congress",
+        "library of congress. prints and photographs division"
+      ],
+      "date": "2013",
+      "dates": [
+        "2013"
+      ],
+      "description": [
+        "An examination of comic drawings about French Salon paintings created by the famous photographer Nadar (a.k.a. Felix Tournachon, 1820-1910)."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-04-28T19:52:12.217Z",
+      "group": [
+        "gdc/webcasts",
+        "catalog-split-15",
+        "catalog",
+        "cataloged-event-videos",
+        "main-catalog-split-15"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2021689102/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gdc/gdcwebcasts/13/05/01/pn/p1/20/0/130501pnp1200/130501pnp1200_704.0_thumb.jpg"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "video/mp4",
+        "image/jpeg",
+        "application/xml"
+      ],
+      "number": [
+        "2021689102",
+        "online resource",
+        "2022-11-09t14:44:01",
+        "http://www.loc.gov/item/webcast-6197"
+      ],
+      "online_format": [
+        "video",
+        "image",
+        "online text"
+      ],
+      "original_format": [
+        "film, video"
+      ],
+      "partof": [
+        "event videos",
+        "general collections",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 7.9229145,
+      "shelf_id": "http://lccn.loc.gov/2021689102",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "culture, performing arts",
+        "education",
+        "literature"
+      ],
+      "timestamp": "2025-05-09T16:04:08.846Z",
+      "title": "How to View an Exhibition from a Hot Air Balloon: Nadar at the Paris Salon",
+      "type": [
+        "moving image"
+      ],
+      "url": "https://www.loc.gov/item/2021689102/"
+    }
+  ],
+  "reproductions": "<p>If an image is displaying, you can download it yourself. (Some images \ndisplay only as thumbnails outside the Library of Congress because of rights \nconsiderations, but you have access to larger size images on site.)\n</p>\n\n<p>  \nAlternatively, you can purchase copies of various types through Library \nof Congress Duplication Services</a>.\n</p>\n\n<p> \n<ol>\n<p>\n<li><strong>If a digital image is displaying:</strong> The qualities of the digital image \npartially depend on whether it was made from the original or an \nintermediate such as a copy negative or transparency. If the Reproduction \nNumber field above includes a reproduction number that starts with \nLC-DIG..., then there is a digital image that was made directly \nfrom the original and is of sufficient resolution for most publication\n purposes.\n</li> \n</p>\n\n<li><strong>If there is information listed in the Reproduction Number field above:</strong> \nYou can use the reproduction number to purchase a copy from Duplication \nServices.  It will be made from the source listed in the parentheses after\n the number.  \n<p> \nIf only black-and-white (&quot;b&w&quot;) sources are listed and you \n desire a copy showing color or tint (assuming the original has any), \n you can generally purchase a quality copy of the original in color by \n citing the Call Number listed above and including the catalog record \n (&quot;About This Item&quot;) with your request.\n </p>\n</li>\n\n<li><strong>If there is no information listed in the Reproduction Number field \nabove:</strong> You can generally purchase a quality copy through \nDuplication Services. Cite the Call Number listed above and include the catalog record (&quot;About This Item&quot;) with \n your request.\n</li>\n</ol>\n</p>\n\n<p> \nPrice lists, contact information, and order forms are available on the\n <a href=\"https://www.loc.gov/duplicationservices/\">Duplication Services Web site</a>.  \n</p>\n\n\n\n",
+  "resource": {
+    "caption": "digital file from original item",
+    "image": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/44300/44347_150px.jpg",
+    "segment_count": 1,
+    "url": "https://www.loc.gov/resource/ppmsca.44347/"
+  },
+  "resources": [
+    {
+      "caption": "digital file from original item",
+      "image": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/44300/44347_150px.jpg",
+      "segment_count": 1,
+      "url": "https://www.loc.gov/resource/ppmsca.44347/"
+    }
+  ],
+  "thesaurus_entry": null,
+  "timestamp": 1796498701605,
+  "type": "legacyzoom",
+  "unrestricted": true,
+  "views": {
+    "brief": "https://www.loc.gov/resource/ppmsca.44347/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/ppmsca.44347/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/ppmsca.44347/?fo=json&st=gallery",
+    "grid": "https://www.loc.gov/resource/ppmsca.44347/?fo=json&st=grid",
+    "image": "https://www.loc.gov/resource/ppmsca.44347/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/ppmsca.44347/?fo=json&st=list",
+    "pdf": "https://www.loc.gov/resource/ppmsca.44347/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/ppmsca.44347/?fo=json",
+    "slideshow": "https://www.loc.gov/resource/ppmsca.44347/?fo=json&st=slideshow",
+    "text": "https://www.loc.gov/resource/ppmsca.44347/?fo=json&st=text"
+  }
+}

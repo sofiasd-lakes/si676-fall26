@@ -1,0 +1,1912 @@
+{
+  "articles_and_essays": null,
+  "cite_this": {
+    "apa": "(1936) <cite>Keep Your Fire Escapes Clear</cite>. New York, 1936. [New York: Federal Art Project, or 1937] [Photograph] Retrieved from the Library of Congress, https://www.loc.gov/item/98516613/.",
+    "chicago": "<cite>Keep Your Fire Escapes Clear</cite>. New York, 1936. [New York: Federal Art Project, or 1937] Photograph. https://www.loc.gov/item/98516613/.",
+    "mla": "<cite>Keep Your Fire Escapes Clear</cite>. [New York: Federal Art Project, or 1937] Photograph. Retrieved from the Library of Congress, &lt;www.loc.gov/item/98516613/&gt;."
+  },
+  "item": {
+    "_version_": 1754109055725469696,
+    "access_restricted": false,
+    "aka": [
+      "http://www.loc.gov/pictures/collection/wpapos/item/98516613/",
+      "https://hdl.loc.gov/loc.pnp/cph.3b48840",
+      "http://www.loc.gov/item/98516613/",
+      "http://www.loc.gov/pictures/item/98516613/",
+      "https://hdl.loc.gov/loc.pnp/ds.05007",
+      "http://www.loc.gov/resource/ds.05007/",
+      "http://www.loc.gov/resource/cph.3b48840/",
+      "http://lccn.loc.gov/98516613"
+    ],
+    "call_number": "POS - WPA - NY .M85, no. 1 (B size) [P&P]",
+    "campaigns": [],
+    "control_number": "",
+    "created": "2016-04-20 04:14:40",
+    "created_published": [
+      "[New York : Federal Art Project, 1936 or 1937]"
+    ],
+    "created_published_date": "1936 or 1937]",
+    "date": "1936-01-01",
+    "description": [
+      "1 print on board (poster) : silkscreen, color. | Poster for the Tenement House Department of the City of New York advising that tenement house residents keep their fire escapes free of obstructions."
+    ],
+    "digital_id": [
+      "ds 05007 //hdl.loc.gov/loc.pnp/ds.05007",
+      "cph 3b48840 //hdl.loc.gov/loc.pnp/cph.3b48840"
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2021-09-01T23:01:17.281Z",
+    "extract_urls": [
+      "http://www.loc.gov/pictures/collection/wpapos/item/98516613/#wpapos",
+      "http://lccn.loc.gov/98516613#catalog-split-07"
+    ],
+    "format": [
+      {
+        "photo, print, drawing": "https://www.loc.gov/search/?fa=original_format:photo,+print,+drawing&fo=json"
+      }
+    ],
+    "format_headings": [
+      "Posters--1930-1940.",
+      "Screen prints--Color--1930-1940."
+    ],
+    "genre": [
+      "Posters--1930-1940",
+      "Screen prints--Color--1930-1940"
+    ],
+    "group": [
+      "wpapos",
+      "catalog-split-07",
+      "catalog",
+      "wpa-posters",
+      "main-catalog-split-07",
+      "main-catalog"
+    ],
+    "hassegments": false,
+    "id": "http://www.loc.gov/item/98516613/",
+    "image_url": [
+      "https://tile.loc.gov/storage-services/service/pnp/ds/05000/05007_150px.jpg#h=150&w=97",
+      "https://tile.loc.gov/storage-services/service/pnp/ds/05000/05007r.jpg#h=640&w=416",
+      "https://tile.loc.gov/storage-services/service/pnp/ds/05000/05007v.jpg#h=1024&w=665"
+    ],
+    "index": 1,
+    "item": {
+      "call_number": "POS - WPA - NY .M85, no. 1 (B size) [P&P]",
+      "control_number": "98516613",
+      "created": "2016-04-20 04:14:40",
+      "created_published": "[New York : Federal Art Project, 1936 or 1937]",
+      "created_published_date": "1936 or 1937]",
+      "date": "1936 or 1937]",
+      "digital_id": [
+        "ds 05007 //hdl.loc.gov/loc.pnp/ds.05007",
+        "cph 3b48840 //hdl.loc.gov/loc.pnp/cph.3b48840"
+      ],
+      "display_offsite": true,
+      "format": [
+        "still image"
+      ],
+      "formats": [
+        {
+          "link": "//www.loc.gov/pictures/related/?fi=format&q=Posters--1930-1940.&co=wpapos",
+          "title": "Posters--1930-1940."
+        },
+        {
+          "link": "//www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.&co=wpapos",
+          "title": "Screen prints--Color--1930-1940."
+        }
+      ],
+      "genre": [
+        "Posters--1930-1940",
+        "Screen prints--Color--1930-1940"
+      ],
+      "id": "98516613",
+      "language": [
+        "eng"
+      ],
+      "link": "//www.loc.gov/pictures/item/98516613/",
+      "location": [
+        "New York (State)--New York"
+      ],
+      "marc": "//www.loc.gov/pictures/item/98516613/marc/",
+      "medium": [
+        "1 print on board (poster) : silkscreen, color."
+      ],
+      "medium_brief": "1 print on board (poster) :",
+      "mediums": [
+        "1 print on board (poster) : silkscreen, color."
+      ],
+      "modified": "2016-04-20 04:14:40",
+      "notes": [
+        "Date stamped on verso: Apr 16 1937.",
+        "Poster design attributed to Muller.",
+        "F.H. La Guardia, Mayor - Langdon W. Post, Commissioner - Tenement House Dept. of the City of New York.",
+        "Work Projects Administration Poster Collection (Library of Congress).",
+        "Posters of the WPA / Christopher DeNoon. Los Angeles : Wheatly Press, c1987, no. 223",
+        "More information about the WPA Posters is available at http://hdl.loc.gov/loc.pnp/pp.wpapos"
+      ],
+      "number_former_id": [
+        "https://www.loc.gov/item/98516613",
+        "https://www.loc.gov/item/11722983"
+      ],
+      "place": [
+        {
+          "latitude": "",
+          "link": "//www.loc.gov/pictures/related/?fi=place&q=New%20York%20%28State%29--New%20York&co=wpapos",
+          "longitude": "",
+          "title": "New York (State)--New York"
+        }
+      ],
+      "repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print",
+      "reproduction_number": "LC-DIG-ds-05007 (digital file from original item)\nLC-USZC2-940 (color film copy slide)",
+      "resource_links": [
+        "//hdl.loc.gov/loc.pnp/ds.05007",
+        "//hdl.loc.gov/loc.pnp/cph.3b48840"
+      ],
+      "rights_advisory": "No known restrictions on publication.",
+      "rights_information": "No known restrictions on publication.",
+      "service_low": "https://tile.loc.gov/storage-services/service/pnp/ds/05000/05007_150px.jpg",
+      "service_medium": "https://tile.loc.gov/storage-services/service/pnp/ds/05000/05007r.jpg",
+      "sort_date": "1936",
+      "source_created": "1998-09-29 00:00:00",
+      "source_modified": "2013-12-09 13:51:06",
+      "subject_headings": [
+        "Tenement houses--New York (State)--New York--1930-1940.",
+        "Fire escapes--New York (State)--New York--1930-1940.",
+        "Safety--1930-1940.",
+        "New York (State)--New York"
+      ],
+      "subjects": [
+        "Tenement houses--New York (State)--New York--1930-1940",
+        "Fire escapes--New York (State)--New York--1930-1940",
+        "Safety--1930-1940"
+      ],
+      "summary": "Poster for the Tenement House Department of the City of New York advising that tenement house residents keep their fire escapes free of obstructions.",
+      "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/ds/05000/05007_150px.jpg",
+      "title": "Keep your fire escapes clear"
+    },
+    "language": [
+      "english"
+    ],
+    "languages": [
+      {
+        "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+      }
+    ],
+    "latlong": [
+      41.9584257,
+      -73.4934565
+    ],
+    "library_of_congress_control_number": "98516613",
+    "link": "//www.loc.gov/pictures/item/98516613/",
+    "location": [
+      "new york"
+    ],
+    "location_str": "",
+    "locations": [
+      {
+        "new york": "https://www.loc.gov/search/?fa=location:new+york&fo=json"
+      }
+    ],
+    "locations_str": [
+      null
+    ],
+    "lonlat": [
+      -73.4934565,
+      41.9584257
+    ],
+    "marc": "//www.loc.gov/pictures/item/98516613/marc/",
+    "medium": [
+      "1 print on board (poster) : silkscreen, color."
+    ],
+    "medium_brief": "1 print on board (poster) :",
+    "mime_type": [
+      "image/gif",
+      "image/jpg",
+      "image/tif"
+    ],
+    "modified": "2016-04-20 04:14:40",
+    "notes": [
+      "Date stamped on verso: Apr 16 1937.",
+      "Poster design attributed to Muller.",
+      "F.H. La Guardia, Mayor - Langdon W. Post, Commissioner - Tenement House Dept. of the City of New York.",
+      "Work Projects Administration Poster Collection (Library of Congress).",
+      "Posters of the WPA / Christopher DeNoon. Los Angeles : Wheatly Press, c1987, no. 223",
+      "More information about the WPA Posters is available at http://hdl.loc.gov/loc.pnp/pp.wpapos"
+    ],
+    "number": [
+      "98516613",
+      "2013-12-09t13:51:06",
+      "http://www.loc.gov/item/11722983",
+      "http://www.loc.gov/item/98516613"
+    ],
+    "number_former_id": [
+      "http://www.loc.gov/item/98516613",
+      "http://www.loc.gov/item/11722983"
+    ],
+    "number_lccn": [
+      "98516613"
+    ],
+    "number_source_modified": [
+      "2013-12-09t13:51:06"
+    ],
+    "online_format": [
+      "image"
+    ],
+    "original_format": [
+      "photo, print, drawing"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/98516613/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/98516613/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/98516613/dc"
+      }
+    ],
+    "partof": [
+      {
+        "count": 932,
+        "title": "by the people, for the people: posters from the wpa, 1936-1943",
+        "url": "https://www.loc.gov/search/?fa=partof:by+the+people,+for+the+people:+posters+from+the+wpa,+1936-1943&fo=json"
+      },
+      {
+        "count": 944,
+        "title": "posters: wpa posters",
+        "url": "https://www.loc.gov/collections/works-progress-administration-posters/?fo=json"
+      },
+      {
+        "count": 419428,
+        "title": "american memory",
+        "url": "https://www.loc.gov/search/?fa=partof:american+memory&fo=json"
+      },
+      {
+        "count": 908303,
+        "title": "prints & photographs online catalog (library of congress)",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+%26+photographs+online+catalog+%28library+of+congress%29&fo=json"
+      },
+      {
+        "count": 1163601,
+        "title": "prints and photographs division",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+and+photographs+division&fo=json"
+      },
+      {
+        "count": 1902686,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "place": [
+      {
+        "latitude": "",
+        "link": "//www.loc.gov/pictures/related/?fi=place&q=New%20York%20%28State%29--New%20York&co=wpapos",
+        "longitude": "",
+        "title": "New York (State)--New York"
+      }
+    ],
+    "related": {
+      "neighbors": "//www.loc.gov/pictures/related/?&co=wpapos&pk=98516613&st=gallery&sb=call_number#focus"
+    },
+    "repository": [
+      "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print"
+    ],
+    "reproduction_number": "LC-DIG-ds-05007 (digital file from original item)\nLC-USZC2-940 (color film copy slide)",
+    "reproductions": [],
+    "resource_links": [
+      "//hdl.loc.gov/loc.pnp/ds.05007",
+      "//hdl.loc.gov/loc.pnp/cph.3b48840"
+    ],
+    "resources": [
+      {
+        "caption": "digital file from original item",
+        "files": 1,
+        "image": "https://tile.loc.gov/storage-services/service/pnp/ds/05000/05007_150px.jpg",
+        "url": "https://www.loc.gov/resource/ds.05007/"
+      },
+      {
+        "caption": "color film copy slide",
+        "files": 1,
+        "image": "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48800/3b48840_150px.jpg",
+        "url": "https://www.loc.gov/resource/cph.3b48840/"
+      }
+    ],
+    "rights": [
+      "<p>The Library of Congress does not&nbsp;own rights to material  in its collections. Therefore, it does not license or charge permission fees  for use of such material and cannot grant or deny permission to publish or  otherwise distribute the material. </p>\n<p>Ultimately, it is the researcher's obligation to assess copyright or other use restrictions and  obtain permission from third parties when necessary before publishing or  otherwise distributing materials found in the Library's collections. </p>\n<p>For information about reproducing,  publishing, and citing material from this collection, as well as access to the  original items, see: <a href=\"https://www.loc.gov/rr/print/res/217_wpa.html\">Work Projects Administration Posters - Rights and Restrictions Information</a> </p>\n\n"
+    ],
+    "rights_advisory": "No known restrictions on publication.",
+    "rights_information": "No known restrictions on publication.",
+    "score": 19.47925,
+    "shard": "00",
+    "shelf_id": "POS - WPA - NY .M85, no. 1 (B size) [P&P]",
+    "site": [
+      "pictures",
+      "catalog"
+    ],
+    "sort_date": "1936",
+    "source_created": "1998-09-29 00:00:00",
+    "source_modified": "2013-12-09 13:51:06",
+    "subject": [
+      "safety",
+      "new york (state)",
+      "color",
+      "posters",
+      "fire escapes",
+      "new york",
+      "tenement houses",
+      "screen prints"
+    ],
+    "subject_headings": [
+      "Tenement houses--New York (State)--New York--1930-1940",
+      "Fire escapes--New York (State)--New York--1930-1940",
+      "Safety--1930-1940"
+    ],
+    "subjects": [
+      {
+        "color": "https://www.loc.gov/search/?fa=subject:color&fo=json"
+      },
+      {
+        "fire escapes": "https://www.loc.gov/search/?fa=subject:fire+escapes&fo=json"
+      },
+      {
+        "new york": "https://www.loc.gov/search/?fa=subject:new+york&fo=json"
+      },
+      {
+        "new york (state)": "https://www.loc.gov/search/?fa=subject:new+york+%28state%29&fo=json"
+      },
+      {
+        "posters": "https://www.loc.gov/search/?fa=subject:posters&fo=json"
+      },
+      {
+        "safety": "https://www.loc.gov/search/?fa=subject:safety&fo=json"
+      },
+      {
+        "screen prints": "https://www.loc.gov/search/?fa=subject:screen+prints&fo=json"
+      },
+      {
+        "tenement houses": "https://www.loc.gov/search/?fa=subject:tenement+houses&fo=json"
+      }
+    ],
+    "summary": "Poster for the Tenement House Department of the City of New York advising that tenement house residents keep their fire escapes free of obstructions.",
+    "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/ds/05000/05007_150px.jpg",
+    "timestamp": "2023-01-04T16:12:34.345Z",
+    "title": "Keep your fire escapes clear",
+    "type": [
+      "still image"
+    ],
+    "unrestricted": true,
+    "url": "https://www.loc.gov/item/98516613/"
+  },
+  "locations": [
+    [
+      {
+        "geometry": {
+          "coordinates": [
+            -73.4934565,
+            41.9584257
+          ],
+          "type": "Point"
+        },
+        "properties": {
+          "admin": [
+            {
+              "alternate_names": "United States of America U.S.A. USA United States of America",
+              "feature_code": "ADM0",
+              "id": "d227a216b468aba1",
+              "name": "United States"
+            },
+            {
+              "alternate_names": "",
+              "feature_code": "ADM1",
+              "id": "1052a371b22f84b2",
+              "name": "New York"
+            },
+            {
+              "alternate_names": "Dutchess County",
+              "feature_code": "ADM2",
+              "id": "ed43c104a501cc1d",
+              "name": "Dutchess"
+            }
+          ],
+          "alternate": null,
+          "area": null,
+          "feature_code": "PPL",
+          "feature_code_name": "populated place",
+          "id": "e50705f764db9ee1",
+          "importance": null,
+          "is_composite": null,
+          "is_primary": true,
+          "name": "State Line",
+          "population": null,
+          "timeframe": {},
+          "uris": [
+            "osm.org/browse/node/158853350"
+          ]
+        },
+        "type": "Feature"
+      }
+    ]
+  ],
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/wpapos/item/98516765/",
+        "http://www.loc.gov/item/98516765/",
+        "http://www.loc.gov/pictures/item/98516765/",
+        "https://hdl.loc.gov/loc.pnp/cph.3f05397",
+        "http://www.loc.gov/resource/cph.3f05397/",
+        "http://lccn.loc.gov/98516765"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "weitzman, martin"
+      ],
+      "date": "1936-01-01",
+      "description": [
+        "1 print on board (poster) : silkscreen, color. | Poster promoting use of fire retardant materials in home construction, showing a couple trapped in burning house."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T23:01:17.281Z",
+      "group": [
+        "wpapos",
+        "catalog-split-15",
+        "catalog",
+        "wpa-posters",
+        "main-catalog-split-15",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/98516765/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05300/3f05397_150px.jpg#h=150&w=100",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05300/3f05397t.gif#h=150&w=100",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05300/3f05397r.jpg#h=640&w=425",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05300/3f05397v.jpg#h=1024&w=681"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "latlong": [
+        41.9584257,
+        -73.4934565
+      ],
+      "location": [
+        "new york"
+      ],
+      "location_str": "",
+      "lonlat": [
+        -73.4934565,
+        41.9584257
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2007-11-27t16:44:19",
+        "http://www.loc.gov/item/98516765",
+        "http://www.loc.gov/item/11723130",
+        "98516765"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)",
+        "american memory",
+        "by the people, for the people: posters from the wpa, 1936-1943",
+        "posters: wpa posters"
+      ],
+      "score": 46.21792,
+      "shelf_id": "POS - WPA - NY .W45, no. 3 (B size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "safety",
+        "new york (state)",
+        "color",
+        "posters",
+        "fire-resistive construction",
+        "new york",
+        "screen prints",
+        "fires"
+      ],
+      "timestamp": "2023-01-04T16:12:34.345Z",
+      "title": "Cellar ceilings must be fire-retarded Keep cellars clean /",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/98516765/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/wpapos/item/98513469/",
+        "http://www.loc.gov/item/98513469/",
+        "http://www.loc.gov/pictures/item/98513469/",
+        "https://hdl.loc.gov/loc.pnp/cph.3b48841",
+        "http://www.loc.gov/resource/cph.3b48841/",
+        "http://lccn.loc.gov/98513469"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "bock, vera"
+      ],
+      "date": "1936-01-01",
+      "description": [
+        "1 print on board (poster) : silkscreen, color. | Poster warning of the dangers of playing with firecrackers, showing the face of a boy with an injured eye."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T23:01:16.882Z",
+      "group": [
+        "wpapos",
+        "catalog-split-13",
+        "catalog",
+        "wpa-posters",
+        "main-catalog-split-13",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/98513469/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48800/3b48841_150px.jpg#h=150&w=96",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48800/3b48841t.gif#h=150&w=96",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48800/3b48841r.jpg#h=640&w=411"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "latlong": [
+        41.9584257,
+        -73.4934565
+      ],
+      "location": [
+        "new york"
+      ],
+      "location_str": "",
+      "lonlat": [
+        -73.4934565,
+        41.9584257
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "98513469",
+        "http://www.loc.gov/item/11720137",
+        "2007-11-15t12:16:35",
+        "http://www.loc.gov/item/98513469"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)",
+        "american memory",
+        "by the people, for the people: posters from the wpa, 1936-1943",
+        "posters: wpa posters"
+      ],
+      "score": 46.21792,
+      "shelf_id": "POS - WPA - NY .B635, no. 13 (B size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "new york (state)",
+        "health & welfare",
+        "safety",
+        "new york (n.y.)",
+        "color",
+        "posters",
+        "new york",
+        "firecrackers",
+        "screen prints",
+        "dept. of health",
+        "children"
+      ],
+      "timestamp": "2023-01-04T16:12:25.167Z",
+      "title": "Be wise Don't play with firecrackers : Department of Health, New York City.",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/98513469/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/wpapos/item/98513680/",
+        "http://www.loc.gov/item/98513680/",
+        "http://www.loc.gov/pictures/item/98513680/",
+        "https://hdl.loc.gov/loc.pnp/cph.3f05299",
+        "http://www.loc.gov/resource/cph.3f05299/",
+        "http://lccn.loc.gov/98513680"
+      ],
+      "campaigns": [],
+      "date": "1936-01-01",
+      "description": [
+        "1 print on board (poster) : silkscreen, color. | Poster promoting better living conditions by keeping tenement neighborhoods clean."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T23:01:16.882Z",
+      "group": [
+        "wpapos",
+        "catalog-split-08",
+        "catalog",
+        "wpa-posters",
+        "main-catalog-split-08",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/98513680/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05200/3f05299_150px.jpg#h=150&w=101",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05200/3f05299t.gif#h=150&w=101",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05200/3f05299r.jpg#h=640&w=431",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05200/3f05299v.jpg#h=1024&w=690"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "latlong": [
+        41.9584257,
+        -73.4934565
+      ],
+      "location": [
+        "new york"
+      ],
+      "location_str": "",
+      "lonlat": [
+        -73.4934565,
+        41.9584257
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2007-10-15t12:13:46",
+        "http://www.loc.gov/item/11720326",
+        "http://www.loc.gov/item/98513680",
+        "98513680"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)",
+        "american memory",
+        "by the people, for the people: posters from the wpa, 1936-1943",
+        "posters: wpa posters"
+      ],
+      "score": 40.82635,
+      "shelf_id": "POS - WPA - NY .01 .H453, no. 1 (B size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "new york (state)",
+        "tenement house dept",
+        "new york (n.y.)",
+        "color",
+        "new york",
+        "tenement houses",
+        "screen prints",
+        "sanitation",
+        "cleaning"
+      ],
+      "timestamp": "2023-01-04T16:12:25.167Z",
+      "title": "Help your neighborhood by keeping your premises clean Tenement House Dept. of the City of New York : F.H. La Guardia, Mayor : Langdon W. Post, Commissioner.",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/98513680/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/wpapos/item/98516617/",
+        "http://www.loc.gov/item/98516617/",
+        "http://www.loc.gov/pictures/item/98516617/",
+        "https://hdl.loc.gov/loc.pnp/cph.3b48843",
+        "http://www.loc.gov/resource/cph.3b48843/",
+        "http://lccn.loc.gov/98516617"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "federal art project"
+      ],
+      "date": "1941-01-01",
+      "description": [
+        "1 print on board (poster) : silkscreen, color. | Poster promoting safety procedures during civil defense air raid drills."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T23:01:17.281Z",
+      "group": [
+        "wpapos",
+        "catalog-split-11",
+        "catalog",
+        "wpa-posters",
+        "main-catalog-split-11",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/98516617/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48800/3b48843_150px.jpg#h=150&w=97",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48800/3b48843t.gif#h=150&w=97",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48800/3b48843r.jpg#h=640&w=414"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "latlong": [
+        41.9584257,
+        -73.4934565
+      ],
+      "location": [
+        "new york"
+      ],
+      "location_str": "",
+      "lonlat": [
+        -73.4934565,
+        41.9584257
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "98516617",
+        "http://www.loc.gov/item/98516617",
+        "2007-11-14t10:33:38",
+        "http://www.loc.gov/item/11722987"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)",
+        "american memory",
+        "by the people, for the people: posters from the wpa, 1936-1943",
+        "posters: wpa posters"
+      ],
+      "score": 40.691933,
+      "shelf_id": "POS - WPA - NY .N05, no. 1 (B size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "civil defense",
+        "new york (state)",
+        "safety",
+        "war posters",
+        "air raid drills",
+        "color",
+        "world war",
+        "new york",
+        "screen prints"
+      ],
+      "timestamp": "2023-01-04T16:12:34.345Z",
+      "title": "An orderly line is a safe line!",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/98516617/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/wpapos/item/98516764/",
+        "http://www.loc.gov/item/98516764/",
+        "http://www.loc.gov/pictures/item/98516764/",
+        "https://hdl.loc.gov/loc.pnp/cph.3b49027",
+        "http://www.loc.gov/resource/cph.3b49027/",
+        "http://lccn.loc.gov/98516764"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "federal art project"
+      ],
+      "date": "1941-01-01",
+      "description": [
+        "1 print on board (poster) : silkscreen, color. | Poster promoting safety at home as civil defense measure."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T23:01:17.281Z",
+      "group": [
+        "wpapos",
+        "catalog-split-14",
+        "catalog",
+        "wpa-posters",
+        "main-catalog-split-14",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/98516764/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b49000/3b49000/3b49027_150px.jpg#h=80&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b49000/3b49000/3b49027t.gif#h=80&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b49000/3b49000/3b49027r.jpg#h=341&w=640"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "latlong": [
+        41.9584257,
+        -73.4934565
+      ],
+      "location": [
+        "new york"
+      ],
+      "location_str": "",
+      "lonlat": [
+        -73.4934565,
+        41.9584257
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2004-12-23t14:53:10",
+        "98516764",
+        "http://www.loc.gov/item/11723129",
+        "http://www.loc.gov/item/98516764"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)",
+        "american memory",
+        "by the people, for the people: posters from the wpa, 1936-1943",
+        "posters: wpa posters"
+      ],
+      "score": 40.691933,
+      "shelf_id": "POS - WPA - NY .W33, no. 2 (B size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "civil defense",
+        "safety",
+        "new york (state)",
+        "war posters",
+        "color",
+        "world war",
+        "new york",
+        "screen prints"
+      ],
+      "timestamp": "2023-01-04T16:12:34.345Z",
+      "title": "Home safety is front line defense Conserve - protect /",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/98516764/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/wpapos/item/98517824/",
+        "http://www.loc.gov/item/98517824/",
+        "http://www.loc.gov/pictures/item/98517824/",
+        "https://hdl.loc.gov/loc.pnp/cph.3f05556",
+        "http://www.loc.gov/resource/cph.3f05556/",
+        "http://lccn.loc.gov/98517824"
+      ],
+      "campaigns": [],
+      "date": "1936-01-01",
+      "dates": [
+        "1936"
+      ],
+      "description": [
+        "1 print on board (poster) : silkscreen, color. | Poster for the WPA Illinois Safety Division promoting safety, showing a civil defense symbol."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T23:01:18.339Z",
+      "group": [
+        "wpapos",
+        "catalog-split-12",
+        "catalog",
+        "wpa-posters",
+        "main-catalog-split-12",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/98517824/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05500/3f05556_150px.jpg#h=150&w=101",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05500/3f05556t.gif#h=150&w=101",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05500/3f05556r.jpg#h=640&w=432",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05500/3f05556v.jpg#h=1024&w=691"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "98517824",
+        "http://www.loc.gov/item/98517824",
+        "2007-11-14t11:42:39",
+        "http://www.loc.gov/item/11724102"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)",
+        "american memory",
+        "by the people, for the people: posters from the wpa, 1936-1943",
+        "posters: wpa posters"
+      ],
+      "score": 39.995354,
+      "shelf_id": "POS - WPA - ILL .C37, no. 7 (C size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "screen prints",
+        "safety",
+        "color",
+        "posters"
+      ],
+      "timestamp": "2023-01-04T16:12:53.157Z",
+      "title": "Safety for you, for all",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/98517824/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "wpapos",
+      "catalog-split-07",
+      "catalog",
+      "wpa-posters",
+      "main-catalog-split-07",
+      "main-catalog",
+      "catalog-split-15",
+      "main-catalog-split-15",
+      "catalog-split-13",
+      "main-catalog-split-13",
+      "catalog-split-08",
+      "main-catalog-split-08",
+      "catalog-split-11",
+      "main-catalog-split-11",
+      "catalog-split-14",
+      "main-catalog-split-14",
+      "catalog-split-12",
+      "main-catalog-split-12",
+      "nsr",
+      "national-screening-room",
+      "cms",
+      "managed-content",
+      "afc/2015027",
+      "domestic-workers-united",
+      "catalog-split-00",
+      "main-catalog-split-00",
+      "catalog-split-01",
+      "main-catalog-split-01",
+      "catalog-split-02",
+      "main-catalog-split-02"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 25,
+    "delimiter": null,
+    "digital_id": null,
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 2.132935047149658,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": "98516613/",
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/item/98516613/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ]
+    },
+    "request_url": "https://www.loc.gov/item/98516613/?fo=json",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "shards": [
+      "00"
+    ],
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": null,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "layouts/item/layout",
+    "timestamp": 1796495390.7752259,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "related": {
+    "group_record": null,
+    "lot_link": null,
+    "neighbors": "//www.loc.gov/pictures/related/?&co=wpapos&pk=98516613&st=gallery&sb=call_number#focus",
+    "survey_link": null
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2024601076",
+        "http://www.loc.gov/item/2024601076/",
+        "https://search.catalog.loc.gov/instances/580ea082-083e-5003-9698-3a3c4f42262b",
+        "https://hdl.loc.gov/loc.mbrsmi/ntscrm.02197605",
+        "http://www.loc.gov/resource/ntscrm.02197605/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "tetzlaff, ted",
+        "quirk, josephine",
+        "nelson, jack",
+        "whitman, gayne",
+        "bedford, barbara",
+        "ryer, george w.",
+        "nelson, bobby",
+        "thompson, denman",
+        "miller, ernest",
+        "sibley, earl",
+        "chadwick pictures corporation",
+        "barrie, nigel",
+        "davidson, max"
+      ],
+      "date": "1926",
+      "dates": [
+        "1926"
+      ],
+      "description": [
+        "A wealthy banker wants to tear down a tenement slum to build a factory, but a charming girl who lives there begins to persuade him to change his mind. A crooked bank employee and one of the tenement dwellers are stealing bonds from the bank. When they are about to be caught, they try to frame the girl and her boyfriend, and the bank employee attempts to force himself on the girl. All comes right in the end, and the banker decides to build new apartments for the tenement dwellers instead of a factory."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-11-18T19:06:13.620Z",
+      "group": [
+        "nsr",
+        "catalog-split-12",
+        "catalog",
+        "national-screening-room",
+        "main-catalog-split-12"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2024601076/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/02197605/02197605.gif"
+      ],
+      "index": 1,
+      "language": [
+        "no linguistic content",
+        "not applicable"
+      ],
+      "location": [
+        "new york",
+        "social classes"
+      ],
+      "mime_type": [
+        "image/gif",
+        "video/mp4",
+        "image/jpeg",
+        "video/quicktime",
+        "application/x-video"
+      ],
+      "number": [
+        "2025-06-07t12:57:17",
+        "2024-04-11t16:13:25",
+        "http://www.loc.gov/item/mbrs02197605",
+        "online resource",
+        "2024601076",
+        "http://www.loc.gov/item/2024601076"
+      ],
+      "online_format": [
+        "image",
+        "video"
+      ],
+      "original_format": [
+        "film, video"
+      ],
+      "partof": [
+        "national screening room",
+        "catalog"
+      ],
+      "score": 20.77621,
+      "shelf_id": "http://lccn.loc.gov/2024601076",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "feature films",
+        "melodramas (motion pictures)",
+        "silent films",
+        "new york (state)",
+        "social classes",
+        "employee theft",
+        "new york",
+        "tenement houses",
+        "fiction films"
+      ],
+      "timestamp": "2026-11-18T19:12:41.908Z",
+      "title": "The sunshine of Paradise Alley",
+      "type": [
+        "moving image"
+      ],
+      "url": "https://www.loc.gov/item/2024601076/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/collections/works-progress-administration-posters/articles-and-essays/collection-highlights/health-and-safety/"
+      ],
+      "campaigns": [],
+      "description": [
+        "Health and Safety View Select List Gallery Grid Slideshow Go Sort By Select Title Title (descending) Date Date (oldest first) Shelf Order Shelf Order (reverse) Go Photo, Print, Drawing John is not really dull -"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-05T07:34:20.736Z",
+      "group": [
+        "cms",
+        "managed-content"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/collections/works-progress-administration-posters/articles-and-essays/collection-highlights/health-and-safety/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05300/3f05332_150px.jpg"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/jpg"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "web page"
+      ],
+      "partof": [
+        "posters: wpa posters"
+      ],
+      "score": 16.602617,
+      "shelf_id": "~/collections/works-progress-administration-posters/articles-and-essays/collection-highlights/health-and-safety/",
+      "site": [
+        "cms"
+      ],
+      "subject": [
+        "safety",
+        "health"
+      ],
+      "timestamp": "2026-12-05T09:01:43.811Z",
+      "title": "Health and Safety | Collection Highlights | Articles and Essays | Posters: WPA Posters | Digital Collections",
+      "type": [
+        "web page"
+      ],
+      "url": "https://www.loc.gov/collections/works-progress-administration-posters/articles-and-essays/collection-highlights/health-and-safety/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2020655649",
+        "http://www.loc.gov/item/2020655649/",
+        "https://hdl.loc.gov/loc.afc/afc2015027.afc2015027_03279_sr01",
+        "http://www.loc.gov/resource/afc2015027.afc2015027_03279_sr01/",
+        "http://www.loc.gov/resource/afc2015027.afc2015027_03279_ph/",
+        "http://www.loc.gov/resource/afc2015027.afc2015027_03279_ms02/",
+        "http://www.loc.gov/resource/afc2015027.afc2015027_03279_ms03/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "brereton, undine",
+        "lewis, christine yvette",
+        "occupational folklife project",
+        "brooklyn arts council"
+      ],
+      "date": "2016-01-01",
+      "dates": [
+        "2016"
+      ],
+      "description": [
+        "Interview with Undine Brereton conducted by Christine Lewis. Brereton discusses her migration to the United States from Trinidad and Tobago; the barriers created by different educational standards; and her 15 years of experience working as a nanny and geriatric elder care provider. Brereton gives a detailed description of her daily routine working as a nanny, and the various resources (books, cultural spaces) that she relies on during the day. She explains how Martin Luther King, Jr. inspires her to be the best at whatever job she takes on; and talks about the \"isms\" that she witnesses on the job."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2022-09-10T09:17:06.379Z",
+      "group": [
+        "catalog",
+        "afc/2015027",
+        "catalog-split-07",
+        "main-catalog",
+        "domestic-workers-united",
+        "main-catalog-split-07"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2020655649/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2015027:afc2015027_03279:afc2015027_03279_ph:afc2015027_03279_ph01/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2015027:afc2015027_03279:afc2015027_03279_ph:afc2015027_03279_ph01/full/pct:12.5/0/default.jpg#h=288&w=432",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2015027:afc2015027_03279:afc2015027_03279_ph:afc2015027_03279_ph01/full/pct:25/0/default.jpg#h=576&w=864",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2015027:afc2015027_03279:afc2015027_03279_ph:afc2015027_03279_ph01/full/pct:50/0/default.jpg#h=1152&w=1728",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2015027:afc2015027_03279:afc2015027_03279_ph:afc2015027_03279_ph01/full/pct:100/0/default.jpg#h=2304&w=3456"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states",
+        "brooklyn",
+        "new york"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "image/jp2",
+        "audio/mp3",
+        "image/gif",
+        "audio/wav",
+        "application/pdf",
+        "application/x-audio"
+      ],
+      "number": [
+        "2020655649",
+        "2021-12-10t16:49:07",
+        "online resource",
+        "2022-09-08t13:41:57"
+      ],
+      "online_format": [
+        "image",
+        "audio",
+        "pdf"
+      ],
+      "original_format": [
+        "sound recording",
+        "film, video"
+      ],
+      "partof": [
+        "american folklife center",
+        "domestic workers united: archie green fellows project, 2015-2016",
+        "occupational folklife project",
+        "catalog"
+      ],
+      "score": 15.8621025,
+      "shelf_id": "http://lccn.loc.gov/2020655649",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "harassment",
+        "brereton, undine",
+        "new york (state)",
+        "work ethic",
+        "work environment",
+        "employees",
+        "oral histories",
+        "civil rights movements",
+        "nannies",
+        "sound recordings",
+        "vocational interests",
+        "unfair labor practices",
+        "older people",
+        "digital photographs",
+        "vocational education",
+        "work-life balance",
+        "united states",
+        "quality of work life",
+        "personal narratives",
+        "color",
+        "dismissal of",
+        "care",
+        "wages",
+        "household employees",
+        "new york",
+        "working mothers",
+        "interviews"
+      ],
+      "timestamp": "2022-09-10T09:58:52.550Z",
+      "title": "Undine Brereton interview conducted by Christine Lewis, 2016-04-28",
+      "type": [
+        "sound recording-nonmusical"
+      ],
+      "url": "https://www.loc.gov/item/2020655649/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2020655642",
+        "http://www.loc.gov/item/2020655642/",
+        "https://hdl.loc.gov/loc.afc/afc2015027.afc2015027_02760_mv01",
+        "http://www.loc.gov/resource/afc2015027.afc2015027_02760_mv01/",
+        "https://hdl.loc.gov/loc.afc/afc2015027.afc2015027_02760_sr01",
+        "http://www.loc.gov/resource/afc2015027.afc2015027_02760_sr01/",
+        "http://www.loc.gov/resource/afc2015027.afc2015027_02760_ph/",
+        "http://www.loc.gov/resource/afc2015027.afc2015027_02760_ms02/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "francois, patricia",
+        "lewis, christine yvette",
+        "occupational folklife project",
+        "brooklyn arts council"
+      ],
+      "date": "2015-01-01",
+      "dates": [
+        "2015"
+      ],
+      "description": [
+        "Patricia recalls her history of work in New York City's domestic work industry. She talks about what she brought to the position from her life in Trinidad and Tobago. She discusses the important role that NYC's community of domestic workers played as she navigated the industry; and how she became a leader of domestic workers through the lobbying organization Domestic Workers United. She also gives a detailed account of a physical assault she suffered while working as a nanny for a family in Manhattan. The interview was conducted by Christine Lewis, who is also a domestic worker. The interview was filmed, guided, and recorded by folklorists Eileen Condon and Christopher Mulé."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-12-16T18:41:16.966Z",
+      "group": [
+        "afc/2015027",
+        "catalog-split-00",
+        "catalog",
+        "domestic-workers-united",
+        "main-catalog-split-00",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2020655642/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/afc/afc2015027/afc2015027_02760/afc2015027_02760_mv01.gif",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2015027:afc2015027_02760:afc2015027_02760_ph:afc2015027_02760_ph01/full/pct:25/0/default.jpg#h=202&w=304",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2015027:afc2015027_02760:afc2015027_02760_ph:afc2015027_02760_ph01/full/pct:50/0/default.jpg#h=405&w=609",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2015027:afc2015027_02760:afc2015027_02760_ph:afc2015027_02760_ph01/full/pct:100/0/default.jpg#h=811&w=1219"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states",
+        "new york city",
+        "new york"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "image/jp2",
+        "audio/mp3",
+        "video/quicktime",
+        "video/mp4",
+        "image/gif",
+        "audio/wav",
+        "application/pdf",
+        "application/x-video",
+        "application/x-audio"
+      ],
+      "number": [
+        "2020655642",
+        "online resource",
+        "2021-12-10t14:15:08"
+      ],
+      "online_format": [
+        "image",
+        "audio",
+        "video",
+        "pdf"
+      ],
+      "original_format": [
+        "film, video"
+      ],
+      "partof": [
+        "american folklife center",
+        "domestic workers united: archie green fellows project, 2015-2016",
+        "occupational folklife project",
+        "catalog"
+      ],
+      "score": 15.8621025,
+      "shelf_id": "http://lccn.loc.gov/2020655642",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "violence in the workplace",
+        "harassment",
+        "new york (state)",
+        "employees",
+        "video recordings",
+        "labor contract",
+        "oral histories",
+        "racism in the workplace",
+        "training of",
+        "children of working parents",
+        "job stress",
+        "courtesy in the workplace",
+        "sound recordings",
+        "nannies",
+        "unfair labor practices",
+        "employee morale",
+        "labor disputes",
+        "digital photographs",
+        "work-life balance",
+        "united states",
+        "quality of work life",
+        "personal narratives",
+        "color",
+        "work and family",
+        "discrimination in employment",
+        "anger in the workplace",
+        "dismissal of",
+        "wages",
+        "caregivers",
+        "employee rights",
+        "household employees",
+        "new york",
+        "interviews",
+        "francois, patricia",
+        "right to labor"
+      ],
+      "timestamp": "2022-04-25T07:50:06.906Z",
+      "title": "Patricia Francois interview conducted by Christine Lewis, 2015-12-10.",
+      "url": "https://www.loc.gov/item/2020655642/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2020655643",
+        "http://www.loc.gov/item/2020655643/",
+        "https://hdl.loc.gov/loc.afc/afc2015027.afc2015027_02761_mv01",
+        "http://www.loc.gov/resource/afc2015027.afc2015027_02761_mv01/",
+        "https://hdl.loc.gov/loc.afc/afc2015027.afc2015027_02761_sr01",
+        "http://www.loc.gov/resource/afc2015027.afc2015027_02761_sr01/",
+        "http://www.loc.gov/resource/afc2015027.afc2015027_02761_ph/",
+        "http://www.loc.gov/resource/afc2015027.afc2015027_02761_ms02/",
+        "http://www.loc.gov/resource/afc2015027.afc2015027_02761_ms03/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "romain, joyce",
+        "lewis, christine yvette",
+        "occupational folklife project",
+        "brooklyn arts council"
+      ],
+      "date": "2016-01-01",
+      "dates": [
+        "2016"
+      ],
+      "description": [
+        "Interviewer Patricia Francois sits down with interviewee Joyce Romain. Romain discusses working as a nanny; and her specialty: working as a doula for women with post-partum depression. She talks about her experience working as a nanny; tells a story about how one of her employers moved to Seattle and how she continued to have a relationship with that family; and discusses the differences between black (Caribbean) babies and white babies and their ability to survive. Her reflections on care-giving to babies as an integral part of Caribbean life illustrates the challenges the interviewers faced when trying to get domestic workers to talk about specific, trade-related \"skills.\" In a way, care-giving is almost a traditional art form: one that is nurtured from a young age, and something that many of these women feel is part of their heritage."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-12-16T18:41:16.966Z",
+      "group": [
+        "afc/2015027",
+        "catalog-split-01",
+        "catalog",
+        "domestic-workers-united",
+        "main-catalog-split-01",
+        "main-catalog"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2020655643/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/afc/afc2015027/afc2015027_02761/afc2015027_02761_mv01.gif",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2015027:afc2015027_02761:afc2015027_02761_ph:afc2015027_02761_ph01/full/pct:25/0/default.jpg#h=147&w=262",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2015027:afc2015027_02761:afc2015027_02761_ph:afc2015027_02761_ph01/full/pct:50/0/default.jpg#h=295&w=525",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2015027:afc2015027_02761:afc2015027_02761_ph:afc2015027_02761_ph01/full/pct:100/0/default.jpg#h=591&w=1050"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "brooklyn",
+        "new york"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "image/jp2",
+        "audio/mp3",
+        "video/quicktime",
+        "video/mp4",
+        "image/gif",
+        "audio/wav",
+        "application/pdf",
+        "application/x-video",
+        "application/x-audio"
+      ],
+      "number": [
+        "2021-12-10t17:00:35",
+        "online resource",
+        "2020655643"
+      ],
+      "online_format": [
+        "image",
+        "audio",
+        "video",
+        "pdf"
+      ],
+      "original_format": [
+        "film, video"
+      ],
+      "partof": [
+        "american folklife center",
+        "domestic workers united: archie green fellows project, 2015-2016",
+        "occupational folklife project",
+        "catalog"
+      ],
+      "score": 15.8621025,
+      "shelf_id": "http://lccn.loc.gov/2020655643",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "new york (state)",
+        "medical care",
+        "video recordings",
+        "working mothers",
+        "oral histories",
+        "racism in the workplace",
+        "migrant labor",
+        "job stress",
+        "romain, joyce",
+        "sound recordings",
+        "nannies",
+        "job satisfaction",
+        "unfair labor practices",
+        "doulas",
+        "labor disputes",
+        "digital photographs",
+        "work-life balance",
+        "quality of work life",
+        "personal narratives",
+        "color",
+        "caregivers",
+        "job security",
+        "workers' compensation",
+        "household employees",
+        "new york",
+        "labor unions",
+        "interviews"
+      ],
+      "timestamp": "2022-04-25T07:50:06.906Z",
+      "title": "Joyce Romain interview conducted by Christine Lewis and Patricia Francois, 2016-03-28.",
+      "url": "https://www.loc.gov/item/2020655643/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2020655644",
+        "http://www.loc.gov/item/2020655644/",
+        "https://hdl.loc.gov/loc.afc/afc2015027.afc2015027_03199_mv01",
+        "http://www.loc.gov/resource/afc2015027.afc2015027_03199_mv01/",
+        "https://hdl.loc.gov/loc.afc/afc2015027.afc2015027_03199_sr01",
+        "http://www.loc.gov/resource/afc2015027.afc2015027_03199_sr01/",
+        "http://www.loc.gov/resource/afc2015027.afc2015027_03199_ph/",
+        "http://www.loc.gov/resource/afc2015027.afc2015027_03199_ms02/",
+        "http://www.loc.gov/resource/afc2015027.afc2015027_03199_ms03/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "francois, patricia",
+        "lewis, christine yvette",
+        "occupational folklife project",
+        "brooklyn arts council"
+      ],
+      "date": "2016-01-01",
+      "dates": [
+        "2016"
+      ],
+      "description": [
+        "Christine Lewis serves as a cultural organizer at Domestic Workers United. She is interviewed by her colleague, Patricia Francois. She speaks forcefully about Domestic Workers United, drawing on her Calypsonian roots and her skills as a steel pan drummer, spoken word artist, and poet. She discusses leaving her home of Trinidad and Tobago for New York City to work as domestic worker. She talks about the innate qualities of raising children found in a Caribbean home, and how that has served her in the profession. She discusses stereotypes that domestic workers encounter in the United States and the different types of treatment she has endured in her work. NOTE: This is Part 1 of a two-part interview with Christine Lewis conducted by Patricia Francois. The second interview, Part 2, took place on 2016-05-25, and was submitted separately as interview afc2015027_03300."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-12-16T18:41:16.966Z",
+      "group": [
+        "afc/2015027",
+        "catalog-split-02",
+        "catalog",
+        "domestic-workers-united",
+        "main-catalog-split-02",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2020655644/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/afc/afc2015027/afc2015027_03199/afc2015027_03199_mv01.gif",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2015027:afc2015027_03199:afc2015027_03199_ph:afc2015027_03199_ph01/full/pct:25/0/default.jpg#h=512&w=384",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2015027:afc2015027_03199:afc2015027_03199_ph:afc2015027_03199_ph01/full/pct:50/0/default.jpg#h=1024&w=768",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2015027:afc2015027_03199:afc2015027_03199_ph:afc2015027_03199_ph01/full/pct:100/0/default.jpg#h=2048&w=1536"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states",
+        "brooklyn",
+        "new york"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "image/jp2",
+        "audio/mp3",
+        "video/quicktime",
+        "video/mp4",
+        "image/gif",
+        "audio/wav",
+        "application/pdf",
+        "application/x-video",
+        "application/x-audio"
+      ],
+      "number": [
+        "2020655644",
+        "online resource",
+        "2021-12-10t16:41:13"
+      ],
+      "online_format": [
+        "image",
+        "audio",
+        "video",
+        "pdf"
+      ],
+      "original_format": [
+        "film, video"
+      ],
+      "partof": [
+        "american folklife center",
+        "domestic workers united: archie green fellows project, 2015-2016",
+        "occupational folklife project",
+        "catalog"
+      ],
+      "score": 15.8621025,
+      "shelf_id": "http://lccn.loc.gov/2020655644",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "new york (state)",
+        "work environment",
+        "video recordings",
+        "labor contract",
+        "oral histories",
+        "racism in the workplace",
+        "lewis, christine yvette",
+        "labor laws and legislation",
+        "sound recordings",
+        "nannies",
+        "religious aspects",
+        "unfair labor practices",
+        "labor disputes",
+        "digital photographs",
+        "work-life balance",
+        "united states",
+        "quality of work life",
+        "personal narratives",
+        "color",
+        "work and family",
+        "discrimination in employment",
+        "wages",
+        "storytelling",
+        "work songs",
+        "caregivers",
+        "well-being",
+        "household employees",
+        "new york",
+        "working mothers",
+        "interviews"
+      ],
+      "timestamp": "2022-04-25T07:50:06.906Z",
+      "title": "Christine Lewis interview conducted by Patricia Francois, 2016-02-20.",
+      "url": "https://www.loc.gov/item/2020655644/"
+    }
+  ],
+  "reproductions": "<p>If an image is displaying, you can download it yourself. (Some images \r\ndisplay only as thumbnails outside the Library of Congress because of rights \r\nconsiderations, but you have access to larger size images on site.)\r\n</p>\r\n\r\n<p>  \r\nAlternatively, you can purchase copies of various types through Library \r\nof Congress Duplication Services</a>.\r\n</p>\r\n\r\n<p> \r\n<ol>\r\n<p>\r\n<li><strong>If a digital image is displaying:</strong> The qualities of the digital image \r\npartially depend on whether it was made from the original or an \r\nintermediate such as a copy negative or transparency. If the Reproduction \r\nNumber field above includes a reproduction number that starts with \r\nLC-DIG..., then there is a digital image that was made directly \r\nfrom the original and is of sufficient resolution for most publication\r\n purposes.\r\n</li> \r\n</p>\r\n\r\n<li><strong>If there is information listed in the Reproduction Number field above:</strong> \r\nYou can use the reproduction number to purchase a copy from Duplication \r\nServices.  It will be made from the source listed in the parentheses after\r\n the number.  \r\n<p> \r\nIf only black-and-white (&quot;b&w&quot;) sources are listed and you \r\n desire a copy showing color or tint (assuming the original has any), \r\n you can generally purchase a quality copy of the original in color by \r\n citing the Call Number listed above and including the catalog record \r\n (&quot;About This Item&quot;) with your request.\r\n </p>\r\n</li>\r\n\r\n<li><strong>If there is no information listed in the Reproduction Number field \r\nabove:</strong> You can generally purchase a quality copy through \r\nDuplication Services. Cite the Call Number listed above and include the catalog record (&quot;About This Item&quot;) with \r\n your request.\r\n</li>\r\n</ol>\r\n</p>\r\n\r\n<p> \r\nPrice lists, contact information, and order forms are available on the\r\n <a href=\"//lcweb.loc.gov/preserv/pds/\">Duplication Services Web site</a>.  \r\n</p>\r\n\r\n\r\n\r\n",
+  "resources": [
+    {
+      "caption": "digital file from original item",
+      "files": [
+        [
+          {
+            "height": 0,
+            "levels": 1,
+            "mimetype": "image/tiff",
+            "size": 102183258,
+            "url": "https://tile.loc.gov/storage-services/master/pnp/ds/05000/05007u.tif",
+            "width": 0
+          },
+          {
+            "height": 150,
+            "levels": 1,
+            "mimetype": "image/jpeg",
+            "size": 32114,
+            "url": "https://tile.loc.gov/storage-services/service/pnp/ds/05000/05007_150px.jpg",
+            "width": 97
+          },
+          {
+            "height": 640,
+            "levels": 1,
+            "mimetype": "image/jpeg",
+            "size": 78682,
+            "url": "https://tile.loc.gov/storage-services/service/pnp/ds/05000/05007r.jpg",
+            "width": 416
+          },
+          {
+            "height": 1024,
+            "levels": 1,
+            "mimetype": "image/jpeg",
+            "size": 402676,
+            "url": "https://tile.loc.gov/storage-services/service/pnp/ds/05000/05007v.jpg",
+            "width": 665
+          }
+        ]
+      ],
+      "image": "https://tile.loc.gov/storage-services/service/pnp/ds/05000/05007_150px.jpg",
+      "url": "https://www.loc.gov/resource/ds.05007/"
+    },
+    {
+      "caption": "color film copy slide",
+      "files": [
+        [
+          {
+            "height": 0,
+            "levels": 1,
+            "mimetype": "image/tiff",
+            "size": 4502874,
+            "url": "https://tile.loc.gov/storage-services/master/pnp/cph/3b40000/3b48000/3b48800/3b48840u.tif",
+            "width": 0
+          },
+          {
+            "height": 150,
+            "levels": 1,
+            "mimetype": "image/jpeg",
+            "size": 6231,
+            "url": "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48800/3b48840_150px.jpg",
+            "width": 95
+          },
+          {
+            "height": 150,
+            "levels": 1,
+            "mimetype": "image/gif",
+            "size": 13171,
+            "url": "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48800/3b48840t.gif",
+            "width": 95
+          },
+          {
+            "height": 640,
+            "levels": 1,
+            "mimetype": "image/jpeg",
+            "size": 58296,
+            "url": "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48800/3b48840r.jpg",
+            "width": 407
+          },
+          {
+            "height": 1024,
+            "levels": 1,
+            "mimetype": "image/jpeg",
+            "size": 299304,
+            "url": "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48800/3b48840v.jpg",
+            "width": 651
+          }
+        ]
+      ],
+      "image": "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48800/3b48840_150px.jpg",
+      "url": "https://www.loc.gov/resource/cph.3b48840/"
+    }
+  ],
+  "thesaurus_entry": null,
+  "timestamp": 1796495392908,
+  "unrestricted": true
+}

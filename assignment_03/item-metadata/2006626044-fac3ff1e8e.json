@@ -1,0 +1,1492 @@
+{
+  "articles_and_essays": null,
+  "cite_this": {
+    "apa": "Rand Mcnally And Company &amp; Chicago, M. (1874) <cite>Chicago, Milwaukee, and St. Paul Railway</cite>. Chicago: Rand McNally & Co. [Map] Retrieved from the Library of Congress, https://www.loc.gov/item/2006626044/.",
+    "chicago": "Rand Mcnally And Company, and Milwaukee Chicago. <cite>Chicago, Milwaukee, and St. Paul Railway</cite>. Chicago: Rand McNally & Co, 1874. Map. https://www.loc.gov/item/2006626044/.",
+    "mla": "Rand Mcnally And Company, and Milwaukee Chicago. <cite>Chicago, Milwaukee, and St. Paul Railway</cite>. Chicago: Rand McNally & Co, 1874. Map. Retrieved from the Library of Congress, &lt;www.loc.gov/item/2006626044/&gt;."
+  },
+  "item": {
+    "_version_": 1863820628641972224,
+    "access_restricted": false,
+    "aka": [
+      "http://lccn.loc.gov/2006626044",
+      "http://www.loc.gov/item/2006626044/",
+      "https://search.catalog.loc.gov/instances/4644b754-61e6-5c0c-942d-67672ab9b9a4",
+      "https://hdl.loc.gov/loc.gmd/g4061p.ct001819r",
+      "http://www.loc.gov/resource/g4061p.ct001819r/",
+      "https://hdl.loc.gov/loc.gmd/g4061p.ct001819v",
+      "http://www.loc.gov/resource/g4061p.ct001819v/"
+    ],
+    "call_number": [
+      "G4061.P3 1874 .R3"
+    ],
+    "campaigns": [],
+    "contributor_names": [
+      "Rand McNally and Company",
+      "Chicago, Milwaukee, and St. Paul Railway Company"
+    ],
+    "contributors": [
+      {
+        "chicago, milwaukee, and st. paul railway company": "https://www.loc.gov/search/?fa=contributor:chicago,+milwaukee,+and+st.+paul+railway+company&fo=json"
+      },
+      {
+        "rand mcnally and company": "https://www.loc.gov/search/?fa=contributor:rand+mcnally+and+company&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created_published": [
+      "Chicago : Rand McNally & Co., 1874."
+    ],
+    "date": "1874",
+    "dates": [
+      {
+        "1874": "https://www.loc.gov/search/?dates=1874/1874&fo=json"
+      }
+    ],
+    "description": [
+      "Includes inset map of the business district of Chicago, and 8 views. Timetables and advertisements on verso. LC North America, railroad maps, 44 Available also through the Library of Congress Web site as a raster image."
+    ],
+    "digital_id": [
+      "http://hdl.loc.gov/loc.gmd/g4061p.ct001819r",
+      "http://hdl.loc.gov/loc.gmd/g4061p.ct001819v"
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2026-04-29T15:38:55.965Z",
+    "extract_urls": [
+      "http://lccn.loc.gov/2006626044#gmd.mar",
+      "http://lccn.loc.gov/2006626044#catalog-split-14"
+    ],
+    "format": [
+      {
+        "map": "https://www.loc.gov/search/?fa=original_format:map&fo=json"
+      }
+    ],
+    "genre": [
+      "Maps"
+    ],
+    "group": [
+      "gmd.mar",
+      "catalog-split-14",
+      "catalog",
+      "general-maps",
+      "main-catalog-split-14"
+    ],
+    "hassegments": false,
+    "id": "http://www.loc.gov/item/2006626044/",
+    "image_url": [
+      "https://tile.loc.gov/storage-services/service/gmd/gmd406/g4061/g4061p/ct001819r.gif",
+      "https://tile.loc.gov/storage-services/service/gmd/gmd406/g4061/g4061p/ct001819r.gif#h=150&w=191",
+      "https://tile.loc.gov/image-services/iiif/service:gmd:gmd406:g4061:g4061p:ct001819r/full/pct:12.5/0/default.jpg#h=433&w=550",
+      "https://tile.loc.gov/image-services/iiif/service:gmd:gmd406:g4061:g4061p:ct001819r/full/pct:25/0/default.jpg#h=867&w=1101"
+    ],
+    "index": 1,
+    "item": {
+      "call_number": [
+        "G4061.P3 1874 .R3"
+      ],
+      "contributors": [
+        "Rand McNally and Company",
+        "Chicago, Milwaukee, and St. Paul Railway Company"
+      ],
+      "created_published": [
+        "Chicago : Rand McNally & Co., 1874."
+      ],
+      "date": "1874",
+      "digital_id": [
+        "http://hdl.loc.gov/loc.gmd/g4061p.ct001819r",
+        "http://hdl.loc.gov/loc.gmd/g4061p.ct001819v"
+      ],
+      "format": [
+        "cartographic"
+      ],
+      "genre": [
+        "Maps"
+      ],
+      "language": [
+        "eng"
+      ],
+      "location": [
+        "Middle West"
+      ],
+      "medium": [
+        "1 map : col. ; 19 x 25 cm."
+      ],
+      "notes": [
+        "Includes inset map of the business district of Chicago, and 8 views.",
+        "Timetables and advertisements on verso.",
+        "LC North America, railroad maps, 44",
+        "Available also through the Library of Congress Web site as a raster image."
+      ],
+      "other_title": [
+        "Panel title: Very best line! Chicago, Milwaukee, and St. Paul Railway"
+      ],
+      "repository": [
+        "Library of Congress Geography and Map Division Washington, D.C. 20540-4650 USA dcu"
+      ],
+      "subjects": [
+        "Chicago, Milwaukee, and St. Paul Railway Company--Maps",
+        "Railroads--Middle West--Maps",
+        "United States--Middle West"
+      ],
+      "title": "Chicago, Milwaukee, and St. Paul Railway"
+    },
+    "language": [
+      "english"
+    ],
+    "languages": [
+      {
+        "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "2006626044",
+    "location": [
+      "united states",
+      "middle west"
+    ],
+    "location_country": [
+      "united states"
+    ],
+    "location_state": [
+      "middle west"
+    ],
+    "locations": [
+      {
+        "middle west": "https://www.loc.gov/search/?fa=location:middle+west&fo=json"
+      },
+      {
+        "united states": "https://www.loc.gov/search/?fa=location:united+states&fo=json"
+      }
+    ],
+    "locations_country": [
+      {
+        "united states": "https://www.loc.gov/search/?fa=location_country:united+states&fo=json"
+      }
+    ],
+    "locations_state": [
+      {
+        "middle west": "https://www.loc.gov/search/?fa=location_state:middle+west&fo=json"
+      }
+    ],
+    "medium": [
+      "1 map : col. ; 19 x 25 cm."
+    ],
+    "mime_type": [
+      "image/gif",
+      "image/tiff",
+      "image/jpeg",
+      "image/jp2"
+    ],
+    "notes": [
+      "Includes inset map of the business district of Chicago, and 8 views.",
+      "Timetables and advertisements on verso.",
+      "LC North America, railroad maps, 44"
+    ],
+    "number": [
+      "2025-06-07t01:23:14.300000",
+      "2006-04-10t06:34:54",
+      "2006626044",
+      "sheet"
+    ],
+    "number_carrier_type": [
+      "sheet"
+    ],
+    "number_lccn": [
+      "2006626044"
+    ],
+    "number_source_modified": [
+      "2025-06-07t01:23:14.300000",
+      "2006-04-10t06:34:54"
+    ],
+    "online_format": [
+      "image"
+    ],
+    "original_format": [
+      "map"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/2006626044/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/2006626044/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/2006626044/dc"
+      }
+    ],
+    "other_title": [
+      "Panel title: Very best line! Chicago, Milwaukee, and St. Paul Railway",
+      "Very best line! Chicago, Milwaukee, and St. Paul Railway"
+    ],
+    "partof": [
+      {
+        "count": 1308,
+        "title": "transportation and communication",
+        "url": "https://www.loc.gov/collections/transportation-and-communication/?fo=json"
+      },
+      {
+        "count": 57439,
+        "title": "geography and map division",
+        "url": "https://www.loc.gov/search/?fa=partof:geography+and+map+division&fo=json"
+      },
+      {
+        "count": 1902686,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "repository": [
+      "Library of Congress Geography and Map Division Washington, D.C. 20540-4650 USA dcu"
+    ],
+    "resources": [
+      {
+        "files": 1,
+        "image": "https://tile.loc.gov/storage-services/service/gmd/gmd406/g4061/g4061p/ct001819r.gif",
+        "url": "https://www.loc.gov/resource/g4061p.ct001819r/"
+      },
+      {
+        "files": 1,
+        "image": "https://tile.loc.gov/storage-services/service/gmd/gmd406/g4061/g4061p/ct001819v.gif",
+        "url": "https://www.loc.gov/resource/g4061p.ct001819v/"
+      }
+    ],
+    "rights": [
+      "<p><strong>The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.</strong></p>\n<p>Credit Line: Library of Congress, Geography and Map Division.</p>\n<p>More about <a href=\"/legal/\">Copyright and other Restrictions</a>.</p>\n<p>For guidance about compiling full citations consult <a href=\"/programs/teachers/getting-started-with-primary-sources/citing/\">Citing Primary Sources</a>.</p>\n"
+    ],
+    "score": 17.123657,
+    "shard": "01",
+    "shelf_id": "G4061.P3 1874 .R3",
+    "site": [
+      "catalog"
+    ],
+    "source_modified": "2000-01-01T12:00:00Z",
+    "subject": [
+      "maps",
+      "railroads",
+      "united states",
+      "middle west",
+      "chicago, milwaukee, and st. paul railway company"
+    ],
+    "subject_headings": [
+      "Chicago, Milwaukee, and St. Paul Railway Company--Maps",
+      "Railroads--Middle West--Maps",
+      "United States--Middle West"
+    ],
+    "subjects": [
+      {
+        "chicago, milwaukee, and st. paul railway company": "https://www.loc.gov/search/?fa=subject:chicago,+milwaukee,+and+st.+paul+railway+company&fo=json"
+      },
+      {
+        "maps": "https://www.loc.gov/search/?fa=subject:maps&fo=json"
+      },
+      {
+        "middle west": "https://www.loc.gov/search/?fa=subject:middle+west&fo=json"
+      },
+      {
+        "railroads": "https://www.loc.gov/search/?fa=subject:railroads&fo=json"
+      },
+      {
+        "united states": "https://www.loc.gov/search/?fa=subject:united+states&fo=json"
+      }
+    ],
+    "timestamp": "2026-04-29T15:51:03.749Z",
+    "title": "Chicago, Milwaukee, and St. Paul Railway",
+    "type": [
+      "cartographic"
+    ],
+    "url": "https://www.loc.gov/item/2006626044/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/98688629",
+        "http://www.loc.gov/item/98688629/",
+        "https://search.catalog.loc.gov/instances/535f41cb-e84d-5c2a-9b29-cb06c96e4b5b",
+        "https://hdl.loc.gov/loc.gmd/g4061p.rr003780",
+        "http://www.loc.gov/resource/g4061p.rr003780/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "chicago, milwaukee, and st. paul railway company",
+        "g.w. & c.b. colton & co"
+      ],
+      "date": "1881",
+      "dates": [
+        "1881"
+      ],
+      "description": [
+        "Detailed map of the north-central states showing drainage, cities and towns, township and county boundaries, and the railroads with names and emphasis on the main line. Incorporated in 1863 as the Milwaukee and St. Paul Railway. See items 464 and 465. In 1874 the word Chicago was added to the name. LC has a Rand McNally and Company map, measuring 35 x 45 cm., which uses the new name for the first time."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:38:56.739Z",
+      "group": [
+        "gmd.mar",
+        "catalog-split-08",
+        "catalog",
+        "general-maps",
+        "main-catalog-split-08"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/98688629/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd406/g4061/g4061p/rr003780.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd406/g4061/g4061p/rr003780.gif#h=150&w=210",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd406:g4061:g4061p:rr003780/full/pct:12.5/0/default.jpg#h=1182&w=1651",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd406:g4061:g4061p:rr003780/full/pct:25/0/default.jpg#h=2364&w=3303"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states",
+        "middle west"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2002-12-14t20:35:58",
+        "2025-06-07t18:45:21",
+        "98688629"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "catalog",
+        "transportation and communication",
+        "railroad maps, 1828-1900",
+        "geography and map division"
+      ],
+      "score": 46.532074,
+      "shelf_id": "G4061.P3 1881 .G2",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "maps",
+        "railroads",
+        "united states",
+        "middle west",
+        "chicago, milwaukee, and st. paul railway company"
+      ],
+      "timestamp": "2026-04-29T16:32:14.628Z",
+      "title": "Map of the railroads and extensions of the Chicago, Milwaukee, and St. Paul Railway Company",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/98688629/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/96687300",
+        "http://www.loc.gov/item/96687300/",
+        "https://search.catalog.loc.gov/instances/a1287130-daf7-5ec3-8468-62d96f87a60f",
+        "https://hdl.loc.gov/loc.gmd/g4061p.ct011764",
+        "http://www.loc.gov/resource/g4061p.ct011764/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "matthews-northrup company"
+      ],
+      "date": "1885",
+      "dates": [
+        "1885"
+      ],
+      "description": [
+        "Perspective map, printed as central part of railroad promotional poster. In lower margin: S.S. Merrill, general manager -- A.V.H. Carpenter, gen'l. pass'r & tkt. a'gt. Available also through the Library of Congress Web site as a raster image. Acquisitions control no. 4-88"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:39:00.333Z",
+      "group": [
+        "gmd.mar",
+        "catalog-split-07",
+        "catalog",
+        "general-maps",
+        "main-catalog-split-07"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/96687300/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd406/g4061/g4061p/ct011764.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd406/g4061/g4061p/ct011764.gif#h=150&w=97",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd406:g4061:g4061p:ct011764/full/pct:12.5/0/default.jpg#h=854&w=553",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd406:g4061:g4061p:ct011764/full/pct:25/0/default.jpg#h=1709&w=1107"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states",
+        "middle west"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2019-12-09t10:04:42",
+        "2025-06-07t18:43:40.500000",
+        "96687300"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "catalog",
+        "transportation and communication",
+        "geography and map division"
+      ],
+      "score": 37.235245,
+      "shelf_id": "G4061.P3 1885 .M3",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "maps",
+        "railroads",
+        "united states",
+        "middle west",
+        "posters",
+        "chicago, milwaukee, and st. paul railway company"
+      ],
+      "timestamp": "2026-04-29T16:30:09.089Z",
+      "title": "Chicago, Milwaukee, and St. Paul R'y : the short line between Chicago, Milwaukee, St. Paul, Minneapolis",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/96687300/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/98688626",
+        "http://www.loc.gov/item/98688626/",
+        "https://search.catalog.loc.gov/instances/ba968dbb-663c-5ee5-bc33-e44ccc4033ee",
+        "https://hdl.loc.gov/loc.gmd/g4061p.rr003750",
+        "http://www.loc.gov/resource/g4061p.rr003750/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "rand mcnally and company",
+        "chicago, burlington & quincy railroad company"
+      ],
+      "date": "1883",
+      "dates": [
+        "1883"
+      ],
+      "description": [
+        "Map of the midwestern states showing relief by hachures, drainage, cities and towns, and the railroad network coded in color with the main line emphasized."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:39:00.333Z",
+      "group": [
+        "gmd.mar",
+        "catalog-split-05",
+        "catalog",
+        "general-maps",
+        "main-catalog-split-05"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/98688626/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd406/g4061/g4061p/rr003750.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd406/g4061/g4061p/rr003750.gif#h=150&w=259",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd406:g4061:g4061p:rr003750/full/pct:12.5/0/default.jpg#h=878&w=1516",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd406:g4061:g4061p:rr003750/full/pct:25/0/default.jpg#h=1757&w=3032"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states",
+        "middle west"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "98688626",
+        "2025-06-07t18:45:20.900000",
+        "2002-12-14t20:35:57"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "catalog",
+        "transportation and communication",
+        "railroad maps, 1828-1900",
+        "geography and map division"
+      ],
+      "score": 33.27881,
+      "shelf_id": "G4061.P3 1883 .R3",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "chicago, burlington & quincy railroad company",
+        "maps",
+        "railroads",
+        "united states",
+        "middle west"
+      ],
+      "timestamp": "2026-04-29T16:32:14.628Z",
+      "title": "Chicago, Burlington & Quincy R.R. and intersecting lines, 1883",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/98688626/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/98688682",
+        "http://www.loc.gov/item/98688682/",
+        "https://search.catalog.loc.gov/instances/ca6539b9-ea38-56cd-aed7-8b35ec6b2f20",
+        "https://hdl.loc.gov/loc.gmd/g4041p.rr004310",
+        "http://www.loc.gov/resource/g4041p.rr004310/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "rand mcnally and company",
+        "illinois central railroad company"
+      ],
+      "date": "1892",
+      "dates": [
+        "1892"
+      ],
+      "description": [
+        "U.S. central states from Great Lakes to Gulf of Mexico, showing relief by hachures, drainage, cities and towns, roads and railroads. Principal north-south line, chartered in 1850 and incorporated in 1851. 706 miles opened for traffic in 1856. First railroad to receive lands granted by the passage of the \"Illinois Central Land Grant Bill.\""
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:38:55.965Z",
+      "group": [
+        "gmd.mar",
+        "catalog-split-07",
+        "catalog",
+        "general-maps",
+        "main-catalog-split-07"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/98688682/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd404/g4041/g4041p/rr004310.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd404/g4041/g4041p/rr004310.gif#h=217&w=150",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd404:g4041:g4041p:rr004310/full/pct:12.5/0/default.jpg#h=1393&w=962",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd404:g4041:g4041p:rr004310/full/pct:25/0/default.jpg#h=2786&w=1924"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states",
+        "middle west"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2025-06-07t18:45:21.400000",
+        "2002-12-14t20:36:24",
+        "98688682"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "catalog",
+        "transportation and communication",
+        "railroad maps, 1828-1900",
+        "geography and map division"
+      ],
+      "score": 33.27881,
+      "shelf_id": "G4041.P3 1892 .R3",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "illinois central railroad company",
+        "maps",
+        "railroads",
+        "united states",
+        "middle west"
+      ],
+      "timestamp": "2026-04-29T16:32:14.628Z",
+      "title": "Map of Illinois Central R.R.",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/98688682/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/98688807",
+        "http://www.loc.gov/item/98688807/",
+        "https://search.catalog.loc.gov/instances/ba528367-f4ae-58e4-a03a-8863681fe262",
+        "https://hdl.loc.gov/loc.gmd/g4041p.rr005640",
+        "http://www.loc.gov/resource/g4041p.rr005640/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "south pacific railroad company of missouri",
+        "august gast & co"
+      ],
+      "date": "1870",
+      "dates": [
+        "1870"
+      ],
+      "description": [
+        "Outline map of Arkansas and parts of Kansas, Oklahoma, and Texas showing drainage, counties, cities and towns, finished and projected railroads with names along the lines."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:38:57.816Z",
+      "group": [
+        "gmd.mar",
+        "catalog-split-06",
+        "catalog",
+        "general-maps",
+        "main-catalog-split-06"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/98688807/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd404/g4041/g4041p/rr005640.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd404/g4041/g4041p/rr005640.gif#h=150&w=185",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd404:g4041:g4041p:rr005640/full/pct:12.5/0/default.jpg#h=484&w=597",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd404:g4041:g4041p:rr005640/full/pct:25/0/default.jpg#h=968&w=1194"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states",
+        "middle west"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "98688807",
+        "2021-09-13t13:35:11",
+        "2025-06-07t18:45:22"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "catalog",
+        "transportation and communication",
+        "railroad maps, 1828-1900",
+        "geography and map division"
+      ],
+      "score": 27.735579,
+      "shelf_id": "G4041.P3 1870 .A9",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "railroads",
+        "maps",
+        "united states",
+        "middle west",
+        "south pacific railroad company of missouri"
+      ],
+      "timestamp": "2026-04-29T16:32:41.045Z",
+      "title": "Map of South Pacific Rail Road Co. of Missouri",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/98688807/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/98688825",
+        "http://www.loc.gov/item/98688825/",
+        "https://search.catalog.loc.gov/instances/22bb66b3-d9ce-5b53-813d-3cfbb6abccb0",
+        "https://hdl.loc.gov/loc.gmd/g4071p.rr005820",
+        "http://www.loc.gov/resource/g4071p.rr005820/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "toledo, ann arbor, and grand truck railway",
+        "g.w. & c.b. colton & co"
+      ],
+      "date": "1881",
+      "dates": [
+        "1881"
+      ],
+      "description": [
+        "Midwestern states showing drainage, cities and towns, township and county boundaries, and the railroad network with emphasis on the mail line."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:38:58.277Z",
+      "group": [
+        "gmd.mar",
+        "catalog-split-06",
+        "catalog",
+        "general-maps",
+        "main-catalog-split-06"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/98688825/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd407/g4071/g4071p/rr005820.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd407/g4071/g4071p/rr005820.gif#h=150&w=169",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd407:g4071:g4071p:rr005820/full/pct:12.5/0/default.jpg#h=768&w=865",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd407:g4071:g4071p:rr005820/full/pct:25/0/default.jpg#h=1536&w=1730"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states",
+        "middle west"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "98688825",
+        "2025-06-07t18:45:22.200000",
+        "2002-12-14t20:37:36"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "catalog",
+        "transportation and communication",
+        "railroad maps, 1828-1900",
+        "geography and map division"
+      ],
+      "score": 27.735579,
+      "shelf_id": "G4071.P3 1881 .G18",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "railroads",
+        "maps",
+        "toledo, ann arbor, and grand truck railway",
+        "united states",
+        "middle west"
+      ],
+      "timestamp": "2026-04-29T16:32:41.045Z",
+      "title": "Map showing the Toledo, Ann Arbor, and Grand Truck Railway and its connections, 1881",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/98688825/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "gmd.mar",
+      "catalog-split-14",
+      "catalog",
+      "general-maps",
+      "main-catalog-split-14",
+      "catalog-split-08",
+      "main-catalog-split-08",
+      "catalog-split-07",
+      "main-catalog-split-07",
+      "catalog-split-05",
+      "main-catalog-split-05",
+      "catalog-split-06",
+      "main-catalog-split-06",
+      "gdc/scd",
+      "general-collections-scan-on-demand-new",
+      "catalog-split-01",
+      "main-catalog-split-01",
+      "main-catalog",
+      "pp_other",
+      "catalog-split-03",
+      "prints-and-photographs-other",
+      "main-catalog-split-03",
+      "catalog-split-04",
+      "main-catalog-split-04",
+      "catalog-split-02",
+      "main-catalog-split-02"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "g4061p.ct001819r",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 42.63446521759033,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/g4061p.ct001819r/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/g4061p.ct001819r/?fo=json",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": null,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1796498887.8017735,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": 433,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd406:g4061:g4061p:ct001819r/full/pct:12.5/0/default.jpg",
+      "width": 550
+    },
+    {
+      "height": 867,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd406:g4061:g4061p:ct001819r/full/pct:25/0/default.jpg",
+      "width": 1101
+    },
+    {
+      "height": 3468,
+      "info": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd406:g4061:g4061p:ct001819r/info.json",
+      "levels": 6,
+      "mimetype": "image/jp2",
+      "size": 2311342,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmd406/g4061/g4061p/ct001819r.jp2",
+      "width": 4406
+    },
+    {
+      "height": 150,
+      "levels": 1,
+      "mimetype": "image/gif",
+      "size": 12193,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmd406/g4061/g4061p/ct001819r.gif",
+      "width": 191
+    },
+    {
+      "height": null,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 45870868,
+      "url": "https://tile.loc.gov/storage-services/master/gmd/gmd406/g4061/g4061p/ct001819r.tif",
+      "width": null
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": null,
+    "previous": null,
+    "total": 1
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2023695735",
+        "http://www.loc.gov/item/2023695735/",
+        "https://hdl.loc.gov/loc.gdc/gdcebookspublic.2023695735",
+        "http://www.loc.gov/resource/gdcebookspublic.2023695735/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "united states. congress. house. committee on transportation and infrastructure. subcommittee on railroads, pipelines, and hazardous materials"
+      ],
+      "date": "2010",
+      "dates": [
+        "2010"
+      ],
+      "description": [
+        "\"111-103.\" \"56-158 PDF.\" \"Printed for the use of the Committee on Transportation and Infrastructure.\" Shipping list numbers: 2010-0417-P. Includes bibliographical references. Description based on print version record; resource not viewed."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2024-02-17T19:38:48.029Z",
+      "group": [
+        "gdc/scd",
+        "general-collections-scan-on-demand-new"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2023695735/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/23/69/57/35/2023695735/2023695735.gif",
+        "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/23/69/57/35/2023695735/2023695735.gif#h=401&w=310"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "middle west"
+      ],
+      "mime_type": [
+        "image/gif",
+        "application/pdf"
+      ],
+      "number": [
+        "online",
+        "2023695735",
+        "2024-02-02t14:23:18"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "catalog",
+        "general collections",
+        "u.s. government digital resources"
+      ],
+      "score": 17.348825,
+      "shelf_id": "KF27",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "finance",
+        "transportation corridors",
+        "high speed trains",
+        "railroads",
+        "planning",
+        "united states",
+        "middle west",
+        "american recovery and reinvestment act of 2009",
+        "passenger traffic",
+        "federal aid to transportation"
+      ],
+      "timestamp": "2024-02-17T20:53:35.214Z",
+      "title": "High-speed rail grants awarded under the Recovery Act : hearing before the Subcommittee on Railroads, Pipelines, and Hazardous Materials of the Committee on Transportation and Infrastructure, House of Representatives, One Hundred Eleventh Congress, second session, April 20, 2010 (Chicago, Illinois)",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2023695735/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2025682044",
+        "http://www.loc.gov/item/2025682044/",
+        "https://search.catalog.loc.gov/instances/a617a14e-4440-4217-85a5-12ae20f480d5",
+        "https://hdl.loc.gov/loc.gdc/gdcebookspublic.2025682044",
+        "http://www.loc.gov/resource/gdcebookspublic.2025682044/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "main, william a.",
+        "haines, donald a.",
+        "johnson, von j."
+      ],
+      "date": "1975",
+      "dates": [
+        "1975"
+      ],
+      "description": [
+        "Cover title. Also available on the Internet as a PDF file. Includes bibliography: page 25. Description based on print version record; resource not viewed."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-09-19T13:50:56.499Z",
+      "group": [
+        "gdc/scd",
+        "catalog-split-01",
+        "catalog",
+        "general-collections-scan-on-demand-new",
+        "main-catalog-split-01"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2025682044/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/25/68/20/44/2025682044/2025682044.gif",
+        "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/25/68/20/44/2025682044/2025682044.gif#h=401&w=310"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "northeastern states",
+        "middle west"
+      ],
+      "mime_type": [
+        "image/gif",
+        "application/pdf"
+      ],
+      "number": [
+        "online resource",
+        "2026-09-15t14:30:13.100000",
+        "2025682044"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "catalog",
+        "general collections",
+        "u.s. government digital resources"
+      ],
+      "score": 16.131899,
+      "shelf_id": "SD421 G1209.51.K5 H3 1975",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "atlases",
+        "maps",
+        "middle west",
+        "wildfires",
+        "northeastern states"
+      ],
+      "timestamp": "2026-09-19T13:57:22.411Z",
+      "title": "Wildfire atlas of the Northeastern and North Central States",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2025682044/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/2011388545/",
+        "http://lccn.loc.gov/2011388545",
+        "http://purl.fdlp.gov/GPO/gpo245"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "united states. congress. house. committee on transportation and infrastructure. subcommittee on railroads, pipelines, and hazardous materials"
+      ],
+      "date": "2010",
+      "dates": [
+        "2010"
+      ],
+      "description": [
+        "Shipping list no.: 2010-0417-P. \"Printed for the use of the Committee on Transportation and Infrastructure.\" Includes bibliographical references. \"111-103.\" \"56-158 PDF.\" Also available online from GPO Access website. Address as of 10/18/10 : http://www.gpoaccess.gov/congress/index.html"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-06-02T18:57:19.092Z",
+      "group": [
+        "catalog-split-05",
+        "catalog",
+        "main-catalog-split-05",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://lccn.loc.gov/2011388545",
+      "image_url": [],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "middle west"
+      ],
+      "number": [
+        "n668080032",
+        "2011388545",
+        "2011-05-18t15:18:36"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "catalog"
+      ],
+      "score": 15.725321,
+      "shelf_id": "KF27 .P89653 2010a",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "finance",
+        "transportation corridors",
+        "high speed trains",
+        "railroads",
+        "planning",
+        "united states",
+        "middle west",
+        "american recovery and reinvestment act of 2009",
+        "passenger traffic",
+        "federal aid to transportation"
+      ],
+      "timestamp": "2023-07-07T18:41:06.378Z",
+      "title": "High-speed rail grants awarded under the Recovery Act : hearing before the Subcommittee on Railroads, Pipelines, and Hazardous Materials of the Committee on Transportation and Infrastructure, House of Representatives, One Hundred Eleventh Congress, second session, April 20, 2010 (Chicago, Illinois).",
+      "type": [
+        "text"
+      ],
+      "url": "//lccn.loc.gov/2011388545"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2024643248/",
+        "http://www.loc.gov/item/2024643248/",
+        "http://www.loc.gov/pictures/item/2024643248/",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.97615",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.97615",
+        "http://www.loc.gov/resource/ppmsca.97615/",
+        "http://lccn.loc.gov/2024643248"
+      ],
+      "campaigns": [],
+      "date": "1900",
+      "dates": [
+        "1900"
+      ],
+      "description": [
+        "1 negative : glass ; sheet 11 x 13 cm (4 x 5 format)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-07-03T14:32:00.622Z",
+      "group": [
+        "pp_other",
+        "catalog-split-03",
+        "catalog",
+        "prints-and-photographs-other",
+        "main-catalog-split-03"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2024643248/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/97600/97615_150px.jpg#h=120&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/97600/97615r.jpg#h=512&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/97600/97615v.jpg#h=820&w=1024"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "chicago",
+        "illinois",
+        "united states"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/23945878",
+        "2024643248",
+        "2025-05-13t08:16:04",
+        "sheet"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 15.61922,
+      "shelf_id": "LC-MAR33- 16 (V size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "illinois",
+        "photographs",
+        "railroads",
+        "chicago",
+        "glass negatives",
+        "steam locomotives",
+        "united states",
+        "chicago, milwaukee, and st. paul railway company"
+      ],
+      "timestamp": "2025-12-16T01:37:29.782Z",
+      "title": "[Chicago, Milwaukee, and St. Paul Railway : Locomotive CM&StP 400]",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2024643248/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2012397453",
+        "http://www.loc.gov/item/2012397453/",
+        "http://www.miprc.org/portal/uploads/lkliewer/MIPRC_rail_&_emergency_preparedness_report.pdf"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "midwest interstate passenger rail commission"
+      ],
+      "date": "2006",
+      "dates": [
+        "2006"
+      ],
+      "description": [
+        "\"November 2006.\" Also available online; Adobe Reader required. Includes bibliographical references."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-06-02T18:53:39.086Z",
+      "group": [
+        "catalog-split-04",
+        "catalog",
+        "main-catalog-split-04",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://lccn.loc.gov/2012397453",
+      "image_url": [],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "middle west"
+      ],
+      "number": [
+        "n182757451",
+        "2012397453",
+        "2013-06-19t07:42:41"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "catalog"
+      ],
+      "score": 14.82318,
+      "shelf_id": "HE2583 .R47 2006",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "railroads",
+        "passenger traffic",
+        "emergency management",
+        "middle west"
+      ],
+      "timestamp": "2023-07-07T19:22:35.947Z",
+      "title": "Responding regionally : the role of passenger rail in Midwestern emergency planning",
+      "type": [
+        "text"
+      ],
+      "url": "//lccn.loc.gov/2012397453"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/97016470/",
+        "http://lccn.loc.gov/97016470",
+        "http://www.netLibrary.com/urlapi.asp?action=summary&v=1&bookid=22021"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "grant, h. roger"
+      ],
+      "date": "1997",
+      "dates": [
+        "1997"
+      ],
+      "description": [
+        "Includes bibliographical references (p. [171]-174) and index. Also available as an electronic book via the World Wide Web to institutions affiliated with netLibrary, Inc."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-06-02T16:19:45.353Z",
+      "group": [
+        "catalog-split-02",
+        "catalog",
+        "main-catalog-split-02",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://lccn.loc.gov/97016470",
+      "image_url": [],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "middle west"
+      ],
+      "number": [
+        "2004-06-14t13:57:03",
+        "97016470"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "catalog"
+      ],
+      "score": 14.82318,
+      "shelf_id": "TF23.4 .G73 1997",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "railroads",
+        "middle west",
+        "history",
+        "pictorial works",
+        "postcards"
+      ],
+      "timestamp": "2023-07-13T07:07:12.045Z",
+      "title": "Railroads in the heartland : steam and traction in the golden age of postcards",
+      "type": [
+        "text"
+      ],
+      "url": "//lccn.loc.gov/97016470"
+    }
+  ],
+  "resource": {
+    "download_restricted": false,
+    "iiif_manifest_url": "https://www.loc.gov/resource/g4061p.ct001819r/manifest.json",
+    "image": "https://tile.loc.gov/storage-services/service/gmd/gmd406/g4061/g4061p/ct001819r.gif",
+    "resource_items": false,
+    "segment_count": 1,
+    "url": "https://www.loc.gov/resource/g4061p.ct001819r/"
+  },
+  "resources": [
+    {
+      "download_restricted": false,
+      "iiif_manifest_url": "https://www.loc.gov/resource/g4061p.ct001819r/manifest.json",
+      "image": "https://tile.loc.gov/storage-services/service/gmd/gmd406/g4061/g4061p/ct001819r.gif",
+      "resource_items": false,
+      "segment_count": 1,
+      "url": "https://www.loc.gov/resource/g4061p.ct001819r/"
+    }
+  ],
+  "timestamp": 1796498930436,
+  "type": "zoom",
+  "views": {
+    "brief": "https://www.loc.gov/resource/g4061p.ct001819r/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/g4061p.ct001819r/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/g4061p.ct001819r/?fo=json&st=gallery",
+    "grid": "https://www.loc.gov/resource/g4061p.ct001819r/?fo=json&st=grid",
+    "image": "https://www.loc.gov/resource/g4061p.ct001819r/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/g4061p.ct001819r/?fo=json&st=list",
+    "pdf": "https://www.loc.gov/resource/g4061p.ct001819r/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/g4061p.ct001819r/?fo=json",
+    "slideshow": "https://www.loc.gov/resource/g4061p.ct001819r/?fo=json&st=slideshow",
+    "text": "https://www.loc.gov/resource/g4061p.ct001819r/?fo=json&st=text"
+  }
+}

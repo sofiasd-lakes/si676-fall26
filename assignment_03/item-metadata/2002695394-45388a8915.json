@@ -1,0 +1,1671 @@
+{
+  "articles_and_essays": null,
+  "cite_this": {
+    "apa": "Hall, S. (1825) <cite>Draco and Ursa Minor / Sidy. Hall, sculpt</cite>. Ursa Minor, 1825. [Photograph] Retrieved from the Library of Congress, https://www.loc.gov/item/2002695394/.",
+    "chicago": "Hall, Sidney, Etcher. <cite>Draco and Ursa Minor / Sidy. Hall, sculpt</cite>. Ursa Minor, 1825. Photograph. https://www.loc.gov/item/2002695394/.",
+    "mla": "Hall, Sidney, Etcher. <cite>Draco and Ursa Minor / Sidy. Hall, sculpt</cite>. Photograph. Retrieved from the Library of Congress, &lt;www.loc.gov/item/2002695394/&gt;."
+  },
+  "item": {
+    "_version_": 1731651955603800064,
+    "access_restricted": false,
+    "aka": [
+      "https://www.loc.gov/pictures/item/2002695394/",
+      "http://www.loc.gov/item/2002695394/",
+      "http://www.loc.gov/pictures/item/2002695394/",
+      "https://www.loc.gov/pictures/collection/cph/item/2002695394/",
+      "http://www.loc.gov/pictures/collection/cph/item/2002695394/",
+      "http://www.loc.gov/resource/cph.3g10050/",
+      "http://lccn.loc.gov/2002695394",
+      "https://hdl.loc.gov/loc.pnp/cph.3g10050"
+    ],
+    "call_number": "Illus. in QB45.A832 (Case X) [P&P]",
+    "campaigns": [],
+    "contributor_names": [
+      "Hall, Sidney, etcher"
+    ],
+    "contributors": [
+      {
+        "hall, sidney": "https://www.loc.gov/search/?fa=contributor:hall,+sidney&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created": "2016-04-20T08:36:17Z",
+    "created_published": [
+      "[1825]"
+    ],
+    "created_published_date": "[1825]",
+    "date": "1825-01-01",
+    "dates": [
+      {
+        "1825": "https://www.loc.gov/search/?dates=1825/1825&fo=json"
+      }
+    ],
+    "description": [
+      "1 print on layered paper board : etching, hand-colored. | Astronomical chart showing a dragon and bear forming the constellations."
+    ],
+    "digital_id": [
+      "cph 3g10050 //hdl.loc.gov/loc.pnp/cph.3g10050"
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2021-08-25T19:34:29.805Z",
+    "extract_urls": [
+      "http://www.loc.gov/pictures/collection/cph/item/2002695394/#cph",
+      "http://lccn.loc.gov/2002695394#catalog-split-08"
+    ],
+    "format": [
+      {
+        "photo, print, drawing": "https://www.loc.gov/search/?fa=original_format:photo,+print,+drawing&fo=json"
+      }
+    ],
+    "format_headings": [
+      "Book illustrations--1820-1830.",
+      "Etchings--Hand-colored--1820-1830."
+    ],
+    "genre": [
+      "Book illustrations--1820-1830",
+      "Etchings--Hand-colored--1820-1830"
+    ],
+    "group": [
+      "cph",
+      "catalog-split-08",
+      "catalog",
+      "miscellaneous-items-high-demand",
+      "main-catalog-split-08",
+      "main-catalog"
+    ],
+    "hassegments": false,
+    "id": "http://www.loc.gov/item/2002695394/",
+    "image_url": [
+      "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10050_150px.jpg#h=150&w=120",
+      "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10050t.gif#h=150&w=120",
+      "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10050r.jpg#h=640&w=510",
+      "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10050v.jpg#h=1024&w=816"
+    ],
+    "index": 1,
+    "item": {
+      "call_number": "Illus. in QB45.A832 (Case X) [P&P]",
+      "contributors": [
+        "Hall, Sidney, etcher."
+      ],
+      "control_number": "2002695394",
+      "created": "2016-04-20T08:36:17Z",
+      "created_published": "[1825]",
+      "created_published_date": "[1825]",
+      "creators": [
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=name&q=Hall%2C%20Sidney&co=cph",
+          "role": "etcher",
+          "title": "Hall, Sidney"
+        }
+      ],
+      "date": "[1825]",
+      "digital_id": [
+        "cph 3g10050 //hdl.loc.gov/loc.pnp/cph.3g10050"
+      ],
+      "display_offsite": true,
+      "format": [
+        "still image"
+      ],
+      "formats": [
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=format&q=Book%20illustrations--1820-1830.&co=cph",
+          "title": "Book illustrations--1820-1830."
+        },
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=format&q=Etchings--Hand-colored--1820-1830.&co=cph",
+          "title": "Etchings--Hand-colored--1820-1830."
+        }
+      ],
+      "genre": [
+        "Book illustrations--1820-1830",
+        "Etchings--Hand-colored--1820-1830"
+      ],
+      "id": "2002695394",
+      "language": [
+        "eng"
+      ],
+      "link": "https://www.loc.gov/pictures/item/2002695394/",
+      "location": [
+        "Ursa Minor"
+      ],
+      "marc": "https://www.loc.gov/pictures/item/2002695394/marc/",
+      "medium": [
+        "1 print on layered paper board : etching, hand-colored."
+      ],
+      "medium_brief": "1 print on layered paper board :",
+      "mediums": [
+        "1 print on layered paper board : etching, hand-colored."
+      ],
+      "modified": "2016-04-20T08:36:18Z",
+      "notes": [
+        "Illus. in: Urania's mirror, 1825, pl. 1.",
+        "Exhibited: World Treasures of the Library of Congress."
+      ],
+      "number_former_id": [
+        "https://www.loc.gov/item/2002695394",
+        "https://www.loc.gov/item/12669364"
+      ],
+      "other_control_numbers": [
+        "12669364"
+      ],
+      "place": [
+        {
+          "latitude": "",
+          "link": "https://www.loc.gov/pictures/related/?fi=place&q=Ursa%20Minor&co=cph",
+          "longitude": "",
+          "title": "Ursa Minor"
+        }
+      ],
+      "repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+      "reproduction_number": "LC-USZC4-10050 (color film copy transparency)",
+      "resource_links": [
+        "//hdl.loc.gov/loc.pnp/cph.3g10050"
+      ],
+      "rights_advisory": "No known restrictions on publication in the U.S. Use elsewhere may be restricted by other countries' laws. For general information see \"Copyright and Other Restrictions...\" (http://lcweb.loc.gov/rr/print/195_copr.html)",
+      "rights_information": "No known restrictions on publication in the U.S. Use elsewhere may be restricted by other countries' laws. For general information see \"Copyright and Other Restrictions...\" (http://lcweb.loc.gov/rr/print/195_copr.html)",
+      "service_low": "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10050_150px.jpg",
+      "service_medium": "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10050r.jpg",
+      "sort_date": "1825",
+      "source_created": "2002-02-06T00:00:00Z",
+      "source_modified": "2013-07-03T17:50:59Z",
+      "stmt_of_responsibility": "Sidy. Hall, sculpt.",
+      "subject_headings": [
+        "Ursa Minor.",
+        "Constellations--1820-1830.",
+        "Astronomy--1820-1830.",
+        "Dragons--1820-1830.",
+        "Bears--1820-1830.",
+        "Ursa Minor"
+      ],
+      "subjects": [
+        "Ursa Minor",
+        "Constellations--1820-1830",
+        "Astronomy--1820-1830",
+        "Dragons--1820-1830",
+        "Bears--1820-1830"
+      ],
+      "summary": "Astronomical chart showing a dragon and bear forming the constellations.",
+      "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10050_150px.jpg",
+      "title": "Draco and Ursa Minor"
+    },
+    "language": [
+      "english"
+    ],
+    "languages": [
+      {
+        "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "2002695394",
+    "link": "https://www.loc.gov/pictures/item/2002695394/",
+    "location": [
+      "ursa minor"
+    ],
+    "locations": [
+      {
+        "ursa minor": "https://www.loc.gov/search/?fa=location:ursa+minor&fo=json"
+      }
+    ],
+    "marc": "https://www.loc.gov/pictures/item/2002695394/marc/",
+    "medium": [
+      "1 print on layered paper board : etching, hand-colored."
+    ],
+    "medium_brief": "1 print on layered paper board :",
+    "mime_type": [
+      "image/gif",
+      "image/jpg",
+      "image/tif"
+    ],
+    "modified": "2016-04-20T08:36:18Z",
+    "notes": [
+      "Illus. in: Urania's mirror, 1825, pl. 1.",
+      "Exhibited: World Treasures of the Library of Congress."
+    ],
+    "number": [
+      "http://www.loc.gov/item/2002695394",
+      "2013-07-03t17:50:59",
+      "http://www.loc.gov/item/12669364",
+      "2002695394"
+    ],
+    "number_former_id": [
+      "http://www.loc.gov/item/12669364",
+      "http://www.loc.gov/item/2002695394"
+    ],
+    "number_lccn": [
+      "2002695394"
+    ],
+    "number_source_modified": [
+      "2013-07-03t17:50:59"
+    ],
+    "online_format": [
+      "image"
+    ],
+    "original_format": [
+      "photo, print, drawing"
+    ],
+    "other_control_numbers": [
+      "12669364"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/2002695394/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/2002695394/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/2002695394/dc"
+      }
+    ],
+    "partof": [
+      {
+        "count": 109638,
+        "title": "miscellaneous items in high demand",
+        "url": "https://www.loc.gov/search/?fa=partof:miscellaneous+items+in+high+demand&fo=json"
+      },
+      {
+        "count": 908303,
+        "title": "prints & photographs online catalog (library of congress)",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+%26+photographs+online+catalog+%28library+of+congress%29&fo=json"
+      },
+      {
+        "count": 1163601,
+        "title": "prints and photographs division",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+and+photographs+division&fo=json"
+      },
+      {
+        "count": 1902686,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "place": [
+      {
+        "latitude": "",
+        "link": "https://www.loc.gov/pictures/related/?fi=place&q=Ursa%20Minor&co=cph",
+        "longitude": "",
+        "title": "Ursa Minor"
+      }
+    ],
+    "related": {
+      "neighbors": "https://www.loc.gov/pictures/related/?&co=cph&pk=2002695394&st=gallery&sb=call_number#focus"
+    },
+    "repository": [
+      "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA"
+    ],
+    "reproduction_number": "LC-USZC4-10050 (color film copy transparency)",
+    "reproductions": [],
+    "resource_links": [
+      "//hdl.loc.gov/loc.pnp/cph.3g10050"
+    ],
+    "resources": [
+      {
+        "caption": "color film copy transparency",
+        "files": 1,
+        "image": "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10050_150px.jpg",
+        "url": "https://www.loc.gov/resource/cph.3g10050/"
+      }
+    ],
+    "rights": [],
+    "rights_advisory": "No known restrictions on publication in the U.S. Use elsewhere may be restricted by other countries' laws. For general information see \"Copyright and Other Restrictions...\" (http://lcweb.loc.gov/rr/print/195_copr.html)",
+    "rights_information": "No known restrictions on publication in the U.S. Use elsewhere may be restricted by other countries' laws. For general information see \"Copyright and Other Restrictions...\" (http://lcweb.loc.gov/rr/print/195_copr.html)",
+    "score": 19.47925,
+    "shard": "00",
+    "shelf_id": "Illus. in QB45.A832 (Case X) [P&P]",
+    "site": [
+      "pictures",
+      "catalog"
+    ],
+    "sort_date": "1825",
+    "source_created": "2002-02-06T00:00:00Z",
+    "source_modified": "2013-07-03T17:50:59Z",
+    "stmt_of_responsibility": "Sidy. Hall, sculpt.",
+    "subject": [
+      "ursa minor",
+      "astronomy",
+      "dragons",
+      "bears",
+      "book illustrations",
+      "hand-colored",
+      "etchings",
+      "constellations"
+    ],
+    "subject_headings": [
+      "Ursa Minor",
+      "Constellations--1820-1830",
+      "Astronomy--1820-1830",
+      "Dragons--1820-1830",
+      "Bears--1820-1830"
+    ],
+    "subjects": [
+      {
+        "astronomy": "https://www.loc.gov/search/?fa=subject:astronomy&fo=json"
+      },
+      {
+        "bears": "https://www.loc.gov/search/?fa=subject:bears&fo=json"
+      },
+      {
+        "book illustrations": "https://www.loc.gov/search/?fa=subject:book+illustrations&fo=json"
+      },
+      {
+        "constellations": "https://www.loc.gov/search/?fa=subject:constellations&fo=json"
+      },
+      {
+        "dragons": "https://www.loc.gov/search/?fa=subject:dragons&fo=json"
+      },
+      {
+        "etchings": "https://www.loc.gov/search/?fa=subject:etchings&fo=json"
+      },
+      {
+        "hand-colored": "https://www.loc.gov/search/?fa=subject:hand-colored&fo=json"
+      },
+      {
+        "ursa minor": "https://www.loc.gov/search/?fa=subject:ursa+minor&fo=json"
+      }
+    ],
+    "summary": "Astronomical chart showing a dragon and bear forming the constellations.",
+    "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10050_150px.jpg",
+    "timestamp": "2022-05-01T19:06:34.782Z",
+    "title": "Draco and Ursa Minor / Sidy. Hall, sculpt.",
+    "unrestricted": true,
+    "url": "https://www.loc.gov/item/2002695394/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2002695502/",
+        "http://www.loc.gov/item/2002695502/",
+        "http://www.loc.gov/pictures/item/2002695502/",
+        "https://www.loc.gov/pictures/collection/cph/item/2002695502/",
+        "http://www.loc.gov/pictures/collection/cph/item/2002695502/",
+        "http://www.loc.gov/resource/cph.3g10058/",
+        "https://hdl.loc.gov/loc.pnp/cph.3g10058",
+        "http://lccn.loc.gov/2002695502"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "hall, sidney"
+      ],
+      "date": "1825-01-01",
+      "dates": [
+        "1825"
+      ],
+      "description": [
+        "1 print on layered paper board : etching, hand-colored. | Astronomical chart showing a bear forming the constellation."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-08-25T19:34:29.805Z",
+      "group": [
+        "cph",
+        "catalog-split-15",
+        "catalog",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-15",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2002695502/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10058_150px.jpg#h=120&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10058t.gif#h=120&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10058r.jpg#h=511&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10058v.jpg#h=817&w=1024"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "ursa major"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/2002695502",
+        "2002695502",
+        "http://www.loc.gov/item/12669560",
+        "2013-07-03t17:46:50"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "miscellaneous items in high demand",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 50.11744,
+      "shelf_id": "Illus. in QB45.A832 (Case X) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "ursa major",
+        "astronomy",
+        "book illustrations",
+        "bears",
+        "hand-colored",
+        "etchings",
+        "constellations"
+      ],
+      "timestamp": "2022-05-01T19:08:01.885Z",
+      "title": "Ursa Major",
+      "url": "https://www.loc.gov/item/2002695502/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2002695500/",
+        "http://www.loc.gov/item/2002695500/",
+        "http://www.loc.gov/pictures/item/2002695500/",
+        "https://www.loc.gov/pictures/collection/cph/item/2002695500/",
+        "http://www.loc.gov/pictures/collection/cph/item/2002695500/",
+        "http://www.loc.gov/resource/cph.3g10056/",
+        "https://hdl.loc.gov/loc.pnp/cph.3g10056",
+        "http://lccn.loc.gov/2002695500"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "hall, sidney"
+      ],
+      "date": "1825-01-01",
+      "dates": [
+        "1825"
+      ],
+      "description": [
+        "1 print on layered paper board : etching, hand-colored. | Astronomical chart showing Auriga the Charioteer holding a ram, two ewes(?), and a bridle forming the constellation."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-08-25T19:34:29.805Z",
+      "group": [
+        "cph",
+        "catalog-split-13",
+        "catalog",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-13",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2002695500/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10056_150px.jpg#h=150&w=119",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10056t.gif#h=150&w=119",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10056r.jpg#h=640&w=509",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10056v.jpg#h=1024&w=814"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/12669540",
+        "http://www.loc.gov/item/2002695500",
+        "2013-07-03t16:14:20",
+        "2002695500"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "miscellaneous items in high demand",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 44.093822,
+      "shelf_id": "Illus. in QB45.A832 (Case X) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "astronomy",
+        "book illustrations",
+        "hand-colored",
+        "etchings",
+        "constellations"
+      ],
+      "timestamp": "2022-05-01T19:08:01.885Z",
+      "title": "Auriga",
+      "url": "https://www.loc.gov/item/2002695500/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2002695501/",
+        "http://www.loc.gov/item/2002695501/",
+        "http://www.loc.gov/pictures/item/2002695501/",
+        "https://www.loc.gov/pictures/collection/cph/item/2002695501/",
+        "http://www.loc.gov/pictures/collection/cph/item/2002695501/",
+        "http://www.loc.gov/resource/cph.3g10057/",
+        "https://hdl.loc.gov/loc.pnp/cph.3g10057",
+        "http://lccn.loc.gov/2002695501"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "hall, sidney"
+      ],
+      "date": "1825-01-01",
+      "dates": [
+        "1825"
+      ],
+      "description": [
+        "1 print on layered paper board : etching, hand-colored. | Astronomical chart showing a lynx and a telescope forming the constellations."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-08-25T19:34:29.805Z",
+      "group": [
+        "cph",
+        "catalog-split-14",
+        "catalog",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-14",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2002695501/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10057_150px.jpg#h=120&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10057t.gif#h=120&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10057r.jpg#h=512&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10057v.jpg#h=820&w=1024"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2013-07-03t17:49:43",
+        "2002695501",
+        "http://www.loc.gov/item/2002695501",
+        "http://www.loc.gov/item/12669557"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "miscellaneous items in high demand",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 44.093822,
+      "shelf_id": "Illus. in QB45.A832 (Case X) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "astronomy",
+        "herschel, william",
+        "book illustrations",
+        "lynx",
+        "hand-colored",
+        "etchings",
+        "constellations",
+        "commemoration"
+      ],
+      "timestamp": "2022-05-01T19:08:01.885Z",
+      "title": "Lynx and Telescopium Herschilii",
+      "url": "https://www.loc.gov/item/2002695501/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2002695503/",
+        "http://www.loc.gov/item/2002695503/",
+        "http://www.loc.gov/pictures/item/2002695503/",
+        "https://www.loc.gov/pictures/collection/cph/item/2002695503/",
+        "http://www.loc.gov/pictures/collection/cph/item/2002695503/",
+        "http://www.loc.gov/resource/cph.3g10059/",
+        "http://lccn.loc.gov/2002695503",
+        "https://hdl.loc.gov/loc.pnp/cph.3g10059"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "hall, sidney"
+      ],
+      "date": "1825-01-01",
+      "dates": [
+        "1825"
+      ],
+      "description": [
+        "1 print on layered paper board : etching, hand-colored. | Astronomical chart showing Bootes the Ploughman holding a spear, a sickle, and two dogs, Asterion and Chara, on leash, also showing a quadrant, and the hair of Berenice forming the constellations."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-08-25T19:34:29.805Z",
+      "group": [
+        "cph",
+        "catalog-split-00",
+        "catalog",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-00",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2002695503/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10059_150px.jpg#h=120&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10059t.gif#h=120&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10059r.jpg#h=512&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10059v.jpg#h=820&w=1024"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/12669722",
+        "2002695503",
+        "2013-07-03t17:48:29",
+        "http://www.loc.gov/item/2002695503"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "miscellaneous items in high demand",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 44.093822,
+      "shelf_id": "Illus. in QB45.A832 (Case X) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "ca.",
+        "astronomy",
+        "dogs",
+        "ca. 270-221 b.c.",
+        "berenice",
+        "book illustrations",
+        "hand-colored",
+        "etchings",
+        "constellations",
+        "queen, consort of ptolemy iii, king of egypt",
+        "commemoration"
+      ],
+      "timestamp": "2022-05-01T19:08:01.885Z",
+      "title": "Bootes Canes Venatici, Coma Berenices, and Quadrans Muralis",
+      "url": "https://www.loc.gov/item/2002695503/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2002695504/",
+        "http://www.loc.gov/item/2002695504/",
+        "http://www.loc.gov/pictures/item/2002695504/",
+        "https://www.loc.gov/pictures/collection/cph/item/2002695504/",
+        "http://www.loc.gov/pictures/collection/cph/item/2002695504/",
+        "http://www.loc.gov/resource/cph.3g10060/",
+        "http://lccn.loc.gov/2002695504",
+        "https://hdl.loc.gov/loc.pnp/cph.3g10060"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "hall, sidney"
+      ],
+      "date": "1825-01-01",
+      "dates": [
+        "1825"
+      ],
+      "description": [
+        "1 print on layered paper board : etching, hand-colored. | Astronomical chart showing Hercules about to beat Cerberus with a club, and a crown forming the constellations."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-08-25T19:34:29.805Z",
+      "group": [
+        "cph",
+        "catalog-split-01",
+        "catalog",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-01",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2002695504/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10060_150px.jpg#h=121&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10060t.gif#h=121&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10060r.jpg#h=516&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10060v.jpg#h=826&w=1024"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/12669744",
+        "2014-11-21t16:34:56",
+        "http://www.loc.gov/item/2002695504",
+        "2002695504"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "miscellaneous items in high demand",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 44.093822,
+      "shelf_id": "Illus. in QB45.A832 (Case X) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "heracles",
+        "astronomy",
+        "(greek mythological character)",
+        "book illustrations",
+        "hand-colored",
+        "etchings",
+        "constellations",
+        "crowns",
+        "cerberus (greek mythology)"
+      ],
+      "timestamp": "2022-05-01T19:08:01.885Z",
+      "title": "Hercules and Corona Borealis",
+      "url": "https://www.loc.gov/item/2002695504/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2002695505/",
+        "http://www.loc.gov/item/2002695505/",
+        "http://www.loc.gov/pictures/item/2002695505/",
+        "https://www.loc.gov/pictures/collection/cph/item/2002695505/",
+        "http://www.loc.gov/pictures/collection/cph/item/2002695505/",
+        "http://www.loc.gov/resource/cph.3g10061/",
+        "http://lccn.loc.gov/2002695505",
+        "https://hdl.loc.gov/loc.pnp/cph.3g10061"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "hall, sidney"
+      ],
+      "date": "1825-01-01",
+      "dates": [
+        "1825"
+      ],
+      "description": [
+        "1 print on layered paper board : etching, hand-colored. | Astronomical chart showing a man grappling with a serpent, at the tail end of which is a bull and a shield bearing a cross forming the constellations."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-08-25T19:34:29.805Z",
+      "group": [
+        "cph",
+        "catalog-split-02",
+        "catalog",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-02",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2002695505/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10061_150px.jpg#h=118&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10061t.gif#h=118&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10061r.jpg#h=502&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10061v.jpg#h=803&w=1024"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2013-07-03t17:46:21",
+        "http://www.loc.gov/item/12669886",
+        "2002695505",
+        "http://www.loc.gov/item/2002695505"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "miscellaneous items in high demand",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 44.093822,
+      "shelf_id": "Illus. in QB45.A832 (Case X) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "bulls",
+        "astronomy",
+        "serpents",
+        "book illustrations",
+        "hand-colored",
+        "etchings",
+        "constellations",
+        "shields"
+      ],
+      "timestamp": "2022-05-01T19:08:01.885Z",
+      "title": "Taurus Poniatowski, Serpentarius, Scutum Sobiesky, and Serpens",
+      "url": "https://www.loc.gov/item/2002695505/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "cph",
+      "catalog-split-08",
+      "catalog",
+      "miscellaneous-items-high-demand",
+      "main-catalog-split-08",
+      "main-catalog",
+      "catalog-split-15",
+      "main-catalog-split-15",
+      "catalog-split-13",
+      "main-catalog-split-13",
+      "catalog-split-14",
+      "main-catalog-split-14",
+      "catalog-split-00",
+      "main-catalog-split-00",
+      "catalog-split-01",
+      "main-catalog-split-01",
+      "catalog-split-02",
+      "main-catalog-split-02",
+      "wdlpartner",
+      "catalog-split-05",
+      "world-digital-library-partners",
+      "main-catalog-split-05",
+      "gmd.mar",
+      "cosmos/catalog",
+      "catalog-split-04",
+      "general-maps",
+      "cosmos-with-carl-sagan-catalog",
+      "main-catalog-split-04",
+      "catalog-split-12",
+      "main-catalog-split-12"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "cph.3g10050",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 2.0833635330200195,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/cph.3g10050/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/cph.3g10050/?fo=json",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": null,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1796498684.4016159,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": 0,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 52865870,
+      "url": "https://tile.loc.gov/storage-services/master/pnp/cph/3g10000/3g10000/3g10000/3g10050u.tif",
+      "width": 0
+    },
+    {
+      "height": 150,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 5902,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10050_150px.jpg",
+      "width": 120
+    },
+    {
+      "height": 150,
+      "levels": 1,
+      "mimetype": "image/gif",
+      "size": 16354,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10050t.gif",
+      "width": 120
+    },
+    {
+      "height": 640,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 77722,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10050r.jpg",
+      "width": 510
+    },
+    {
+      "height": 1024,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 174852,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10050v.jpg",
+      "width": 816
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": null,
+    "previous": null,
+    "total": 1
+  },
+  "related": {
+    "group_record": null,
+    "lot_link": null,
+    "neighbors": "https://www.loc.gov/pictures/related/?&co=cph&pk=2002695394&st=gallery&sb=call_number#focus",
+    "survey_link": null
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2022551661",
+        "http://www.loc.gov/item/2022551661/",
+        "https://dlib.eastview.com/browse/book/91088"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "kamenʹshchikov, n."
+      ],
+      "date": "1930",
+      "dates": [
+        "1930"
+      ],
+      "description": [
+        "\"Religii︠a︡ - durman dli︠a︡ naroda\". Includes bibliographical references. Description based on online resource; title from digital title page (East View, viewed August 1st, 2022). \"Религия - дурман для народа\"."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-06-02T23:17:59.609Z",
+      "group": [
+        "catalog-split-14",
+        "catalog",
+        "main-catalog-split-14",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://lccn.loc.gov/2022551661",
+      "image_url": [],
+      "index": 1,
+      "language": [
+        "russian"
+      ],
+      "number": [
+        "2022551661",
+        "n1338646679",
+        "2022-08-16t09:17:05",
+        "online resource"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "/"
+      ],
+      "partof": [
+        "catalog",
+        "lc online resource"
+      ],
+      "score": 12.00857,
+      "shelf_id": "BL253",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "astronomy",
+        "religious aspects",
+        "constellations",
+        "sky"
+      ],
+      "timestamp": "2023-07-10T18:30:11.260Z",
+      "title": "Chto videli na nebe popy, a chto vidim my",
+      "type": [
+        "text"
+      ],
+      "url": "//lccn.loc.gov/2022551661"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/2021668075/",
+        "http://lccn.loc.gov/2021668075",
+        "https://hdl.loc.gov/loc.wdl/wdl.14682",
+        "http://www.loc.gov/resource/wdl.14682/",
+        "http://www.loc.gov/resource/gdcwdl.wdl_14682/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "hyginus, c. julius"
+      ],
+      "date": "1100-01-01",
+      "dates": [
+        "1100"
+      ],
+      "description": [
+        "Although this manuscript dating from the early 12th century is incomplete, its overall structure can be deduced from the remaining parts. At one time it contained the De Astronomia of Hyginus, a calendar, and several texts on chronometry. An astronomical textbook under the name of Hyginus was widely disseminated throughout the Middle Ages. The topics of the work concern central conceptions relating to stars and celestial myths. In its present form, the manuscript contains the second book of Hyginus's De Astronomia, together with pen drawings, including of the constellations. The drawings show the influence of northern French and southern German book illumination; most likely they were produced at Strasbourg. The manuscript belonged to the court library at Mannheim and was transferred to Munich in 1803-4. Gaius Julius Hyginus was a first-century Latin author and scholar who wrote numerous works on biography, poetry, agriculture and beekeeping, and other topics, most of which have not survived."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-07-24T05:50:38.880Z",
+      "group": [
+        "wdlpartner",
+        "catalog-split-05",
+        "catalog",
+        "world-digital-library-partners",
+        "main-catalog-split-05",
+        "main-catalog"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2021668075/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:68:2:wdl_14682:bsb00051024_00010/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:68:2:wdl_14682:bsb00051024_00010/full/pct:6.25/0/default.jpg#h=290&w=205",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:68:2:wdl_14682:bsb00051024_00010/full/pct:12.5/0/default.jpg#h=580&w=411",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:68:2:wdl_14682:bsb00051024_00010/full/pct:25/0/default.jpg#h=1160&w=823",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:68:2:wdl_14682:bsb00051024_00010/full/pct:50/0/default.jpg#h=2320&w=1646",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:68:2:wdl_14682:bsb00051024_00010/full/pct:100/0/default.jpg#h=4640&w=3292"
+      ],
+      "index": 2,
+      "language": [
+        "latin"
+      ],
+      "mime_type": [
+        "application/zip",
+        "application/pdf",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2021-06-01t15:58:52",
+        "2021668075"
+      ],
+      "online_format": [
+        "compressed data",
+        "pdf",
+        "image"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "world digital library",
+        "bavarian state library",
+        "catalog",
+        "world digital library - partner items"
+      ],
+      "score": 11.441383,
+      "shelf_id": "http://lccn.loc.gov/2021668075",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "30 b.c. to 17",
+        "calendars",
+        "textbooks",
+        "astronomy",
+        "chronology",
+        "astronomy, ancient",
+        "illuminations",
+        "constellations",
+        "astrology"
+      ],
+      "timestamp": "2022-09-11T21:39:50.105Z",
+      "title": "Hyginus's \"De Astronomia\" and Other Astronomical and Computational Manuscripts.",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2021668075/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2013593139",
+        "http://www.loc.gov/item/2013593139/",
+        "https://search.catalog.loc.gov/instances/babb3e5d-f10e-510a-8623-aa8eb518652f",
+        "https://hdl.loc.gov/loc.gmd/g3180.ct003816",
+        "http://www.loc.gov/resource/g3180.ct003816/",
+        "https://hdl.loc.gov/loc.gmd/g3180.ct003788",
+        "http://www.loc.gov/resource/g3180.ct003788/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "homann, johann baptist"
+      ],
+      "date": "1716",
+      "dates": [
+        "1716"
+      ],
+      "description": [
+        "Appears in his Grosser Atlas uber die gantze Welt. Nurnberg, 1716. LC copy imperfect: Discoloration along fold line. Bottom edge and center fold repaired with cardboard on verso. Available also through the Library of Congress Web site as a raster image."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:40:54.787Z",
+      "group": [
+        "gmd.mar",
+        "cosmos/catalog",
+        "catalog-split-04",
+        "catalog",
+        "general-maps",
+        "cosmos-with-carl-sagan-catalog",
+        "main-catalog-split-04"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2013593139/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3180/g3180/ct003816.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3180/g3180/ct003816.gif#h=150&w=174",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3180:g3180:ct003816/full/pct:12.5/0/default.jpg#h=759&w=882",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3180:g3180:ct003816/full/pct:25/0/default.jpg#h=1518&w=1764"
+      ],
+      "index": 3,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "universe"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2023-11-06t11:56:27",
+        "2025-06-07t05:38:01.600000",
+        "sheet",
+        "2013593139",
+        "2013-06-10t13:37:24"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "finding our place in the cosmos: from galileo to sagan and beyond",
+        "geography and map division",
+        "general maps",
+        "catalog"
+      ],
+      "score": 11.441383,
+      "shelf_id": "G3180 1716 .H6 G3180 1716 .H6",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "early works to 1800",
+        "maps",
+        "observations",
+        "riccioli, giovanni battista",
+        "astronomy",
+        "brahe, tycho",
+        "charts, diagrams, etc",
+        "celestial charts",
+        "early maps",
+        "stars",
+        "constellations",
+        "planets",
+        "astrology",
+        "universe"
+      ],
+      "timestamp": "2026-04-29T16:08:01.898Z",
+      "title": "Systema mundi Tychonicum : secundum celeberrimorum astronomorum Tychonis de Brahe et Io. Baptistae Riccioli S.I. hypotheses concinnatum",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/2013593139/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2013593140",
+        "http://www.loc.gov/item/2013593140/",
+        "https://search.catalog.loc.gov/instances/d27f23f9-a04a-5ff2-ba4c-589d2c0064ce",
+        "https://hdl.loc.gov/loc.gmd/g3190.ct003815",
+        "http://www.loc.gov/resource/g3190.ct003815/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "cellarius, andreas",
+        "schenk, peter",
+        "valck, g. (gerard)"
+      ],
+      "date": "1708",
+      "dates": [
+        "1708"
+      ],
+      "description": [
+        "Appears in Andreas Cellarius' Harmonia macrocosmica. Amstelodami : Apud Gerardum Valk & Petrum Schenk, 1708. LC copy accompanied by photocopy. LC copy hand colored. Stamped in blue ink in lower left margin: 309A. Available also through the Library of Congress Web site as a raster image."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:40:19.253Z",
+      "group": [
+        "gmd.mar",
+        "cosmos/catalog",
+        "catalog-split-12",
+        "catalog",
+        "general-maps",
+        "cosmos-with-carl-sagan-catalog",
+        "main-catalog-split-12"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2013593140/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3190/g3190/ct003815.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3190/g3190/ct003815.gif#h=150&w=176",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3190:g3190:ct003815/full/pct:12.5/0/default.jpg#h=663&w=779",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3190:g3190:ct003815/full/pct:25/0/default.jpg#h=1327&w=1559"
+      ],
+      "index": 4,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "earth",
+        "universe"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "sheet",
+        "2019-01-15t18:05:53",
+        "2013593140",
+        "2025-06-07t05:37:59.400000"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "other_title": [
+        "Planisphaerium Arateum sive Compages Orbium Mundanorum ex hypothesi Aratea in plano expressa"
+      ],
+      "partof": [
+        "finding our place in the cosmos: from galileo to sagan and beyond",
+        "geography and map division",
+        "general maps",
+        "catalog"
+      ],
+      "score": 11.441383,
+      "shelf_id": "G3190 1708 .C4",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "early works to 1800",
+        "maps",
+        "observations",
+        "astronomy",
+        "charts, diagrams, etc",
+        "celestial charts",
+        "stars",
+        "world maps",
+        "constellations",
+        "earth",
+        "planets",
+        "astrology",
+        "universe"
+      ],
+      "timestamp": "2026-04-29T16:08:01.898Z",
+      "title": "Planisphaerivm Aratevm sive Compages Orbivm Mvndanorvm ex hypothesi Aratea in plano expressa",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/2013593140/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2013593148",
+        "http://www.loc.gov/item/2013593148/",
+        "https://search.catalog.loc.gov/instances/744f61d5-dbd1-5b35-bfb6-4fd4b7ef3263",
+        "https://hdl.loc.gov/loc.gmd/g3190.ct003793",
+        "http://www.loc.gov/resource/g3190.ct003793/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "dilks, albert w."
+      ],
+      "date": "1909",
+      "dates": [
+        "1909"
+      ],
+      "description": [
+        "LC copy photocopy with slightly different typography and mounted on cloth is similar to LC original printed copy. LC copy mounted on cloth. Available also through the Library of Congress Web site as a raster image."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:40:25.496Z",
+      "group": [
+        "gmd.mar",
+        "cosmos/catalog",
+        "catalog-split-04",
+        "catalog",
+        "general-maps",
+        "cosmos-with-carl-sagan-catalog",
+        "main-catalog-split-04"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2013593148/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3190/g3190/ct003793.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3190/g3190/ct003793.gif#h=150&w=165",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3190:g3190:ct003793/full/pct:12.5/0/default.jpg#h=720&w=791",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3190:g3190:ct003793/full/pct:25/0/default.jpg#h=1441&w=1582"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "universe"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "sheet",
+        "2013593148",
+        "2013-09-17t10:19:56",
+        "2025-06-07t05:34:41.100000"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "other_title": [
+        "Stars of the first five magnitudes visible in Northern latitudes"
+      ],
+      "partof": [
+        "finding our place in the cosmos: from galileo to sagan and beyond",
+        "geography and map division",
+        "general maps",
+        "catalog"
+      ],
+      "score": 11.441383,
+      "shelf_id": "G3190 1909 .D5",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "astronomy",
+        "charts, diagrams, etc",
+        "stars",
+        "constellations",
+        "celestial charts",
+        "universe"
+      ],
+      "timestamp": "2026-04-29T16:08:01.898Z",
+      "title": "Stars of the first 5 magnitudes visible in Northern latitudes",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/2013593148/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2013593149",
+        "http://www.loc.gov/item/2013593149/",
+        "https://search.catalog.loc.gov/instances/ef59b036-02bb-54e7-aa97-8eeee1b904ba",
+        "https://hdl.loc.gov/loc.gmd/g3190.ct003818",
+        "http://www.loc.gov/resource/g3190.ct003818/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "dilks, albert w."
+      ],
+      "date": "1909",
+      "dates": [
+        "1909"
+      ],
+      "description": [
+        "LC copy hand colored. LC copy has blue crayon on verso: 14207/1909. LC copy imperfect: Torn in half along vertical fold line. Available also through the Library of Congress Web site as a raster image."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:40:31.454Z",
+      "group": [
+        "gmd.mar",
+        "cosmos/catalog",
+        "catalog-split-05",
+        "catalog",
+        "general-maps",
+        "cosmos-with-carl-sagan-catalog",
+        "main-catalog-split-05"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2013593149/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3190/g3190/ct003818.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3190/g3190/ct003818.gif#h=150&w=168",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3190:g3190:ct003818/full/pct:12.5/0/default.jpg#h=544&w=609",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3190:g3190:ct003818/full/pct:25/0/default.jpg#h=1088&w=1218"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "universe"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2013593149",
+        "sheet",
+        "2025-06-07t05:39:07.100000",
+        "2013-06-10t14:22:36"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "other_title": [
+        "Stars of the first five magnitudes visible in Northern latitudes"
+      ],
+      "partof": [
+        "finding our place in the cosmos: from galileo to sagan and beyond",
+        "geography and map division",
+        "general maps",
+        "catalog"
+      ],
+      "score": 11.441383,
+      "shelf_id": "G3190 1909 .D52",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "astronomy",
+        "charts, diagrams, etc",
+        "stars",
+        "constellations",
+        "celestial charts",
+        "universe"
+      ],
+      "timestamp": "2026-04-29T16:08:01.898Z",
+      "title": "Stars of the first 5 magnitudes visible in Northern latitudes",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/2013593149/"
+    }
+  ],
+  "reproductions": "<p>If an image is displaying, you can download it yourself. (Some images \ndisplay only as thumbnails outside the Library of Congress because of rights \nconsiderations, but you have access to larger size images on site.)\n</p>\n\n<p>  \nAlternatively, you can purchase copies of various types through Library \nof Congress Duplication Services</a>.\n</p>\n\n<p> \n<ol>\n<p>\n<li><strong>If a digital image is displaying:</strong> The qualities of the digital image \npartially depend on whether it was made from the original or an \nintermediate such as a copy negative or transparency. If the Reproduction \nNumber field above includes a reproduction number that starts with \nLC-DIG..., then there is a digital image that was made directly \nfrom the original and is of sufficient resolution for most publication\n purposes.\n</li> \n</p>\n\n<li><strong>If there is information listed in the Reproduction Number field above:</strong> \nYou can use the reproduction number to purchase a copy from Duplication \nServices.  It will be made from the source listed in the parentheses after\n the number.  \n<p> \nIf only black-and-white (&quot;b&w&quot;) sources are listed and you \n desire a copy showing color or tint (assuming the original has any), \n you can generally purchase a quality copy of the original in color by \n citing the Call Number listed above and including the catalog record \n (&quot;About This Item&quot;) with your request.\n </p>\n</li>\n\n<li><strong>If there is no information listed in the Reproduction Number field \nabove:</strong> You can generally purchase a quality copy through \nDuplication Services. Cite the Call Number listed above and include the catalog record (&quot;About This Item&quot;) with \n your request.\n</li>\n</ol>\n</p>\n\n<p> \nPrice lists, contact information, and order forms are available on the\n <a href=\"//www.loc.gov/duplicationservices/\">Duplication Services Web site</a>.  \n</p>\n\n\n\n",
+  "resource": {
+    "caption": "color film copy transparency",
+    "image": "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10050_150px.jpg",
+    "segment_count": 1,
+    "url": "https://www.loc.gov/resource/cph.3g10050/"
+  },
+  "resources": [
+    {
+      "caption": "color film copy transparency",
+      "image": "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10050_150px.jpg",
+      "segment_count": 1,
+      "url": "https://www.loc.gov/resource/cph.3g10050/"
+    }
+  ],
+  "thesaurus_entry": null,
+  "timestamp": 1796498686485,
+  "type": "legacyzoom",
+  "unrestricted": true,
+  "views": {
+    "brief": "https://www.loc.gov/resource/cph.3g10050/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/cph.3g10050/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/cph.3g10050/?fo=json&st=gallery",
+    "grid": "https://www.loc.gov/resource/cph.3g10050/?fo=json&st=grid",
+    "image": "https://www.loc.gov/resource/cph.3g10050/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/cph.3g10050/?fo=json&st=list",
+    "pdf": "https://www.loc.gov/resource/cph.3g10050/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/cph.3g10050/?fo=json",
+    "slideshow": "https://www.loc.gov/resource/cph.3g10050/?fo=json&st=slideshow",
+    "text": "https://www.loc.gov/resource/cph.3g10050/?fo=json&st=text"
+  }
+}

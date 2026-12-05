@@ -1,0 +1,1842 @@
+{
+  "articles_and_essays": [
+    {
+      "score": 6.3607492,
+      "title": "Community Activities | Collection Highlights | Articles and Essays | Posters: WPA Posters | Digital Collections",
+      "url": "https://www.loc.gov/collections/works-progress-administration-posters/articles-and-essays/collection-highlights/community-activities/"
+    },
+    {
+      "score": 6.3020706,
+      "title": "Looking back at Letter Writing",
+      "url": "https://blogs.loc.gov/picturethis/2018/10/looking-back-at-letter-writing/"
+    },
+    {
+      "score": 6.3020706,
+      "title": "Today in History - September 29",
+      "url": "https://www.loc.gov/item/today-in-history/september-29/"
+    }
+  ],
+  "cite_this": {
+    "apa": "Federal Art Project, S. () <cite>National letter writing week, Oct. 1-7 That letter will be appreciated</cite>. ,. [Chicago: illinois wpa art project] [Photograph] Retrieved from the Library of Congress, https://www.loc.gov/item/98508422/.",
+    "chicago": "Federal Art Project, Sponsor. <cite>National letter writing week, Oct. 1-7 That letter will be appreciated</cite>. ,. [Chicago: illinois wpa art project] Photograph. https://www.loc.gov/item/98508422/.",
+    "mla": "Federal Art Project, Sponsor. <cite>National letter writing week, Oct. 1-7 That letter will be appreciated</cite>. [Chicago: illinois wpa art project] Photograph. Retrieved from the Library of Congress, &lt;www.loc.gov/item/98508422/&gt;."
+  },
+  "item": {
+    "_version_": 1754109026772189184,
+    "access_restricted": false,
+    "aka": [
+      "http://www.loc.gov/pictures/collection/wpapos/item/98508422/",
+      "http://www.loc.gov/item/98508422/",
+      "http://www.loc.gov/pictures/item/98508422/",
+      "https://hdl.loc.gov/loc.pnp/cph.3b48755",
+      "http://www.loc.gov/resource/cph.3b48755/",
+      "http://lccn.loc.gov/98508422"
+    ],
+    "call_number": "POS - WPA - ILL .01 .N387, no. 1 (B size) [P&P]",
+    "campaigns": [],
+    "contributor_names": [
+      "Federal Art Project, sponsor"
+    ],
+    "contributors": [
+      {
+        "federal art project": "https://www.loc.gov/search/?fa=contributor:federal+art+project&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created": "2016-04-21 09:41:15",
+    "created_published": [
+      "Chicago : Illinois WPA Art Project, [between 1936 and 1940]"
+    ],
+    "created_published_date": "[between 1936 and 1940]",
+    "date": "1936-01-01",
+    "dates": [
+      {
+        "1936": "https://www.loc.gov/search/?dates=1936/1936&fo=json"
+      }
+    ],
+    "description": [
+      "1 print on board (poster) : silkscreen, color. | Poster showing a mail carrier holding a letter."
+    ],
+    "digital_id": [
+      "cph 3b48755 //hdl.loc.gov/loc.pnp/cph.3b48755"
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2021-09-01T23:01:15.957Z",
+    "extract_urls": [
+      "http://www.loc.gov/pictures/collection/wpapos/item/98508422/#wpapos",
+      "http://lccn.loc.gov/98508422#catalog-split-06"
+    ],
+    "format": [
+      {
+        "photo, print, drawing": "https://www.loc.gov/search/?fa=original_format:photo,+print,+drawing&fo=json"
+      }
+    ],
+    "format_headings": [
+      "Posters--1930-1940.",
+      "Screen prints--Color--1930-1940."
+    ],
+    "genre": [
+      "Posters--1930-1940",
+      "Screen prints--Color--1930-1940"
+    ],
+    "group": [
+      "wpapos",
+      "catalog-split-06",
+      "catalog",
+      "wpa-posters",
+      "main-catalog-split-06",
+      "main-catalog"
+    ],
+    "hassegments": false,
+    "id": "http://www.loc.gov/item/98508422/",
+    "image_url": [
+      "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48700/3b48755_150px.jpg#h=150&w=96",
+      "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48700/3b48755t.gif#h=150&w=96",
+      "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48700/3b48755r.jpg#h=640&w=411",
+      "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48700/3b48755v.jpg#h=1024&w=658"
+    ],
+    "index": 1,
+    "item": {
+      "call_number": "POS - WPA - ILL .01 .N387, no. 1 (B size) [P&P]",
+      "contributor_names": [
+        "Federal Art Project, sponsor "
+      ],
+      "contributors": [
+        "Federal Art Project, sponsor."
+      ],
+      "control_number": "98508422",
+      "created": "2016-04-21 09:41:15",
+      "created_published": "Chicago : Illinois WPA Art Project, [between 1936 and 1940]",
+      "created_published_date": "[between 1936 and 1940]",
+      "creators": [
+        {
+          "link": "//www.loc.gov/pictures/related/?fi=name&q=Federal%20Art%20Project&co=wpapos",
+          "role": "sponsor",
+          "title": "Federal Art Project"
+        }
+      ],
+      "date": "[between 1936 and 1940]",
+      "digital_id": [
+        "cph 3b48755 //hdl.loc.gov/loc.pnp/cph.3b48755"
+      ],
+      "display_offsite": true,
+      "format": [
+        "still image"
+      ],
+      "formats": [
+        {
+          "link": "//www.loc.gov/pictures/related/?fi=format&q=Posters--1930-1940.&co=wpapos",
+          "title": "Posters--1930-1940."
+        },
+        {
+          "link": "//www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1930-1940.&co=wpapos",
+          "title": "Screen prints--Color--1930-1940."
+        }
+      ],
+      "genre": [
+        "Posters--1930-1940",
+        "Screen prints--Color--1930-1940"
+      ],
+      "id": "98508422",
+      "link": "//www.loc.gov/pictures/item/98508422/",
+      "marc": "//www.loc.gov/pictures/item/98508422/marc/",
+      "medium": [
+        "1 print on board (poster) : silkscreen, color."
+      ],
+      "medium_brief": "1 print on board (poster) :",
+      "mediums": [
+        "1 print on board (poster) : silkscreen, color."
+      ],
+      "modified": "2016-04-21 09:41:20",
+      "notes": [
+        "Date stamped on verso: Feb 16 1940.",
+        "Work Projects Administration Poster Collection (Library of Congress).",
+        "More information about the WPA Posters is available at http://hdl.loc.gov/loc.pnp/pp.wpapos"
+      ],
+      "number_former_id": [
+        "https://www.loc.gov/item/98508422",
+        "https://www.loc.gov/item/11715537"
+      ],
+      "repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+      "reproduction_number": "LC-USZC2-855 (color film copy slide)",
+      "resource_links": [
+        "//hdl.loc.gov/loc.pnp/cph.3b48755"
+      ],
+      "rights_advisory": "No known restrictions on publication.",
+      "rights_information": "No known restrictions on publication.",
+      "service_low": "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48700/3b48755_150px.jpg",
+      "service_medium": "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48700/3b48755r.jpg",
+      "sort_date": "1936",
+      "source_created": "1998-05-26 00:00:00",
+      "source_modified": "2011-12-12 17:49:44",
+      "subject_headings": [
+        "Correspondence--1930-1940.",
+        "Letter carriers--1930-1940."
+      ],
+      "subjects": [
+        "Correspondence--1930-1940",
+        "Letter carriers--1930-1940"
+      ],
+      "summary": "Poster showing a mail carrier holding a letter.",
+      "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48700/3b48755_150px.jpg",
+      "title": "National letter writing week, Oct. 1-7 That letter will be appreciated."
+    },
+    "language": [
+      "english"
+    ],
+    "languages": [
+      {
+        "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "98508422",
+    "link": "//www.loc.gov/pictures/item/98508422/",
+    "marc": "//www.loc.gov/pictures/item/98508422/marc/",
+    "medium": [
+      "1 print on board (poster) : silkscreen, color."
+    ],
+    "medium_brief": "1 print on board (poster) :",
+    "mime_type": [
+      "image/gif",
+      "image/jpg",
+      "image/tif"
+    ],
+    "modified": "2016-04-21 09:41:20",
+    "notes": [
+      "Date stamped on verso: Feb 16 1940.",
+      "Work Projects Administration Poster Collection (Library of Congress).",
+      "More information about the WPA Posters is available at http://hdl.loc.gov/loc.pnp/pp.wpapos"
+    ],
+    "number": [
+      "http://www.loc.gov/item/98508422",
+      "98508422",
+      "2011-12-12t17:49:44",
+      "http://www.loc.gov/item/11715537"
+    ],
+    "number_former_id": [
+      "http://www.loc.gov/item/98508422",
+      "http://www.loc.gov/item/11715537"
+    ],
+    "number_lccn": [
+      "98508422"
+    ],
+    "number_source_modified": [
+      "2011-12-12t17:49:44"
+    ],
+    "online_format": [
+      "image"
+    ],
+    "original_format": [
+      "photo, print, drawing"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/98508422/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/98508422/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/98508422/dc"
+      }
+    ],
+    "partof": [
+      {
+        "count": 932,
+        "title": "by the people, for the people: posters from the wpa, 1936-1943",
+        "url": "https://www.loc.gov/search/?fa=partof:by+the+people,+for+the+people:+posters+from+the+wpa,+1936-1943&fo=json"
+      },
+      {
+        "count": 944,
+        "title": "posters: wpa posters",
+        "url": "https://www.loc.gov/collections/works-progress-administration-posters/?fo=json"
+      },
+      {
+        "count": 419428,
+        "title": "american memory",
+        "url": "https://www.loc.gov/search/?fa=partof:american+memory&fo=json"
+      },
+      {
+        "count": 908303,
+        "title": "prints & photographs online catalog (library of congress)",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+%26+photographs+online+catalog+%28library+of+congress%29&fo=json"
+      },
+      {
+        "count": 1163601,
+        "title": "prints and photographs division",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+and+photographs+division&fo=json"
+      },
+      {
+        "count": 1902686,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "related": {
+      "neighbors": "//www.loc.gov/pictures/related/?&co=wpapos&pk=98508422&st=gallery&sb=call_number#focus"
+    },
+    "repository": [
+      "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA"
+    ],
+    "reproduction_number": "LC-USZC2-855 (color film copy slide)",
+    "reproductions": [],
+    "resource_links": [
+      "//hdl.loc.gov/loc.pnp/cph.3b48755"
+    ],
+    "resources": [
+      {
+        "caption": "color film copy slide",
+        "files": 1,
+        "image": "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48700/3b48755_150px.jpg",
+        "url": "https://www.loc.gov/resource/cph.3b48755/"
+      }
+    ],
+    "rights": [
+      "<p>The Library of Congress does not&nbsp;own rights to material  in its collections. Therefore, it does not license or charge permission fees  for use of such material and cannot grant or deny permission to publish or  otherwise distribute the material. </p>\n<p>Ultimately, it is the researcher's obligation to assess copyright or other use restrictions and  obtain permission from third parties when necessary before publishing or  otherwise distributing materials found in the Library's collections. </p>\n<p>For information about reproducing,  publishing, and citing material from this collection, as well as access to the  original items, see: <a href=\"https://www.loc.gov/rr/print/res/217_wpa.html\">Work Projects Administration Posters - Rights and Restrictions Information</a> </p>\n\n"
+    ],
+    "rights_advisory": "No known restrictions on publication.",
+    "rights_information": "No known restrictions on publication.",
+    "score": 19.47925,
+    "shard": "00",
+    "shelf_id": "POS - WPA - ILL .01 .N387, no. 1 (B size) [P&P]",
+    "site": [
+      "pictures",
+      "catalog"
+    ],
+    "sort_date": "1936",
+    "source_created": "1998-05-26 00:00:00",
+    "source_modified": "2011-12-12 17:49:44",
+    "subject": [
+      "color",
+      "posters",
+      "letter carriers",
+      "correspondence",
+      "screen prints"
+    ],
+    "subject_headings": [
+      "Correspondence--1930-1940",
+      "Letter carriers--1930-1940"
+    ],
+    "subjects": [
+      {
+        "color": "https://www.loc.gov/search/?fa=subject:color&fo=json"
+      },
+      {
+        "correspondence": "https://www.loc.gov/search/?fa=subject:correspondence&fo=json"
+      },
+      {
+        "letter carriers": "https://www.loc.gov/search/?fa=subject:letter+carriers&fo=json"
+      },
+      {
+        "posters": "https://www.loc.gov/search/?fa=subject:posters&fo=json"
+      },
+      {
+        "screen prints": "https://www.loc.gov/search/?fa=subject:screen+prints&fo=json"
+      }
+    ],
+    "summary": "Poster showing a mail carrier holding a letter.",
+    "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48700/3b48755_150px.jpg",
+    "timestamp": "2023-01-04T16:12:06.699Z",
+    "title": "National letter writing week, Oct. 1-7 That letter will be appreciated.",
+    "type": [
+      "still image"
+    ],
+    "unrestricted": true,
+    "url": "https://www.loc.gov/item/98508422/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/98510133/",
+        "http://www.loc.gov/item/98510133/",
+        "http://www.loc.gov/pictures/item/98510133/",
+        "https://www.loc.gov/pictures/collection/wpapos/item/98510133/",
+        "http://www.loc.gov/pictures/collection/wpapos/item/98510133/",
+        "https://hdl.loc.gov/loc.pnp/cph.3f05186",
+        "https://hdl.loc.gov/loc.pnp/cph.3f05186",
+        "http://www.loc.gov/resource/cph.3f05186/",
+        "http://lccn.loc.gov/98510133"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "federal art project"
+      ],
+      "date": "1936-01-01",
+      "dates": [
+        "1936"
+      ],
+      "description": [
+        "1 print on board (poster) : silkscreen, color. | Poster for statewide WPA Library Project, Illinois, showing a child pulling a sled full of books toward a house."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-02-25T13:34:22.106Z",
+      "group": [
+        "wpapos",
+        "catalog-split-14",
+        "catalog",
+        "wpa-posters",
+        "main-catalog-split-14",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/98510133/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05100/3f05186_150px.jpg#h=150&w=103",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05100/3f05186t.gif#h=150&w=103",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05100/3f05186r.jpg#h=640&w=439",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05100/3f05186v.jpg#h=1024&w=703"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "illinois"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/11717116",
+        "http://www.loc.gov/item/98510133",
+        "2023-02-13t17:26:07",
+        "98510133"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)",
+        "american memory",
+        "by the people, for the people: posters from the wpa, 1936-1943",
+        "posters: wpa posters"
+      ],
+      "score": 39.204742,
+      "shelf_id": "POS - WPA - ILL .H385, no. 2 (B size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "books",
+        "children playing in snow",
+        "sleds & sleighs",
+        "illinois",
+        "color",
+        "posters",
+        "screen prints"
+      ],
+      "timestamp": "2023-02-25T13:35:27.773Z",
+      "title": "January--A year of good reading ahead",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/98510133/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/wpapos/item/98516112/",
+        "http://www.loc.gov/item/98516112/",
+        "http://www.loc.gov/pictures/item/98516112/",
+        "https://hdl.loc.gov/loc.pnp/cph.3b48856",
+        "http://www.loc.gov/resource/cph.3b48856/",
+        "http://lccn.loc.gov/98516112"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "federal art project",
+        "herzog, harry"
+      ],
+      "date": "1940-01-01",
+      "description": [
+        "1 print on board (poster) : silkscreen, color. | Poster for New York City WPA Art Project sponsored children's festival at the Community Square, Queensbridge Housing Project, 41st Avenue, Long Island City, showing two children playing in a housing project park."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T23:01:17.281Z",
+      "group": [
+        "wpapos",
+        "catalog-split-01",
+        "catalog",
+        "wpa-posters",
+        "main-catalog-split-01",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/98516112/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48800/3b48856_150px.jpg#h=150&w=97",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48800/3b48856t.gif#h=150&w=97",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48800/3b48856r.jpg#h=640&w=413"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "latlong": [
+        41.9584257,
+        -73.4934565
+      ],
+      "location": [
+        "new york"
+      ],
+      "location_str": "",
+      "lonlat": [
+        -73.4934565,
+        41.9584257
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "98516112",
+        "http://www.loc.gov/item/98516112",
+        "2007-11-20t10:59:31",
+        "http://www.loc.gov/item/11722521"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)",
+        "american memory",
+        "by the people, for the people: posters from the wpa, 1936-1943",
+        "posters: wpa posters"
+      ],
+      "score": 39.204742,
+      "shelf_id": "POS - WPA - NY .H47, no. 4 (B size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "festivals",
+        "new york (state)",
+        "children playing outdoors",
+        "color",
+        "posters",
+        "new york",
+        "screen prints"
+      ],
+      "timestamp": "2023-01-04T16:12:34.345Z",
+      "title": "Children's festival Saturday, May 25th, 1940, Community Square, Queensbridge Housing Project /",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/98516112/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/wpapos/item/98516347/",
+        "http://www.loc.gov/item/98516347/",
+        "http://www.loc.gov/pictures/item/98516347/",
+        "https://hdl.loc.gov/loc.pnp/cph.3f05367",
+        "http://www.loc.gov/resource/cph.3f05367/",
+        "http://lccn.loc.gov/98516347"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "federal art project"
+      ],
+      "date": "1941-01-01",
+      "description": [
+        "1 print on board (poster) : silkscreen, color. | Poster announcing activities related to home defense held at Adelphi College, Garden City, New York, showing figure of Liberty standing before American flag."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T23:01:17.281Z",
+      "group": [
+        "wpapos",
+        "catalog-split-11",
+        "catalog",
+        "wpa-posters",
+        "main-catalog-split-11",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/98516347/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05300/3f05367_150px.jpg#h=150&w=99",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05300/3f05367t.gif#h=150&w=100",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05300/3f05367r.jpg#h=640&w=425",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05300/3f05367v.jpg#h=1024&w=679"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "latlong": [
+        41.9584257,
+        -73.4934565
+      ],
+      "location": [
+        "new york"
+      ],
+      "location_str": "",
+      "lonlat": [
+        -73.4934565,
+        41.9584257
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "98516347",
+        "http://www.loc.gov/item/11722750",
+        "http://www.loc.gov/item/98516347",
+        "2007-10-12t09:34:08"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)",
+        "american memory",
+        "by the people, for the people: posters from the wpa, 1936-1943",
+        "posters: wpa posters"
+      ],
+      "score": 39.204742,
+      "shelf_id": "POS - WPA - NY .D03, no. 1 (B size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "civil defense",
+        "new york (state)",
+        "color",
+        "american",
+        "posters",
+        "flags",
+        "new york",
+        "screen prints"
+      ],
+      "timestamp": "2023-01-04T16:12:34.345Z",
+      "title": "Defense! Long Island women : Home defense day : Exhibits - demonstrations - lectures - drills - music /",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/98516347/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/wpapos/item/98516620/",
+        "http://www.loc.gov/item/98516620/",
+        "http://www.loc.gov/pictures/item/98516620/",
+        "https://hdl.loc.gov/loc.pnp/cph.3b49025",
+        "http://www.loc.gov/resource/cph.3b49025/",
+        "http://lccn.loc.gov/98516620"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "federal art project"
+      ],
+      "date": "1936-01-01",
+      "description": [
+        "1 print on board (poster) : silkscreen, color. | Poster promoting \"ice roller skating\" at the New York City Building, Flushing Meadow Park, New York."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T23:01:17.281Z",
+      "group": [
+        "wpapos",
+        "catalog-split-05",
+        "catalog",
+        "wpa-posters",
+        "main-catalog-split-05",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/98516620/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b49000/3b49000/3b49025_150px.jpg#h=80&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b49000/3b49000/3b49025t.gif#h=80&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b49000/3b49000/3b49025r.jpg#h=343&w=640"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "latlong": [
+        41.9584257,
+        -73.4934565
+      ],
+      "location": [
+        "new york"
+      ],
+      "location_str": "",
+      "lonlat": [
+        -73.4934565,
+        41.9584257
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "98516620",
+        "2004-12-23t14:35:52",
+        "http://www.loc.gov/item/98516620",
+        "http://www.loc.gov/item/11722990"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)",
+        "american memory",
+        "by the people, for the people: posters from the wpa, 1936-1943",
+        "posters: wpa posters"
+      ],
+      "score": 39.204742,
+      "shelf_id": "POS - WPA - NY .P06, no. 1 (B size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "new york (state)",
+        "roller skating",
+        "ice skating",
+        "recreation",
+        "color",
+        "posters",
+        "new york",
+        "screen prints"
+      ],
+      "timestamp": "2023-01-04T16:12:34.345Z",
+      "title": "Enjoy ice roller skating",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/98516620/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/wpapos/item/98516763/",
+        "https://hdl.loc.gov/loc.pnp/cph.3f05399",
+        "http://www.loc.gov/item/98516763/",
+        "http://www.loc.gov/pictures/item/98516763/",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.41975",
+        "http://www.loc.gov/resource/ppmsca.41975/",
+        "http://www.loc.gov/resource/cph.3f05399/",
+        "http://lccn.loc.gov/98516763"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "federal art project"
+      ],
+      "date": "1936-01-01",
+      "description": [
+        "1 print on board (poster) : silkscreen, color ; sheet 55.9 x 35.6 cm. | Poster for New York Department of Parks announcing classes forming for swimming lessons, showing African Americans on one side and white children on the other."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T23:01:17.281Z",
+      "group": [
+        "wpapos",
+        "catalog-split-13",
+        "catalog",
+        "wpa-posters",
+        "main-catalog-split-13",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/98516763/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/41900/41975_150px.jpg#h=150&w=96",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/41900/41975r.jpg#h=640&w=411",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/41900/41975v.jpg#h=1024&w=657"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "latlong": [
+        41.9584257,
+        -73.4934565
+      ],
+      "location": [
+        "new york"
+      ],
+      "location_str": "",
+      "lonlat": [
+        -73.4934565,
+        41.9584257
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2016-06-28t15:35:19",
+        "http://www.loc.gov/item/98516763",
+        "http://www.loc.gov/item/11723128",
+        "98516763"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)",
+        "american memory",
+        "by the people, for the people: posters from the wpa, 1936-1943",
+        "posters: wpa posters"
+      ],
+      "score": 39.204742,
+      "shelf_id": "POS - WPA - NY .W33, no. 1 (B size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "new york (state)",
+        "diving",
+        "screen prints",
+        "swimming",
+        "color",
+        "posters",
+        "new york",
+        "segregation"
+      ],
+      "timestamp": "2023-01-04T16:12:34.345Z",
+      "title": "Learn to swim campaign Classes for all ages forming in all pools /",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/98516763/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/wpapos/item/98517823/",
+        "http://www.loc.gov/item/98517823/",
+        "http://www.loc.gov/pictures/item/98517823/",
+        "https://hdl.loc.gov/loc.pnp/cph.3f05555",
+        "http://www.loc.gov/resource/cph.3f05555/",
+        "http://lccn.loc.gov/98517823"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "federal art project"
+      ],
+      "date": "1936-01-01",
+      "description": [
+        "1 print on board (poster) : silkscreen, color. | Poster for the Chicago Public Library promoting public library week."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T23:01:18.339Z",
+      "group": [
+        "wpapos",
+        "catalog-split-11",
+        "catalog",
+        "wpa-posters",
+        "main-catalog-split-11",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/98517823/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05500/3f05555_150px.jpg#h=150&w=101",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05500/3f05555t.gif#h=150&w=101",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05500/3f05555r.jpg#h=640&w=432",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3f00000/3f05000/3f05500/3f05555v.jpg#h=1024&w=692"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "latlong": [
+        41.775,
+        -87.6963888889
+      ],
+      "location": [
+        "illinois",
+        "chicago"
+      ],
+      "location_str": "",
+      "lonlat": [
+        -87.6963888889,
+        41.775
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/98517823",
+        "http://www.loc.gov/item/11724101",
+        "2007-11-14t10:52:48",
+        "98517823"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)",
+        "american memory",
+        "by the people, for the people: posters from the wpa, 1936-1943",
+        "posters: wpa posters"
+      ],
+      "score": 39.204742,
+      "shelf_id": "POS - WPA - ILL .P83, no. 1 (C size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "public relations",
+        "chicago public library",
+        "illinois",
+        "color",
+        "posters",
+        "screen prints",
+        "celebrations",
+        "chicago",
+        "libraries"
+      ],
+      "timestamp": "2023-01-04T16:12:53.157Z",
+      "title": "Public library week--November 12 - 18 Your public library invites you to make its acquaintance : Open house all week : Always at your service.",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/98517823/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "wpapos",
+      "catalog-split-06",
+      "catalog",
+      "wpa-posters",
+      "main-catalog-split-06",
+      "main-catalog",
+      "catalog-split-14",
+      "main-catalog-split-14",
+      "catalog-split-01",
+      "main-catalog-split-01",
+      "catalog-split-11",
+      "main-catalog-split-11",
+      "catalog-split-05",
+      "main-catalog-split-05",
+      "catalog-split-13",
+      "main-catalog-split-13",
+      "catalog-split-09",
+      "afc/ofp/2021010",
+      "main-catalog-split-09",
+      "rural-free-delivery",
+      "catalog-split-04",
+      "main-catalog-split-04"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 25,
+    "delimiter": null,
+    "digital_id": null,
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 41.32710075378418,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": "98508422/",
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/item/98508422/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ]
+    },
+    "request_url": "https://www.loc.gov/item/98508422/?fo=json",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "shards": [
+      "00"
+    ],
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": null,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "layouts/item/layout",
+    "timestamp": 1796499020.649475,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "related": {
+    "group_record": null,
+    "lot_link": null,
+    "neighbors": "//www.loc.gov/pictures/related/?&co=wpapos&pk=98508422&st=gallery&sb=call_number#focus",
+    "survey_link": null
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2023655387",
+        "http://www.loc.gov/item/2023655387/",
+        "https://hdl.loc.gov/loc.afc/afc2021010.afc2021010_007_sr01",
+        "http://www.loc.gov/resource/afc2021010.afc2021010_007_sr01/",
+        "http://www.loc.gov/resource/afc2021010.afc2021010_007_ph/",
+        "http://www.loc.gov/resource/afc2021010.afc2021010_007_ms01/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lucas, joy d.",
+        "hilliard, emily",
+        "occupational folklife project"
+      ],
+      "date": "2022",
+      "dates": [
+        "2022"
+      ],
+      "description": [
+        "Joy Lucas (b. 1965, New Concord, Ohio) has been a rural mail carrier out of the Byesville, Ohio Post Office since 1990. She delivers a J-route, which means she has every other Saturday off, and her route is 30 miles long with 650 boxes. She delivers to a rural community which once had a large number of Slovakian immigrants. Lucas serves as a National Association of Rural Letter Carriers shop steward for her office of two. Though she has used personal vehicles on her mail route in the past, she now drives a Long Life Vehicle, which she was assigned. In this interview, she talks about changes in mail types over time, how automation has changed her work, farm loss and the emergence of the oil and gas industry in the rural community she serves and delivering mail during the COVID-19 pandemic."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-01-16T06:52:57.238Z",
+      "group": [
+        "catalog-split-09",
+        "catalog",
+        "afc/ofp/2021010",
+        "main-catalog-split-09",
+        "rural-free-delivery"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2023655387/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2021010:afc2021010_007:afc2021010_007_ph:afc2021010_007_ph01/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2021010:afc2021010_007:afc2021010_007_ph:afc2021010_007_ph01/full/pct:12.5/0/default.jpg#h=386&w=290",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2021010:afc2021010_007:afc2021010_007_ph:afc2021010_007_ph01/full/pct:25/0/default.jpg#h=772&w=580",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2021010:afc2021010_007:afc2021010_007_ph:afc2021010_007_ph01/full/pct:50/0/default.jpg#h=1544&w=1160",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2021010:afc2021010_007:afc2021010_007_ph:afc2021010_007_ph01/full/pct:100/0/default.jpg#h=3088&w=2320"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "kentucky",
+        "united states",
+        "guernsey county",
+        "appalachian region",
+        "ohio"
+      ],
+      "mime_type": [
+        "audio/mp3",
+        "image/gif",
+        "application/pdf",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2023-11-17t14:56:32",
+        "online resource",
+        "2023655387",
+        "2025-01-14t07:57:51"
+      ],
+      "online_format": [
+        "audio",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "sound recording"
+      ],
+      "partof": [
+        "american folklife center",
+        "rural free delivery: mail carriers in central appalachia, 2021-2022",
+        "occupational folklife project",
+        "catalog"
+      ],
+      "score": 15.07104,
+      "shelf_id": "http://lccn.loc.gov/2023655387",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "influence",
+        "rural conditions",
+        "country life",
+        "work environment",
+        "employees",
+        "uniforms",
+        "postal service",
+        "jargon (terminology)",
+        "appalachian region",
+        "oral histories",
+        "rural free delivery",
+        "national rural letter carriers' association",
+        "sound recordings",
+        "lucas, joy d.",
+        "digital photographs",
+        "united states",
+        "cold weather conditions",
+        "personal narratives",
+        "color",
+        "transportation, automotive",
+        "ohio",
+        "automation",
+        "letter carriers",
+        "labor unions",
+        "interviews",
+        "covid-19 pandemic"
+      ],
+      "timestamp": "2025-01-16T06:54:37.826Z",
+      "title": "Joy Lucas interview conducted by Emily Hilliard, 2022-01-30",
+      "type": [
+        "sound recording-nonmusical"
+      ],
+      "url": "https://www.loc.gov/item/2023655387/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2023655396",
+        "http://www.loc.gov/item/2023655396/",
+        "https://hdl.loc.gov/loc.afc/afc2021010.afc2021010_016_sr01",
+        "http://www.loc.gov/resource/afc2021010.afc2021010_016_sr01/",
+        "http://www.loc.gov/resource/afc2021010.afc2021010_016_ph/",
+        "http://www.loc.gov/resource/afc2021010.afc2021010_016_ms01/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "thomason, tim",
+        "hilliard, emily",
+        "occupational folklife project"
+      ],
+      "date": "2022",
+      "dates": [
+        "2022"
+      ],
+      "description": [
+        "Tim Thomason (b.1958, Princeton, West Virginia) is a retired rural mail carrier living in his hometown of Princeton, West Virginia. He became a rural mail carrier in the Princeton area in 1988 and retired in April of 2021 at the age of 62. He delivered on the same route (in Summers and Mercer County) for 31 years. Thomason is the former state president of the West Virginia chapter of the National Rural Letter Carriers' Association. He has served as a union steward for over 20 years and is currently on the union's Legislative Committee."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-01-16T06:52:57.238Z",
+      "group": [
+        "catalog-split-09",
+        "catalog",
+        "afc/ofp/2021010",
+        "main-catalog-split-09",
+        "rural-free-delivery"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2023655396/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2021010:afc2021010_016:afc2021010_016_ph:afc2021010_016_ph01/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2021010:afc2021010_016:afc2021010_016_ph:afc2021010_016_ph01/full/pct:6.25/0/default.jpg#h=228&w=342",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2021010:afc2021010_016:afc2021010_016_ph:afc2021010_016_ph01/full/pct:12.5/0/default.jpg#h=456&w=684",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2021010:afc2021010_016:afc2021010_016_ph:afc2021010_016_ph01/full/pct:25/0/default.jpg#h=912&w=1368",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2021010:afc2021010_016:afc2021010_016_ph:afc2021010_016_ph01/full/pct:50/0/default.jpg#h=1824&w=2736",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2021010:afc2021010_016:afc2021010_016_ph:afc2021010_016_ph01/full/pct:100/0/default.jpg#h=3648&w=5472"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states",
+        "west virginia",
+        "appalachian region",
+        "princeton"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "image/jp2",
+        "audio/mp3",
+        "image/gif",
+        "audio/wav",
+        "application/pdf"
+      ],
+      "number": [
+        "online resource",
+        "2023-11-17t15:02:10",
+        "2023655396",
+        "2025-01-14t08:23:40"
+      ],
+      "online_format": [
+        "image",
+        "audio",
+        "pdf"
+      ],
+      "original_format": [
+        "sound recording"
+      ],
+      "partof": [
+        "american folklife center",
+        "rural free delivery: mail carriers in central appalachia, 2021-2022",
+        "occupational folklife project",
+        "catalog"
+      ],
+      "score": 15.07104,
+      "shelf_id": "http://lccn.loc.gov/2023655396",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "influence",
+        "rural conditions",
+        "country life",
+        "employees",
+        "postal service",
+        "appalachian region",
+        "oral histories",
+        "west virginia",
+        "rural free delivery",
+        "national rural letter carriers' association",
+        "sound recordings",
+        "thomason, tim",
+        "job satisfaction",
+        "customer relations",
+        "labor disputes",
+        "digital photographs",
+        "occupational training",
+        "collective bargaining",
+        "united states",
+        "personal narratives",
+        "color",
+        "transportation, automotive",
+        "automation",
+        "civil service",
+        "contracting out",
+        "equipment and supplies",
+        "letter carriers",
+        "labor unions",
+        "interviews",
+        "covid-19 pandemic"
+      ],
+      "timestamp": "2025-01-16T06:54:37.826Z",
+      "title": "Tim Thomason interview conducted by Emily Hilliard, 2022-02-28",
+      "type": [
+        "sound recording-nonmusical"
+      ],
+      "url": "https://www.loc.gov/item/2023655396/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2023655398",
+        "http://www.loc.gov/item/2023655398/",
+        "https://hdl.loc.gov/loc.afc/afc2021010.afc2021010_018_sr01",
+        "http://www.loc.gov/resource/afc2021010.afc2021010_018_sr01/",
+        "http://www.loc.gov/resource/afc2021010.afc2021010_018_ph/",
+        "http://www.loc.gov/resource/afc2021010.afc2021010_018_ms01/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "taylor-hatfield, teresa",
+        "hilliard, emily",
+        "occupational folklife project"
+      ],
+      "date": "2022",
+      "dates": [
+        "2022"
+      ],
+      "description": [
+        "Teresa Taylor-Hatfield (b. 1963) is a rural mail carrier working out of the Pikeville, Kentucky Post Office. She has been a rural carrier since 1996. She is the vice president of the Kentucky District I of the National Association of Rural Letter Carriers, and previously served as president. She also trains new rural letter carriers. In this interview, Hatfield talks about her passion for the union."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-01-16T06:53:05.946Z",
+      "group": [
+        "catalog-split-11",
+        "catalog",
+        "afc/ofp/2021010",
+        "main-catalog-split-11",
+        "rural-free-delivery"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2023655398/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2021010:afc2021010_018:afc2021010_018_ph:afc2021010_018_ph01/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2021010:afc2021010_018:afc2021010_018_ph:afc2021010_018_ph01/full/pct:6.25/0/default.jpg#h=228&w=342",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2021010:afc2021010_018:afc2021010_018_ph:afc2021010_018_ph01/full/pct:12.5/0/default.jpg#h=456&w=684",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2021010:afc2021010_018:afc2021010_018_ph:afc2021010_018_ph01/full/pct:25/0/default.jpg#h=912&w=1368",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2021010:afc2021010_018:afc2021010_018_ph:afc2021010_018_ph01/full/pct:50/0/default.jpg#h=1824&w=2736",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2021010:afc2021010_018:afc2021010_018_ph:afc2021010_018_ph01/full/pct:100/0/default.jpg#h=3648&w=5472"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states",
+        "kentucky",
+        "appalachian region",
+        "pikeville"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "image/jp2",
+        "audio/mp3",
+        "image/gif",
+        "audio/wav",
+        "application/pdf"
+      ],
+      "number": [
+        "2023655398",
+        "2025-01-14t08:21:48",
+        "online resource",
+        "2023-11-17t15:01:31"
+      ],
+      "online_format": [
+        "image",
+        "audio",
+        "pdf"
+      ],
+      "original_format": [
+        "sound recording"
+      ],
+      "partof": [
+        "american folklife center",
+        "rural free delivery: mail carriers in central appalachia, 2021-2022",
+        "occupational folklife project",
+        "catalog"
+      ],
+      "score": 15.07104,
+      "shelf_id": "http://lccn.loc.gov/2023655398",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "influence",
+        "country life",
+        "work environment",
+        "employees",
+        "postal service",
+        "appalachian region",
+        "oral histories",
+        "rural free delivery",
+        "national rural letter carriers' association",
+        "sound recordings",
+        "job satisfaction",
+        "industrial safety",
+        "customer relations",
+        "employee morale",
+        "digital photographs",
+        "occupational training",
+        "united states",
+        "personal narratives",
+        "color",
+        "women postal service employees",
+        "part-time employment",
+        "contracting out",
+        "taylor-hatfield, teresa",
+        "kentucky",
+        "letter carriers",
+        "labor unions",
+        "interviews",
+        "covid-19 pandemic"
+      ],
+      "timestamp": "2025-01-16T06:54:35.673Z",
+      "title": "Teresa Taylor-Hatfield interview conducted by Emily Hilliard, 2022-03-05",
+      "type": [
+        "sound recording-nonmusical"
+      ],
+      "url": "https://www.loc.gov/item/2023655398/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2023655391",
+        "http://www.loc.gov/item/2023655391/",
+        "https://hdl.loc.gov/loc.afc/afc2021010.afc2021010_011_sr01",
+        "http://www.loc.gov/resource/afc2021010.afc2021010_011_sr01/",
+        "http://www.loc.gov/resource/afc2021010.afc2021010_011_ph/",
+        "http://www.loc.gov/resource/afc2021010.afc2021010_011_ms01/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "hilliard, emily",
+        "occupational folklife project",
+        "molen, anna"
+      ],
+      "date": "2022",
+      "dates": [
+        "2022"
+      ],
+      "description": [
+        "Anna Molen (b. 1954, Pulaski County, Kentucky) has been a rural letter carrier for 32 years and plans to retire next year. She remembers admiring the job of a rural letter carrier when she was growing up in Pulaski County, Kentucky. Molen was hired by the Postal Service as a rural carrier in 1990 and had known the postmaster, her boss, since she was a child. She is currently on her fourth rural route. Her first had nearly 700 boxes and was 98 miles. Her current route, which she has been delivering for 13 years, has 600 boxes and is 76 miles. Molen has her own organizational system for delivering the mail -- organizing her route sequence in several storage tubs. She is the NRLCA president in her district and has been a union member for 26 years. She has also been a trainer of new rural letter carriers for 10-12 years. In this interview, she speaks about how her background in social work related to the job of rural letter carrying, her relationships with her customers, and the new evaluated system to determine rural letter carriers' pay."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-01-16T06:52:30.591Z",
+      "group": [
+        "catalog-split-04",
+        "catalog",
+        "afc/ofp/2021010",
+        "main-catalog-split-04",
+        "rural-free-delivery"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2023655391/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2021010:afc2021010_011:afc2021010_011_ph:afc2021010_011_ph01/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2021010:afc2021010_011:afc2021010_011_ph:afc2021010_011_ph01/full/pct:6.25/0/default.jpg#h=228&w=342",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2021010:afc2021010_011:afc2021010_011_ph:afc2021010_011_ph01/full/pct:12.5/0/default.jpg#h=456&w=684",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2021010:afc2021010_011:afc2021010_011_ph:afc2021010_011_ph01/full/pct:25/0/default.jpg#h=912&w=1368",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2021010:afc2021010_011:afc2021010_011_ph:afc2021010_011_ph01/full/pct:50/0/default.jpg#h=1824&w=2736",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2021010:afc2021010_011:afc2021010_011_ph:afc2021010_011_ph01/full/pct:100/0/default.jpg#h=3648&w=5472"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states",
+        "kentucky",
+        "appalachian region",
+        "somerset"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "image/jp2",
+        "audio/mp3",
+        "image/gif",
+        "audio/wav",
+        "application/pdf"
+      ],
+      "number": [
+        "2023655391",
+        "2025-01-14t08:03:20",
+        "online resource",
+        "2023-11-17t14:59:06"
+      ],
+      "online_format": [
+        "image",
+        "audio",
+        "pdf"
+      ],
+      "original_format": [
+        "sound recording"
+      ],
+      "partof": [
+        "american folklife center",
+        "rural free delivery: mail carriers in central appalachia, 2021-2022",
+        "occupational folklife project",
+        "catalog"
+      ],
+      "score": 15.07104,
+      "shelf_id": "http://lccn.loc.gov/2023655391",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "influence",
+        "retirement",
+        "country life",
+        "work environment",
+        "employees",
+        "postal service",
+        "appalachian region",
+        "oral histories",
+        "technological innovations",
+        "rural free delivery",
+        "national rural letter carriers' association",
+        "sound recordings",
+        "customer relations",
+        "molen, anna",
+        "digital photographs",
+        "occupational training",
+        "united states",
+        "cold weather conditions",
+        "personal narratives",
+        "color",
+        "kentucky",
+        "letter carriers",
+        "labor unions",
+        "interviews",
+        "covid-19 pandemic"
+      ],
+      "timestamp": "2025-01-16T06:54:27.283Z",
+      "title": "Anna Molen interview conducted by Emily Hilliard, 2022-02-12",
+      "type": [
+        "sound recording-nonmusical"
+      ],
+      "url": "https://www.loc.gov/item/2023655391/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2023655381",
+        "http://www.loc.gov/item/2023655381/",
+        "https://hdl.loc.gov/loc.afc/afc2021010.afc2021010_001_sr01",
+        "http://www.loc.gov/resource/afc2021010.afc2021010_001_sr01/",
+        "http://www.loc.gov/resource/afc2021010.afc2021010_001_ph/",
+        "http://www.loc.gov/resource/afc2021010.afc2021010_001_ms01/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "hilliard, emily",
+        "miles, kenny",
+        "occupational folklife project"
+      ],
+      "date": "2021",
+      "dates": [
+        "2021"
+      ],
+      "description": [
+        "Kenny Miles (b. 1989, Whitesburg, Kentucky), first worked as a highway contractor relief carrier and then a full-time highway contractor for the Line Fork to King Creek Route in Letcher County, Kentucky. When he started, his route had 490 boxes and was 84 miles long. In this interview, Kenny talks about the realities of being a highway contractor for the Postal Service, receiving no benefits. He also talks about his customers, gaining knowledge of a community by delivering its mail, and changes he witnessed in his community over time through carrying the same mail route every day."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-12-12T19:12:31.663Z",
+      "group": [
+        "afc/ofp/2021010",
+        "rural-free-delivery"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2023655381/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2021010:afc2021010_001:afc2021010_001_ph:afc2021010_001_ph01/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2021010:afc2021010_001:afc2021010_001_ph:afc2021010_001_ph01/full/pct:12.5/0/default.jpg#h=228&w=342",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2021010:afc2021010_001:afc2021010_001_ph:afc2021010_001_ph01/full/pct:25/0/default.jpg#h=456&w=684",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2021010:afc2021010_001:afc2021010_001_ph:afc2021010_001_ph01/full/pct:50/0/default.jpg#h=912&w=1368",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2021010:afc2021010_001:afc2021010_001_ph:afc2021010_001_ph01/full/pct:100/0/default.jpg#h=1824&w=2736"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "kentucky",
+        "letcher county",
+        "pound",
+        "appalachian region",
+        "virginia"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "image/jp2",
+        "audio/mp3",
+        "image/gif",
+        "audio/wav",
+        "application/pdf"
+      ],
+      "number": [
+        "online resource",
+        "2023-11-17t14:58:08",
+        "2023655381"
+      ],
+      "online_format": [
+        "image",
+        "audio",
+        "pdf"
+      ],
+      "original_format": [
+        "sound recording"
+      ],
+      "partof": [
+        "american folklife center",
+        "rural free delivery: mail carriers in central appalachia, 2021-2022",
+        "occupational folklife project",
+        "catalog"
+      ],
+      "score": 15.07104,
+      "shelf_id": "http://lccn.loc.gov/2023655381",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "rural conditions",
+        "country life",
+        "work environment",
+        "postal service",
+        "appalachian region",
+        "economic conditions",
+        "oral histories",
+        "miles, kenny",
+        "rural free delivery",
+        "sound recordings",
+        "letcher county (ky.)",
+        "job satisfaction",
+        "digital photographs",
+        "quality of work life",
+        "personal narratives",
+        "color",
+        "contracting out",
+        "kentucky",
+        "letter carriers",
+        "interviews",
+        "government contractors"
+      ],
+      "timestamp": "2023-12-12T19:13:25.946Z",
+      "title": "Kenny Miles interview conducted by Emily Hilliard, 2021-11-21",
+      "type": [
+        "sound recording-nonmusical"
+      ],
+      "url": "https://www.loc.gov/item/2023655381/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2023655382",
+        "http://www.loc.gov/item/2023655382/",
+        "https://hdl.loc.gov/loc.afc/afc2021010.afc2021010_002_sr01",
+        "http://www.loc.gov/resource/afc2021010.afc2021010_002_sr01/",
+        "http://www.loc.gov/resource/afc2021010.afc2021010_002_ph/",
+        "http://www.loc.gov/resource/afc2021010.afc2021010_002_ms01/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "hilliard, emily",
+        "fisher, margaret (lana margaret)",
+        "occupational folklife project"
+      ],
+      "date": "2021",
+      "dates": [
+        "2021"
+      ],
+      "description": [
+        "Margaret Fisher (b. 1949, Mayking, Kentucky), has been a highway contractor, delivering rural routes for the United States Postal Service, for 50 years in Mayking, KY. In this interview, she talks about the realities of being a contractor for the Postal Service, how she learned the job and what she likes about it, dealing with inclement weather and animal encounters, the landscape and terrain on her route, and her relationships with her customers."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-12-12T19:12:31.663Z",
+      "group": [
+        "afc/ofp/2021010",
+        "rural-free-delivery"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2023655382/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2021010:afc2021010_002:afc2021010_002_ph:afc2021010_002_ph01/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2021010:afc2021010_002:afc2021010_002_ph:afc2021010_002_ph01/full/pct:12.5/0/default.jpg#h=228&w=342",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2021010:afc2021010_002:afc2021010_002_ph:afc2021010_002_ph01/full/pct:25/0/default.jpg#h=456&w=684",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2021010:afc2021010_002:afc2021010_002_ph:afc2021010_002_ph01/full/pct:50/0/default.jpg#h=912&w=1368",
+        "https://tile.loc.gov/image-services/iiif/service:afc:afc2021010:afc2021010_002:afc2021010_002_ph:afc2021010_002_ph01/full/pct:100/0/default.jpg#h=1824&w=2736"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states",
+        "letcher county",
+        "appalachian region",
+        "kentucky"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "image/jp2",
+        "audio/mp3",
+        "image/gif",
+        "audio/wav",
+        "application/pdf"
+      ],
+      "number": [
+        "online resource",
+        "2023655382",
+        "2023-11-17t14:53:39"
+      ],
+      "online_format": [
+        "image",
+        "audio",
+        "pdf"
+      ],
+      "original_format": [
+        "sound recording"
+      ],
+      "partof": [
+        "american folklife center",
+        "rural free delivery: mail carriers in central appalachia, 2021-2022",
+        "occupational folklife project",
+        "catalog"
+      ],
+      "score": 15.07104,
+      "shelf_id": "http://lccn.loc.gov/2023655382",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "rural conditions",
+        "country life",
+        "employees",
+        "postal service",
+        "appalachian region",
+        "economic conditions",
+        "oral histories",
+        "rural free delivery",
+        "sound recordings",
+        "letcher county (ky.)",
+        "fisher, margaret",
+        "digital photographs",
+        "occupational training",
+        "united states",
+        "personal narratives",
+        "color",
+        "women postal service employees",
+        "part-time employment",
+        "contracting out",
+        "kentucky",
+        "lana margaret)",
+        "letter carriers",
+        "labor unions",
+        "interviews",
+        "government contractors"
+      ],
+      "timestamp": "2023-12-12T19:13:25.946Z",
+      "title": "Margaret Fisher interview conducted by Emily Hilliard, 2021-11-21",
+      "type": [
+        "sound recording-nonmusical"
+      ],
+      "url": "https://www.loc.gov/item/2023655382/"
+    }
+  ],
+  "reproductions": "<p>If an image is displaying, you can download it yourself. (Some images \r\ndisplay only as thumbnails outside the Library of Congress because of rights \r\nconsiderations, but you have access to larger size images on site.)\r\n</p>\r\n\r\n<p>  \r\nAlternatively, you can purchase copies of various types through Library \r\nof Congress Duplication Services</a>.\r\n</p>\r\n\r\n<p> \r\n<ol>\r\n<p>\r\n<li><strong>If a digital image is displaying:</strong> The qualities of the digital image \r\npartially depend on whether it was made from the original or an \r\nintermediate such as a copy negative or transparency. If the Reproduction \r\nNumber field above includes a reproduction number that starts with \r\nLC-DIG..., then there is a digital image that was made directly \r\nfrom the original and is of sufficient resolution for most publication\r\n purposes.\r\n</li> \r\n</p>\r\n\r\n<li><strong>If there is information listed in the Reproduction Number field above:</strong> \r\nYou can use the reproduction number to purchase a copy from Duplication \r\nServices.  It will be made from the source listed in the parentheses after\r\n the number.  \r\n<p> \r\nIf only black-and-white (&quot;b&w&quot;) sources are listed and you \r\n desire a copy showing color or tint (assuming the original has any), \r\n you can generally purchase a quality copy of the original in color by \r\n citing the Call Number listed above and including the catalog record \r\n (&quot;About This Item&quot;) with your request.\r\n </p>\r\n</li>\r\n\r\n<li><strong>If there is no information listed in the Reproduction Number field \r\nabove:</strong> You can generally purchase a quality copy through \r\nDuplication Services. Cite the Call Number listed above and include the catalog record (&quot;About This Item&quot;) with \r\n your request.\r\n</li>\r\n</ol>\r\n</p>\r\n\r\n<p> \r\nPrice lists, contact information, and order forms are available on the\r\n <a href=\"//lcweb.loc.gov/preserv/pds/\">Duplication Services Web site</a>.  \r\n</p>\r\n\r\n\r\n\r\n",
+  "resources": [
+    {
+      "caption": "color film copy slide",
+      "files": [
+        [
+          {
+            "height": 0,
+            "levels": 1,
+            "mimetype": "image/tiff",
+            "size": 4548954,
+            "url": "https://tile.loc.gov/storage-services/master/pnp/cph/3b40000/3b48000/3b48700/3b48755u.tif",
+            "width": 0
+          },
+          {
+            "height": 150,
+            "levels": 1,
+            "mimetype": "image/jpeg",
+            "size": 6381,
+            "url": "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48700/3b48755_150px.jpg",
+            "width": 96
+          },
+          {
+            "height": 150,
+            "levels": 1,
+            "mimetype": "image/gif",
+            "size": 11618,
+            "url": "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48700/3b48755t.gif",
+            "width": 96
+          },
+          {
+            "height": 640,
+            "levels": 1,
+            "mimetype": "image/jpeg",
+            "size": 44296,
+            "url": "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48700/3b48755r.jpg",
+            "width": 411
+          },
+          {
+            "height": 1024,
+            "levels": 1,
+            "mimetype": "image/jpeg",
+            "size": 241488,
+            "url": "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48700/3b48755v.jpg",
+            "width": 658
+          }
+        ]
+      ],
+      "image": "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b48000/3b48700/3b48755_150px.jpg",
+      "url": "https://www.loc.gov/resource/cph.3b48755/"
+    }
+  ],
+  "thesaurus_entry": null,
+  "timestamp": 1796499061976,
+  "unrestricted": true
+}

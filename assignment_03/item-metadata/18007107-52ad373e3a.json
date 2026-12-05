@@ -1,0 +1,1066 @@
+{
+  "articles_and_essays": null,
+  "cite_this": {
+    "apa": "Kelly, H. W. &amp; Bradshaw, M. C. (1918) <cite>A Handbook for School Nurses</cite>. New York, The Macmillan company. [Pdf] Retrieved from the Library of Congress, https://www.loc.gov/item/18007107/.",
+    "chicago": "Kelly, Helen Winifred, and Mabel C Bradshaw. <cite>A Handbook for School Nurses</cite>. New York, The Macmillan company, 1918. Pdf. https://www.loc.gov/item/18007107/.",
+    "mla": "Kelly, Helen Winifred, and Mabel C Bradshaw. <cite>A Handbook for School Nurses</cite>. New York, The Macmillan company, 1918. Pdf. Retrieved from the Library of Congress, &lt;www.loc.gov/item/18007107/&gt;."
+  },
+  "fulltext_service": "https://tile.loc.gov/text-services/word-coordinates-service?segment=/public/gdcmassbookdig/handbookforschoo00kell/handbookforschoo00kell_0007.alto.xml&format=alto_xml&full_text=1",
+  "item": {
+    "_version_": 1839223489935966208,
+    "access_restricted": false,
+    "aka": [
+      "http://lccn.loc.gov/18007107",
+      "http://www.loc.gov/item/18007107/",
+      "http://www.loc.gov/resource/gdcmassbookdig.handbookforschoo00kell/",
+      "https://hdl.loc.gov/loc.gdc/scd0001.00294639883",
+      "http://www.loc.gov/resource/scd0001.00294639883/"
+    ],
+    "call_number": [
+      "LB3407 .K4"
+    ],
+    "campaigns": [],
+    "contributor_names": [
+      "Kelly, Helen Winifred, 1866-",
+      "Bradshaw, Mabel C., joint author."
+    ],
+    "contributors": [
+      {
+        "bradshaw, mabel c.": "https://www.loc.gov/search/?fa=contributor:bradshaw,+mabel+c.&fo=json"
+      },
+      {
+        "kelly, helen winifred": "https://www.loc.gov/search/?fa=contributor:kelly,+helen+winifred&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created_published": [
+      "New York, The Macmillan company, 1918."
+    ],
+    "date": "1918",
+    "dates": [
+      {
+        "1918": "https://www.loc.gov/search/?dates=1918/1918&fo=json"
+      }
+    ],
+    "description": [
+      "Also available in digital form."
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2025-07-31T21:43:20.233Z",
+    "extract_urls": [
+      "https://repo.loc.gov/access/public/gdcmassbookdig/handbookforschoo00kell/.resource.json#paprika-iabooks",
+      "http://lccn.loc.gov/18007107#catalog-split-08"
+    ],
+    "format": [
+      {
+        "book": "https://www.loc.gov/search/?fa=original_format:book&fo=json"
+      }
+    ],
+    "group": [
+      "paprika-iabooks",
+      "catalog-split-08",
+      "catalog",
+      "main-catalog-split-08"
+    ],
+    "hassegments": true,
+    "id": "http://www.loc.gov/item/18007107/",
+    "image_url": [
+      "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:handbookforschoo00kell:handbookforschoo00kell_0007/full/pct:12.5/0/default.jpg",
+      "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:handbookforschoo00kell:handbookforschoo00kell_0007/full/pct:12.5/0/default.jpg#h=403&w=259",
+      "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:handbookforschoo00kell:handbookforschoo00kell_0007/full/pct:25.0/0/default.jpg#h=807&w=518",
+      "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:handbookforschoo00kell:handbookforschoo00kell_0007/full/pct:50.0/0/default.jpg#h=1614&w=1036",
+      "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:handbookforschoo00kell:handbookforschoo00kell_0007/full/pct:100.0/0/default.jpg#h=3229&w=2073"
+    ],
+    "index": 7,
+    "item": {
+      "call_number": [
+        "LB3407 .K4"
+      ],
+      "contributors": [
+        "Kelly, Helen Winifred, 1866-",
+        "Bradshaw, Mabel C., joint author."
+      ],
+      "created_published": [
+        "New York, The Macmillan company, 1918."
+      ],
+      "date": "1918",
+      "format": [
+        "text"
+      ],
+      "language": [
+        "eng"
+      ],
+      "medium": [
+        "ix, 109 p. incl. forms (1 fold.) 20 cm."
+      ],
+      "notes": [
+        "Also available in digital form."
+      ],
+      "subjects": [
+        "School nursing"
+      ],
+      "title": "A handbook for school nurses,"
+    },
+    "language": [
+      "english"
+    ],
+    "languages": [
+      {
+        "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "18007107",
+    "medium": [
+      "ix, 109 p. incl. forms (1 fold.) 20 cm."
+    ],
+    "mime_type": [
+      "text/xml",
+      "image/jpeg",
+      "image/jp2",
+      "application/pdf",
+      "application/json",
+      "text/plain"
+    ],
+    "notes": [
+      "Also available in digital form."
+    ],
+    "number": [
+      "18007107",
+      "5182779",
+      "2019-02-06t10:12:46"
+    ],
+    "number_lccn": [
+      "18007107"
+    ],
+    "number_oclc": [
+      "5182779"
+    ],
+    "number_source_modified": [
+      "2019-02-06t10:12:46"
+    ],
+    "online_format": [
+      "online text",
+      "image",
+      "pdf"
+    ],
+    "original_format": [
+      "book"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/18007107/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/18007107/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/18007107/dc"
+      }
+    ],
+    "partof": [
+      {
+        "count": 170182,
+        "title": "selected digitized books",
+        "url": "https://www.loc.gov/collections/selected-digitized-books/?fo=json"
+      },
+      {
+        "count": 246715,
+        "title": "general collections",
+        "url": "https://www.loc.gov/search/?fa=partof:general+collections&fo=json"
+      },
+      {
+        "count": 1902686,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "resources": [
+      {
+        "files": 140,
+        "fulltext_derivative": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/handbookforschoo00kell/handbookforschoo00kell.text.json",
+        "image": "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:handbookforschoo00kell:handbookforschoo00kell_0007/full/pct:12.5/0/default.jpg",
+        "paprika_resource_path": "/sets/gdcmassbookdig/handbookforschoo00kell",
+        "pdf": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/handbookforschoo00kell/handbookforschoo00kell.pdf",
+        "representative_index": 6,
+        "schemaVersion": "v1",
+        "text_file": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/handbookforschoo00kell/handbookforschoo00kell.text.txt",
+        "url": "https://www.loc.gov/resource/gdcmassbookdig.handbookforschoo00kell/",
+        "version": 6
+      }
+    ],
+    "rights": [
+      "<p>The books in this collection are in the public domain and are free to use and reuse.</p>\r\n<p>Credit Line: Library of Congress</p>\r\n<p>More about <a href=\"/legal/\">Copyright and other Restrictions</a>.</p>\r\n<p>For guidance about compiling full citations consult <a href=\"https://www.loc.gov/teachers/usingprimarysources/citing.html\">Citing Primary Sources</a>.</p>\r\n"
+    ],
+    "score": 15.978855,
+    "shard": "08",
+    "shelf_id": "https://repo.loc.gov/access/public/gdcmassbookdig/handbookforschoo00kell/.resource.json",
+    "site": [
+      "catalog"
+    ],
+    "source_modified": "2000-01-01T12:00:00Z",
+    "subject": [
+      "school nursing"
+    ],
+    "subject_headings": [
+      "School nursing"
+    ],
+    "subjects": [
+      {
+        "school nursing": "https://www.loc.gov/search/?fa=subject:school+nursing&fo=json"
+      }
+    ],
+    "timestamp": "2025-08-01T03:49:21.362Z",
+    "title": "A handbook for school nurses,",
+    "type": [
+      "text"
+    ],
+    "url": "https://www.loc.gov/item/18007107/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2019667249",
+        "http://www.loc.gov/item/2019667249/",
+        "https://hdl.loc.gov/loc.gdc/gdcebookspublic.2019667249",
+        "http://www.loc.gov/resource/gdcebookspublic.2019667249/",
+        "http://www.health.state.mn.us/divs/fh/mch/schoolhealth/MedStudy-Legislative.pdf",
+        "http://lccn.loc.gov/2002435014",
+        "http://www.loc.gov/item/2002435014/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "minnesota. maternal and child health section"
+      ],
+      "date": "2002",
+      "dates": [
+        "2002"
+      ],
+      "description": [
+        "\"January 15, 2002.\" PDF acquired via web archiving Description based on print version record; resource not viewed."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-08-05T14:22:22.975Z",
+      "group": [
+        "gdc/scd",
+        "catalog-split-14",
+        "catalog",
+        "catalog-split-05",
+        "general-collections-scan-on-demand-new",
+        "main-catalog-split-14",
+        "main-catalog",
+        "main-catalog-split-05"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2002435014/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/66/72/49/2019667249/2019667249.gif",
+        "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/66/72/49/2019667249/2019667249.gif#h=401&w=310"
+      ],
+      "index": 7,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "minnesota"
+      ],
+      "mime_type": [
+        "image/gif",
+        "application/pdf"
+      ],
+      "number": [
+        "online",
+        "2002435014",
+        "2019667249",
+        "2023-07-31t09:34:36",
+        "2006-05-04t17:20:31",
+        "49016032"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Medications dispensed in schools study"
+      ],
+      "partof": [
+        "general collections",
+        "catalog",
+        "u.s. government digital resources"
+      ],
+      "score": 10.96553,
+      "shelf_id": "MLCM 2006/10239",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "school nursing",
+        "minnesota",
+        "school children",
+        "health and hygiene",
+        "law and legislation",
+        "school hygiene"
+      ],
+      "timestamp": "2023-08-05T14:29:50.980Z",
+      "title": "Report to the Minnesota Legislature : medications dispensed in schools study",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2002435014/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2019667249",
+        "http://www.loc.gov/item/2019667249/",
+        "https://search.catalog.loc.gov/instances/1c00d368-f751-57ff-bbe2-4a9d8f4a8185",
+        "https://hdl.loc.gov/loc.gdc/gdcebookspublic.2019667249",
+        "http://www.loc.gov/resource/gdcebookspublic.2019667249/",
+        "http://www.health.state.mn.us/divs/fh/mch/schoolhealth/MedStudy-Legislative.pdf"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "minnesota. maternal and child health section"
+      ],
+      "date": "2002",
+      "dates": [
+        "2002"
+      ],
+      "description": [
+        "\"January 15, 2002.\" PDF acquired via web archiving Description based on print version record; resource not viewed."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-11-18T09:17:58.468Z",
+      "group": [
+        "catalog-split-14",
+        "catalog",
+        "gdc/scd",
+        "main-catalog-split-14",
+        "general-collections-scan-on-demand-new"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2019667249/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/66/72/49/2019667249/2019667249.gif",
+        "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/66/72/49/2019667249/2019667249.gif#h=401&w=310"
+      ],
+      "index": 8,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "minnesota"
+      ],
+      "mime_type": [
+        "image/gif",
+        "application/pdf"
+      ],
+      "number": [
+        "online",
+        "2026-11-17t19:14:58.500000",
+        "2019667249",
+        "2023-07-31t09:34:36"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Medications dispensed in schools study"
+      ],
+      "partof": [
+        "general collections",
+        "catalog",
+        "u.s. government digital resources"
+      ],
+      "score": 10.96553,
+      "shelf_id": "MLCM 2006/10239",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "school nursing",
+        "minnesota",
+        "school children",
+        "health and hygiene",
+        "law and legislation",
+        "school hygiene"
+      ],
+      "timestamp": "2026-11-18T09:32:53.895Z",
+      "title": "Report to the Minnesota Legislature : medications dispensed in schools study",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2019667249/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.bookportal.jp/trcno/14028592/?partnerid=oclc&siteid=oclc",
+        "http://www.loc.gov/item/2015491426/",
+        "http://lccn.loc.gov/2015491426"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "sugimura, naomi"
+      ],
+      "date": "2014",
+      "dates": [
+        "2014"
+      ],
+      "description": [
+        "Based on the author's thesis (doctoral)--Nagoya Daigaku, 2012, entitled: Yōgo kyōyu no shakai gakuteki kōsatsu : dōka, jendā, gakkō bunka. Includes bibliographical references (pages 9-21 (third group)) and index. \"年表:p331-339\"--JaToTRC report."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-06-02T15:39:06.578Z",
+      "group": [
+        "catalog-split-02",
+        "catalog",
+        "main-catalog-split-02",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://lccn.loc.gov/2015491426",
+      "image_url": [],
+      "index": 9,
+      "language": [
+        "japanese"
+      ],
+      "location": [
+        "japan"
+      ],
+      "number": [
+        "n880834910",
+        "2015-11-12t14:38:58",
+        "2015491426"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "養護教諭の社会学 : 学校文化・ジェンダー・同化 /"
+      ],
+      "partof": [
+        "catalog"
+      ],
+      "score": 8.735201,
+      "shelf_id": "LB3409.J3 S85 2014",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "school health services",
+        "school nursing",
+        "school children",
+        "japan",
+        "social conditions",
+        "health and hygiene",
+        "yōgo kyōyu"
+      ],
+      "timestamp": "2023-07-07T08:33:52.191Z",
+      "title": "Yōgo kyōyu no shakaigaku : gakkō bunka, jendā, dōka",
+      "type": [
+        "text"
+      ],
+      "url": "//lccn.loc.gov/2015491426"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/22027455",
+        "http://www.loc.gov/item/22027455/",
+        "https://search.catalog.loc.gov/instances/a18d4d71-0022-5418-81ed-e2eb030a5dcf",
+        "http://www.loc.gov/resource/gdcmassbookdig.schoolnurseherdu01clar/",
+        "http://www.loc.gov/resource/gdcmassbookdig.schoolnurseherdu00clar/",
+        "http://www.loc.gov/resource/scd0001.00294639561/",
+        "https://hdl.loc.gov/loc.gdc/scd0001.00294639561",
+        "https://hdl.loc.gov/loc.gdc/scd0001.00294639573",
+        "http://www.loc.gov/resource/scd0001.00294639573/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "united states",
+        "clark, taliaferro"
+      ],
+      "date": "1922",
+      "dates": [
+        "1922"
+      ],
+      "description": [
+        "Also available in digital form. Also available in digital form."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-07-02T07:03:36.321Z",
+      "group": [
+        "paprika-iabooks",
+        "catalog-split-11",
+        "catalog",
+        "main-catalog-split-11"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/22027455/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:schoolnurseherdu00clar:schoolnurseherdu00clar_0003/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:schoolnurseherdu00clar:schoolnurseherdu00clar_0003/full/pct:12.5/0/default.jpg#h=432&w=253",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:schoolnurseherdu00clar:schoolnurseherdu00clar_0003/full/pct:25.0/0/default.jpg#h=864&w=506",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:schoolnurseherdu00clar:schoolnurseherdu00clar_0003/full/pct:50.0/0/default.jpg#h=1728&w=1012",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:schoolnurseherdu00clar:schoolnurseherdu00clar_0003/full/pct:100.0/0/default.jpg#h=3457&w=2024"
+      ],
+      "index": 10,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "text/plain",
+        "application/json",
+        "application/pdf"
+      ],
+      "number": [
+        "22027455",
+        "2019-01-12t10:11:02"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "selected digitized books",
+        "general collections",
+        "catalog",
+        "u.s. government digital resources"
+      ],
+      "score": 7.551682,
+      "shelf_id": "LB3407 .C45",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "school nursing"
+      ],
+      "timestamp": "2026-07-02T08:17:00.880Z",
+      "title": "The school nurse: her duties and responsibilities,",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/22027455/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "paprika-iabooks",
+      "catalog-split-08",
+      "catalog",
+      "main-catalog-split-08",
+      "gdc/scd",
+      "catalog-split-14",
+      "catalog-split-05",
+      "general-collections-scan-on-demand-new",
+      "main-catalog-split-14",
+      "main-catalog",
+      "main-catalog-split-05",
+      "catalog-split-02",
+      "main-catalog-split-02",
+      "catalog-split-11",
+      "main-catalog-split-11",
+      "paprika-afc"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "gdcmassbookdig.handbookforschoo00kell",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 6.091153144836426,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/gdcmassbookdig.handbookforschoo00kell/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json&sp=7",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ],
+      "sp": [
+        "7"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/gdcmassbookdig.handbookforschoo00kell/?fo=json&sp=7",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": 7,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1796498869.7436466,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "mimetype": "text/xml",
+      "size": 11050,
+      "url": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/handbookforschoo00kell/handbookforschoo00kell_0007.alto.xml",
+      "use": "ocr"
+    },
+    {
+      "fulltext_service": "https://tile.loc.gov/text-services/word-coordinates-service?segment=/public/gdcmassbookdig/handbookforschoo00kell/handbookforschoo00kell_0007.alto.xml&format=alto_xml&full_text=1",
+      "mimetype": "text/plain",
+      "use": "text"
+    },
+    {
+      "height": "3229",
+      "info": "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:handbookforschoo00kell:handbookforschoo00kell_0007/info.json",
+      "levels": "5",
+      "mimetype": "image/jp2",
+      "other_name": "handbookforschoo00kell_0007.jp2",
+      "size": 269014,
+      "url": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/handbookforschoo00kell/handbookforschoo00kell_0007.jp2",
+      "width": "2073"
+    },
+    {
+      "height": 3229,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:handbookforschoo00kell:handbookforschoo00kell_0007/full/pct:100.0/0/default.jpg",
+      "width": 2073
+    },
+    {
+      "height": 1614,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:handbookforschoo00kell:handbookforschoo00kell_0007/full/pct:50.0/0/default.jpg",
+      "width": 1036
+    },
+    {
+      "height": 807,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:handbookforschoo00kell:handbookforschoo00kell_0007/full/pct:25.0/0/default.jpg",
+      "width": 518
+    },
+    {
+      "height": 403,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:handbookforschoo00kell:handbookforschoo00kell_0007/full/pct:12.5/0/default.jpg",
+      "width": 259
+    }
+  ],
+  "pagination": {
+    "current": 7,
+    "first": "https://www.loc.gov/resource/gdcmassbookdig.handbookforschoo00kell/?fo=json&sp=1",
+    "from": 7,
+    "last": "https://www.loc.gov/resource/gdcmassbookdig.handbookforschoo00kell/?fo=json&sp=9",
+    "next": "https://www.loc.gov/resource/gdcmassbookdig.handbookforschoo00kell/?fo=json&sp=8",
+    "of": 140,
+    "page_list": [
+      {
+        "number": 1,
+        "url": "https://www.loc.gov/resource/gdcmassbookdig.handbookforschoo00kell/?fo=json&sp=1"
+      },
+      {
+        "number": "...",
+        "url": "https://www.loc.gov/resource/gdcmassbookdig.handbookforschoo00kell/?fo=json&sp=4"
+      },
+      {
+        "number": 5,
+        "url": "https://www.loc.gov/resource/gdcmassbookdig.handbookforschoo00kell/?fo=json&sp=5"
+      },
+      {
+        "number": 6,
+        "url": "https://www.loc.gov/resource/gdcmassbookdig.handbookforschoo00kell/?fo=json&sp=6"
+      },
+      {
+        "number": 7,
+        "url": null
+      },
+      {
+        "number": 8,
+        "url": "https://www.loc.gov/resource/gdcmassbookdig.handbookforschoo00kell/?fo=json&sp=8"
+      },
+      {
+        "number": 9,
+        "url": "https://www.loc.gov/resource/gdcmassbookdig.handbookforschoo00kell/?fo=json&sp=9"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": "https://www.loc.gov/resource/gdcmassbookdig.handbookforschoo00kell/?fo=json&sp=6",
+    "results": "7 - 7",
+    "to": 7,
+    "total": 140
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/afc2024022_138/",
+        "http://www.loc.gov/resource/afc.afc2024022_138-images/",
+        "http://www.loc.gov/resource/afc.afc2024022_138-audio/",
+        "http://www.loc.gov/resource/afc.afc2024022_138-transcript/",
+        "https://hdl.loc.gov/loc.afc/afc2024022.afc2024022_138"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "konrad, deeann",
+        "satter, molly",
+        "cordova rodriguez, joan",
+        "storycorps (project)"
+      ],
+      "date": "2025-07-07",
+      "dates": [
+        "2025-07-07"
+      ],
+      "description": [
+        "Friends and colleagues DeAnn Konrad (52) and Molly Satter (45) reflect on working in the school district during the COVID-19 pandemic. DeAnn shares her perspective as communications director, highlighting the sense of community and the value of in-person learning. Molly recalls managing contact tracing while balancing work and motherhood. Together, they reflect on the challenges and rewards of supporting underserved, immigrant, and refugee communities."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T12:04:05.230Z",
+      "group": [
+        "paprika-afc"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/afc2024022_138/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:afc:afc2024022_138-images:afc2024022_138_g1/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:afc:afc2024022_138-images:afc2024022_138_g1/full/pct:6.25/0/default.jpg#h=250&w=375",
+        "https://tile.loc.gov/image-services/iiif/public:afc:afc2024022_138-images:afc2024022_138_g1/full/pct:12.5/0/default.jpg#h=500&w=750",
+        "https://tile.loc.gov/image-services/iiif/public:afc:afc2024022_138-images:afc2024022_138_g1/full/pct:25.0/0/default.jpg#h=1000&w=1500",
+        "https://tile.loc.gov/image-services/iiif/public:afc:afc2024022_138-images:afc2024022_138_g1/full/pct:50.0/0/default.jpg#h=2000&w=3000",
+        "https://tile.loc.gov/image-services/iiif/public:afc:afc2024022_138-images:afc2024022_138_g1/full/pct:100.0/0/default.jpg#h=4000&w=6000"
+      ],
+      "index": 7,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states",
+        "south dakota",
+        "sioux falls"
+      ],
+      "mime_type": [
+        "audio/mpeg",
+        "application/json",
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "online_format": [
+        "audio",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "sound recording"
+      ],
+      "partof": [
+        "covid-19 american history project",
+        "american folklife center",
+        "covid-19 american history project interviews collection"
+      ],
+      "score": 10.96553,
+      "shelf_id": "afc2024022_138",
+      "subject": [
+        "photographs",
+        "contact tracing (epidemiology)",
+        "school nursing",
+        "home schooling",
+        "interviews",
+        "child rearing",
+        "sound recordings",
+        "polarization (social sciences)"
+      ],
+      "timestamp": "2026-08-26T12:25:54.001Z",
+      "title": "Molly Satter and DeeAnn Konrad Interview",
+      "type": [
+        "sound recording"
+      ],
+      "url": "https://www.loc.gov/item/afc2024022_138/"
+    }
+  ],
+  "resource": {
+    "caption": null,
+    "fulltext_derivative": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/handbookforschoo00kell/handbookforschoo00kell.text.json",
+    "fulltext_file": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/handbookforschoo00kell/handbookforschoo00kell.text.txt",
+    "iiif_manifest_url": "https://www.loc.gov/resource/gdcmassbookdig.handbookforschoo00kell/manifest.json",
+    "image": "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:handbookforschoo00kell:handbookforschoo00kell_0007/full/pct:12.5/0/default.jpg",
+    "item_display_type": null,
+    "paprika_resource_path": "/sets/gdcmassbookdig/handbookforschoo00kell",
+    "pdf": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/handbookforschoo00kell/handbookforschoo00kell.pdf",
+    "representative_index": 6,
+    "schemaVersion": "v1",
+    "segment_count": 140,
+    "url": "https://www.loc.gov/resource/gdcmassbookdig.handbookforschoo00kell/",
+    "version": 6
+  },
+  "resources": [
+    {
+      "caption": null,
+      "fulltext_derivative": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/handbookforschoo00kell/handbookforschoo00kell.text.json",
+      "fulltext_file": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/handbookforschoo00kell/handbookforschoo00kell.text.txt",
+      "iiif_manifest_url": "https://www.loc.gov/resource/gdcmassbookdig.handbookforschoo00kell/manifest.json",
+      "image": "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:handbookforschoo00kell:handbookforschoo00kell_0007/full/pct:12.5/0/default.jpg",
+      "item_display_type": null,
+      "paprika_resource_path": "/sets/gdcmassbookdig/handbookforschoo00kell",
+      "pdf": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/handbookforschoo00kell/handbookforschoo00kell.pdf",
+      "representative_index": 6,
+      "schemaVersion": "v1",
+      "segment_count": 140,
+      "url": "https://www.loc.gov/resource/gdcmassbookdig.handbookforschoo00kell/",
+      "version": 6
+    }
+  ],
+  "segment_id": "/public/gdcmassbookdig/handbookforschoo00kell/handbookforschoo00kell_0007.alto.xml",
+  "segments": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/resource/gdcmassbookdig.handbookforschoo00kell/?sp=7"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "bradshaw, mabel c.",
+        "kelly, helen winifred"
+      ],
+      "date": "1918",
+      "dates": [
+        "1918"
+      ],
+      "description": [
+        "A HANDBOOK FOR SCHOOL NURSES BY HELEN W KELLY RN SUPERINTENDENT OF FIELD NURSES DEPARTMENT OF HEALTH CHICAGO ILL AND MABEL C BRADSHAW RN SUPERINTENDENT OF SCHOOL NURSES BOARD OF EDUCATION MILWAUKEE WIS New Work THE MACMILLAN COMPANY 1918 All rights reserved"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-07-31T21:43:20.233Z",
+      "group": [
+        "paprika-iabooks",
+        "catalog-split-08",
+        "catalog",
+        "main-catalog-split-08"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/resource/gdcmassbookdig.handbookforschoo00kell/?sp=7",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:handbookforschoo00kell:handbookforschoo00kell_0007/full/pct:12.5/0/default.jpg#h=403&w=259",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:handbookforschoo00kell:handbookforschoo00kell_0007/full/pct:25.0/0/default.jpg#h=807&w=518",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:handbookforschoo00kell:handbookforschoo00kell_0007/full/pct:50.0/0/default.jpg#h=1614&w=1036",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:handbookforschoo00kell:handbookforschoo00kell_0007/full/pct:100.0/0/default.jpg#h=3229&w=2073",
+        "https://tile.loc.gov/text-services/word-coordinates-service?segment=/public/gdcmassbookdig/handbookforschoo00kell/handbookforschoo00kell_0007.alto.xml&format=alto_xml"
+      ],
+      "index": 7,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "text/xml",
+        "text/plain",
+        "image/jp2",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg"
+      ],
+      "number": [
+        "18007107",
+        "0000000007",
+        "5182779",
+        "2019-02-06t10:12:46"
+      ],
+      "number_lccn": [
+        "18007107"
+      ],
+      "number_oclc": [
+        "5182779"
+      ],
+      "number_page": [
+        "0000000007"
+      ],
+      "number_source_modified": [
+        "2019-02-06t10:12:46"
+      ],
+      "online_format": [
+        "online text",
+        "image"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "selected digitized books",
+        "general collections",
+        "catalog"
+      ],
+      "resources": [
+        {
+          "files": 1,
+          "url": "https://www.loc.gov/resource/gdcmassbookdig.handbookforschoo00kell/?sp=7"
+        }
+      ],
+      "segmentof": [
+        "http://www.loc.gov/resource/gdcmassbookdig.handbookforschoo00kell/"
+      ],
+      "shelf_id": "007",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "school nursing"
+      ],
+      "timestamp": "2025-08-01T03:47:30.997Z",
+      "title": "Image 7 of A handbook for school nurses, ",
+      "type": [
+        "segment"
+      ],
+      "url": "https://www.loc.gov/resource/gdcmassbookdig.handbookforschoo00kell/?sp=7"
+    }
+  ],
+  "timestamp": 1796498875835,
+  "type": "zoom",
+  "viewer_pagination": {
+    "current": 7,
+    "first": "https://www.loc.gov/resource/gdcmassbookdig.handbookforschoo00kell/?fo=json&sp=1",
+    "from": 7,
+    "last": "https://www.loc.gov/resource/gdcmassbookdig.handbookforschoo00kell/?fo=json&sp=9",
+    "next": "https://www.loc.gov/resource/gdcmassbookdig.handbookforschoo00kell/?fo=json&sp=8",
+    "of": 140,
+    "page_list": [
+      {
+        "number": 1,
+        "url": "https://www.loc.gov/resource/gdcmassbookdig.handbookforschoo00kell/?fo=json&sp=1"
+      },
+      {
+        "number": "...",
+        "url": "https://www.loc.gov/resource/gdcmassbookdig.handbookforschoo00kell/?fo=json&sp=4"
+      },
+      {
+        "number": 5,
+        "url": "https://www.loc.gov/resource/gdcmassbookdig.handbookforschoo00kell/?fo=json&sp=5"
+      },
+      {
+        "number": 6,
+        "url": "https://www.loc.gov/resource/gdcmassbookdig.handbookforschoo00kell/?fo=json&sp=6"
+      },
+      {
+        "number": 7,
+        "url": null
+      },
+      {
+        "number": 8,
+        "url": "https://www.loc.gov/resource/gdcmassbookdig.handbookforschoo00kell/?fo=json&sp=8"
+      },
+      {
+        "number": 9,
+        "url": "https://www.loc.gov/resource/gdcmassbookdig.handbookforschoo00kell/?fo=json&sp=9"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": "https://www.loc.gov/resource/gdcmassbookdig.handbookforschoo00kell/?fo=json&sp=6",
+    "results": "7 - 7",
+    "to": 7,
+    "total": 140
+  },
+  "views": {
+    "brief": "https://www.loc.gov/resource/gdcmassbookdig.handbookforschoo00kell/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/gdcmassbookdig.handbookforschoo00kell/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/gdcmassbookdig.handbookforschoo00kell/?fo=json&sp=1&st=gallery",
+    "grid": "https://www.loc.gov/resource/gdcmassbookdig.handbookforschoo00kell/?fo=json&sp=1&st=grid",
+    "image": "https://www.loc.gov/resource/gdcmassbookdig.handbookforschoo00kell/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/gdcmassbookdig.handbookforschoo00kell/?fo=json&sp=1&st=list",
+    "pdf": "https://www.loc.gov/resource/gdcmassbookdig.handbookforschoo00kell/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/gdcmassbookdig.handbookforschoo00kell/?fo=json&sp=7",
+    "slideshow": "https://www.loc.gov/resource/gdcmassbookdig.handbookforschoo00kell/?fo=json&sp=1&st=slideshow",
+    "text": "https://www.loc.gov/resource/gdcmassbookdig.handbookforschoo00kell/?fo=json&sp=7&st=text"
+  }
+}

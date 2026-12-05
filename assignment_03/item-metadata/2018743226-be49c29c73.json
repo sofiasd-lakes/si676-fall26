@@ -1,0 +1,1736 @@
+{
+  "articles_and_essays": null,
+  "cite_this": {
+    "apa": "Gottscho-Schleisner, I., photographer. (1944) <cite>Ed and Pegeen Fitzgerald, residence at 15 E. 36th St., New York City. Pegeen at typewriter with cats</cite>. New York United States New York State, 1944. Apr. 7. [Photograph] Retrieved from the Library of Congress, https://www.loc.gov/item/2018743226/.",
+    "chicago": "Gottscho-Schleisner, Inc, photographer. <cite>Ed and Pegeen Fitzgerald, residence at 15 E. 36th St., New York City. Pegeen at typewriter with cats</cite>. New York United States New York State, 1944. Apr. 7. Photograph. https://www.loc.gov/item/2018743226/.",
+    "mla": "Gottscho-Schleisner, Inc, photographer. <cite>Ed and Pegeen Fitzgerald, residence at 15 E. 36th St., New York City. Pegeen at typewriter with cats</cite>. Apr. 7. Photograph. Retrieved from the Library of Congress, &lt;www.loc.gov/item/2018743226/&gt;."
+  },
+  "item": {
+    "_version_": 1731268686757494784,
+    "access_restricted": false,
+    "aka": [
+      "https://www.loc.gov/pictures/item/2018743226/",
+      "http://www.loc.gov/item/2018743226/",
+      "http://www.loc.gov/pictures/item/2018743226/",
+      "https://www.loc.gov/pictures/collection/gsc/item/2018743226/",
+      "http://www.loc.gov/pictures/collection/gsc/item/2018743226/",
+      "https://hdl.loc.gov/loc.pnp/gsc.5a10626",
+      "https://hdl.loc.gov/loc.pnp/gsc.5a10626",
+      "http://www.loc.gov/resource/gsc.5a10626/",
+      "http://lccn.loc.gov/2018743226"
+    ],
+    "call_number": "LC-G612- 45132-B [P&P]",
+    "campaigns": [],
+    "contributor_names": [
+      "Gottscho-Schleisner, Inc., photographer"
+    ],
+    "contributors": [
+      {
+        "gottscho-schleisner, inc": "https://www.loc.gov/search/?fa=contributor:gottscho-schleisner,+inc&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created": "2021-09-14T06:01:49Z",
+    "created_published": [
+      "1944 Apr. 7."
+    ],
+    "created_published_date": "1944 Apr. 7.",
+    "date": "1944-01-01",
+    "dates": [
+      {
+        "1944": "https://www.loc.gov/search/?dates=1944/1944&fo=json"
+      }
+    ],
+    "description": [
+      "1 negative : safety ; 5x7 in."
+    ],
+    "digital_id": [
+      "gsc 5a10626 https://hdl.loc.gov/loc.pnp/gsc.5a10626"
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2021-09-18T13:53:01.457Z",
+    "extract_urls": [
+      "http://www.loc.gov/pictures/collection/gsc/item/2018743226/#gsc",
+      "http://lccn.loc.gov/2018743226#catalog-split-03"
+    ],
+    "format": [
+      {
+        "photo, print, drawing": "https://www.loc.gov/search/?fa=original_format:photo,+print,+drawing&fo=json"
+      }
+    ],
+    "format_headings": [
+      "Acetate negatives.",
+      "Portrait photographs."
+    ],
+    "genre": [
+      "Acetate negatives",
+      "Portrait photographs"
+    ],
+    "group": [
+      "gsc",
+      "catalog-split-03",
+      "catalog",
+      "gottscho-schleisner",
+      "main-catalog-split-03",
+      "main-catalog"
+    ],
+    "hassegments": false,
+    "id": "http://www.loc.gov/item/2018743226/",
+    "image_url": [
+      "https://tile.loc.gov/storage-services/service/pnp/gsc/5a10000/5a10600/5a10626_150px.jpg#h=150&w=109",
+      "https://tile.loc.gov/storage-services/service/pnp/gsc/5a10000/5a10600/5a10626t.gif#h=150&w=109",
+      "https://tile.loc.gov/storage-services/service/pnp/gsc/5a10000/5a10600/5a10626r.jpg#h=420&w=305"
+    ],
+    "index": 1,
+    "item": {
+      "call_number": "LC-G612- 45132-B [P&P]",
+      "contributors": [
+        "Gottscho-Schleisner, Inc., photographer."
+      ],
+      "control_number": "2018743226",
+      "created": "2021-09-14T06:01:49Z",
+      "created_published": "1944 Apr. 7.",
+      "created_published_date": "1944 Apr. 7.",
+      "creators": [
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=name&q=Gottscho-Schleisner%2C%20Inc.&co=gsc",
+          "role": "photographer",
+          "title": "Gottscho-Schleisner, Inc."
+        }
+      ],
+      "date": "1944 Apr. 7.",
+      "digital_id": [
+        "gsc 5a10626 https://hdl.loc.gov/loc.pnp/gsc.5a10626"
+      ],
+      "display_offsite": true,
+      "format": [
+        "still image"
+      ],
+      "formats": [
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=format&q=Acetate%20negatives.&co=gsc",
+          "title": "Acetate negatives."
+        },
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=format&q=Portrait%20photographs.&co=gsc",
+          "title": "Portrait photographs."
+        }
+      ],
+      "genre": [
+        "Acetate negatives",
+        "Portrait photographs"
+      ],
+      "id": "2018743226",
+      "language": [
+        "eng"
+      ],
+      "link": "https://www.loc.gov/pictures/item/2018743226/",
+      "marc": "https://www.loc.gov/pictures/item/2018743226/marc/",
+      "medium": [
+        "1 negative : safety ; 5x7 in."
+      ],
+      "medium_brief": "1 negative :",
+      "mediums": [
+        "1 negative : safety ; 5x7 in."
+      ],
+      "modified": "2021-09-14T06:01:51Z",
+      "notes": [
+        "Annotation: for House & garden.",
+        "Title and date from original negative sleeves or photographer's registers.",
+        "Credit line: Gottscho-Schleisner Collection, Library of Congress, Prints and Photographs Division.",
+        "General information about the Gottscho-Schleisner Collection is available at: https://hdl.loc.gov/loc.pnp/pp.gsc",
+        "Forms part of: Gottscho-Schleisner Collection (Library of Congress)",
+        "Temp. note: Batch five."
+      ],
+      "number_former_id": [
+        "https://www.loc.gov/item/2018743226",
+        "https://www.loc.gov/item/gsc1994021002/PP"
+      ],
+      "other_control_numbers": [
+        "21181828",
+        "gsc1994021002/PP"
+      ],
+      "part_of": "Gottscho-Schleisner Collection (Library of Congress)",
+      "place": [
+        {
+          "latitude": "",
+          "link": "https://www.loc.gov/pictures/related/?fi=place&q=New%20York%20%28State%29--New%20York&co=gsc",
+          "longitude": "",
+          "title": "New York (State)--New York"
+        }
+      ],
+      "repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+      "reproduction_number": "LC-G612-T-45132-B (interpositive)",
+      "resource_links": [
+        "https://hdl.loc.gov/loc.pnp/gsc.5a10626"
+      ],
+      "rights_advisory": "No known restrictions on publication. For information, see: \"Gottscho-Schleisner Collection\" https://hdl.loc.gov/loc.pnp/res.104.gott",
+      "rights_information": "No known restrictions on publication. For information, see: \"Gottscho-Schleisner Collection\" https://hdl.loc.gov/loc.pnp/res.104.gott",
+      "service_low": "https://tile.loc.gov/storage-services/service/pnp/gsc/5a10000/5a10600/5a10626_150px.jpg",
+      "service_medium": "https://tile.loc.gov/storage-services/service/pnp/gsc/5a10000/5a10600/5a10626r.jpg",
+      "sort_date": "1944",
+      "source_collection": [
+        "Gottscho-Schleisner Collection (Library of Congress)"
+      ],
+      "source_created": "1992-11-02T00:00:00Z",
+      "source_modified": "2021-09-10T12:25:31Z",
+      "subject_headings": [
+        "Dwellings.",
+        "United States--New York (State)--New York.",
+        "New York (State)--New York"
+      ],
+      "subjects": [
+        "Dwellings",
+        "United States--New York (State)--New York"
+      ],
+      "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/gsc/5a10000/5a10600/5a10626_150px.jpg",
+      "title": "Ed and Pegeen Fitzgerald, residence at 15 E. 36th St., New York City. Pegeen at typewriter with cats"
+    },
+    "language": [
+      "english"
+    ],
+    "languages": [
+      {
+        "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "2018743226",
+    "link": "https://www.loc.gov/pictures/item/2018743226/",
+    "location": [
+      "new york",
+      "united states",
+      "new york (state)"
+    ],
+    "location_city": [
+      "new york"
+    ],
+    "location_country": [
+      "united states"
+    ],
+    "location_state": [
+      "new york (state)"
+    ],
+    "locations": [
+      {
+        "new york": "https://www.loc.gov/search/?fa=location:new+york&fo=json"
+      },
+      {
+        "new york (state)": "https://www.loc.gov/search/?fa=location:new+york+%28state%29&fo=json"
+      },
+      {
+        "united states": "https://www.loc.gov/search/?fa=location:united+states&fo=json"
+      }
+    ],
+    "locations_city": [
+      {
+        "new york": "https://www.loc.gov/search/?fa=location_city:new+york&fo=json"
+      }
+    ],
+    "locations_country": [
+      {
+        "united states": "https://www.loc.gov/search/?fa=location_country:united+states&fo=json"
+      }
+    ],
+    "locations_state": [
+      {
+        "new york (state)": "https://www.loc.gov/search/?fa=location_state:new+york+%28state%29&fo=json"
+      }
+    ],
+    "marc": "https://www.loc.gov/pictures/item/2018743226/marc/",
+    "medium": [
+      "1 negative : safety ; 5x7 in."
+    ],
+    "medium_brief": "1 negative :",
+    "mime_type": [
+      "image/gif",
+      "image/jpg",
+      "image/tif"
+    ],
+    "modified": "2021-09-14T06:01:51Z",
+    "notes": [
+      "Annotation: for House & garden.",
+      "Title and date from original negative sleeves or photographer's registers.",
+      "Credit line: Gottscho-Schleisner Collection, Library of Congress, Prints and Photographs Division.",
+      "General information about the Gottscho-Schleisner Collection is available at: https://hdl.loc.gov/loc.pnp/pp.gsc",
+      "Forms part of: Gottscho-Schleisner Collection (Library of Congress)",
+      "Temp. note: Batch five."
+    ],
+    "number": [
+      "http://www.loc.gov/item/21181828",
+      "http://www.loc.gov/item/gsc1994021002/pp",
+      "2021-09-10t12:25:31",
+      "http://www.loc.gov/item/2018743226",
+      "2018743226"
+    ],
+    "number_former_id": [
+      "http://www.loc.gov/item/21181828",
+      "http://www.loc.gov/item/gsc1994021002/pp",
+      "http://www.loc.gov/item/2018743226"
+    ],
+    "number_lccn": [
+      "2018743226"
+    ],
+    "number_source_modified": [
+      "2021-09-10t12:25:31"
+    ],
+    "online_format": [
+      "image"
+    ],
+    "original_format": [
+      "photo, print, drawing"
+    ],
+    "other_control_numbers": [
+      "21181828",
+      "gsc1994021002/PP"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/2018743226/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/2018743226/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/2018743226/dc"
+      }
+    ],
+    "partof": [
+      {
+        "count": 29010,
+        "title": "gottscho-schleisner collection",
+        "url": "https://www.loc.gov/collections/gottscho-schleisner/?fo=json"
+      },
+      {
+        "count": 419428,
+        "title": "american memory",
+        "url": "https://www.loc.gov/search/?fa=partof:american+memory&fo=json"
+      },
+      {
+        "count": 908303,
+        "title": "prints & photographs online catalog (library of congress)",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+%26+photographs+online+catalog+%28library+of+congress%29&fo=json"
+      },
+      {
+        "count": 1163601,
+        "title": "prints and photographs division",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+and+photographs+division&fo=json"
+      },
+      {
+        "count": 1902686,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "place": [
+      {
+        "latitude": "",
+        "link": "https://www.loc.gov/pictures/related/?fi=place&q=New%20York%20%28State%29--New%20York&co=gsc",
+        "longitude": "",
+        "title": "New York (State)--New York"
+      }
+    ],
+    "related": {
+      "neighbors": "https://www.loc.gov/pictures/related/?&co=gsc&pk=2018743226&st=gallery&sb=call_number#focus"
+    },
+    "repository": [
+      "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA"
+    ],
+    "reproduction_number": "LC-G612-T-45132-B (interpositive)",
+    "reproductions": [],
+    "resource_links": [
+      "https://hdl.loc.gov/loc.pnp/gsc.5a10626"
+    ],
+    "resources": [
+      {
+        "caption": "intermediary roll film",
+        "files": 1,
+        "image": "https://tile.loc.gov/storage-services/service/pnp/gsc/5a10000/5a10600/5a10626_150px.jpg",
+        "url": "https://www.loc.gov/resource/gsc.5a10626/"
+      }
+    ],
+    "rights": [
+      "<p>The Library of Congress does not&nbsp;own rights to material  in its collections. Therefore, it does not license or charge permission fees  for use of such material and cannot grant or deny permission to publish or  otherwise distribute the material. </p>\n<p>Ultimately, it is the researcher's obligation to assess copyright or other use restrictions and  obtain permission from third parties when necessary before publishing or  otherwise distributing materials found in the Library's collections. </p>\n<p>For information about reproducing,  publishing, and citing material from this collection, as well as access to the  original items, see: <a href=\"https://www.loc.gov/rr/print/res/104_gott.html\">Gottscho-Schleisner Collection - Rights and Restrictions Information</a> </p>\n\n"
+    ],
+    "rights_advisory": "No known restrictions on publication. For information, see: \"Gottscho-Schleisner Collection\" https://hdl.loc.gov/loc.pnp/res.104.gott",
+    "rights_information": "No known restrictions on publication. For information, see: \"Gottscho-Schleisner Collection\" https://hdl.loc.gov/loc.pnp/res.104.gott",
+    "score": 19.47925,
+    "shard": "00",
+    "shelf_id": "LC-G612- 45132-B [P&P]",
+    "site": [
+      "pictures",
+      "catalog"
+    ],
+    "sort_date": "1944",
+    "source_collection": "Gottscho-Schleisner Collection (Library of Congress)",
+    "source_created": "1992-11-02T00:00:00Z",
+    "source_modified": "2021-09-10T12:25:31Z",
+    "subject": [
+      "new york",
+      "united states",
+      "portrait photographs",
+      "dwellings",
+      "acetate negatives",
+      "new york (state)"
+    ],
+    "subject_headings": [
+      "Dwellings",
+      "United States--New York (State)--New York"
+    ],
+    "subjects": [
+      {
+        "acetate negatives": "https://www.loc.gov/search/?fa=subject:acetate+negatives&fo=json"
+      },
+      {
+        "dwellings": "https://www.loc.gov/search/?fa=subject:dwellings&fo=json"
+      },
+      {
+        "new york": "https://www.loc.gov/search/?fa=subject:new+york&fo=json"
+      },
+      {
+        "new york (state)": "https://www.loc.gov/search/?fa=subject:new+york+%28state%29&fo=json"
+      },
+      {
+        "portrait photographs": "https://www.loc.gov/search/?fa=subject:portrait+photographs&fo=json"
+      },
+      {
+        "united states": "https://www.loc.gov/search/?fa=subject:united+states&fo=json"
+      }
+    ],
+    "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/gsc/5a10000/5a10600/5a10626_150px.jpg",
+    "timestamp": "2022-04-27T13:34:40.774Z",
+    "title": "Ed and Pegeen Fitzgerald, residence at 15 E. 36th St., New York City. Pegeen at typewriter with cats",
+    "unrestricted": true,
+    "url": "https://www.loc.gov/item/2018743226/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/collections/gottscho-schleisner/about-this-collection/",
+        "http://www.loc.gov/collections/gsc/",
+        "https://lccn.loc.gov/93845488",
+        "https://www.loc.gov/item/93845488",
+        "http://lccn.loc.gov/93845488",
+        "http://www.loc.gov/item/93845488/",
+        "https://search.catalog.loc.gov/instances/2f13937f-1967-5689-ab56-b1f5f2400b3a",
+        "https://hdl.loc.gov/loc.pnp/pp.gottscho"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "gottscho, samuel h. (samuel herman)",
+        "gottscho-schleisner, inc",
+        "schleisner, william h. (william herman)"
+      ],
+      "count": 29010,
+      "date": "1896",
+      "dates": [
+        "[1896 TO 1970]",
+        "1896"
+      ],
+      "description": [
+        "The collection of more than 45,000 items (negatives, transparencies and prints) came to the Library of Congress in the early 1980s. The online collection provides access to 29,000 negatives and color transparencies. These were copied during a special preservation project in 1991-1993. Covering a time period roughly between 1896 and 1970 with the bulk portion dating 1935 - 1955, the Gottscho-Schleisner collection provides a detailed look at architectural styles and trends throughout the nation from the perspective of the architect as well as the client. The collection is accompanied by logbooks which provide a chronological negative list and an index of clients. Gottscho was commissioned to document work produced by architects, sculptors, and artists as well as several major publications included among his clients were House Beautiful and Home and Garden. Also among his clients were musicians, writers, and the social elite. While not photojournalists, Gottscho and Schleisner's images do serve as a document of social change from a particular vantage point of the middle and upper classes of society. Gottscho's particular interest were the projects and work of landscape architects and the gardens of the major property owners."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-05T06:21:46.217Z",
+      "group": [
+        "collections-portal"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/collections/gottscho-schleisner/about-this-collection/",
+      "image_url": [
+        "https://www.loc.gov/static/collections/gottscho-schleisner/500_500.jpg"
+      ],
+      "index": 1,
+      "items": "https://www.loc.gov/collections/gottscho-schleisner/",
+      "language": [
+        "english"
+      ],
+      "location": [
+        "new york city",
+        "new york",
+        "united states"
+      ],
+      "number": [
+        "93845488",
+        "http://www.loc.gov/item/93845488",
+        "http://www.loc.gov/item/11628609",
+        "2025-06-06t17:47:26.900000"
+      ],
+      "original_format": [
+        "collection",
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "gottscho-schleisner collection",
+        "digital collections",
+        "prints and photographs division"
+      ],
+      "score": 39.446774,
+      "shelf_id": "~/collections/gottscho-schleisner/about-this-collection/",
+      "subject": [
+        "negatives",
+        "landscape photographs",
+        "color transparencies",
+        "slides",
+        "photographic prints",
+        "architecture",
+        "art & architecture",
+        "color",
+        "photomechanical prints",
+        "gelatin silver prints",
+        "nitrate negatives",
+        "architectural photographs",
+        "cityscape photographs",
+        "gottscho, samuel",
+        "arts and culture",
+        "acetate negatives",
+        "cyanotypes",
+        "architecture and design",
+        "photograph albums",
+        "portrait photographs",
+        "film transparencies",
+        "photographs, prints & posters",
+        "schleisner, william"
+      ],
+      "timestamp": "2026-12-05T08:57:38.049Z",
+      "title": "Gottscho-Schleisner Collection",
+      "type": [
+        "collection"
+      ],
+      "url": "https://www.loc.gov/collections/gottscho-schleisner/about-this-collection/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2018724347/",
+        "http://www.loc.gov/item/2018724347/",
+        "http://www.loc.gov/pictures/item/2018724347/",
+        "https://www.loc.gov/pictures/collection/gsc/item/2018724347/",
+        "http://www.loc.gov/pictures/collection/gsc/item/2018724347/",
+        "https://hdl.loc.gov/loc.pnp/gsc.5a20520",
+        "https://hdl.loc.gov/loc.pnp/gsc.5a20520",
+        "http://www.loc.gov/resource/gsc.5a20520/",
+        "http://lccn.loc.gov/2018724347"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "gottscho-schleisner, inc"
+      ],
+      "date": "1951-01-01",
+      "dates": [
+        "1951"
+      ],
+      "description": [
+        "1 negative : safety ; 4x5 in."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-18T13:15:48.347Z",
+      "group": [
+        "gsc",
+        "catalog-split-06",
+        "catalog",
+        "gottscho-schleisner",
+        "main-catalog-split-06",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2018724347/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/gsc/5a20000/5a20500/5a20520_150px.jpg#h=150&w=121",
+        "https://tile.loc.gov/storage-services/service/pnp/gsc/5a20000/5a20500/5a20520t.gif#h=150&w=121",
+        "https://tile.loc.gov/storage-services/service/pnp/gsc/5a20000/5a20500/5a20520r.jpg#h=420&w=340"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "new york",
+        "united states",
+        "new york (state)"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2018724347",
+        "2021-09-09t16:30:55",
+        "http://www.loc.gov/item/2018724347",
+        "http://www.loc.gov/item/gsc1994002122/pp",
+        "http://www.loc.gov/item/21157347"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "american memory",
+        "gottscho-schleisner collection",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 36.80481,
+      "shelf_id": "LC-G613- 59431-A [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "new york",
+        "united states",
+        "portrait photographs",
+        "dwellings",
+        "acetate negatives",
+        "new york (state)"
+      ],
+      "timestamp": "2022-04-27T09:08:24.557Z",
+      "title": "Bertram Wolfe, residence at 138 E. 62nd St., New York City. Serge Walter at piano",
+      "url": "https://www.loc.gov/item/2018724347/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2018724348/",
+        "http://www.loc.gov/item/2018724348/",
+        "http://www.loc.gov/pictures/item/2018724348/",
+        "https://www.loc.gov/pictures/collection/gsc/item/2018724348/",
+        "http://www.loc.gov/pictures/collection/gsc/item/2018724348/",
+        "https://hdl.loc.gov/loc.pnp/gsc.5a20521",
+        "https://hdl.loc.gov/loc.pnp/gsc.5a20521",
+        "http://www.loc.gov/resource/gsc.5a20521/",
+        "http://lccn.loc.gov/2018724348"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "gottscho-schleisner, inc"
+      ],
+      "date": "1951-01-01",
+      "dates": [
+        "1951"
+      ],
+      "description": [
+        "1 negative : safety ; 4x5 in."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-18T14:20:24.112Z",
+      "group": [
+        "gsc",
+        "catalog-split-07",
+        "catalog",
+        "gottscho-schleisner",
+        "main-catalog-split-07",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2018724348/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/gsc/5a20000/5a20500/5a20521_150px.jpg#h=150&w=121",
+        "https://tile.loc.gov/storage-services/service/pnp/gsc/5a20000/5a20500/5a20521t.gif#h=150&w=121",
+        "https://tile.loc.gov/storage-services/service/pnp/gsc/5a20000/5a20500/5a20521r.jpg#h=420&w=340"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "new york",
+        "united states",
+        "new york (state)"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2018724348",
+        "http://www.loc.gov/item/gsc1994002123/pp",
+        "2021-09-09t16:30:55",
+        "http://www.loc.gov/item/2018724348",
+        "http://www.loc.gov/item/21157348"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "american memory",
+        "gottscho-schleisner collection",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 36.80481,
+      "shelf_id": "LC-G613- 59431-C [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "new york",
+        "united states",
+        "portrait photographs",
+        "dwellings",
+        "acetate negatives",
+        "new york (state)"
+      ],
+      "timestamp": "2022-04-27T09:08:24.557Z",
+      "title": "Bertram Wolfe, residence at 138 E. 62nd St., New York City. Serge Walter at piano",
+      "url": "https://www.loc.gov/item/2018724348/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2018740400/",
+        "http://www.loc.gov/item/2018740400/",
+        "http://www.loc.gov/pictures/item/2018740400/",
+        "https://www.loc.gov/pictures/collection/gsc/item/2018740400/",
+        "http://www.loc.gov/pictures/collection/gsc/item/2018740400/",
+        "https://hdl.loc.gov/loc.pnp/gsc.5a07851",
+        "https://hdl.loc.gov/loc.pnp/gsc.5a07851",
+        "http://www.loc.gov/resource/gsc.5a07851/",
+        "http://lccn.loc.gov/2018740400"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lambertson, dorothy",
+        "gottscho-schleisner, inc"
+      ],
+      "date": "1941-01-01",
+      "dates": [
+        "1941"
+      ],
+      "description": [
+        "1 negative : safety ; 5x7 in."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-18T13:48:18.227Z",
+      "group": [
+        "gsc",
+        "catalog-split-10",
+        "catalog",
+        "gottscho-schleisner",
+        "main-catalog-split-10",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2018740400/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/gsc/5a07000/5a07800/5a07851_150px.jpg#h=150&w=109",
+        "https://tile.loc.gov/storage-services/service/pnp/gsc/5a07000/5a07800/5a07851t.gif#h=150&w=109",
+        "https://tile.loc.gov/storage-services/service/pnp/gsc/5a07000/5a07800/5a07851r.jpg#h=420&w=305"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "new york",
+        "united states",
+        "new york (state)"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2018740400",
+        "http://www.loc.gov/item/21175859",
+        "2021-09-13t17:43:26",
+        "http://www.loc.gov/item/2018740400",
+        "http://www.loc.gov/item/gsc1994018176/pp"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "american memory",
+        "gottscho-schleisner collection",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 36.80481,
+      "shelf_id": "LC-G612- 41321 [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "new york",
+        "united states",
+        "portrait photographs",
+        "dwellings",
+        "acetate negatives",
+        "new york (state)"
+      ],
+      "timestamp": "2022-04-27T13:07:16.126Z",
+      "title": "Mrs. L. Pye, residence at 148 Willow St., Brooklyn, N.Y. Desk detail, with Mrs. Pye",
+      "url": "https://www.loc.gov/item/2018740400/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2018740518/",
+        "http://www.loc.gov/item/2018740518/",
+        "http://www.loc.gov/pictures/item/2018740518/",
+        "https://www.loc.gov/pictures/collection/gsc/item/2018740518/",
+        "http://www.loc.gov/pictures/collection/gsc/item/2018740518/",
+        "https://hdl.loc.gov/loc.pnp/gsc.5a07968",
+        "https://hdl.loc.gov/loc.pnp/gsc.5a07968",
+        "http://www.loc.gov/resource/gsc.5a07968/",
+        "http://lccn.loc.gov/2018740518"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "mullen, joseph",
+        "gottscho-schleisner, inc"
+      ],
+      "date": "1941-01-01",
+      "dates": [
+        "1941"
+      ],
+      "description": [
+        "1 negative : safety ; 5x7 in."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-18T12:40:31.137Z",
+      "group": [
+        "gsc",
+        "catalog-split-04",
+        "catalog",
+        "gottscho-schleisner",
+        "main-catalog-split-04",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2018740518/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/gsc/5a07000/5a07900/5a07968_150px.jpg#h=150&w=109",
+        "https://tile.loc.gov/storage-services/service/pnp/gsc/5a07000/5a07900/5a07968t.gif#h=150&w=109",
+        "https://tile.loc.gov/storage-services/service/pnp/gsc/5a07000/5a07900/5a07968r.jpg#h=420&w=305"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "new york",
+        "united states",
+        "new york (state)"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/gsc1994018294/pp",
+        "http://www.loc.gov/item/2018740518",
+        "2021-09-13t17:38:48",
+        "2018740518",
+        "http://www.loc.gov/item/21175985"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "american memory",
+        "gottscho-schleisner collection",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 36.80481,
+      "shelf_id": "LC-G612- 41442-A [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "new york",
+        "united states",
+        "portrait photographs",
+        "dwellings",
+        "acetate negatives",
+        "new york (state)"
+      ],
+      "timestamp": "2022-04-27T13:07:56.370Z",
+      "title": "Mr. and Mrs. Gordon Youngman, residence at 1 Beekman Pl., New York City. Mrs. Youngman on chair in living room, vertical",
+      "url": "https://www.loc.gov/item/2018740518/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2018740521/",
+        "http://www.loc.gov/item/2018740521/",
+        "http://www.loc.gov/pictures/item/2018740521/",
+        "https://www.loc.gov/pictures/collection/gsc/item/2018740521/",
+        "http://www.loc.gov/pictures/collection/gsc/item/2018740521/",
+        "https://hdl.loc.gov/loc.pnp/gsc.5a07971",
+        "https://hdl.loc.gov/loc.pnp/gsc.5a07971",
+        "http://www.loc.gov/resource/gsc.5a07971/",
+        "http://lccn.loc.gov/2018740521"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "mullen, joseph",
+        "gottscho-schleisner, inc"
+      ],
+      "date": "1941-01-01",
+      "dates": [
+        "1941"
+      ],
+      "description": [
+        "1 negative : safety ; 5x7 in."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-18T13:50:42.712Z",
+      "group": [
+        "gsc",
+        "catalog-split-14",
+        "catalog",
+        "gottscho-schleisner",
+        "main-catalog-split-14",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2018740521/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/gsc/5a07000/5a07900/5a07971_150px.jpg#h=106&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/gsc/5a07000/5a07900/5a07971t.gif#h=106&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/gsc/5a07000/5a07900/5a07971r.jpg#h=394&w=560"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "new york",
+        "united states",
+        "new york (state)"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/21175989",
+        "http://www.loc.gov/item/2018740521",
+        "2018740521",
+        "http://www.loc.gov/item/gsc1994018297/pp",
+        "2021-09-13t17:38:48"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "american memory",
+        "gottscho-schleisner collection",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 36.80481,
+      "shelf_id": "LC-G612- 41443-B [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "new york",
+        "united states",
+        "portrait photographs",
+        "dwellings",
+        "acetate negatives",
+        "new york (state)"
+      ],
+      "timestamp": "2022-04-27T13:07:56.370Z",
+      "title": "Mr. and Mrs. Gordon Youngman, residence at 1 Beekman Pl., New York City. Mrs. Youngman on couch in living room",
+      "url": "https://www.loc.gov/item/2018740521/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "gsc",
+      "catalog-split-03",
+      "catalog",
+      "gottscho-schleisner",
+      "main-catalog-split-03",
+      "main-catalog",
+      "collections-portal",
+      "catalog-split-06",
+      "main-catalog-split-06",
+      "catalog-split-07",
+      "main-catalog-split-07",
+      "catalog-split-10",
+      "main-catalog-split-10",
+      "catalog-split-04",
+      "main-catalog-split-04",
+      "catalog-split-14",
+      "main-catalog-split-14",
+      "gmd.mar",
+      "general-maps",
+      "catalog-split-15",
+      "main-catalog-split-15",
+      "nsr",
+      "catalog-split-01",
+      "national-screening-room",
+      "main-catalog-split-01"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "gsc.5a10626",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 1.4150018692016602,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/gsc.5a10626/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/gsc.5a10626/?fo=json",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": null,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1796498649.0132265,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": 0,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 128686,
+      "url": "https://tile.loc.gov/storage-services/master/pnp/gsc/5a10000/5a10600/5a10626u.tif",
+      "width": 0
+    },
+    {
+      "height": 150,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 4524,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/gsc/5a10000/5a10600/5a10626_150px.jpg",
+      "width": 109
+    },
+    {
+      "height": 150,
+      "levels": 1,
+      "mimetype": "image/gif",
+      "size": 16008,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/gsc/5a10000/5a10600/5a10626t.gif",
+      "width": 109
+    },
+    {
+      "height": 420,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 15135,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/gsc/5a10000/5a10600/5a10626r.jpg",
+      "width": 305
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": null,
+    "previous": null,
+    "total": 1
+  },
+  "related": {
+    "group_record": null,
+    "lot_link": null,
+    "neighbors": "https://www.loc.gov/pictures/related/?&co=gsc&pk=2018743226&st=gallery&sb=call_number#focus",
+    "survey_link": null
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2010588039",
+        "http://www.loc.gov/item/2010588039/",
+        "https://search.catalog.loc.gov/instances/df01d7b4-b4df-57b3-bdab-d52ec0294fd1",
+        "https://hdl.loc.gov/loc.gmd/g3804h.ct006546",
+        "http://www.loc.gov/resource/g3804h.ct006546/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "united states. national park service"
+      ],
+      "date": "2004",
+      "dates": [
+        "2004"
+      ],
+      "description": [
+        "\"*GPO:2009--349-224/80347 Reprint 2004.\" Title from panel. Includes text and ill. (some col.). Text and ill. (some col.) on verso. Available also through the Library of Congress Web site as a raster image."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:39:44.743Z",
+      "group": [
+        "gmd.mar",
+        "catalog-split-04",
+        "catalog",
+        "general-maps",
+        "main-catalog-split-04"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2010588039/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3804/g3804h/ct006546.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3804/g3804h/ct006546.gif#h=71&w=150",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804h:ct006546/full/pct:12.5/0/default.jpg#h=616&w=1295",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804h:ct006546/full/pct:25/0/default.jpg#h=1232&w=2590"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "new york",
+        "home of franklin d. roosevelt national historic site",
+        "united states",
+        "new york (state)",
+        "hyde park"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2016-03-03t15:33:40",
+        "sheet",
+        "2025-06-07t03:37:10.400000",
+        "2010588039"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "geography and map division",
+        "catalog",
+        "cities and towns"
+      ],
+      "score": 19.07755,
+      "shelf_id": "G3804.H95:2H6 2004 .U8",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "presidents",
+        "home of franklin d. roosevelt national historic site (hyde park, n.y.)",
+        "united states",
+        "hyde park",
+        "home of franklin d. roosevelt national historic site",
+        "dwellings",
+        "new york (state)",
+        "maps"
+      ],
+      "timestamp": "2026-04-29T16:00:37.259Z",
+      "title": "Home of Franklin D. Roosevelt National Historic Site, New York",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/2010588039/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2010588909",
+        "http://www.loc.gov/item/2010588909/",
+        "https://search.catalog.loc.gov/instances/a2c78e96-1f3a-5637-8063-715a3ddeca11",
+        "https://hdl.loc.gov/loc.gmd/g3804h.ct006548",
+        "http://www.loc.gov/resource/g3804h.ct006548/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "united states. national park service"
+      ],
+      "date": "2004",
+      "dates": [
+        "2004"
+      ],
+      "description": [
+        "\"*GPO:2010--357-940/80578 Reprint 2004.\" Title from panel. Includes text and ill. (some col.). Text and ill. (some col.) on verso. Available also through the Library of Congress Web site as a raster image."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:39:50.391Z",
+      "group": [
+        "gmd.mar",
+        "catalog-split-10",
+        "catalog",
+        "general-maps",
+        "main-catalog-split-10"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2010588909/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3804/g3804h/ct006548.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3804/g3804h/ct006548.gif#h=71&w=150",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804h:ct006548/full/pct:12.5/0/default.jpg#h=611&w=1287",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804h:ct006548/full/pct:25/0/default.jpg#h=1222&w=2575"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "new york",
+        "home of franklin d. roosevelt national historic site",
+        "united states",
+        "new york (state)",
+        "hyde park"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2025-06-07t04:15:19.900000",
+        "sheet",
+        "2010588909",
+        "2016-03-03t15:36:07"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "geography and map division",
+        "catalog",
+        "cities and towns"
+      ],
+      "score": 19.07755,
+      "shelf_id": "G3804.H95:2H6 2004 .U85",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "presidents",
+        "home of franklin d. roosevelt national historic site (hyde park, n.y.)",
+        "united states",
+        "hyde park",
+        "home of franklin d. roosevelt national historic site",
+        "dwellings",
+        "tourist maps",
+        "new york (state)",
+        "maps"
+      ],
+      "timestamp": "2026-04-29T16:00:37.259Z",
+      "title": "Home of Franklin D. Roosevelt National Historic Site, New York",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/2010588909/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2008620463",
+        "http://www.loc.gov/item/2008620463/",
+        "https://search.catalog.loc.gov/instances/3c98d403-1bb2-5a8a-a381-b81106657072",
+        "https://hdl.loc.gov/loc.gmd/g3804h.ct006547",
+        "http://www.loc.gov/resource/g3804h.ct006547/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "united states. national park service"
+      ],
+      "date": "2004",
+      "dates": [
+        "2004"
+      ],
+      "description": [
+        "\"*GPO:2008--339-126/80029 Reprint 2004.\" Title from panel. Includes text and ill. (some col.). Text and ill. (some col.) on verso. Available also through the Library of Congress Web site as a raster image."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:39:34.100Z",
+      "group": [
+        "gmd.mar",
+        "catalog-split-15",
+        "catalog",
+        "general-maps",
+        "main-catalog-split-15"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2008620463/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3804/g3804h/ct006547.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3804/g3804h/ct006547.gif#h=71&w=150",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804h:ct006547/full/pct:12.5/0/default.jpg#h=612&w=1291",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804h:ct006547/full/pct:25/0/default.jpg#h=1224&w=2582"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "new york",
+        "home of franklin d. roosevelt national historic site",
+        "united states",
+        "new york (state)",
+        "hyde park"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2016-03-03t15:34:41",
+        "sheet",
+        "2025-06-07t02:42:48.900000",
+        "2008620463"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "geography and map division",
+        "catalog",
+        "cities and towns"
+      ],
+      "score": 19.07755,
+      "shelf_id": "G3804.H95:2H6 2004 .U7",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "presidents",
+        "home of franklin d. roosevelt national historic site (hyde park, n.y.)",
+        "united states",
+        "hyde park",
+        "home of franklin d. roosevelt national historic site",
+        "dwellings",
+        "new york (state)",
+        "maps"
+      ],
+      "timestamp": "2026-04-29T15:55:07.497Z",
+      "title": "Home of Franklin D. Roosevelt National Historic Site, New York",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/2008620463/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/mp76000304",
+        "http://www.loc.gov/item/mp76000304/",
+        "https://search.catalog.loc.gov/instances/99540330-a8f4-55a3-9c54-e717a46dfcc9",
+        "https://hdl.loc.gov/loc.mbrsmi/ntscrm.00007883",
+        "http://www.loc.gov/resource/ntscrm.00007883/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "roosevelt memorial association",
+        "roosevelt, quentin",
+        "roosevelt, archibald b. (archibald bulloch)",
+        "theodore roosevelt association collection (library of congress)",
+        "roosevelt, theodore"
+      ],
+      "date": "1917",
+      "dates": [
+        "1917"
+      ],
+      "description": [
+        "Unrelated segments of Quentin, Archie, and TR at various times and locations. Medium close view of Quentin wearing a WWI uniform standing by a wooden shed in Mineola, New York, May 1917; long shot of Archie in uniform astride a horse possibly in 1917; Archie in uniform, with a cane, standing by a building possibly in 1918; medium shot of TR speaking from the porch at Sagamore Hill; close shot of TR sitting at the 5th Annual International Flower Show in the Grand Central Palace, New York City on March 20, 1917; long shot of crowds and TR in a motorcade probably during 1917, location unknown; TR speaking from a flag-decked platform possibly in 1917; and TR with an unidentified man standing and talking on outside steps of a house, identified by interior title as in Washington, D.C."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-11-18T19:06:16.082Z",
+      "group": [
+        "nsr",
+        "catalog-split-01",
+        "catalog",
+        "national-screening-room",
+        "main-catalog-split-01"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/mp76000304/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/00007883/00007883.gif"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "washington d.c.",
+        "new york",
+        "sagamore hill national historic site",
+        "oyster bay"
+      ],
+      "mime_type": [
+        "image/gif",
+        "video/mp4",
+        "image/jpeg",
+        "video/quicktime",
+        "application/x-video"
+      ],
+      "number": [
+        "2025-06-06t17:36:21.100000",
+        "http://www.loc.gov/item/mp 76000304",
+        "2024-01-31t16:07:32",
+        "film reel",
+        "http://www.loc.gov/item/mp76000304",
+        "mp76000304"
+      ],
+      "online_format": [
+        "image",
+        "video"
+      ],
+      "original_format": [
+        "film, video"
+      ],
+      "other_title": [
+        "Scenes of Theodore Roosevelt and his sons Quentin and Archie, 1917-1918 [2]"
+      ],
+      "partof": [
+        "theodore roosevelt: his life and times on film",
+        "catalog",
+        "motion picture, broadcasting and recorded sound division",
+        "national screening room"
+      ],
+      "score": 17.377844,
+      "shelf_id": "FEA 6694 (viewing print) FPB 7073 (dupe neg) FPB 7072 (masterpos)",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "new york",
+        "processions",
+        "sagamore hill national historic site (oyster bay, n.y.)",
+        "dwellings",
+        "washington (d.c.)",
+        "world war",
+        "documentary films",
+        "speeches, addresses, etc., american",
+        "nonfiction films",
+        "newsreels",
+        "new york (state)",
+        "flower shows",
+        "short films"
+      ],
+      "timestamp": "2026-11-18T19:14:23.522Z",
+      "title": "Scenes of TR and his sons Quentin and Archie, 1917-1918 [2]",
+      "type": [
+        "moving image"
+      ],
+      "url": "https://www.loc.gov/item/mp76000304/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/collections/federal-theatre-project-1935-to-1939/about-this-collection/",
+        "http://www.loc.gov/collections/ftp/",
+        "https://lccn.loc.gov/99401005",
+        "https://www.loc.gov/item/99401005",
+        "http://lccn.loc.gov/99401005",
+        "http://www.loc.gov/item/99401005/",
+        "https://search.catalog.loc.gov/instances/db5ad2a6-8b6a-56eb-b6d8-582880baf661",
+        "https://hdl.loc.gov/loc.music/collmus.mu000005"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "gottlieb, william p."
+      ],
+      "count": 9289,
+      "date": "1938",
+      "dates": [
+        "1938"
+      ],
+      "description": [
+        "This online presentation includes items selected from the Federal Theatre Project Collection at the Library of Congress. Featured here are stage and costume designs, photographs, posters, playbills, programs, and playscripts, including productions of Macbeth and The Tragical History of Dr. Faustus as staged by Orson Welles, and Power, a topical drama of the period. Selected administrative documents from the project are also available."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-05T06:18:21.798Z",
+      "group": [
+        "collections-portal"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/collections/federal-theatre-project-1935-to-1939/about-this-collection/",
+      "image_url": [
+        "https://www.loc.gov/static/collections/federal-theatre-project-1935-to-1939/500_500.jpg"
+      ],
+      "index": 5,
+      "items": "https://www.loc.gov/collections/federal-theatre-project-1935-to-1939/",
+      "language": [
+        "english"
+      ],
+      "number": [
+        "http://www.loc.gov/item/11727143",
+        "http://www.loc.gov/item/99401005",
+        "99401005",
+        "sheet",
+        "2026-07-15t19:03:08.800000"
+      ],
+      "original_format": [
+        "collection",
+        "manuscript/mixed material"
+      ],
+      "other_title": [
+        "Gottlieb photograph collection",
+        "William P. Gottlieb / Ira and Leonore S. Gershwin Fund Collection"
+      ],
+      "partof": [
+        "digital collections",
+        "music division",
+        "federal theatre project, 1935 to 1939"
+      ],
+      "score": 15.996969,
+      "shelf_id": "~/collections/federal-theatre-project-1935-to-1939/about-this-collection/",
+      "subject": [
+        "contact prints",
+        "photographic prints",
+        "portrait photographs",
+        "cityscape photographs",
+        "performing arts",
+        "art & architecture",
+        "film negatives",
+        "acetate negatives",
+        "film transparencies",
+        "color",
+        "photojournalism",
+        "gelatin silver prints",
+        "nitrate negatives",
+        "group portraits"
+      ],
+      "timestamp": "2026-12-05T08:57:29.557Z",
+      "title": "Federal Theatre Project, 1935 to 1939",
+      "type": [
+        "collection"
+      ],
+      "url": "https://www.loc.gov/collections/federal-theatre-project-1935-to-1939/about-this-collection/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2012593342",
+        "http://www.loc.gov/item/2012593342/",
+        "https://search.catalog.loc.gov/instances/cfaa2f4e-6c1d-5793-aa41-e6dba39667f1",
+        "https://hdl.loc.gov/loc.gmd/g3781b.fi000042",
+        "http://www.loc.gov/resource/g3781b.fi000042/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "fillmore, millard",
+        "united states coast survey"
+      ],
+      "description": [
+        "Shows triangulation lines connecting base points in southwestern Connecticut, western Long Island, and New York City vicinity. Rubber-stamped at foot of title: Copyright secured according to law. Annotated/signed in ink on verso: Survey of Long Island & Connecticut s. coast, 1817, 1833, & 1834. M. Fillmore. LC copy imperfect: Use-worn, fold-lined, soiled on verso. Available also through the Library of Congress Web site as a raster image."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:40:21.084Z",
+      "group": [
+        "gmd.mar",
+        "catalog-split-15",
+        "catalog",
+        "general-maps",
+        "main-catalog-split-15"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2012593342/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd378/g3781/g3781b/fi000042.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd378/g3781/g3781b/fi000042.gif#h=150&w=220",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd378:g3781:g3781b:fi000042/full/pct:12.5/0/default.jpg#h=582&w=856",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd378:g3781:g3781b:fi000042/full/pct:25/0/default.jpg#h=1165&w=1713"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "long island",
+        "new york",
+        "united states",
+        "new york (state)",
+        "connecticut"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2013-05-13t07:41:13",
+        "sheet",
+        "2012593342",
+        "2025-06-07t05:37:32.400000"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "geography and map division",
+        "catalog",
+        "general maps"
+      ],
+      "score": 15.832423,
+      "shelf_id": "G3781.B3 1834 .U5",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "long island",
+        "new york",
+        "triangulation",
+        "united states",
+        "new york region",
+        "geospatial data",
+        "new york (state)",
+        "maps",
+        "connecticut"
+      ],
+      "timestamp": "2026-04-29T16:07:01.147Z",
+      "title": "A diagram of the triangulation for the survey of the coast of the United States made in 1817 and 1833 : and the secondary triangles made in 1833 & 1834 in Connecticut & upon Long Island",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/2012593342/"
+    }
+  ],
+  "reproductions": "<p>If an image is displaying, you can download it yourself. (Some images \ndisplay only as thumbnails outside the Library of Congress because of rights \nconsiderations, but you have access to larger size images on site.)\n</p>\n\n<p>  \nAlternatively, you can purchase copies of various types through Library \nof Congress Duplication Services</a>.\n</p>\n\n<p> \n<ol>\n<p>\n<li><strong>If a digital image is displaying:</strong> The qualities of the digital image \npartially depend on whether it was made from the original or an \nintermediate such as a copy negative or transparency. If the Reproduction \nNumber field above includes a reproduction number that starts with \nLC-DIG..., then there is a digital image that was made directly \nfrom the original and is of sufficient resolution for most publication\n purposes.\n</li> \n</p>\n\n<li><strong>If there is information listed in the Reproduction Number field above:</strong> \nYou can use the reproduction number to purchase a copy from Duplication \nServices.  It will be made from the source listed in the parentheses after\n the number.  \n<p> \nIf only black-and-white (&quot;b&w&quot;) sources are listed and you \n desire a copy showing color or tint (assuming the original has any), \n you can generally purchase a quality copy of the original in color by \n citing the Call Number listed above and including the catalog record \n (&quot;About This Item&quot;) with your request.\n </p>\n</li>\n\n<li><strong>If there is no information listed in the Reproduction Number field \nabove:</strong> You can generally purchase a quality copy through \nDuplication Services. Cite the Call Number listed above and include the catalog record (&quot;About This Item&quot;) with \n your request.\n</li>\n</ol>\n</p>\n\n<p> \nPrice lists, contact information, and order forms are available on the\n <a href=\"//www.loc.gov/duplicationservices/\">Duplication Services Web site</a>.  \n</p>\n\n\n\n",
+  "resource": {
+    "caption": "intermediary roll film",
+    "image": "https://tile.loc.gov/storage-services/service/pnp/gsc/5a10000/5a10600/5a10626_150px.jpg",
+    "segment_count": 1,
+    "url": "https://www.loc.gov/resource/gsc.5a10626/"
+  },
+  "resources": [
+    {
+      "caption": "intermediary roll film",
+      "image": "https://tile.loc.gov/storage-services/service/pnp/gsc/5a10000/5a10600/5a10626_150px.jpg",
+      "segment_count": 1,
+      "url": "https://www.loc.gov/resource/gsc.5a10626/"
+    }
+  ],
+  "thesaurus_entry": null,
+  "timestamp": 1796498650428,
+  "type": "legacyzoom",
+  "unrestricted": true,
+  "views": {
+    "brief": "https://www.loc.gov/resource/gsc.5a10626/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/gsc.5a10626/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/gsc.5a10626/?fo=json&st=gallery",
+    "grid": "https://www.loc.gov/resource/gsc.5a10626/?fo=json&st=grid",
+    "image": "https://www.loc.gov/resource/gsc.5a10626/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/gsc.5a10626/?fo=json&st=list",
+    "pdf": "https://www.loc.gov/resource/gsc.5a10626/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/gsc.5a10626/?fo=json",
+    "slideshow": "https://www.loc.gov/resource/gsc.5a10626/?fo=json&st=slideshow",
+    "text": "https://www.loc.gov/resource/gsc.5a10626/?fo=json&st=text"
+  }
+}

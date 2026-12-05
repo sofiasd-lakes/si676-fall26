@@ -1,0 +1,1606 @@
+{
+  "articles_and_essays": null,
+  "cite_this": {
+    "apa": "Fonseca, W. G. (1884) <cite>Winnipeg</cite>. Ottawa: Mortimer & Co. [Map] Retrieved from the Library of Congress, https://www.loc.gov/item/99463757/.",
+    "chicago": "Fonseca, W. G. <cite>Winnipeg</cite>. Ottawa: Mortimer & Co, 1884. Map. https://www.loc.gov/item/99463757/.",
+    "mla": "Fonseca, W. G. <cite>Winnipeg</cite>. Ottawa: Mortimer & Co, 1884. Map. Retrieved from the Library of Congress, &lt;www.loc.gov/item/99463757/&gt;."
+  },
+  "item": {
+    "_version_": 1863823411938066432,
+    "access_restricted": false,
+    "aka": [
+      "http://lccn.loc.gov/99463757",
+      "http://www.loc.gov/item/99463757/",
+      "https://search.catalog.loc.gov/instances/3ac61f5d-b668-58f4-a407-46ef5b77d664",
+      "https://hdl.loc.gov/loc.gmd/g3484w.pm010800",
+      "http://www.loc.gov/resource/g3484w.pm010800/"
+    ],
+    "call_number": [
+      "G3484.W5A3 1884 .F6"
+    ],
+    "campaigns": [],
+    "contributor_names": [
+      "Fonseca, W. G."
+    ],
+    "contributors": [
+      {
+        "fonseca, w. g.": "https://www.loc.gov/search/?fa=contributor:fonseca,+w.+g.&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created_published": [
+      "Ottawa : Mortimer & Co., 1884."
+    ],
+    "date": "1884",
+    "dates": [
+      {
+        "1884": "https://www.loc.gov/search/?dates=1884/1884&fo=json"
+      }
+    ],
+    "description": [
+      "Bird's-eye view. Includes statistical data and ill. Available also through the Library of Congress Web site as a raster image. PM3 Acquisitions control no. 99-47 Vault"
+    ],
+    "digital_id": [
+      "http://hdl.loc.gov/loc.gmd/g3484w.pm010800"
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2026-04-29T15:39:44.245Z",
+    "extract_urls": [
+      "http://lccn.loc.gov/99463757#gmd.mar",
+      "http://lccn.loc.gov/99463757#catalog-split-02"
+    ],
+    "format": [
+      {
+        "map": "https://www.loc.gov/search/?fa=original_format:map&fo=json"
+      }
+    ],
+    "group": [
+      "gmd.mar",
+      "catalog-split-02",
+      "catalog",
+      "general-maps",
+      "main-catalog-split-02"
+    ],
+    "hassegments": false,
+    "id": "http://www.loc.gov/item/99463757/",
+    "image_url": [
+      "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3484/g3484w/pm010800.gif",
+      "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3484/g3484w/pm010800.gif#h=150&w=200",
+      "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3484:g3484w:pm010800/full/pct:12.5/0/default.jpg#h=1143&w=1521",
+      "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3484:g3484w:pm010800/full/pct:25/0/default.jpg#h=2286&w=3042"
+    ],
+    "index": 1,
+    "item": {
+      "call_number": [
+        "G3484.W5A3 1884 .F6"
+      ],
+      "contributors": [
+        "Fonseca, W. G."
+      ],
+      "created_published": [
+        "Ottawa : Mortimer & Co., 1884."
+      ],
+      "date": "1884",
+      "digital_id": [
+        "http://hdl.loc.gov/loc.gmd/g3484w.pm010800"
+      ],
+      "format": [
+        "cartographic"
+      ],
+      "language": [
+        "eng"
+      ],
+      "location": [
+        "Winnipeg (Man.)"
+      ],
+      "medium": [
+        "1 view : col. ; 59 x 88 cm."
+      ],
+      "notes": [
+        "Bird's-eye view.",
+        "Includes statistical data and ill.",
+        "Available also through the Library of Congress Web site as a raster image.",
+        "PM3",
+        "Acquisitions control no. 99-47",
+        "Vault"
+      ],
+      "repository": [
+        "Library of Congress Geography and Map Division Washington, D.C. 20540-4650 USA dcu"
+      ],
+      "subjects": [
+        "Winnipeg (Man.)--Aerial views",
+        "Canada--Manitoba--Winnipeg"
+      ],
+      "title": "Winnipeg"
+    },
+    "language": [
+      "english"
+    ],
+    "languages": [
+      {
+        "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "99463757",
+    "location": [
+      "winnipeg",
+      "manitoba",
+      "man",
+      "canada"
+    ],
+    "location_city": [
+      "winnipeg"
+    ],
+    "location_country": [
+      "canada"
+    ],
+    "location_state": [
+      "manitoba"
+    ],
+    "locations": [
+      {
+        "canada": "https://www.loc.gov/search/?fa=location:canada&fo=json"
+      },
+      {
+        "man": "https://www.loc.gov/search/?fa=location:man&fo=json"
+      },
+      {
+        "manitoba": "https://www.loc.gov/search/?fa=location:manitoba&fo=json"
+      },
+      {
+        "winnipeg": "https://www.loc.gov/search/?fa=location:winnipeg&fo=json"
+      }
+    ],
+    "locations_city": [
+      {
+        "winnipeg": "https://www.loc.gov/search/?fa=location_city:winnipeg&fo=json"
+      }
+    ],
+    "locations_country": [
+      {
+        "canada": "https://www.loc.gov/search/?fa=location_country:canada&fo=json"
+      }
+    ],
+    "locations_state": [
+      {
+        "manitoba": "https://www.loc.gov/search/?fa=location_state:manitoba&fo=json"
+      }
+    ],
+    "medium": [
+      "1 view : col. ; 59 x 88 cm."
+    ],
+    "mime_type": [
+      "image/gif",
+      "image/tiff",
+      "image/jpeg",
+      "image/jp2"
+    ],
+    "notes": [
+      "Bird's-eye view.",
+      "Includes statistical data and ill.",
+      "PM3",
+      "Acquisitions control no. 99-47",
+      "Vault"
+    ],
+    "number": [
+      "sheet",
+      "2025-06-06t17:59:46.800000",
+      "2007-10-19t08:05:55",
+      "99463757"
+    ],
+    "number_carrier_type": [
+      "sheet"
+    ],
+    "number_lccn": [
+      "99463757"
+    ],
+    "number_source_modified": [
+      "2025-06-06t17:59:46.800000",
+      "2007-10-19t08:05:55"
+    ],
+    "online_format": [
+      "image"
+    ],
+    "original_format": [
+      "map"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/99463757/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/99463757/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/99463757/dc"
+      }
+    ],
+    "partof": [
+      {
+        "count": 1523,
+        "title": "panoramic maps",
+        "url": "https://www.loc.gov/collections/panoramic-maps/?fo=json"
+      },
+      {
+        "count": 3921,
+        "title": "cities and towns",
+        "url": "https://www.loc.gov/collections/cities-and-towns/?fo=json"
+      },
+      {
+        "count": 57439,
+        "title": "geography and map division",
+        "url": "https://www.loc.gov/search/?fa=partof:geography+and+map+division&fo=json"
+      },
+      {
+        "count": 1902686,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "repository": [
+      "Library of Congress Geography and Map Division Washington, D.C. 20540-4650 USA dcu"
+    ],
+    "resources": [
+      {
+        "files": 1,
+        "image": "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3484/g3484w/pm010800.gif",
+        "url": "https://www.loc.gov/resource/g3484w.pm010800/"
+      }
+    ],
+    "rights": [
+      "<p><strong>The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.</strong></p>\n<p>Credit Line: Library of Congress, Geography and Map Division.</p>\n<p>More about <a href=\"/legal/\">Copyright and other Restrictions</a>.</p>\n<p>For guidance about compiling full citations consult <a href=\"/programs/teachers/getting-started-with-primary-sources/citing/\">Citing Primary Sources</a>.</p>\n"
+    ],
+    "score": 17.123657,
+    "shard": "01",
+    "shelf_id": "G3484.W5A3 1884 .F6",
+    "site": [
+      "catalog"
+    ],
+    "source_modified": "2000-01-01T12:00:00Z",
+    "subject": [
+      "aerial views",
+      "manitoba",
+      "canada",
+      "winnipeg",
+      "winnipeg (man.)"
+    ],
+    "subject_headings": [
+      "Winnipeg (Man.)--Aerial views",
+      "Canada--Manitoba--Winnipeg"
+    ],
+    "subjects": [
+      {
+        "aerial views": "https://www.loc.gov/search/?fa=subject:aerial+views&fo=json"
+      },
+      {
+        "canada": "https://www.loc.gov/search/?fa=subject:canada&fo=json"
+      },
+      {
+        "manitoba": "https://www.loc.gov/search/?fa=subject:manitoba&fo=json"
+      },
+      {
+        "winnipeg": "https://www.loc.gov/search/?fa=subject:winnipeg&fo=json"
+      },
+      {
+        "winnipeg (man.)": "https://www.loc.gov/search/?fa=subject:winnipeg+%28man.%29&fo=json"
+      }
+    ],
+    "timestamp": "2026-04-29T16:35:18.223Z",
+    "title": "Winnipeg",
+    "type": [
+      "cartographic"
+    ],
+    "url": "https://www.loc.gov/item/99463757/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2015587280",
+        "http://www.loc.gov/item/2015587280/",
+        "https://search.catalog.loc.gov/instances/c1092e2d-4a21-5e49-a597-775e461f74d4",
+        "https://hdl.loc.gov/loc.gmd/g3434m.pm020530",
+        "http://www.loc.gov/resource/g3434m.pm020530/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "currie, duncan d."
+      ],
+      "date": "1888",
+      "dates": [
+        "1888"
+      ],
+      "description": [
+        "Relief shown pictorially. Pictorial panoramic view of metropolitan area showing principal buildings and attractions. LC map sheet inserted in mylar pocket. LC copy imperfect: Liquid staining along bottom margin and torn along edges. Includes drawings of major buildings in margin and directory to points of interest. Available also through the Library of Congress Web site as a raster image."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:40:05.022Z",
+      "group": [
+        "gmd.mar",
+        "catalog-split-06",
+        "catalog",
+        "general-maps",
+        "main-catalog-split-06"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2015587280/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3434/g3434m/pm020530.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3434/g3434m/pm020530.gif#h=112&w=150",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3434:g3434m:pm020530/full/pct:12.5/0/default.jpg#h=1037&w=1383",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3434:g3434m:pm020530/full/pct:25/0/default.jpg#h=2075&w=2767"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "moncton",
+        "new brunswick",
+        "canada"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2025-06-07t06:32:56.400000",
+        "sheet",
+        "2015587280",
+        "2015-08-10t10:43:31"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "panoramic maps",
+        "geography and map division",
+        "catalog",
+        "cities and towns"
+      ],
+      "score": 27.432976,
+      "shelf_id": "G3434.M6A35 1888 .D4",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "moncton (n.b.)",
+        "maps",
+        "moncton",
+        "aerial views",
+        "new brunswick",
+        "canada"
+      ],
+      "timestamp": "2026-04-29T16:08:51.916Z",
+      "title": "Moncton, New Brunswick, 1888",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/2015587280/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/73693337",
+        "http://www.loc.gov/item/73693337/",
+        "https://search.catalog.loc.gov/instances/df73c7a8-8fea-5fd9-8854-86dcb522eefe",
+        "https://hdl.loc.gov/loc.gmd/g3424h.pm010710",
+        "http://www.loc.gov/resource/g3424h.pm010710/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "ruger, a."
+      ],
+      "date": "1879",
+      "dates": [
+        "1879"
+      ],
+      "description": [
+        "\"This panoramic map shows Halifax, the capital of the province of Nova Scotia, Canada, as it appeared in 1879. Halifax Harbor (leading to the Atlantic Ocean) is in the foreground, with many different types of vessels, both sail- and steam-powered, seen proceeding in various directions. An inlet called the Northwest Arm is seen on the far side of the city, with small hills in the background. Near the harbor, the city is dense, with numerous small piers extending into the water, many with ships alongside. At the bottom of the map is an extensive index indicating more than 100 points of interest in the city, including hotels, schools and colleges, churches, government buildings, and industry. A variety of other city establishments also are listed, such as the post office, police station, hospital, penitentiary, cemeteries, gas works, water works, the town clock, public gardens, and a skating rink. Near the center of the image is the prominent fortress of Citadel Hill, established in 1749. The panoramic map was a cartographic form popularly used to depict U.S. and Canadian cities and towns in the late 19th and early 20th centuries. Also known as bird's-eye views or perspective maps, these maps are representations of cities portrayed as if viewed from above at an oblique angle. Not generally drawn to scale, they show street patterns, individual buildings, and major landscape features in perspective. This map is by Albert Ruger (1829-99), the first American to achieve success as a panoramic artist. Born in Prussia, Ruger immigrated to the United States and worked initially as a mason. While serving with the Ohio Volunteers during the Civil War, he drew views of Union campsites. After the war, Ruger settled in Battle Creek, Michigan, where he began his panoramic mapping career by sketching Michigan cities. In the late 1860s, Ruger formed a partnership with J.J. Stoner of Madison, Wisconsin, and together they published numerous city panoramas.\" World Digital Library."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:39:47.988Z",
+      "group": [
+        "gmd.mar",
+        "catalog-split-09",
+        "catalog",
+        "general-maps",
+        "main-catalog-split-09"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/73693337/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3424/g3424h/pm010710.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3424/g3424h/pm010710.gif#h=150&w=264",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3424:g3424h:pm010710/full/pct:12.5/0/default.jpg#h=794&w=1398",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3424:g3424h:pm010710/full/pct:25/0/default.jpg#h=1588&w=2796"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "nova scotia",
+        "halifax",
+        "canada"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "73693337",
+        "2026-02-20t14:42:17.100000"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "catalog",
+        "cities and towns",
+        "geography and map division",
+        "panoramic maps",
+        "world digital library"
+      ],
+      "score": 27.432976,
+      "shelf_id": "G3424.H2A3 1879 .R8",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "maps",
+        "aerial views",
+        "halifax",
+        "halifax (n.s.)",
+        "nova scotia",
+        "canada"
+      ],
+      "timestamp": "2026-04-29T16:12:28.837Z",
+      "title": "Panoramic view of the city of Halifax, Nova Scotia 1879",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/73693337/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/73694500",
+        "http://www.loc.gov/item/73694500/",
+        "https://search.catalog.loc.gov/instances/4a3f50c4-06c2-5a56-b184-6a49e5ffe920",
+        "https://hdl.loc.gov/loc.gmd/g3804n.pm006080",
+        "http://www.loc.gov/resource/g3804n.pm006080/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "wellge, h. (henry)",
+        "stoner, j. j.",
+        "beck & pauli"
+      ],
+      "date": "1882",
+      "dates": [
+        "1882"
+      ],
+      "description": [
+        "Bird's-eye view. Indexed for points of interest. Perspective map not drawn to scale. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 608 Available also through the Library of Congress Web site as a raster image. Vault AACR2: 100; 651/1; 651/2; 700/1; 710/2"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:39:38.180Z",
+      "group": [
+        "gmd.mar",
+        "catalog-split-02",
+        "catalog",
+        "general-maps",
+        "main-catalog-split-02"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/73694500/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3804/g3804n/pm006080.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3804/g3804n/pm006080.gif#h=150&w=221",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:pm006080/full/pct:12.5/0/default.jpg#h=770&w=1134",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:pm006080/full/pct:25/0/default.jpg#h=1540&w=2268"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "new york (state)",
+        "united states",
+        "niagara falls",
+        "ontario",
+        "new york",
+        "canada"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "73694500",
+        "2026-03-16t19:24:42.900000"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "panoramic maps",
+        "geography and map division",
+        "catalog",
+        "cities and towns"
+      ],
+      "score": 27.432976,
+      "shelf_id": "G3804.N7A3 1882 .W4",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "maps",
+        "new york (state)",
+        "niagara falls (n.y. and ont.)",
+        "aerial views",
+        "united states",
+        "niagara falls",
+        "niagara falls (n.y.)",
+        "ontario",
+        "canada"
+      ],
+      "timestamp": "2026-04-29T16:12:55.935Z",
+      "title": "Niagara-Falls, N.Y. 1882",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/73694500/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2015655030",
+        "http://www.loc.gov/item/2015655030/",
+        "https://search.catalog.loc.gov/instances/b52dba64-ae1a-5ec0-a0dd-722472fe22fa",
+        "https://hdl.loc.gov/loc.gmd/g3424t.pm020531",
+        "http://www.loc.gov/resource/g3424t.pm020531/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "currie, duncan d."
+      ],
+      "date": "1889",
+      "dates": [
+        "1889"
+      ],
+      "description": [
+        "Relief shown pictorially. Bird's-eye view. \"Entered according to Act of Parliament of Canada in the year 1889 by Duncan D. Currie in the Office of the Minister of Agriculture.\" LC map sheet inserted in mylar pocket. LC copy imperfect: Discoloration. Includes mines and mineral resources information, brief index to points of interest, and illustrations. Available also through the Library of Congress Web site as a raster image."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:39:35.657Z",
+      "group": [
+        "gmd.mar",
+        "catalog-split-11",
+        "catalog",
+        "general-maps",
+        "main-catalog-split-11"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2015655030/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3424/g3424t/pm020531.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3424/g3424t/pm020531.gif#h=115&w=150",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3424:g3424t:pm020531/full/pct:12.5/0/default.jpg#h=904&w=1177",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3424:g3424t:pm020531/full/pct:25/0/default.jpg#h=1809&w=2355"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "truro",
+        "nova scotia",
+        "canada"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "sheet",
+        "2025-06-07t06:32:56.300000",
+        "2015655030",
+        "2015-05-08t14:48:47"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "panoramic maps",
+        "geography and map division",
+        "catalog",
+        "cities and towns"
+      ],
+      "score": 27.432976,
+      "shelf_id": "G3424.T75A3 1889 .C9",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "maps",
+        "mineral industries",
+        "aerial views",
+        "truro (n.s.)",
+        "nova scotia",
+        "canada",
+        "truro"
+      ],
+      "timestamp": "2026-04-29T16:09:11.150Z",
+      "title": "Truro, Nova Scotia, 1889",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/2015655030/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/95684855",
+        "http://www.loc.gov/item/95684855/",
+        "https://search.catalog.loc.gov/instances/cbb3b8a0-0009-5f87-8bcc-2bf29ae76a1d",
+        "https://hdl.loc.gov/loc.gmd/g3454s.pm010737",
+        "http://www.loc.gov/resource/g3454s.pm010737/"
+      ],
+      "campaigns": [],
+      "date": "1881",
+      "dates": [
+        "1881"
+      ],
+      "description": [
+        "Includes index and inset of \"Spring Brewery C.H. Fletcher.\" Available also through the Library of Congress Web site as a raster image. Acquisitions control no. 95-4"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:38:53.904Z",
+      "group": [
+        "gmd.mar",
+        "catalog-split-02",
+        "catalog",
+        "general-maps",
+        "main-catalog-split-02"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/95684855/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3454/g3454s/pm010737.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3454/g3454s/pm010737.gif#h=150&w=181",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3454:g3454s:pm010737/full/pct:12.5/0/default.jpg#h=770&w=927",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3454:g3454s:pm010737/full/pct:25/0/default.jpg#h=1540&w=1854"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "sherbrooke",
+        "québec",
+        "canada"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2002-12-14t20:31:08",
+        "2025-06-07t18:42:52.600000",
+        "95684855"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "panoramic maps",
+        "geography and map division",
+        "catalog",
+        "cities and towns"
+      ],
+      "score": 27.432976,
+      "shelf_id": "G3454.S7A3 1881 .B5",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "aerial views",
+        "sherbrooke",
+        "sherbrooke (québec)",
+        "canada",
+        "québec"
+      ],
+      "timestamp": "2026-04-29T16:29:14.171Z",
+      "title": "Bird's eye view of Sherbrooke, P.Q.",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/95684855/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/75696732",
+        "http://www.loc.gov/item/75696732/",
+        "https://search.catalog.loc.gov/instances/cda2a735-19be-555c-b48f-4601125d8348",
+        "https://hdl.loc.gov/loc.gmd/g3514v.pm010760",
+        "http://www.loc.gov/resource/g3514v.pm010760/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "a.l. bancroft & company",
+        "waitt (m.w.) & co",
+        "glover, e. s. (eli sheldon)"
+      ],
+      "date": "1878",
+      "dates": [
+        "1878"
+      ],
+      "description": [
+        "Indexed for points of interest. Perspective map not drawn to scale. Available also through the Library of Congress Web site as a raster image. AACR2: 100; 651/1; 710/1"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:39:49.412Z",
+      "group": [
+        "gmd.mar",
+        "catalog-split-13",
+        "catalog",
+        "general-maps",
+        "main-catalog-split-13"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/75696732/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3514/g3514v/pm010760.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3514/g3514v/pm010760.gif#h=150&w=235",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3514:g3514v:pm010760/full/pct:12.5/0/default.jpg#h=842&w=1317",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3514:g3514v:pm010760/full/pct:25/0/default.jpg#h=1685&w=2635"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "victoria",
+        "canada",
+        "british columbia"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2008-01-25t11:37:05",
+        "2025-06-07t18:31:11.600000",
+        "75696732"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "panoramic maps",
+        "geography and map division",
+        "catalog",
+        "cities and towns"
+      ],
+      "score": 27.432976,
+      "shelf_id": "G3514.V5A3 1878 .G6",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "aerial views",
+        "british columbia",
+        "victoria (b.c.)",
+        "victoria",
+        "canada"
+      ],
+      "timestamp": "2026-04-29T16:17:41.487Z",
+      "title": "Bird's-eye view of Victoria, Vancouver Island, B.C. 1878",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/75696732/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "gmd.mar",
+      "catalog-split-02",
+      "catalog",
+      "general-maps",
+      "main-catalog-split-02",
+      "catalog-split-06",
+      "main-catalog-split-06",
+      "catalog-split-09",
+      "main-catalog-split-09",
+      "catalog-split-11",
+      "main-catalog-split-11",
+      "catalog-split-13",
+      "main-catalog-split-13",
+      "pan",
+      "catalog-split-12",
+      "panoramic-photographs",
+      "main-catalog-split-12",
+      "main-catalog",
+      "cowell",
+      "catalog-split-04",
+      "sidney-robertson-cowell-northern-california-folk-music",
+      "main-catalog-split-04",
+      "catalog-split-03",
+      "main-catalog-split-03",
+      "catalog-split-00",
+      "pga",
+      "main-catalog-split-00",
+      "popular-graphic-arts",
+      "cph",
+      "catalog-split-08",
+      "miscellaneous-items-high-demand",
+      "main-catalog-split-08",
+      "paprika-iabooks"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "g3484w.pm010800",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 4.577983617782593,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/g3484w.pm010800/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/g3484w.pm010800/?fo=json",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": null,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1796498848.1983862,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": 1143,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3484:g3484w:pm010800/full/pct:12.5/0/default.jpg",
+      "width": 1521
+    },
+    {
+      "height": 2286,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3484:g3484w:pm010800/full/pct:25/0/default.jpg",
+      "width": 3042
+    },
+    {
+      "height": 9144,
+      "info": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3484:g3484w:pm010800/info.json",
+      "levels": 6,
+      "mimetype": "image/jp2",
+      "size": 16779618,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3484/g3484w/pm010800.jp2",
+      "width": 12168
+    },
+    {
+      "height": 150,
+      "levels": 1,
+      "mimetype": "image/gif",
+      "size": 11217,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3484/g3484w/pm010800.gif",
+      "width": 200
+    },
+    {
+      "height": null,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 333796324,
+      "url": "https://tile.loc.gov/storage-services/master/gmd/gmd3/g3484/g3484w/pm010800Z.tif",
+      "width": null
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": null,
+    "previous": null,
+    "total": 1
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/pan/item/2007663112/",
+        "http://www.loc.gov/item/2007663112/",
+        "http://www.loc.gov/pictures/item/2007663112/",
+        "https://hdl.loc.gov/loc.pnp/pan.6a23408",
+        "http://www.loc.gov/resource/pan.6a23408/",
+        "http://lccn.loc.gov/2007663112"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "cooper, w. a."
+      ],
+      "date": "1907-01-01",
+      "description": [
+        "1 photomechanical print : halftone ; 10 x 58.5 in."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T22:57:46.583Z",
+      "group": [
+        "pan",
+        "catalog-split-12",
+        "catalog",
+        "panoramic-photographs",
+        "main-catalog-split-12",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2007663112/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/pan/6a23000/6a23400/6a23408_150px.jpg#h=36&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/pan/6a23000/6a23400/6a23408t.gif#h=36&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/pan/6a23000/6a23400/6a23408v.jpg#h=244&w=1024",
+        "https://tile.loc.gov/storage-services/service/pnp/pan/6a23000/6a23400/6a23408r.jpg#h=420&w=1759"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "latlong": [
+        49.8833343,
+        -97.1666741
+      ],
+      "location": [
+        "winnipeg",
+        "manitoba",
+        "canada"
+      ],
+      "location_str": "",
+      "lonlat": [
+        -97.1666741,
+        49.8833343
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/pan1993002714/pp",
+        "2007663112",
+        "http://www.loc.gov/item/2007663112",
+        "2009-10-29t15:59:52"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "taking the long view: panoramic photographs, 1851-1991",
+        "catalog",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)",
+        "american memory",
+        "panoramic photographs"
+      ],
+      "score": 30.944208,
+      "shelf_id": "PAN FOR GEOG - Canada no. 1 (F size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "reproductions",
+        "cityscape photographs",
+        "halftone photomechanical prints",
+        "panoramic photographs",
+        "manitoba",
+        "canada",
+        "winnipeg"
+      ],
+      "timestamp": "2022-04-30T20:37:07.288Z",
+      "title": "Winnipeg, 1907",
+      "url": "https://www.loc.gov/item/2007663112/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://hdl.loc.gov/loc.afc/afc1940001.afc1940001_a4282a1",
+        "http://www.loc.gov/item/2017701909/",
+        "http://www.loc.gov/resource/afc1940001.afc1940001_a4282a1/",
+        "http://lccn.loc.gov/2017701909"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "bardarson, sigurd",
+        "cowell, sidney robertson"
+      ],
+      "date": "1940-01-01",
+      "dates": [
+        "1940"
+      ],
+      "description": [
+        "Dust jacket notes inscribed by Sidney Robertson Cowell: \"Verses composed and sung by Sigurd Bardarson.\" Yellow song check-list notes: \"These verses were made for Otto, Sigurd's son, to send to an old lady who had lived in the Bardarsons' house when Otto was a little boy.  She left Winnipeg to go to Selkirk and Sigurd made these verses for Otto, who was very fond of her, to send her after her departure.\" Sigurd Bardarson, unaccompanied vocals. Recorded by Sidney Robertson Cowell in Carmel, California on April 29, 1940. In Icelandic. Forms part of a group of field materials documenting Sigurd Bardarson performing Icelandic songs on April 28-29, 1940, collected by Sidney Robertson Cowell in Carmel, California."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2020-09-20T12:29:40.600Z",
+      "group": [
+        "cowell",
+        "catalog-split-04",
+        "catalog",
+        "sidney-robertson-cowell-northern-california-folk-music",
+        "main-catalog-split-04",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2017701909/",
+      "image_url": [],
+      "index": 2,
+      "language": [
+        "icelandic"
+      ],
+      "location": [
+        "winnipeg",
+        "california",
+        "carmel",
+        "canada"
+      ],
+      "mime_type": [
+        "audio/wav",
+        "application/x-audio"
+      ],
+      "number": [
+        "2017-05-25t11:17:05",
+        "2017701909"
+      ],
+      "online_format": [
+        "audio"
+      ],
+      "original_format": [
+        "sound recording"
+      ],
+      "partof": [
+        "california gold: northern california folk music from the thirties collected by sidney robertson cowell",
+        "american folklife center",
+        "catalog"
+      ],
+      "score": 27.25585,
+      "shelf_id": "http://lccn.loc.gov/2017701909",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "songs, icelandic",
+        "icelanders",
+        "california",
+        "songs",
+        "songs and music",
+        "carmel",
+        "field recordings",
+        "canada",
+        "winnipeg"
+      ],
+      "timestamp": "2022-09-06T03:39:22.829Z",
+      "title": "For an old lady on her departure from Winnipeg",
+      "type": [
+        "sound recording-musical"
+      ],
+      "url": "https://www.loc.gov/item/2017701909/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2017700936",
+        "https://hdl.loc.gov/loc.afc/afc1940001.afc1940001_a4281",
+        "http://www.loc.gov/item/2017700936/",
+        "http://www.loc.gov/resource/afc1940001.afc1940001_a4281/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "bardarson, sigurd",
+        "cowell, sidney robertson"
+      ],
+      "date": "1940-01-01",
+      "dates": [
+        "1940"
+      ],
+      "description": [
+        "Dust jacket notes: Composed and sung by Sigurd Bardarson. Song begun on AFS 4281 A1 and continued on AFS 4281 A2. \"Text (verses) in progress, not yet completed by the author!\" Sigurd Bardarson, unaccompanied vocals. Recorded by Sidney Robertson Cowell in Carmel, California on April 29, 1940. In Icelandic. Forms part of a group of field materials documenting Sigurd Bardarson performing Icelandic songs on April 28-29, 1940, collected by Sidney Robertson Cowell in Carmel, California."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2020-09-20T12:29:02.424Z",
+      "group": [
+        "cowell",
+        "catalog-split-03",
+        "catalog",
+        "sidney-robertson-cowell-northern-california-folk-music",
+        "main-catalog-split-03",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2017700936/",
+      "image_url": [],
+      "index": 3,
+      "language": [
+        "icelandic"
+      ],
+      "location": [
+        "winnipeg",
+        "california",
+        "carmel",
+        "canada"
+      ],
+      "mime_type": [
+        "audio/wav",
+        "application/x-audio"
+      ],
+      "number": [
+        "2017-05-25t11:24:35",
+        "2017700936"
+      ],
+      "online_format": [
+        "audio"
+      ],
+      "original_format": [
+        "sound recording"
+      ],
+      "partof": [
+        "california gold: northern california folk music from the thirties collected by sidney robertson cowell",
+        "american folklife center",
+        "catalog"
+      ],
+      "score": 27.25585,
+      "shelf_id": "http://lccn.loc.gov/2017700936",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "songs, icelandic",
+        "icelanders",
+        "california",
+        "songs",
+        "songs and music",
+        "sound recordings",
+        "carmel",
+        "field recordings",
+        "canada",
+        "winnipeg"
+      ],
+      "timestamp": "2022-09-06T03:37:18.488Z",
+      "title": "Two old ladies in Winnipeg had a fight",
+      "type": [
+        "sound recording-musical"
+      ],
+      "url": "https://www.loc.gov/item/2017700936/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/98508477",
+        "http://www.loc.gov/item/98508477/",
+        "https://search.catalog.loc.gov/instances/f1a73f75-703a-506a-89d2-cbe3e42bb1fa",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.08987",
+        "http://www.loc.gov/resource/ppmsca.08987/",
+        "https://hdl.loc.gov/loc.pnp/cph.3a24729",
+        "http://www.loc.gov/resource/cph.3a24729/",
+        "https://hdl.loc.gov/loc.gmd/g3464h.pm010712",
+        "http://www.loc.gov/resource/g3464h.pm010712/",
+        "https://www.loc.gov/pictures/item/98508477/",
+        "http://www.loc.gov/pictures/item/98508477/",
+        "https://www.loc.gov/pictures/collection/pga/item/98508477/",
+        "http://www.loc.gov/pictures/collection/pga/item/98508477/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "rice, g. s.",
+        "endicott & co. (new york, n.y.)"
+      ],
+      "date": "1859",
+      "dates": [
+        "1859"
+      ],
+      "description": [
+        "Bird's-eye view of Hamilton, Ontario in 1859, showing harbor in the distance; with key identifying prominent buildings."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:39:48.490Z",
+      "group": [
+        "gmd.mar",
+        "catalog-split-00",
+        "catalog",
+        "pga",
+        "general-maps",
+        "main-catalog-split-00",
+        "popular-graphic-arts"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/98508477/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3464/g3464h/pm010712.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3464/g3464h/pm010712.gif#h=150&w=203",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3464:g3464h:pm010712/full/pct:12.5/0/default.jpg#h=1090&w=1475",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3464:g3464h:pm010712/full/pct:25/0/default.jpg#h=2180&w=2950"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "hamilton",
+        "ontario",
+        "canada"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "98508477",
+        "2025-06-06t17:55:54.200000",
+        "http://www.loc.gov/item/98508477",
+        "online resource",
+        "2013-06-15t11:08:15",
+        "http://www.loc.gov/item/11715589",
+        "sheet"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "cities and towns",
+        "prints and photographs division",
+        "popular graphic arts",
+        "geography and map division",
+        "panoramic maps"
+      ],
+      "score": 20.96546,
+      "shelf_id": "PGA - Endicott--Hamilton",
+      "site": [
+        "catalog",
+        "pictures"
+      ],
+      "subject": [
+        "color",
+        "hamilton (ont.)",
+        "ontario",
+        "canada",
+        "hamilton",
+        "lithographs",
+        "bird's-eye view prints",
+        "cityscape prints"
+      ],
+      "timestamp": "2026-04-29T16:30:49.527Z",
+      "title": "Hamilton, C.W.",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/98508477/"
+    },
+    {
+      "access_restricted": true,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2008675453/",
+        "http://www.loc.gov/item/2008675453/",
+        "http://www.loc.gov/pictures/item/2008675453/",
+        "https://www.loc.gov/pictures/collection/cph/item/2008675453/",
+        "http://www.loc.gov/pictures/collection/cph/item/2008675453/",
+        "http://www.loc.gov/resource/ppmsca.17367/",
+        "http://lccn.loc.gov/2008675453",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.17367"
+      ],
+      "campaigns": [],
+      "date": "1950-01-01",
+      "dates": [
+        "1950"
+      ],
+      "description": [
+        "1 photographic print. | Photograph shows rooftops floating on rising flood waters in the Wildwood section of Winnipeg, Canada."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-08-26T07:51:20.523Z",
+      "group": [
+        "cph",
+        "catalog-split-08",
+        "catalog",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-08",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2008675453/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/17300/17367_150px.jpg#h=150&w=123"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "winnipeg",
+        "canada"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2008675453",
+        "http://www.loc.gov/item/15131514",
+        "2008-01-11t16:51:08"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "miscellaneous items in high demand",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 20.572899,
+      "shelf_id": "SSF - Floods--Canada--Winnipeg--1950 [item] [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "winnipeg",
+        "floods",
+        "photographic prints",
+        "canada"
+      ],
+      "timestamp": "2022-05-02T04:58:36.042Z",
+      "title": "Garages float away",
+      "url": "https://www.loc.gov/item/2008675453/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/05008023",
+        "http://www.loc.gov/item/05008023/",
+        "http://www.loc.gov/resource/gdcmassbookdig.nodynastyinnorth00fern/",
+        "https://hdl.loc.gov/loc.gdc/scd0001.00173973184",
+        "http://www.loc.gov/resource/scd0001.00173973184/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "fernon, thomas s. (thomas sargent)"
+      ],
+      "date": "1878",
+      "dates": [
+        "1878"
+      ],
+      "description": [
+        "Also available in digital form."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-08-11T07:40:08.295Z",
+      "group": [
+        "paprika-iabooks",
+        "catalog-split-02",
+        "catalog",
+        "main-catalog-split-02"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/05008023/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:nodynastyinnorth00fern:nodynastyinnorth00fern_0009/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:nodynastyinnorth00fern:nodynastyinnorth00fern_0009/full/pct:12.5/0/default.jpg#h=439&w=269",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:nodynastyinnorth00fern:nodynastyinnorth00fern_0009/full/pct:25.0/0/default.jpg#h=878&w=539",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:nodynastyinnorth00fern:nodynastyinnorth00fern_0009/full/pct:50.0/0/default.jpg#h=1757&w=1078",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:nodynastyinnorth00fern:nodynastyinnorth00fern_0009/full/pct:100.0/0/default.jpg#h=3515&w=2157"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "north america",
+        "europe",
+        "manitoba",
+        "canada"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "text/plain",
+        "application/json",
+        "application/pdf"
+      ],
+      "number": [
+        "05008023",
+        "2022-03-16t10:38:31"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "general collections",
+        "catalog",
+        "selected digitized books"
+      ],
+      "score": 17.924206,
+      "shelf_id": "https://repo.loc.gov/access/public/gdcmassbookdig/nodynastyinnorth00fern/.resource.json",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "europe",
+        "politics and government",
+        "manitoba",
+        "canada",
+        "territorial expansion",
+        "north america",
+        "commerce"
+      ],
+      "timestamp": "2025-08-11T12:19:59.729Z",
+      "title": "No dynasty in North America. The West between salt waters. Hudson Bay a free basin like the Gulf of Mexico ... Manitoba like Louisiana a maritime state. North America for citizens not for subjects.The West and its ways out to the coast and in from the ocean. Miscellany.",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/05008023/"
+    }
+  ],
+  "resource": {
+    "download_restricted": false,
+    "iiif_manifest_url": "https://www.loc.gov/resource/g3484w.pm010800/manifest.json",
+    "image": "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3484/g3484w/pm010800.gif",
+    "resource_items": false,
+    "segment_count": 1,
+    "url": "https://www.loc.gov/resource/g3484w.pm010800/"
+  },
+  "resources": [
+    {
+      "download_restricted": false,
+      "iiif_manifest_url": "https://www.loc.gov/resource/g3484w.pm010800/manifest.json",
+      "image": "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3484/g3484w/pm010800.gif",
+      "resource_items": false,
+      "segment_count": 1,
+      "url": "https://www.loc.gov/resource/g3484w.pm010800/"
+    }
+  ],
+  "timestamp": 1796498852777,
+  "type": "zoom",
+  "views": {
+    "brief": "https://www.loc.gov/resource/g3484w.pm010800/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/g3484w.pm010800/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/g3484w.pm010800/?fo=json&st=gallery",
+    "grid": "https://www.loc.gov/resource/g3484w.pm010800/?fo=json&st=grid",
+    "image": "https://www.loc.gov/resource/g3484w.pm010800/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/g3484w.pm010800/?fo=json&st=list",
+    "pdf": "https://www.loc.gov/resource/g3484w.pm010800/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/g3484w.pm010800/?fo=json",
+    "slideshow": "https://www.loc.gov/resource/g3484w.pm010800/?fo=json&st=slideshow",
+    "text": "https://www.loc.gov/resource/g3484w.pm010800/?fo=json&st=text"
+  }
+}

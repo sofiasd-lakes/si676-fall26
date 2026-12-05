@@ -1,0 +1,1182 @@
+{
+  "articles_and_essays": null,
+  "cite_this": {
+    "apa": "Juvenile Collection. () <cite>Wood Hornbook</cite>. [United States?: s.n., 18] [Pdf] Retrieved from the Library of Congress, https://www.loc.gov/item/2007700160/.",
+    "chicago": "Juvenile Collection. <cite>Wood Hornbook</cite>. Pdf. https://www.loc.gov/item/2007700160/.",
+    "mla": "Juvenile Collection. <cite>Wood Hornbook</cite>. Pdf. Retrieved from the Library of Congress, &lt;www.loc.gov/item/2007700160/&gt;."
+  },
+  "item": {
+    "_version_": 1873942845880008704,
+    "access_restricted": false,
+    "aka": [
+      "http://lccn.loc.gov/2007700160",
+      "http://www.loc.gov/item/2007700160/",
+      "https://search.catalog.loc.gov/instances/ad0505b7-b72f-57c5-88ee-876ffa44433c",
+      "http://www.loc.gov/resource/rbc.2006juv00160/",
+      "https://hdl.loc.gov/loc.rbc/juvenile.00160"
+    ],
+    "call_number": [
+      "Z1033.H8 W6 1800z"
+    ],
+    "campaigns": [],
+    "contributor_names": [
+      "Juvenile Collection (Library of Congress)"
+    ],
+    "contributors": [
+      {
+        "juvenile collection (library of congress)": "https://www.loc.gov/search/?fa=contributor:juvenile+collection+%28library+of+congress%29&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created_published": [
+      "[United States? : s.n., 18--]"
+    ],
+    "date": "18??",
+    "dates": [
+      {
+        "1800": "https://www.loc.gov/search/?dates=1800/1800&fo=json"
+      }
+    ],
+    "description": [
+      "Title supplied by cataloger. An eighteenth-century hornbook, possibly American, with alphabet in lower and uppercases, followed by vowels, ligatures, and the Lord's prayer. Paper text covered with translucent horn tacked to the face. Two-line abacus with 12 beads in cutout at top. Carved indentions on verso. Housed in cardboard case (31 x 20 cm.). Also available in digital form on the Library of Congress Web site."
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2026-08-19T08:50:13.258Z",
+    "extract_urls": [
+      "https://repo.loc.gov/access/public/rbc/2006juv00160/.resource.json#paprika-rbc",
+      "http://lccn.loc.gov/2007700160#catalog-split-07"
+    ],
+    "format": [
+      {
+        "book": "https://www.loc.gov/search/?fa=original_format:book&fo=json"
+      }
+    ],
+    "genre": [
+      "Hornbooks"
+    ],
+    "group": [
+      "paprika-rbc",
+      "catalog-split-07",
+      "catalog",
+      "main-catalog-split-07"
+    ],
+    "hassegments": false,
+    "id": "http://www.loc.gov/item/2007700160/",
+    "image_url": [
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2006juv00160:001/full/pct:6.25/0/default.jpg",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2006juv00160:001/full/pct:6.25/0/default.jpg#h=290&w=191",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2006juv00160:001/full/pct:12.5/0/default.jpg#h=581&w=383",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2006juv00160:001/full/pct:25.0/0/default.jpg#h=1162&w=766",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2006juv00160:001/full/pct:50.0/0/default.jpg#h=2325&w=1532",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2006juv00160:001/full/pct:100.0/0/default.jpg#h=4650&w=3064"
+    ],
+    "index": 1,
+    "item": {
+      "call_number": [
+        "Z1033.H8 W6 1800z"
+      ],
+      "contributors": [
+        "Juvenile Collection (Library of Congress)"
+      ],
+      "created_published": [
+        "[United States? : s.n., 18--]"
+      ],
+      "date": "18uu",
+      "format": [
+        "text"
+      ],
+      "genre": [
+        "Hornbooks"
+      ],
+      "language": [
+        "eng"
+      ],
+      "medium": [
+        "1 hornbook : wood  ; 28 x 18 cm."
+      ],
+      "notes": [
+        "Title supplied by cataloger.",
+        "An eighteenth-century hornbook, possibly American, with alphabet in lower and uppercases, followed by vowels, ligatures, and the Lord's prayer.  Paper text covered with translucent horn tacked to the face. Two-line abacus with 12 beads in cutout at top. Carved indentions on verso.",
+        "Housed in cardboard case (31 x 20 cm.).",
+        "Also available in digital form on the Library of Congress Web site."
+      ],
+      "other_title": [
+        "Hornbook",
+        "Title from exhibition catalog: Wood hornbook, eighteenth century, possibly American",
+        "Wood hornbook, 18th century, possibly American"
+      ],
+      "subjects": [
+        "Hornbooks--Specimens",
+        "Abacus--Specimens"
+      ],
+      "title": "[Wood hornbook]"
+    },
+    "language": [
+      "english"
+    ],
+    "languages": [
+      {
+        "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "2007700160",
+    "medium": [
+      "1 hornbook : wood  ; 28 x 18 cm."
+    ],
+    "mime_type": [
+      "image/jpeg",
+      "application/pdf",
+      "image/jp2"
+    ],
+    "notes": [
+      "Title supplied by cataloger.",
+      "An eighteenth-century hornbook, possibly American, with alphabet in lower and uppercases, followed by vowels, ligatures, and the Lord's prayer.  Paper text covered with translucent horn tacked to the face. Two-line abacus with 12 beads in cutout at top. Carved indentions on verso.",
+      "Housed in cardboard case (31 x 20 cm.)."
+    ],
+    "number": [
+      "2007700160",
+      "http://www.loc.gov/resource/rbc0001.2006juv00160",
+      "2026-08-17t14:40:12.600000"
+    ],
+    "number_former_id": [
+      "http://www.loc.gov/resource/rbc0001.2006juv00160"
+    ],
+    "number_lccn": [
+      "2007700160"
+    ],
+    "number_source_modified": [
+      "2026-08-17t14:40:12.600000"
+    ],
+    "online_format": [
+      "image",
+      "pdf"
+    ],
+    "original_format": [
+      "book"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/2007700160/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/2007700160/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/2007700160/dc"
+      }
+    ],
+    "other_title": [
+      "Hornbook",
+      "Title from exhibition catalog: Wood hornbook, eighteenth century, possibly American",
+      "Wood hornbook, 18th century, possibly American"
+    ],
+    "partof": [
+      {
+        "count": 63,
+        "title": "kidlit",
+        "url": "https://www.loc.gov/search/?fa=partof:kidlit&fo=json"
+      },
+      {
+        "count": 67,
+        "title": "children's book selections",
+        "url": "https://www.loc.gov/collections/childrens-book-selections/?fo=json"
+      },
+      {
+        "count": 6513,
+        "title": "rare book selections",
+        "url": "https://www.loc.gov/collections/rare-book-selections/?fo=json"
+      },
+      {
+        "count": 29927,
+        "title": "rare book and special collections division",
+        "url": "https://www.loc.gov/search/?fa=partof:rare+book+and+special+collections+division&fo=json"
+      },
+      {
+        "count": 1902686,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "resources": [
+      {
+        "files": 1,
+        "former_urls": 1,
+        "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2006juv00160:001/full/pct:6.25/0/default.jpg",
+        "paprika": [
+          "path",
+          "version",
+          "type",
+          "schema_version"
+        ],
+        "pdf": "https://tile.loc.gov/storage-services/public/rbc/2006juv00160/2006juv00160.pdf",
+        "url": "https://www.loc.gov/resource/rbc.2006juv00160/"
+      }
+    ],
+    "rights": [
+      "<p>Library of Congress Children's Book Selections are in the public domain and are free to use and reuse.</p>\r\n<ul>\r\n\t<li>Credit Line - For books from the General Collections: Library of Congress</li>\r\n\t<li>Credit Line - For books from The Rare Book and Special Collections Division: Library of Congress, Rare Book and Special Collections Division</li>\r\n</ul>\r\n<p>More about <a href=\"https://www.loc.gov/legal/\">Copyright and other Restrictions</a>.</p>\r\n<p>For guidance about compiling full citations consult <a href=\"https://www.loc.gov/teachers/usingprimarysources/citing.html\">Citing Primary Sources</a>.</p>\r\n\r\n"
+    ],
+    "score": 15.978855,
+    "shard": "08",
+    "shelf_id": "Z1033.H8 W6 1800z",
+    "site": [
+      "catalog"
+    ],
+    "source_modified": "2000-01-01T12:00:00Z",
+    "subject": [
+      "hornbooks",
+      "specimens",
+      "abacus"
+    ],
+    "subject_headings": [
+      "Hornbooks--Specimens",
+      "Abacus--Specimens"
+    ],
+    "subjects": [
+      {
+        "abacus": "https://www.loc.gov/search/?fa=subject:abacus&fo=json"
+      },
+      {
+        "hornbooks": "https://www.loc.gov/search/?fa=subject:hornbooks&fo=json"
+      },
+      {
+        "specimens": "https://www.loc.gov/search/?fa=subject:specimens&fo=json"
+      }
+    ],
+    "timestamp": "2026-08-19T09:19:22.529Z",
+    "title": "[Wood hornbook]",
+    "type": [
+      "text"
+    ],
+    "url": "https://www.loc.gov/item/2007700160/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/78315528",
+        "http://www.loc.gov/item/78315528/",
+        "https://search.catalog.loc.gov/instances/35b63917-94b7-517d-b678-d7c221c29f07",
+        "http://www.loc.gov/resource/rbc.2015juv15528/",
+        "https://hdl.loc.gov/loc.rbc/Juvenile.15528.1"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "very, lydia l. a. (lydia louisa anna)",
+        "l. prang & co"
+      ],
+      "date": "1863",
+      "dates": [
+        "1863"
+      ],
+      "description": [
+        "A little girl meets a hungry wolf in the forest on her way to visit her grandmother."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-19T09:12:58.411Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-07",
+        "catalog",
+        "main-catalog-split-07"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/78315528/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2015juv15528:0001/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2015juv15528:0001/full/pct:12.5/0/default.jpg#h=351&w=140",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2015juv15528:0001/full/pct:25.0/0/default.jpg#h=703&w=280",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2015juv15528:0001/full/pct:50.0/0/default.jpg#h=1407&w=560",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2015juv15528:0001/full/pct:100.0/0/default.jpg#h=2814&w=1120"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "germany"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2026-08-17t14:40:13",
+        "78315528",
+        "http://www.loc.gov/resource/rbc0001.2015juv15528"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "catalog",
+        "rare book and special collections division",
+        "children's book selections",
+        "kidlit",
+        "rare book selections"
+      ],
+      "score": 19.77713,
+      "shelf_id": "PZ6.V4 Re",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "specimens",
+        "germany",
+        "juvenile literature",
+        "stories in rhyme",
+        "toy and movable books",
+        "fairy tales",
+        "folklore"
+      ],
+      "timestamp": "2026-08-19T09:32:29.356Z",
+      "title": "Red Riding Hood",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/78315528/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/85116226",
+        "http://www.loc.gov/item/85116226/",
+        "https://search.catalog.loc.gov/instances/188e4301-fb1d-5e2d-b631-5f51820a75c2",
+        "http://www.loc.gov/resource/rbc.2003juv16226/",
+        "https://hdl.loc.gov/loc.rbc/Juvenile.16226"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "seitz, gustav w."
+      ],
+      "date": "1859",
+      "dates": [
+        "1859"
+      ],
+      "description": [
+        "King Winter, the embodiment of the Christmas Spirit, leaves his palace of snow to bring winter to the land and reward obedient children with holiday sweets."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-19T08:45:51.521Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-15",
+        "catalog",
+        "main-catalog-split-15"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/85116226/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2003juv16226:0001/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2003juv16226:0001/full/pct:12.5/0/default.jpg#h=284&w=115",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2003juv16226:0001/full/pct:25.0/0/default.jpg#h=569&w=230",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2003juv16226:0001/full/pct:50.0/0/default.jpg#h=1138&w=461",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2003juv16226:0001/full/pct:100.0/0/default.jpg#h=2277&w=923"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "85116226",
+        "http://www.loc.gov/resource/rbc0001.2003juv16226",
+        "2026-08-17t14:40:12.900000"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "catalog",
+        "rare book and special collections division",
+        "children's book selections",
+        "kidlit",
+        "rare book selections"
+      ],
+      "score": 19.77713,
+      "shelf_id": "PZ6 .K585 1859",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "winter",
+        "specimens",
+        "stories in rhyme",
+        "fiction",
+        "toy and movable books",
+        "christmas",
+        "juvenile literature"
+      ],
+      "timestamp": "2026-08-19T09:17:51.005Z",
+      "title": "King Winter",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/85116226/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/12023925",
+        "http://www.loc.gov/item/12023925/",
+        "https://search.catalog.loc.gov/instances/c2c14d76-a668-5699-90ec-f82d0166e889",
+        "http://www.loc.gov/resource/rbc.2003juv23925/",
+        "https://hdl.loc.gov/loc.rbc/juv.23925"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "patterson, mary marvin breckinridge",
+        "maccloskey, monro",
+        "newell, peter"
+      ],
+      "date": "1912",
+      "dates": [
+        "1912"
+      ],
+      "description": [
+        "The upward progress of a rocket, lit in the basement by the janitor's son, causes some strange situations as it passes through twenty floors of apartments."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-19T08:57:38.719Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-08",
+        "catalog",
+        "main-catalog-split-08"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/12023925/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2003juv23925:001/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2003juv23925:001/full/pct:12.5/0/default.jpg#h=343&w=285",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2003juv23925:001/full/pct:25.0/0/default.jpg#h=687&w=570",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2003juv23925:001/full/pct:50.0/0/default.jpg#h=1374&w=1141",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2003juv23925:001/full/pct:100.0/0/default.jpg#h=2748&w=2283"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2003juv23925",
+        "2026-08-17t14:40:13",
+        "12023925"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "catalog",
+        "rare book and special collections division",
+        "children's book selections",
+        "kidlit",
+        "rare book selections"
+      ],
+      "score": 19.77713,
+      "shelf_id": "PZ8.3.N46 R PZ8.3.N46 R Copy 2 PZ8.3.N46 R Copy 3",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "fiction",
+        "specimens",
+        "toy and movable books",
+        "apartment houses"
+      ],
+      "timestamp": "2026-08-19T09:17:51.005Z",
+      "title": "The rocket book",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/12023925/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/10025818",
+        "http://www.loc.gov/item/10025818/",
+        "https://search.catalog.loc.gov/instances/40618e4b-5a26-56fa-88c7-045e20944a82",
+        "http://www.loc.gov/resource/rbc.2003juv25818/",
+        "https://hdl.loc.gov/loc.rbc/juv.25818"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "patterson, mary marvin breckinridge",
+        "breckenridge, joseph cabell",
+        "harper & brothers",
+        "newell, peter"
+      ],
+      "date": "1910",
+      "dates": [
+        "1910"
+      ],
+      "description": [
+        "Illustrated title page. In the shape of a parallelogram, with slanted illustrations of a baby in a cart rolling through town. Also available in digital form on the Library of Congress Web site. LAC tnb 2020-09-01 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-19T09:00:46.407Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-09",
+        "catalog",
+        "main-catalog-split-09"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/10025818/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2003juv25818:0001/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2003juv25818:0001/full/pct:12.5/0/default.jpg#h=294&w=202",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2003juv25818:0001/full/pct:25.0/0/default.jpg#h=589&w=405",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2003juv25818:0001/full/pct:50.0/0/default.jpg#h=1179&w=811",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2003juv25818:0001/full/pct:100.0/0/default.jpg#h=2358&w=1622"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "10025818",
+        "2026-08-17t14:40:12.900000",
+        "http://www.loc.gov/resource/rbc0001.2003juv25818"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "catalog",
+        "rare book and special collections division",
+        "children's book selections",
+        "kidlit",
+        "rare book selections"
+      ],
+      "score": 19.77713,
+      "shelf_id": "PZ8.3.N46 S PZ8.3.N46 S Copy 2",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "specimens",
+        "toy and movable books"
+      ],
+      "timestamp": "2026-08-19T09:17:51.005Z",
+      "title": "The slant book",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/10025818/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2008700235",
+        "http://www.loc.gov/item/2008700235/",
+        "https://search.catalog.loc.gov/instances/c62a43e0-5a70-5eed-b78a-39185e65e18b",
+        "http://www.loc.gov/resource/rbc.2008juv0001/",
+        "https://hdl.loc.gov/loc.rbc/juvenile.00235.1"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "miller, edward w.",
+        "mcgirr, newman f."
+      ],
+      "date": "1847",
+      "dates": [
+        "1847"
+      ],
+      "description": [
+        "Title vignette. In original publisher's binding: Green cloth with illustration of a blacksmith stamped in gilt on upper board. Title and decoration in gilt on spine. NUC pre-1956, 66:369 Also available in digital form on the Library of Congress Web site. LC copy is the gift of Newman F. McGirr, May 27, 1939."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-19T09:15:42.748Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-11",
+        "catalog",
+        "main-catalog-split-11"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2008700235/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2008juv0001:0009/full/pct:50.0/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2008juv0001:0009/full/pct:50.0/0/default.jpg#h=503&w=397",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2008juv0001:0009/full/pct:100.0/0/default.jpg#h=1006&w=794"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "41527503",
+        "2008700235",
+        "2026-08-17t14:40:13.600000",
+        "http://www.loc.gov/resource/rbc0001.2008juv0001"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "catalog",
+        "rare book and special collections division",
+        "children's book selections",
+        "kidlit",
+        "rare book selections"
+      ],
+      "score": 19.77713,
+      "shelf_id": "HF5381.2 .B66 1847",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "specimens",
+        "literature",
+        "miniature books",
+        "juvenile literature",
+        "occupations",
+        "vocational guidance"
+      ],
+      "timestamp": "2026-08-19T09:20:35.948Z",
+      "title": "The book of trades",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2008700235/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/22005877",
+        "http://www.loc.gov/item/22005877/",
+        "https://search.catalog.loc.gov/instances/a66f1fed-d622-5462-890a-4c93941338f6",
+        "http://www.loc.gov/resource/rbc.2003min05877/",
+        "https://hdl.loc.gov/loc.rbc/min.05877"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "wood, samuel",
+        "miniature book collection (library of congress)"
+      ],
+      "date": "1813",
+      "dates": [
+        "1813"
+      ],
+      "description": [
+        "Title vignette. Woodcut illustrations and title vignette. Also available in digital form on the Library of Congress Web site. LAC sba 2020-03-13 update (1 card) LAC ael 2022-03-17 no edits (1 card) LAC sba 2022-03-17 no edits (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-19T09:08:56.058Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-15",
+        "catalog",
+        "main-catalog-split-15"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/22005877/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2003min05877:0001/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2003min05877:0001/full/pct:12.5/0/default.jpg#h=311&w=203",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2003min05877:0001/full/pct:25.0/0/default.jpg#h=622&w=406",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2003min05877:0001/full/pct:50.0/0/default.jpg#h=1245&w=812",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2003min05877:0001/full/pct:100.0/0/default.jpg#h=2491&w=1625"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2003min05877",
+        "2026-08-17t15:04:18.500000",
+        "22005877"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "catalog",
+        "rare book and special collections division",
+        "children's book selections",
+        "kidlit",
+        "rare book selections"
+      ],
+      "score": 19.77713,
+      "shelf_id": "PZ6 .H627",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "specimens",
+        "chapbooks",
+        "literature",
+        "miniature books",
+        "juvenile literature",
+        "insects"
+      ],
+      "timestamp": "2026-08-19T09:18:20.328Z",
+      "title": "The History of insects",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/22005877/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "paprika-rbc",
+      "catalog-split-07",
+      "catalog",
+      "main-catalog-split-07",
+      "catalog-split-15",
+      "main-catalog-split-15",
+      "catalog-split-08",
+      "main-catalog-split-08",
+      "catalog-split-09",
+      "main-catalog-split-09",
+      "catalog-split-11",
+      "main-catalog-split-11",
+      "cms",
+      "managed-content"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "rbc.2006juv00160",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 1.0458009243011475,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/rbc.2006juv00160/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/rbc.2006juv00160/?fo=json",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": null,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1796498614.8367395,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": "4650",
+      "info": "https://tile.loc.gov/image-services/iiif/public:rbc:2006juv00160:001/info.json",
+      "levels": "6",
+      "mimetype": "image/jp2",
+      "other_name": "001.jp2",
+      "segment_title": "",
+      "size": 2135105,
+      "url": "https://tile.loc.gov/storage-services/public/rbc/2006juv00160/001.jp2",
+      "width": "3064"
+    },
+    {
+      "height": 4650,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2006juv00160:001/full/pct:100.0/0/default.jpg",
+      "width": 3064
+    },
+    {
+      "height": 2325,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2006juv00160:001/full/pct:50.0/0/default.jpg",
+      "width": 1532
+    },
+    {
+      "height": 1162,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2006juv00160:001/full/pct:25.0/0/default.jpg",
+      "width": 766
+    },
+    {
+      "height": 581,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2006juv00160:001/full/pct:12.5/0/default.jpg",
+      "width": 383
+    },
+    {
+      "height": 290,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2006juv00160:001/full/pct:6.25/0/default.jpg",
+      "width": 191
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": null,
+    "previous": null,
+    "total": 1
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/collections/childrens-book-selections/about-this-collection/rights-and-access/"
+      ],
+      "campaigns": [],
+      "description": [
+        "Library of Congress Children's Book Selections are in the public domain and are free to use and reuse."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-05T06:44:16.669Z",
+      "group": [
+        "cms",
+        "managed-content"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/collections/childrens-book-selections/about-this-collection/rights-and-access/",
+      "image_url": [
+        "https://www.loc.gov/static/collections/childrens-book-selections/500_500.jpg"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/jpg"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "web page"
+      ],
+      "partof": [
+        "children's book selections"
+      ],
+      "score": 8.2199955,
+      "shelf_id": "~/collections/childrens-book-selections/about-this-collection/rights-and-access/",
+      "site": [
+        "cms"
+      ],
+      "timestamp": "2026-12-05T08:58:13.185Z",
+      "title": "Rights & Access | About this Collection | Children's Book Selections | Digital Collections",
+      "type": [
+        "web page"
+      ],
+      "url": "https://www.loc.gov/collections/childrens-book-selections/about-this-collection/rights-and-access/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/collections/childrens-book-selections/articles-and-essays/"
+      ],
+      "campaigns": [],
+      "description": [
+        "Articles and Essays Collection Highlights The Library of Congress launched this digital collection as part of its celebration of the 100th anniversary of Children's Book Week in 2019. Children’s Book Week began when Franklin K."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-05T06:46:41.872Z",
+      "group": [
+        "cms",
+        "managed-content"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/collections/childrens-book-selections/articles-and-essays/",
+      "image_url": [
+        "https://www.loc.gov/static/collections/childrens-book-selections/500_500.jpg"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/jpg"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "web page"
+      ],
+      "partof": [
+        "children's book selections"
+      ],
+      "score": 8.2199955,
+      "shelf_id": "~/collections/childrens-book-selections/articles-and-essays/",
+      "site": [
+        "cms"
+      ],
+      "timestamp": "2026-12-05T08:58:13.185Z",
+      "title": "Articles and Essays | Children's Book Selections | Digital Collections",
+      "type": [
+        "web page"
+      ],
+      "url": "https://www.loc.gov/collections/childrens-book-selections/articles-and-essays/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/collections/childrens-book-selections/articles-and-essays/aesop-for-children-interactive-book/"
+      ],
+      "campaigns": [],
+      "description": [
+        "Aesop for Children interactive book is designed to be enjoyed by readers of any age. The book contains over 140 classic fables, accompanied by beautiful illustrations and interactive animations."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-05T06:46:41.872Z",
+      "group": [
+        "cms",
+        "managed-content"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/collections/childrens-book-selections/articles-and-essays/aesop-for-children-interactive-book/",
+      "image_url": [
+        "https://www.loc.gov/static/collections/childrens-book-selections/500_500.jpg"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/jpg"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "web page"
+      ],
+      "partof": [
+        "children's book selections"
+      ],
+      "score": 8.2199955,
+      "shelf_id": "~/collections/childrens-book-selections/articles-and-essays/aesop-for-children-interactive-book/",
+      "site": [
+        "cms"
+      ],
+      "timestamp": "2026-12-05T08:58:13.185Z",
+      "title": "Aesop for Children Interactive Book | Articles and Essays | Children's Book Selections | Digital Collections",
+      "type": [
+        "web page"
+      ],
+      "url": "https://www.loc.gov/collections/childrens-book-selections/articles-and-essays/aesop-for-children-interactive-book/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/collections/childrens-book-selections/articles-and-essays/collection-highlights/"
+      ],
+      "campaigns": [],
+      "description": [
+        "The Library of Congress launched this digital collection as part of its celebration of the 100th anniversary of Children's Book Week in 2019. Children&rsquo;s Book Week began when Franklin K. Mathiews, librarian for the Boy Scouts of America; Frederic G. Melcher, editor of Publishers Weekly; and Anne Carroll Moore, Superintendent of Children's Works at New York Public Library, joined forces to promote high standards in books for children."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-05T06:46:41.872Z",
+      "group": [
+        "cms",
+        "managed-content"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/collections/childrens-book-selections/articles-and-essays/collection-highlights/",
+      "image_url": [
+        "https://www.loc.gov/static/collections/childrens-book-selections/500_500.jpg"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/jpg"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "web page"
+      ],
+      "partof": [
+        "children's book selections"
+      ],
+      "score": 8.2199955,
+      "shelf_id": "~/collections/childrens-book-selections/articles-and-essays/collection-highlights/",
+      "site": [
+        "cms"
+      ],
+      "timestamp": "2026-12-05T08:58:13.185Z",
+      "title": "Collection Highlights | Articles and Essays | Children's Book Selections | Digital Collections",
+      "type": [
+        "web page"
+      ],
+      "url": "https://www.loc.gov/collections/childrens-book-selections/articles-and-essays/collection-highlights/"
+    }
+  ],
+  "resource": {
+    "former_urls": [
+      "https://www.loc.gov/resource/rbc0001.2006juv00160"
+    ],
+    "iiif_manifest_url": "https://www.loc.gov/resource/rbc.2006juv00160/manifest.json",
+    "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2006juv00160:001/full/pct:6.25/0/default.jpg",
+    "paprika": {
+      "path": "/sets/rbc/2006juv00160",
+      "schema_version": "v1",
+      "type": "image",
+      "version": 2
+    },
+    "pdf": "https://tile.loc.gov/storage-services/public/rbc/2006juv00160/2006juv00160.pdf",
+    "representative_index": 0,
+    "segment_count": 1,
+    "url": "https://www.loc.gov/resource/rbc.2006juv00160/"
+  },
+  "resources": [
+    {
+      "former_urls": [
+        "https://www.loc.gov/resource/rbc0001.2006juv00160"
+      ],
+      "iiif_manifest_url": "https://www.loc.gov/resource/rbc.2006juv00160/manifest.json",
+      "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2006juv00160:001/full/pct:6.25/0/default.jpg",
+      "paprika": {
+        "path": "/sets/rbc/2006juv00160",
+        "schema_version": "v1",
+        "type": "image",
+        "version": 2
+      },
+      "pdf": "https://tile.loc.gov/storage-services/public/rbc/2006juv00160/2006juv00160.pdf",
+      "representative_index": 0,
+      "segment_count": 1,
+      "url": "https://www.loc.gov/resource/rbc.2006juv00160/"
+    }
+  ],
+  "timestamp": 1796498615882,
+  "type": "zoom",
+  "views": {
+    "brief": "https://www.loc.gov/resource/rbc.2006juv00160/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/rbc.2006juv00160/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/rbc.2006juv00160/?fo=json&st=gallery",
+    "grid": "https://www.loc.gov/resource/rbc.2006juv00160/?fo=json&st=grid",
+    "image": "https://www.loc.gov/resource/rbc.2006juv00160/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/rbc.2006juv00160/?fo=json&st=list",
+    "pdf": "https://www.loc.gov/resource/rbc.2006juv00160/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/rbc.2006juv00160/?fo=json",
+    "slideshow": "https://www.loc.gov/resource/rbc.2006juv00160/?fo=json&st=slideshow",
+    "text": "https://www.loc.gov/resource/rbc.2006juv00160/?fo=json&st=text"
+  }
+}

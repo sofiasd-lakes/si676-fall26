@@ -1,0 +1,1891 @@
+{
+  "articles_and_essays": null,
+  "cite_this": {
+    "apa": "Pico Della Mirandola, G., Vitali, B. D. &amp; Otto Vollbehr Collection. (1498) <cite>Ioannis Pici Mirandulae Concordiae comitis Disputationum aduersus astrologos liber primus-duodecimus</cite>. [Bononiae i.e. Venice: Diligenter impressit Benedictus Hectoris ... i.e. Bernardinus Venetus de Vitalibus, anno salutis 1495 die uero XVI Iulii i.e. 14 Aug] [Pdf] Retrieved from the Library of Congress, https://www.loc.gov/item/2016659374/.",
+    "chicago": "Pico Della Mirandola, Giovanni, Bernardino Dei Vitali, and  Otto Vollbehr Collection. <cite>Ioannis Pici Mirandulae Concordiae comitis Disputationum aduersus astrologos liber primus-duodecimus</cite>. [Bononiae i.e. Venice: Diligenter impressit Benedictus Hectoris ... i.e. Bernardinus Venetus de Vitalibus, anno salutis 1495 die uero XVI Iulii i.e. 14 Aug, 1498] Pdf. https://www.loc.gov/item/2016659374/.",
+    "mla": "Pico Della Mirandola, Giovanni, Bernardino Dei Vitali, and  Otto Vollbehr Collection. <cite>Ioannis Pici Mirandulae Concordiae comitis Disputationum aduersus astrologos liber primus-duodecimus</cite>. [Bononiae i.e. Venice: Diligenter impressit Benedictus Hectoris ... i.e. Bernardinus Venetus de Vitalibus, anno salutis 1495 die uero XVI Iulii i.e. 14 Aug, 1498] Pdf. Retrieved from the Library of Congress, &lt;www.loc.gov/item/2016659374/&gt;."
+  },
+  "item": {
+    "_version_": 1873944410319749120,
+    "access_restricted": false,
+    "aka": [
+      "http://lccn.loc.gov/2016659374",
+      "http://www.loc.gov/item/2016659374/",
+      "https://search.catalog.loc.gov/instances/f4e1343d-3d48-5bc2-b625-91fbd2b731ba",
+      "http://www.loc.gov/resource/rbc.2019incun59374/",
+      "https://hdl.loc.gov/loc.rbc/Incunables.59374.1"
+    ],
+    "call_number": [
+      "BF1713 .P53 1498"
+    ],
+    "campaigns": [],
+    "contributor_names": [
+      "Pico della Mirandola, Giovanni, 1463-1494",
+      "Vitali, Bernardino dei, active 1494-1539, printer",
+      "Otto Vollbehr Collection (Library of Congress)"
+    ],
+    "contributors": [
+      {
+        "otto vollbehr collection (library of congress)": "https://www.loc.gov/search/?fa=contributor:otto+vollbehr+collection+%28library+of+congress%29&fo=json"
+      },
+      {
+        "pico della mirandola, giovanni": "https://www.loc.gov/search/?fa=contributor:pico+della+mirandola,+giovanni&fo=json"
+      },
+      {
+        "vitali, bernardino dei": "https://www.loc.gov/search/?fa=contributor:vitali,+bernardino+dei&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created_published": [
+      "Bononiae [i.e. Venice] : Diligenter impressit Benedictus Hectoris ... [i.e. Bernardinus Venetus de Vitalibus], anno salutis 1495 die uero XVI Iulii [i.e. 14 Aug. 1498]"
+    ],
+    "date": "1498",
+    "dates": [
+      {
+        "1498": "https://www.loc.gov/search/?dates=1498/1498&fo=json"
+      }
+    ],
+    "description": [
+      "Caption title (leaf a1 recto). Imprint from colophon (leaf t4 verso), with correction by Goff. \"A reprint of pt. II of Hain 12993*, with original colophon unchanged [H12992*(II)]\"--Goff. Signatures: a-s⁶ t⁴ u⁶. Illustration on leaf k1. Capital spaces with guide letters. LC copy bound in vellum manuscript music waste. Goff, F.R. Incunabula in American libraries, P-640 Hain, L. Repertorium bibliographicum, 12994* Gesamtkatalog der Wiegendrucke, M33286 Incunabula Short Title Catalogue, ip00640000"
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2026-08-19T08:48:48.031Z",
+    "extract_urls": [
+      "https://repo.loc.gov/access/public/rbc/2019incun59374/.resource.json#paprika-rbc",
+      "http://lccn.loc.gov/2016659374#catalog-split-11"
+    ],
+    "format": [
+      {
+        "book": "https://www.loc.gov/search/?fa=original_format:book&fo=json"
+      }
+    ],
+    "genre": [
+      "Incunabula--Italy--Venice--1498"
+    ],
+    "group": [
+      "paprika-rbc",
+      "catalog-split-11",
+      "catalog",
+      "main-catalog-split-11"
+    ],
+    "hassegments": true,
+    "id": "http://www.loc.gov/item/2016659374/",
+    "image_url": [
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2019incun59374:0001/full/pct:6.25/0/default.jpg",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2019incun59374:0001/full/pct:6.25/0/default.jpg#h=323&w=228",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2019incun59374:0001/full/pct:12.5/0/default.jpg#h=646&w=457",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2019incun59374:0001/full/pct:25.0/0/default.jpg#h=1292&w=914",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2019incun59374:0001/full/pct:50.0/0/default.jpg#h=2584&w=1829",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2019incun59374:0001/full/pct:100.0/0/default.jpg#h=5168&w=3658"
+    ],
+    "index": 1,
+    "item": {
+      "call_number": [
+        "BF1713 .P53 1498"
+      ],
+      "contributors": [
+        "Pico della Mirandola, Giovanni, 1463-1494",
+        "Vitali, Bernardino dei, active 1494-1539, printer",
+        "Otto Vollbehr Collection (Library of Congress)"
+      ],
+      "created_published": [
+        "Bononiae [i.e. Venice] : Diligenter impressit Benedictus Hectoris ... [i.e. Bernardinus Venetus de Vitalibus], anno salutis 1495 die uero XVI Iulii [i.e. 14 Aug. 1498]"
+      ],
+      "date": "1498",
+      "format": [
+        "text"
+      ],
+      "genre": [
+        "Incunabula--Italy--Venice--1498"
+      ],
+      "language": [
+        "lat"
+      ],
+      "location": [
+        "Italy--Venice"
+      ],
+      "medium": [
+        "[236] p. : 1 ill. (relief) ; 32 cm (fol.)"
+      ],
+      "notes": [
+        "Caption title (leaf a1 recto).",
+        "Imprint from colophon (leaf t4 verso), with correction by Goff.",
+        "\"A reprint of pt. II of Hain 12993*, with original colophon unchanged [H12992*(II)]\"--Goff.",
+        "Signatures: a-s⁶ t⁴ u⁶.",
+        "Illustration on leaf k1.",
+        "Capital spaces with guide letters.",
+        "LC copy bound in vellum manuscript music waste.",
+        "Goff, F.R. Incunabula in American libraries, P-640",
+        "Hain, L. Repertorium bibliographicum, 12994*",
+        "Gesamtkatalog der Wiegendrucke, M33286",
+        "Incunabula Short Title Catalogue, ip00640000"
+      ],
+      "other_title": [
+        "Final page (leaf u6 verso) reads: Disputationes Ioannis Pici Mirandulae litterarum principis aduersus astrologia[m] diuinatrice[m] quibus penitus subneruata corruit",
+        "Adversus astrologos",
+        "Disputationum adversus astrologos"
+      ],
+      "subjects": [
+        "Astrology--Early works to 1800",
+        "Italy--Venice"
+      ],
+      "title": "Ioannis Pici Mirandulae Concordiae comitis Disputationum aduersus astrologos liber primus[-duodecimus]"
+    },
+    "language": [
+      "latin"
+    ],
+    "languages": [
+      {
+        "latin": "https://www.loc.gov/search/?fa=language:latin&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "2016659374",
+    "location": [
+      "venice",
+      "italy"
+    ],
+    "location_city": [
+      "venice"
+    ],
+    "location_country": [
+      "italy"
+    ],
+    "locations": [
+      {
+        "italy": "https://www.loc.gov/search/?fa=location:italy&fo=json"
+      },
+      {
+        "venice": "https://www.loc.gov/search/?fa=location:venice&fo=json"
+      }
+    ],
+    "locations_city": [
+      {
+        "venice": "https://www.loc.gov/search/?fa=location_city:venice&fo=json"
+      }
+    ],
+    "locations_country": [
+      {
+        "italy": "https://www.loc.gov/search/?fa=location_country:italy&fo=json"
+      }
+    ],
+    "medium": [
+      "[236] p. : 1 ill. (relief) ; 32 cm (fol.)"
+    ],
+    "mime_type": [
+      "image/jpeg",
+      "application/pdf",
+      "image/jp2"
+    ],
+    "notes": [
+      "Caption title (leaf a1 recto).",
+      "Imprint from colophon (leaf t4 verso), with correction by Goff.",
+      "\"A reprint of pt. II of Hain 12993*, with original colophon unchanged [H12992*(II)]\"--Goff.",
+      "Signatures: a-s⁶ t⁴ u⁶.",
+      "Illustration on leaf k1.",
+      "Capital spaces with guide letters.",
+      "LC copy bound in vellum manuscript music waste.",
+      "Goff, F.R. Incunabula in American libraries, P-640",
+      "Hain, L. Repertorium bibliographicum, 12994*",
+      "Gesamtkatalog der Wiegendrucke, M33286",
+      "Incunabula Short Title Catalogue, ip00640000"
+    ],
+    "number": [
+      "2026-08-17t15:04:23.700000",
+      "http://www.loc.gov/resource/rbc0001.2019incun59374",
+      "2016659374"
+    ],
+    "number_former_id": [
+      "http://www.loc.gov/resource/rbc0001.2019incun59374"
+    ],
+    "number_lccn": [
+      "2016659374"
+    ],
+    "number_source_modified": [
+      "2026-08-17t15:04:23.700000"
+    ],
+    "online_format": [
+      "image",
+      "pdf"
+    ],
+    "original_format": [
+      "book"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/2016659374/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/2016659374/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/2016659374/dc"
+      }
+    ],
+    "other_title": [
+      "Final page (leaf u6 verso) reads: Disputationes Ioannis Pici Mirandulae litterarum principis aduersus astrologia[m] diuinatrice[m] quibus penitus subneruata corruit",
+      "Adversus astrologos",
+      "Disputationum adversus astrologos"
+    ],
+    "partof": [
+      {
+        "count": 6513,
+        "title": "rare book selections",
+        "url": "https://www.loc.gov/collections/rare-book-selections/?fo=json"
+      },
+      {
+        "count": 29927,
+        "title": "rare book and special collections division",
+        "url": "https://www.loc.gov/search/?fa=partof:rare+book+and+special+collections+division&fo=json"
+      },
+      {
+        "count": 1902686,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "resources": [
+      {
+        "files": 248,
+        "former_urls": 1,
+        "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2019incun59374:0001/full/pct:6.25/0/default.jpg",
+        "paprika": [
+          "path",
+          "version",
+          "type",
+          "schema_version"
+        ],
+        "pdf": "https://tile.loc.gov/storage-services/public/rbc/2019incun59374/2019incun59374.pdf",
+        "url": "https://www.loc.gov/resource/rbc.2019incun59374/"
+      }
+    ],
+    "rights": [
+      "<p>The Library of Congress is not aware of any U.S. copyright or any other restrictions in the documents in this collection. However, some of the content may be protected by the U.S. Copyright Law (Title 17, U.S.C.) and/or by the copyright or neighboring-rights laws of other nations. Additionally, the reproduction of some materials may be restricted by privacy and/or publicity rights. The determination of the status of an item ultimately rests with the person desiring to reproduce or use the item.</p>\r\n<p>Transmission or reproduction of protected items beyond that allowed by fair use requires the written permission of the copyright owners.</p>\r\n<p>Credit Line: Library of Congress, Rare Book and Special Collections Division</p>\r\n<h2>Availability of Reproductions</h2>\r\n<p>To inquire about copies of Rare Book and Special Collections Division items, contact the <a href=\"https://www.loc.gov/duplicationservices/\">Photoduplication Service</a> (telephone: 202-707-5640). Orders are accepted by mail and by fax.</p>\r\n<p>The Photoduplication Service estimates that it takes 3-6 weeks to complete an order.</p>\r\n<h2>For Further Information</h2>\r\n<p>If you have comments or additional questions, please <a href=\"https://www.loc.gov/rr/rarebook/contact.html\">contact us</a>.</p>\r\n"
+    ],
+    "score": 15.978855,
+    "shard": "08",
+    "shelf_id": "BF1713 .P53 1498",
+    "site": [
+      "catalog"
+    ],
+    "source_modified": "2000-01-01T12:00:00Z",
+    "subject": [
+      "early works to 1800",
+      "incunabula",
+      "venice",
+      "italy",
+      "astrology"
+    ],
+    "subject_headings": [
+      "Astrology--Early works to 1800",
+      "Italy--Venice"
+    ],
+    "subjects": [
+      {
+        "astrology": "https://www.loc.gov/search/?fa=subject:astrology&fo=json"
+      },
+      {
+        "early works to 1800": "https://www.loc.gov/search/?fa=subject:early+works+to+1800&fo=json"
+      },
+      {
+        "incunabula": "https://www.loc.gov/search/?fa=subject:incunabula&fo=json"
+      },
+      {
+        "italy": "https://www.loc.gov/search/?fa=subject:italy&fo=json"
+      },
+      {
+        "venice": "https://www.loc.gov/search/?fa=subject:venice&fo=json"
+      }
+    ],
+    "timestamp": "2026-08-19T09:44:14.395Z",
+    "title": "Ioannis Pici Mirandulae Concordiae comitis Disputationum aduersus astrologos liber primus[-duodecimus]",
+    "type": [
+      "text"
+    ],
+    "url": "https://www.loc.gov/item/2016659374/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/ca18000101",
+        "http://www.loc.gov/item/ca18000101/",
+        "https://search.catalog.loc.gov/instances/7f2eb23b-7f32-5aba-aebd-0b732ea4eed2",
+        "http://www.loc.gov/resource/rbc.2018incun00101/",
+        "https://hdl.loc.gov/loc.rbc/Incunables.00101.1"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "ratdolt, erhard",
+        "hippocrates",
+        "otto vollbehr collection (library of congress)",
+        "petrus",
+        "incunabula collection (library of congress)",
+        "de vinne, theodore low",
+        "firmin de beauval",
+        "prince, c. l. (charles leeson)"
+      ],
+      "date": "1485",
+      "dates": [
+        "1485"
+      ],
+      "description": [
+        "\"Attributed to Firmin de Beauval\"--Goff. Imprint from colophon, transposed: place of publication appears at end of statement. Signatures: a-e⁸ f¹⁰ (a1 blank). \"Hyppocratis libellus de medicoru[m] astrologia ... a Petro de Abbano in latinu[m] traductus\": leaves 46 verso-50 recto. A few capital spaces. LC copy has paragraph marks, capital strokes, and a few initials in red and blue. Goff, F.R. Incunabula in American libraries, P-1006 Hain, L. Repertorium bibliographicum, 13393 Copinger, W.A. Supplement to Hain's Repertorium bibliographicum, 13393 Reichling, D. Appendices ad Hainii-Copingeri Repertorium bibliographicum, 13393 Gesamtkatalog der Wiegendrucke, 9982 Catalogue of books printed in the XVth century now in the British Museum, volume 5, page 291 (IA. 20544, IA. 20545) Incunabula Short Title Catalogue, if001913000 QB26.F57 1485 Copy 1 formerly shelved under Incun. 1485 .O65. he04 2017-07-18"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-14T07:48:54.559Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-15",
+        "catalog",
+        "main-catalog-split-15"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/ca18000101/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2018incun00101:0007/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2018incun00101:0007/full/pct:12.5/0/default.jpg#h=405&w=297",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2018incun00101:0007/full/pct:25.0/0/default.jpg#h=810&w=595",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2018incun00101:0007/full/pct:50.0/0/default.jpg#h=1621&w=1190",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2018incun00101:0007/full/pct:100.0/0/default.jpg#h=3243&w=2381"
+      ],
+      "index": 1,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "venice",
+        "italy"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2026-08-07t17:59:19.200000",
+        "http://www.loc.gov/resource/rbctos.2018incun00101",
+        "ca18000101"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "rare book and special collections division",
+        "catalog",
+        "tradition of science",
+        "rare book selections"
+      ],
+      "score": 30.537535,
+      "shelf_id": "QB26 .F57 1485 QB26 .F57 1485 Copy 2",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "early works to 1800",
+        "incunabula",
+        "venice",
+        "italy",
+        "astrology"
+      ],
+      "timestamp": "2026-08-14T10:34:31.803Z",
+      "title": "Opusculu[m] repertorii pronosticon in mutationes aeris tam via astrologica q[uam] metheorologica",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/ca18000101/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/72221678",
+        "http://www.loc.gov/item/72221678/",
+        "https://search.catalog.loc.gov/instances/6114d42a-2192-5ec7-84ad-fe8c65bf28c2",
+        "http://www.loc.gov/resource/rbc.2025batch72221678v02/",
+        "http://www.loc.gov/resource/rbc.2025batch72221678v01/",
+        "https://hdl.loc.gov/loc.rbc/Batchelder.72221678v02",
+        "https://hdl.loc.gov/loc.rbc/Batchelder.72221678v01"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "otto vollbehr collection (library of congress)",
+        "john davis batchelder collection (library of congress)",
+        "filelfo, francesco",
+        "dio",
+        "vitali, bernardino dei",
+        "petronius arbiter",
+        "john boyd thacher collection (library of congress)"
+      ],
+      "date": "1499",
+      "dates": [
+        "1499"
+      ],
+      "description": [
+        "Vollbehr H6185. Thacher no. 464 Imprint from first colophon, leaf F5 verso. Second colophon dated: die xxiii mensis Iulii [23 July 1499]. Signatures: A-E⁴ F⁶ (F6 blank) a-e⁴ (e4 blank). Woodcut initials. Goff, F.R. Incunabula in American libraries, D-208 Hain, L. Repertorium bibliographicum, 6185* Copinger, W.A. Supplement to Hain's Repertorium bibliographicum, 6185* Gesamtkatalog der Wiegendrucke, 8372 Catalogue of books printed in the XVth century now in the British Museum, volume 5, page 549 (IA. 24346) Incunabula short title catalogue, id00208000 John Boyd Thacher Collection (Library of Congress). The collection of John Boyd Thacher in the Library of Congress, 464 LC copy (Batchelder copy) bound in 2 volumes."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-09-16T13:14:44.235Z",
+      "group": [
+        "paprika-rbc",
+        "rbc/scd",
+        "catalog-split-03",
+        "catalog",
+        "rare-book-scan-on-demand-new",
+        "main-catalog-split-03"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/72221678/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2025batch72221678v01:0009/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2025batch72221678v01:0009/full/pct:12.5/0/default.jpg#h=425&w=301",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2025batch72221678v01:0009/full/pct:25.0/0/default.jpg#h=851&w=603",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2025batch72221678v01:0009/full/pct:50.0/0/default.jpg#h=1703&w=1207",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2025batch72221678v01:0009/full/pct:100.0/0/default.jpg#h=3406&w=2415"
+      ],
+      "index": 2,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "venice",
+        "extinct city",
+        "troy",
+        "italy"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "online resource",
+        "2026-08-20t21:28:37",
+        "http://www.loc.gov/resource/rbc0001.2025batch72221678v02",
+        "72221678",
+        "http://www.loc.gov/resource/rbc0001.2025batch72221678v01"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Dion Chrysostomus Prusensis philosophus ad Ilienses Ilii captivitatem non fuisse aperte demonstrat"
+      ],
+      "partof": [
+        "rare book and special collections division",
+        "catalog",
+        "rare book selections",
+        "john davis batchelder collection"
+      ],
+      "score": 28.702606,
+      "shelf_id": "Incun. 1499 .D55 BR65.C45 D39165 1499 Copy 2 BR65.C45 D39165 1499 Copy 3",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "troy (extinct city)",
+        "incunabula",
+        "venice",
+        "italy",
+        "speeches, addresses, etc., greek"
+      ],
+      "timestamp": "2026-09-16T13:28:58.838Z",
+      "title": "Dion Chrysostomus Prusensis philosophus ad Ilienses Ilii captiuitatem non fuisse aperte demonstrat",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/72221678/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/65058958",
+        "http://www.loc.gov/item/65058958/",
+        "https://search.catalog.loc.gov/instances/f3ff53ef-73d9-5885-a0ed-a297bedf9fc0",
+        "http://www.loc.gov/resource/rbc.2021rosen0215/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.0215"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "otto vollbehr collection (library of congress)",
+        "burra, james salkeld",
+        "suetonius",
+        "jenson, nicolas",
+        "lessing j. rosenwald collection (library of congress)"
+      ],
+      "date": "1471",
+      "dates": [
+        "1471"
+      ],
+      "description": [
+        "LC copy: decorated initial; historiated border in gray, salmon, and purple. Dark blue morocco binding, red velvet end-papers, the one in front inlaid with 12 cameos of the 12 Caesars and 12 small mosaics depicting Roman and Egyptian ruins. Library of Congress. Lessing J. Rosenwald collection, 215 Goff, F.R. Incunabula in American libraries, S-817 Hain, L. Repertorium bibliographicum, 15117 Catalogue of books printed in the XVth century now in the British Museum, V, p. 170 (IB.19624a) Also available in digital form on the Library of Congress Web site. Vollbehr H15117"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:12:52.169Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-14",
+        "catalog",
+        "main-catalog-split-14"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/65058958/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0215:0008/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0215:0008/full/pct:6.25/0/default.jpg#h=303&w=204",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0215:0008/full/pct:12.5/0/default.jpg#h=607&w=409",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0215:0008/full/pct:25.0/0/default.jpg#h=1214&w=819",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0215:0008/full/pct:50.0/0/default.jpg#h=2428&w=1639",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0215:0008/full/pct:100.0/0/default.jpg#h=4857&w=3278"
+      ],
+      "index": 3,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "venice",
+        "italy",
+        "rome"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "65058958",
+        "2026-08-24t13:45:53.800000",
+        "http://www.loc.gov/resource/rbc0001.2021rosen0215"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "rare book and special collections division",
+        "lessing j. rosenwald collection",
+        "catalog",
+        "rare book selections"
+      ],
+      "score": 25.461267,
+      "shelf_id": "Incun. 1471 .S9 Incun. 1471 .S9 Copy 2",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "flavians, 69-96",
+        "biographies",
+        "early works to 1800",
+        "rome",
+        "incunabula",
+        "julio-claudians, 30 b.c.-68 a.d",
+        "venice",
+        "biography",
+        "italy",
+        "history",
+        "emperors"
+      ],
+      "timestamp": "2026-08-26T15:47:12.769Z",
+      "title": "Vitae XII Caesarum",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/65058958/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/49043926",
+        "http://www.loc.gov/item/49043926/",
+        "https://search.catalog.loc.gov/instances/b97071cf-015e-55ab-9195-c2f84280242c",
+        "http://www.loc.gov/resource/rbc.2018rosen0303/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.0303.1"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "mondino dei luzzi",
+        "otto vollbehr collection (library of congress)",
+        "gregori, giovanni de",
+        "gregori, gregorio de",
+        "tossignano, pietro da",
+        "lessing j. rosenwald collection (library of congress)",
+        "ketham, joannes de"
+      ],
+      "date": "1495",
+      "dates": [
+        "1495"
+      ],
+      "description": [
+        "Leaf [Ia] (t.p.): Fasciculus medicine in quo continentur: videlicet ... With Gazio, Antonio. De conservatione sanitatis. Venice, 20 june 1491 (Rosenwald 263). Bound together subsequent to publication. Library of Congress. Lessing J. Rosenwald collection, 303 Goff, F.R. Incunabula in American libraries, K-14 Copinger, W.A. Supplement to Hain's Repertorium bibliographicum, 9775 Catalogue of books printed in the XVth century now in the British Museum, V, p. 347 (IB.21101) IGI 5297 Also available in digital form on the Library of Congress Web site. Vollbehr H9775"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-14T07:54:46.536Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-05",
+        "catalog",
+        "main-catalog-split-05"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/49043926/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2018rosen0303:0004/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2018rosen0303:0004/full/pct:6.25/0/default.jpg#h=329&w=227",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2018rosen0303:0004/full/pct:12.5/0/default.jpg#h=658&w=455",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2018rosen0303:0004/full/pct:25.0/0/default.jpg#h=1316&w=910",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2018rosen0303:0004/full/pct:50.0/0/default.jpg#h=2633&w=1820",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2018rosen0303:0004/full/pct:100.0/0/default.jpg#h=5267&w=3640"
+      ],
+      "index": 4,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "venice",
+        "italy"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2026-08-07t17:59:18.900000",
+        "49043926",
+        "http://www.loc.gov/resource/rbctos.2018rosen0303"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "lessing j. rosenwald collection",
+        "tradition of science",
+        "catalog",
+        "rare book and special collections division",
+        "rare book selections"
+      ],
+      "score": 25.461267,
+      "shelf_id": "Incun. 1491 .G23 Incun. 1495 .K4",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "charts, diagrams, etc",
+        "early works to 1800",
+        "medicine",
+        "incunabula",
+        "manuscript waste (binding)",
+        "venice",
+        "italy",
+        "dlc",
+        "human anatomy"
+      ],
+      "timestamp": "2026-08-14T10:36:37.505Z",
+      "title": "Fasciculus medicine",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/49043926/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/92114372",
+        "http://www.loc.gov/item/92114372/",
+        "https://search.catalog.loc.gov/instances/32a62326-1686-53b4-9f0c-8c679d0e32ce",
+        "http://www.loc.gov/resource/rbc.2025batch92114372/",
+        "https://hdl.loc.gov/loc.rbc/Batchelder.92114372"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "otto vollbehr collection (library of congress)",
+        "john davis batchelder collection (library of congress)",
+        "jacobus philippus",
+        "incunabula collection (library of congress)",
+        "benalius, bernardinus",
+        "john boyd thacher collection (library of congress)"
+      ],
+      "date": "1486",
+      "dates": [
+        "1486"
+      ],
+      "description": [
+        "Title from caption, leaf a1 (numbered \"3\" by the printer). The recto of 1st leaf blank; index and preface on intervening pages. Imprint from colophon. The 1st 12 leaves are unnumbered; the remaining leaves are numbered 3, 42, 33-106, 119 [i.e. 109]-290, 292-295 in earlier copies; in later copies the leaf previously numbered 42 is numbered 32, suggesting that the leaf numbered 3 was intended to be numbered 31. Other press corrections and type resetting are evident in the last few leaves of some copies. Signatures: a⁸ b⁴ c-l⁸ m⁶ n-p⁸ A-V⁸. LC copy is one of the earlier copies. The index, which as printed refers only to book number, has been elaborated in ms. to refer to leaf number; additional indexing in ms. on the blank side of 1st leaf. LC copy: Gift of John Davis Batchelder, 1936. Goff, F.R. Incunabula in American libraries, J-210 Hain, L. Repertorium bibliographicum, 2807 Catalogue of books printed in the XVth century now in the British Museum, volume 5, page 371 (IB. 22312) Incunabula short title catalogue, ij00210000 John Boyd Thacher Collection (Library of Congress). The collection of John Boyd Thacher now in the Library of Congress, 361"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-13T14:41:23.886Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-13",
+        "catalog",
+        "main-catalog-split-13"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/92114372/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2025batch92114372:0030/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2025batch92114372:0030/full/pct:6.25/0/default.jpg#h=313&w=239",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2025batch92114372:0030/full/pct:12.5/0/default.jpg#h=626&w=478",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2025batch92114372:0030/full/pct:25.0/0/default.jpg#h=1253&w=956",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2025batch92114372:0030/full/pct:50.0/0/default.jpg#h=2506&w=1912",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2025batch92114372:0030/full/pct:100.0/0/default.jpg#h=5013&w=3825"
+      ],
+      "index": 5,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "venice",
+        "italy"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2025batch92114372",
+        "2026-08-07t17:51:43.800000",
+        "92114372"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "In omnimoda historia nouissime congesta, Supplementum cronicarum appellata",
+        "Supplementum cronicarum"
+      ],
+      "partof": [
+        "rare book and special collections division",
+        "catalog",
+        "rare book selections",
+        "john davis batchelder collection"
+      ],
+      "score": 25.461267,
+      "shelf_id": "Incun. 1486 .J33 D17 .J335 1486 Copy 2 D17 .J335 1486 Copy 3",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "early works to 1800",
+        "incunabula",
+        "world history",
+        "venice",
+        "italy"
+      ],
+      "timestamp": "2026-08-13T15:13:11.873Z",
+      "title": "Fratris Iacobi Philippi Bergomensis, Ordinis Fratru[m] Eremitarum Diui Augustini, In omnimoda historia nouissime congesta, Supplementum cronicaru[m] appellata",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/92114372/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2014659217",
+        "http://www.loc.gov/item/2014659217/",
+        "https://search.catalog.loc.gov/instances/f9cca60a-2723-5777-be11-9d56fd60cdb6",
+        "http://www.loc.gov/resource/rbc.2018incun59217/",
+        "https://hdl.loc.gov/loc.rbc/Incunables.59217.1"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "otto vollbehr collection (library of congress)",
+        "nicolaus"
+      ],
+      "date": "1471",
+      "dates": [
+        "1471"
+      ],
+      "description": [
+        "Title from incipit at head of [1]2. Imprint from colophon. Signatures: [1-8]⁸ [9]⁶ ([1]1 and [9]6 blank). Capital spaces. Includes: Tractatulus 'Quid pro quo' ([6]6 recto-[7]3 verso) and Synonima ([7]4 recto-[9]5 verso). LC copy imperfect: wanting leaves [1]1 (blank), [1]8, and all after [6]5. Pen-drawn opening initial in blue and red, appears to be water damaged. Initials in red. Goff, F.R. Incunabula in American libraries, N-160 Hain, L. Repertorium bibliographicum, 11764 Reichling, D. Appendices ad Hainii-Copingeri Repertorium bibliographicum, 11764 Gesamtkatalog der Wiegendrucke, M26762 Catalogue of books printed in the XVth century now in the British Museum, volume 5, p. 170 (IA. 19636) Incunabula Short Title Catalogue, in00160000"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-19T09:09:55.125Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-05",
+        "catalog",
+        "main-catalog-split-05"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2014659217/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2018incun59217:0005/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2018incun59217:0005/full/pct:12.5/0/default.jpg#h=457&w=354",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2018incun59217:0005/full/pct:25.0/0/default.jpg#h=914&w=709",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2018incun59217:0005/full/pct:50.0/0/default.jpg#h=1829&w=1419",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2018incun59217:0005/full/pct:100.0/0/default.jpg#h=3658&w=2838"
+      ],
+      "index": 6,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "venice",
+        "italy"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2026-08-17t15:04:24.300000",
+        "2014659217",
+        "777134900",
+        "http://www.loc.gov/resource/rbc0001.2018incun59217"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Incipit Antidotarivm Nicolai"
+      ],
+      "partof": [
+        "rare book and special collections division",
+        "catalog",
+        "rare book selections"
+      ],
+      "score": 25.461267,
+      "shelf_id": "RS164 .N54 1471",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "herbs",
+        "early works to 1800",
+        "medicinal plants",
+        "incunabula",
+        "materia medica, vegetable",
+        "therapuetic use",
+        "venice",
+        "italy",
+        "botany, medical"
+      ],
+      "timestamp": "2026-08-19T09:37:19.856Z",
+      "title": "Incipit Antidotarium Nicolai",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2014659217/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "paprika-rbc",
+      "catalog-split-11",
+      "catalog",
+      "main-catalog-split-11",
+      "catalog-split-15",
+      "main-catalog-split-15",
+      "rbc/scd",
+      "catalog-split-03",
+      "rare-book-scan-on-demand-new",
+      "main-catalog-split-03",
+      "catalog-split-14",
+      "main-catalog-split-14",
+      "catalog-split-05",
+      "main-catalog-split-05",
+      "catalog-split-13",
+      "main-catalog-split-13",
+      "paprika-law",
+      "catalog-split-00",
+      "main-catalog-split-00",
+      "gmd.mar",
+      "general-maps",
+      "wdlpartner",
+      "world-digital-library-partners",
+      "main-catalog",
+      "catalog-split-06",
+      "main-catalog-split-06",
+      "cosmos/catalog",
+      "cph",
+      "cosmos-with-carl-sagan-catalog",
+      "miscellaneous-items-high-demand"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "rbc.2019incun59374",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 7.94308066368103,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/rbc.2019incun59374/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/rbc.2019incun59374/?fo=json",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": null,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1796498478.527424,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": "5168",
+      "info": "https://tile.loc.gov/image-services/iiif/public:rbc:2019incun59374:0001/info.json",
+      "levels": "6",
+      "mimetype": "image/jp2",
+      "other_name": "0001.jp2",
+      "segment_title": "",
+      "size": 2833637,
+      "url": "https://tile.loc.gov/storage-services/public/rbc/2019incun59374/0001.jp2",
+      "width": "3658"
+    },
+    {
+      "height": 5168,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2019incun59374:0001/full/pct:100.0/0/default.jpg",
+      "width": 3658
+    },
+    {
+      "height": 2584,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2019incun59374:0001/full/pct:50.0/0/default.jpg",
+      "width": 1829
+    },
+    {
+      "height": 1292,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2019incun59374:0001/full/pct:25.0/0/default.jpg",
+      "width": 914
+    },
+    {
+      "height": 646,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2019incun59374:0001/full/pct:12.5/0/default.jpg",
+      "width": 457
+    },
+    {
+      "height": 323,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2019incun59374:0001/full/pct:6.25/0/default.jpg",
+      "width": 228
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "first": null,
+    "from": 1,
+    "last": "https://www.loc.gov/resource/rbc.2019incun59374/?fo=json&sp=4",
+    "next": "https://www.loc.gov/resource/rbc.2019incun59374/?fo=json&sp=2",
+    "of": 248,
+    "page_list": [
+      {
+        "number": 1,
+        "url": null
+      },
+      {
+        "number": 2,
+        "url": "https://www.loc.gov/resource/rbc.2019incun59374/?fo=json&sp=2"
+      },
+      {
+        "number": 3,
+        "url": "https://www.loc.gov/resource/rbc.2019incun59374/?fo=json&sp=3"
+      },
+      {
+        "number": "...",
+        "url": "https://www.loc.gov/resource/rbc.2019incun59374/?fo=json&sp=4"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": null,
+    "results": "1 - 1",
+    "to": 1,
+    "total": 248
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/94175600",
+        "http://www.loc.gov/item/94175600/",
+        "https://search.catalog.loc.gov/instances/5100cecb-137b-5161-8937-78ab97720647",
+        "http://www.loc.gov/resource/law.94175600/",
+        "https://hdl.loc.gov/loc.law/llmedmss.94175600"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "negropont (venetian colony)",
+        "venice (republic, to 1797)"
+      ],
+      "date": "1453",
+      "dates": [
+        "1453"
+      ],
+      "description": [
+        "Ms. In Venetian dialect of Italian; authorization by Venetian Republic in Latin. Title from caption on prelim. leaf 1b. The primary text begins (leaf 1a): Questo si he lo libro dele vxance delo Imperio de Romania ... Spine title: Uxanze de lo Imperio dè Romania. The text on leaves 1a-46a is a version, with a prologue and 219 chapters, of a code known as Liber (legum et) consuetudinum Imperii Romanie, or Assizes of Romania, which preexisted by a century or more the issuance in 1453 by Venetian authorities (Doge Foscari and the Consiglio dei rogati) of the present version, expressly edited for use in the Venetian colony of Negropont. In the present codex, the ducal letter envelopes (precedes and concludes) the ancient code together with 37 \"Capitolli azonti.\" Purchased in 1947 from H.P. Kraus (order no. LL 5452F18; for a time referred to as no. L5 in LC Law Library). The ducal letter, the Capitolli azonti, 6 other chapters of uncertain status, and a list of captions at end are written in a mercantile hand strikingly different from the humanistic script, captioned in red, in which the old code is copied. Colophon on 46r identifying the primary scribe as Fel(l)ix was probably copied from a 13th-cent. exemplar. Cataloged as manuscript. vj04 23jun94"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-05-14T11:22:59.087Z",
+      "group": [
+        "paprika-law",
+        "catalog-split-00",
+        "catalog",
+        "main-catalog-split-00"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/94175600/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:law:94175600:0012/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:law:94175600:0012/full/pct:6.25/0/default.jpg#h=364&w=267",
+        "https://tile.loc.gov/image-services/iiif/public:law:94175600:0012/full/pct:12.5/0/default.jpg#h=729&w=534",
+        "https://tile.loc.gov/image-services/iiif/public:law:94175600:0012/full/pct:25.0/0/default.jpg#h=1459&w=1069",
+        "https://tile.loc.gov/image-services/iiif/public:law:94175600:0012/full/pct:50.0/0/default.jpg#h=2918&w=2139",
+        "https://tile.loc.gov/image-services/iiif/public:law:94175600:0012/full/pct:100.0/0/default.jpg#h=5836&w=4278"
+      ],
+      "index": 1,
+      "language": [
+        "latin",
+        "italian"
+      ],
+      "location": [
+        "venice",
+        "venetian colony",
+        "italy",
+        "negropont"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/llmedmss.94175600",
+        "2026-04-30t14:55:20.500000",
+        "30914922",
+        "94175600"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "law library medieval and renaissance manuscript books to 1600",
+        "law library of congress",
+        "catalog"
+      ],
+      "score": 23.659712,
+      "shelf_id": "KKH8501.A17 N44 1453",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "negropont (venetian colony)",
+        "venice (italy)",
+        "venice",
+        "colonies",
+        "law",
+        "italy",
+        "sources",
+        "history",
+        "manuscripts, italian"
+      ],
+      "timestamp": "2026-05-14T11:26:25.053Z",
+      "title": "Liber legu[m] et co[n]suetudinu[m] Imperij Romanie, app[ro]batar[um] in [Con]sillio [sic] Rogator[um] vigore part[is] capte in dicto Consilio q[ue] est anotata in principio huius librj",
+      "type": [
+        "manuscript"
+      ],
+      "url": "https://www.loc.gov/item/94175600/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2012586601",
+        "http://www.loc.gov/item/2012586601/",
+        "https://search.catalog.loc.gov/instances/ee341900-8114-5524-9567-8f0dc34418ee",
+        "https://hdl.loc.gov/loc.gmd/g6714v.ct003568",
+        "http://www.loc.gov/resource/g6714v.ct003568/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "bellin, jacques nicolas"
+      ],
+      "date": "1764",
+      "dates": [
+        "1764"
+      ],
+      "description": [
+        "Appears in Bellin's Petit atlas maritime. Includes index. \"Pl. 7, tome IV. No. 109*.\" LC copy stamped on: 626888 N 41. Available also through the Library of Congress Web site as a raster image."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:39:33.557Z",
+      "group": [
+        "gmd.mar",
+        "catalog-split-15",
+        "catalog",
+        "general-maps",
+        "main-catalog-split-15"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2012586601/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd6/g6714/g6714v/ct003568.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd6/g6714/g6714v/ct003568.gif#h=150&w=215",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd6:g6714:g6714v:ct003568/full/pct:12.5/0/default.jpg#h=616&w=883",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd6:g6714:g6714v:ct003568/full/pct:25/0/default.jpg#h=1232&w=1767"
+      ],
+      "index": 2,
+      "language": [
+        "french"
+      ],
+      "location": [
+        "venice",
+        "italy"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "sheet",
+        "2012-02-10t09:59:39",
+        "2012586601",
+        "2025-06-07t04:53:18"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "geography and map division",
+        "catalog",
+        "cities and towns"
+      ],
+      "score": 20.421677,
+      "shelf_id": "G6714.V4 1764 .B4",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "early works to 1800",
+        "venice (italy)",
+        "venice",
+        "italy",
+        "maps",
+        "early maps"
+      ],
+      "timestamp": "2026-04-29T16:04:18.784Z",
+      "title": "Plan de la ville de Venise : reduit sur un plan en 20. feuilles publié à Venise",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/2012586601/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/resource/wdl.18176/",
+        "http://www.loc.gov/item/2021668712/",
+        "http://lccn.loc.gov/2021668712",
+        "https://hdl.loc.gov/loc.wdl/wdl.18176",
+        "http://www.loc.gov/resource/gdcwdl.wdl_18176/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "agnese, battista"
+      ],
+      "date": "1541-01-01",
+      "dates": [
+        "1541"
+      ],
+      "description": [
+        "Battista Agnese (1514-64) was a masterful geographer and mapmaker. Born in Genoa, he worked in Venice from 1536 to 1564 and became one of the most important figures in Renaissance cartography. Researchers differ on the total number of manuscript atlases created by Agnese; he produced at least 39 portolan, or maritime, atlases, ten of them signed and dated. All are distinguished by their neat calligraphy and are esteemed for their high quality and beauty. None was intended for use on board ship; they served as ceremonial gifts and as adornments to the libraries of the well-to-do. This atlas contains 20 pages of maps. A heraldic bookplate of the court library in Munich appears at the front of the book, followed by declination tables and the zodiac. On the oval world map, the continents appear in green, with somewhat speculative outlines of North and South America. Cherubs, or wind heads, representing the classical twelve-point winds from which modern compass directions evolved surround the map. Other maps show the Pacific, Atlantic, and Indian Oceans, and the Baltic, Mediterranean, and Black Seas. Characteristic of all Agnese atlases are the routes of travels recorded on the map of the world. The Munich copy presented here shows, in blue, Magellan's voyage from Lisbon, through the straits named after him, to the Moluccas, and the return voyage of the one surviving ship around the Cape of Good Hope (1519--22). A second line--faintly discernible, originally inscribed in silver--traces Pizarro's voyage of 1521, which started from Cadiz, Spain, and crossed the Isthmus of Panama to reach the west coast of South America, thus inaugurating the Spanish conquest of Peru."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-07-24T06:05:55.354Z",
+      "group": [
+        "wdlpartner",
+        "catalog-split-03",
+        "catalog",
+        "world-digital-library-partners",
+        "main-catalog-split-03",
+        "main-catalog"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2021668712/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:18:17:6:wdl_18176:bsb00003259_00009/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:18:17:6:wdl_18176:bsb00003259_00009/full/pct:6.25/0/default.jpg#h=228&w=325",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:18:17:6:wdl_18176:bsb00003259_00009/full/pct:12.5/0/default.jpg#h=457&w=651",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:18:17:6:wdl_18176:bsb00003259_00009/full/pct:25/0/default.jpg#h=915&w=1303",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:18:17:6:wdl_18176:bsb00003259_00009/full/pct:50/0/default.jpg#h=1830&w=2607",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:18:17:6:wdl_18176:bsb00003259_00009/full/pct:100/0/default.jpg#h=3660&w=5215"
+      ],
+      "index": 3,
+      "language": [
+        "latin",
+        "spanish"
+      ],
+      "location": [
+        "venice",
+        "veneto",
+        "italy"
+      ],
+      "mime_type": [
+        "application/zip",
+        "application/pdf",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2021668712",
+        "2021-07-14t08:39:57"
+      ],
+      "online_format": [
+        "compressed data",
+        "pdf",
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "bavarian state library",
+        "world digital library - partner items",
+        "world digital library",
+        "catalog"
+      ],
+      "score": 17.372993,
+      "shelf_id": "http://lccn.loc.gov/2021668712",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "world maps",
+        "mappae mundi",
+        "discoveries in geography",
+        "portolan charts",
+        "coastlines",
+        "venice",
+        "magalhães, fernão de, 1521",
+        "italy",
+        "nautical charts",
+        "veneto",
+        "1519 to 1541",
+        "pizarro, francisco"
+      ],
+      "timestamp": "2022-09-11T21:44:50.769Z",
+      "title": "Nautical Atlas of Battista Agnese.",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/2021668712/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/resource/gdcwdl.wdl_14399/",
+        "http://lccn.loc.gov/2021670741",
+        "https://hdl.loc.gov/loc.wdl/wdl.14399",
+        "http://www.loc.gov/item/2021670741/",
+        "http://www.loc.gov/resource/wdl.14399/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "amman, jost"
+      ],
+      "date": "1550-01-01",
+      "dates": [
+        "1550"
+      ],
+      "description": [
+        "This view of the procession of the doge in Saint Mark's Square in Venice is from the collection of cityscapes and broadsheets that once belonged to the Swedish statesman Count Magnus Gabriel De la Gardie (1622-86). The procession of the doge through the square to the Bucentaur, the state galley, was observed annually on Ascension Day up to 1798 to consecrate the symbolic betrothal of the city with the sea. The print is by Jost Amman (circa 1539-91), a noted Swiss engraver and prolific book illustrator. The Magnus Gabriel De la Gardie Collection consists of 187 engravings from the late 1500s and early 1600s. The prints originally were bound, ordered, and assigned a number. The early provenance of the collection is uncertain. After perusing the correspondence of King Gustav II Adolph and the Dutch philologist and diplomat Johannes Rutgersius, the former national librarian of Sweden E.W. Dahlgren conjectured that the pictures were ordered by the king and purchased by Rutgersius. The collection later was incorporated into the library of Magnus Gabriel De la Gardie, then deposited in the Archive of Antiquities at the end of the 17th century, only to be transferred to the Royal Library in 1780. An exhaustive catalog of the collection was published by Isak Collijn in 1915, Magnus Gabriel de la Gardie's samling af äldre stadsvyer och historiska planscher i Kungl. Biblioteket. Dahlgren provides an account of the early provenance of the collection in his article, \"Miscellanea\" in Nordisk tidskrift för bok- och biblioteksväsen (1920)."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-07-24T06:24:27.338Z",
+      "group": [
+        "wdlpartner",
+        "catalog-split-14",
+        "catalog",
+        "world-digital-library-partners",
+        "main-catalog-split-14",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2021670741/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:39:9:wdl_14399:delag_e49_Venice/full/pct:1.5625/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:39:9:wdl_14399:delag_e49_Venice/full/pct:1.5625/0/default.jpg#h=172&w=360",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:39:9:wdl_14399:delag_e49_Venice/full/pct:3.125/0/default.jpg#h=344&w=720",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:39:9:wdl_14399:delag_e49_Venice/full/pct:6.25/0/default.jpg#h=689&w=1440",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:39:9:wdl_14399:delag_e49_Venice/full/pct:12.5/0/default.jpg#h=1378&w=2881",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:39:9:wdl_14399:delag_e49_Venice/full/pct:25/0/default.jpg#h=2757&w=5763",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:39:9:wdl_14399:delag_e49_Venice/full/pct:50/0/default.jpg#h=5514&w=11526",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:39:9:wdl_14399:delag_e49_Venice/full/pct:100/0/default.jpg#h=11029&w=23053"
+      ],
+      "index": 4,
+      "language": [
+        "german"
+      ],
+      "location": [
+        "venice",
+        "veneto",
+        "italy"
+      ],
+      "mime_type": [
+        "application/zip",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2021670741",
+        "2021-07-16t09:19:32"
+      ],
+      "online_format": [
+        "compressed data",
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "other_title": [
+        "Unkonfft vnnd herkommen der weitberumbten herrlichen statt Venedig"
+      ],
+      "partof": [
+        "national library of sweden",
+        "world digital library - partner items",
+        "world digital library",
+        "catalog"
+      ],
+      "score": 17.372993,
+      "shelf_id": "http://lccn.loc.gov/2021670741",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "bell towers",
+        "piazza san marco (venice, italy)",
+        "government officials",
+        "basilica di san marco (venice, italy)",
+        "architecture, gothic",
+        "cityscapes",
+        "canals",
+        "crowds",
+        "plazas",
+        "cities and towns",
+        "italy",
+        "1550 to 1591",
+        "street scenes",
+        "architecture, byzantine",
+        "architecture, renaissance",
+        "campanile di san marco (venice, italy)",
+        "parades and processions",
+        "venice",
+        "manners and customs",
+        "canal boats",
+        "veneto"
+      ],
+      "timestamp": "2022-09-11T21:48:53.482Z",
+      "title": "The Doge's Procession Crossing Saint Mark's Square, Venice.",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2021670741/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2006629148",
+        "http://www.loc.gov/item/2006629148/",
+        "https://search.catalog.loc.gov/instances/0cebe3da-96dd-5900-b40c-93cf51f40d49",
+        "https://hdl.loc.gov/loc.gmd/g6714v.ct001653",
+        "http://www.loc.gov/resource/g6714v.ct001653/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "ughi, lodovico",
+        "baroni, giuseppe"
+      ],
+      "date": "1729",
+      "dates": [
+        "1729"
+      ],
+      "description": [
+        "\"Lodovico Ughi's 1729 map of Venice is regarded as a landmark in the cartographic history of the city. For centuries, Venetian mapmakers had been copying older maps without significantly altering the appearance of the city. Ughi's map was the first to be based on accurate field surveys and real measurements. Little is known about Ughi, the cartographer. The publisher of the map, Giuseppe Baroni, was one of six Venetian printmakers and merchants who formed, in 1718, a guild of engravers that attempted to regulate the quality of copper engravings and control their production. Even though Venice was in decline by the early 18th century, the map was intended as an advertisement of its maritime wealth and power. The compass rose at the upper left shows the different wind directions and their names. The illustration in the upper right depicts an allegorical Venice sailing the sea, pulled by dolphins and other sea animals, along with the lion of Saint Mark, the patron saint of the city. The shield at the left recalls the war waged in the late 17th century by Doge Francesco Morosini against the Turks for control of Crete. The dedication at the lower right is to Aleve Mocenigo, the doge, or ruler, of the city at the time the map was made.\" World Digital Library."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:40:09.007Z",
+      "group": [
+        "gmd.mar",
+        "catalog-split-06",
+        "catalog",
+        "general-maps",
+        "main-catalog-split-06"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2006629148/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd6/g6714/g6714v/ct001653.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd6/g6714/g6714v/ct001653.gif#h=150&w=203",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd6:g6714:g6714v:ct001653/full/pct:12.5/0/default.jpg#h=1992&w=2691",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd6:g6714:g6714v:ct001653/full/pct:25/0/default.jpg#h=3985&w=5383"
+      ],
+      "index": 5,
+      "language": [
+        "italian"
+      ],
+      "location": [
+        "venice",
+        "italy"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2025-06-07t01:23:56",
+        "sheet",
+        "2006629148",
+        "2022-07-14t11:03:27"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "geography and map division",
+        "world digital library",
+        "catalog",
+        "cities and towns"
+      ],
+      "score": 17.372993,
+      "shelf_id": "G6714.V4 1729 .U4",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "venice",
+        "venice (italy)",
+        "maps",
+        "italy"
+      ],
+      "timestamp": "2026-04-29T15:51:44.090Z",
+      "title": "[Iconografica rappresentatione della inclita città di Venezia consacrata al reggio serenissimo dominio veneto]",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/2006629148/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/92518364/",
+        "http://www.loc.gov/resource/cph.3b41476/",
+        "https://hdl.loc.gov/loc.pnp/cph.3b41476",
+        "http://lccn.loc.gov/92518364",
+        "https://www.loc.gov/pictures/item/92518364/",
+        "http://www.loc.gov/pictures/item/92518364/",
+        "https://www.loc.gov/pictures/collection/cph/item/92518364/",
+        "http://www.loc.gov/pictures/collection/cph/item/92518364/"
+      ],
+      "campaigns": [],
+      "date": "1495",
+      "dates": [
+        "1495"
+      ],
+      "description": [
+        "Illus. and text in: De caelo / Aristoteles. Venice : B. Locatellus for O. Scotus, 1495. Published in: The tradition of science / Leonard C. Bruno. Washington, D.C. : Library of Congress, 1987, p. 255."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-04-24T19:53:01.698Z",
+      "group": [
+        "cosmos/catalog",
+        "cph",
+        "catalog-split-06",
+        "catalog",
+        "cosmos-with-carl-sagan-catalog",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-06",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/92518364/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b41000/3b41400/3b41476_150px.jpg#h=150&w=92",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b41000/3b41400/3b41476t.gif#h=150&w=93",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b41000/3b41400/3b41476r.jpg#h=640&w=395"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "venice",
+        "italy"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/92518364",
+        "2011-01-21t12:04:30",
+        "http://www.loc.gov/item/11608596",
+        "92518364"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "finding our place in the cosmos: from galileo to sagan and beyond",
+        "miscellaneous items in high demand"
+      ],
+      "score": 17.372993,
+      "shelf_id": "Illus. in Incun. 1495.A73",
+      "site": [
+        "catalog",
+        "pictures"
+      ],
+      "subject": [
+        "celestial bodies",
+        "prints",
+        "book illustrations",
+        "venice",
+        "italy",
+        "astronomy"
+      ],
+      "timestamp": "2023-04-24T19:55:45.248Z",
+      "title": "[Earth-centered universe, with orbits of moon, Mercury, Venus, Mars, Jupiter, Saturn, and the firmament in concentric circles]",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/92518364/"
+    }
+  ],
+  "resource": {
+    "former_urls": [
+      "https://www.loc.gov/resource/rbc0001.2019incun59374"
+    ],
+    "iiif_manifest_url": "https://www.loc.gov/resource/rbc.2019incun59374/manifest.json",
+    "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2019incun59374:0001/full/pct:6.25/0/default.jpg",
+    "paprika": {
+      "path": "/sets/rbc/2019incun59374",
+      "schema_version": "v1",
+      "type": "image",
+      "version": 2
+    },
+    "pdf": "https://tile.loc.gov/storage-services/public/rbc/2019incun59374/2019incun59374.pdf",
+    "representative_index": 0,
+    "segment_count": 248,
+    "url": "https://www.loc.gov/resource/rbc.2019incun59374/"
+  },
+  "resources": [
+    {
+      "former_urls": [
+        "https://www.loc.gov/resource/rbc0001.2019incun59374"
+      ],
+      "iiif_manifest_url": "https://www.loc.gov/resource/rbc.2019incun59374/manifest.json",
+      "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2019incun59374:0001/full/pct:6.25/0/default.jpg",
+      "paprika": {
+        "path": "/sets/rbc/2019incun59374",
+        "schema_version": "v1",
+        "type": "image",
+        "version": 2
+      },
+      "pdf": "https://tile.loc.gov/storage-services/public/rbc/2019incun59374/2019incun59374.pdf",
+      "representative_index": 0,
+      "segment_count": 248,
+      "url": "https://www.loc.gov/resource/rbc.2019incun59374/"
+    }
+  ],
+  "segments": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/resource/rbc.2019incun59374/?sp=1"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "vitali, bernardino dei",
+        "otto vollbehr collection (library of congress)",
+        "pico della mirandola, giovanni"
+      ],
+      "date": "1498",
+      "dates": [
+        "1498"
+      ],
+      "description": [
+        ""
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-19T08:48:48.031Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-11",
+        "catalog",
+        "main-catalog-split-11"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/resource/rbc.2019incun59374/?sp=1",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2019incun59374:0001/full/pct:6.25/0/default.jpg#h=323&w=228",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2019incun59374:0001/full/pct:12.5/0/default.jpg#h=646&w=457",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2019incun59374:0001/full/pct:25.0/0/default.jpg#h=1292&w=914",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2019incun59374:0001/full/pct:50.0/0/default.jpg#h=2584&w=1829",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2019incun59374:0001/full/pct:100.0/0/default.jpg#h=5168&w=3658"
+      ],
+      "index": 1,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "venice",
+        "italy"
+      ],
+      "location_city": [
+        "venice"
+      ],
+      "location_country": [
+        "italy"
+      ],
+      "mime_type": [
+        "image/jp2",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg"
+      ],
+      "number": [
+        "2026-08-17t15:04:23.700000",
+        "0000000001",
+        "2016659374"
+      ],
+      "number_lccn": [
+        "2016659374"
+      ],
+      "number_page": [
+        "0000000001"
+      ],
+      "number_source_modified": [
+        "2026-08-17t15:04:23.700000"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Final page (leaf u6 verso) reads: Disputationes Ioannis Pici Mirandulae litterarum principis aduersus astrologia[m] diuinatrice[m] quibus penitus subneruata corruit",
+        "Adversus astrologos",
+        "Disputationum adversus astrologos"
+      ],
+      "partof": [
+        "rare book and special collections division",
+        "catalog",
+        "rare book selections"
+      ],
+      "resources": [
+        {
+          "files": 1,
+          "url": "https://www.loc.gov/resource/rbc.2019incun59374/?sp=1"
+        }
+      ],
+      "segmentof": [
+        "http://www.loc.gov/resource/rbc.2019incun59374/"
+      ],
+      "shelf_id": "001",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "early works to 1800",
+        "incunabula",
+        "venice",
+        "italy",
+        "astrology"
+      ],
+      "timestamp": "2026-08-19T09:44:08.644Z",
+      "title": "Image 1 of Ioannis Pici Mirandulae Concordiae comitis Disputationum aduersus astrologos liber primus[-duodecimus] ",
+      "type": [
+        "segment"
+      ],
+      "url": "https://www.loc.gov/resource/rbc.2019incun59374/?sp=1"
+    }
+  ],
+  "timestamp": 1796498486470,
+  "type": "zoom",
+  "viewer_pagination": {
+    "current": 1,
+    "first": null,
+    "from": 1,
+    "last": "https://www.loc.gov/resource/rbc.2019incun59374/?fo=json&sp=4",
+    "next": "https://www.loc.gov/resource/rbc.2019incun59374/?fo=json&sp=2",
+    "of": 248,
+    "page_list": [
+      {
+        "number": 1,
+        "url": null
+      },
+      {
+        "number": 2,
+        "url": "https://www.loc.gov/resource/rbc.2019incun59374/?fo=json&sp=2"
+      },
+      {
+        "number": 3,
+        "url": "https://www.loc.gov/resource/rbc.2019incun59374/?fo=json&sp=3"
+      },
+      {
+        "number": "...",
+        "url": "https://www.loc.gov/resource/rbc.2019incun59374/?fo=json&sp=4"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": null,
+    "results": "1 - 1",
+    "to": 1,
+    "total": 248
+  },
+  "views": {
+    "brief": "https://www.loc.gov/resource/rbc.2019incun59374/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/rbc.2019incun59374/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/rbc.2019incun59374/?fo=json&st=gallery",
+    "grid": "https://www.loc.gov/resource/rbc.2019incun59374/?fo=json&st=grid",
+    "image": "https://www.loc.gov/resource/rbc.2019incun59374/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/rbc.2019incun59374/?fo=json&st=list",
+    "pdf": "https://www.loc.gov/resource/rbc.2019incun59374/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/rbc.2019incun59374/?fo=json",
+    "slideshow": "https://www.loc.gov/resource/rbc.2019incun59374/?fo=json&st=slideshow",
+    "text": "https://www.loc.gov/resource/rbc.2019incun59374/?fo=json&st=text"
+  }
+}

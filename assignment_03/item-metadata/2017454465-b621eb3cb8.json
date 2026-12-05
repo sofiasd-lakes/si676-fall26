@@ -1,0 +1,1889 @@
+{
+  "articles_and_essays": [
+    {
+      "score": 7.3314676,
+      "title": "Conservation as Dendritic Maps: An Interview with Paper and Book Conservator, Yasmeen Khan",
+      "url": "https://blogs.loc.gov/international-collections/2026/01/conservation-as-dendritic-maps-an-interview-with-paper-and-book-conservator-yasmeen-khan/"
+    }
+  ],
+  "cite_this": {
+    "apa": "Qazwīnī, Z. I. M. (1565) <cite>ʻAjāʼib al-makhlūqāt</cite>. [973 or 1566] [Manuscript/Mixed Material] Retrieved from the Library of Congress, https://www.loc.gov/item/2017454465/.",
+    "chicago": "Qazwīnī, Zakarīyā Ibn Muḥammad, Approximately , Author. <cite>ʻAjāʼib al-makhlūqāt</cite>. [973 or 1566, 1565] Manuscript/Mixed Material. https://www.loc.gov/item/2017454465/.",
+    "mla": "Qazwīnī, Zakarīyā Ibn Muḥammad, Approximately , Author. <cite>ʻAjāʼib al-makhlūqāt</cite>. [973 or 1566, 1565] Manuscript/Mixed Material. Retrieved from the Library of Congress, &lt;www.loc.gov/item/2017454465/&gt;."
+  },
+  "item": {
+    "_version_": 1869792627653607424,
+    "access_restricted": false,
+    "aka": [
+      "http://lccn.loc.gov/2017454465",
+      "http://www.loc.gov/item/2017454465/",
+      "https://search.catalog.loc.gov/instances/db5a776f-6ff1-5228-a322-2934184f6de4",
+      "https://hdl.loc.gov/loc.amed/plmp.m067",
+      "http://www.loc.gov/resource/amed.amedlplmp-m067/"
+    ],
+    "call_number": [
+      "G93 .Q317 1565"
+    ],
+    "campaigns": [],
+    "contributor_names": [
+      "Qazwīnī, Zakarīyā ibn Muḥammad, approximately 1203-1283, author"
+    ],
+    "contributors": [
+      {
+        "qazwīnī, zakarīyā ibn muḥammad": "https://www.loc.gov/search/?fa=contributor:qazw%C4%ABn%C4%AB,+zakar%C4%ABy%C4%81+ibn+mu%E1%B8%A5ammad&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created_published": [
+      "973 [1565 or 1566]"
+    ],
+    "date": "1565",
+    "dates": [
+      {
+        "1565": "https://www.loc.gov/search/?dates=1565/1565&fo=json"
+      }
+    ],
+    "description": [
+      "Manuscript. Title from fol. 2a. Scribe not identified. Place of writing not determined; probably Iran or Turkey. Paper; light cream color laid paper with no visible chain lines or watermarks; elaborate floral unwan in gold, blue and red; text enclosed in ruled border of blue and gold; numerous illustrations; black ink with rubrication and overlining; catchwords. Naskh; 21 lines in written area 17 x 8.5 cm. Numerous illustrations and tables on fol. 2-19; some small illustrations in body of text. Fol. 2b-238a. Library of Congress. Persian manuscript, [unnumbered]. Modern dark brown leather binding. Also available in digital form on the Library of Congress website. Persian."
+    ],
+    "digital_id": [
+      "https://hdl.loc.gov/loc.amed/plmp.m067"
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2026-07-04T13:47:12.139Z",
+    "extract_urls": [
+      "http://lccn.loc.gov/2017454465#amed/plmp",
+      "https://repo.loc.gov/access/public/amed/amedlplmp-m067/.resource.json#paprika-amed",
+      "http://lccn.loc.gov/2017454465#catalog-split-06"
+    ],
+    "format": [
+      {
+        "manuscript/mixed material": "https://www.loc.gov/search/?fa=original_format:manuscript/mixed+material&fo=json"
+      }
+    ],
+    "group": [
+      "amed/plmp",
+      "paprika-amed",
+      "catalog-split-06",
+      "catalog",
+      "persian-language-rare-materials",
+      "main-catalog-split-06"
+    ],
+    "hassegments": true,
+    "id": "http://www.loc.gov/item/2017454465/",
+    "image_url": [
+      "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m067:0040/full/pct:6.25/0/default.jpg",
+      "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m067:0040/full/pct:6.25/0/default.jpg#h=390&w=251",
+      "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m067:0040/full/pct:12.5/0/default.jpg#h=781&w=502",
+      "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m067:0040/full/pct:25.0/0/default.jpg#h=1563&w=1004",
+      "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m067:0040/full/pct:50.0/0/default.jpg#h=3126&w=2009",
+      "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m067:0040/full/pct:100.0/0/default.jpg#h=6252&w=4019"
+    ],
+    "index": 115,
+    "item": {
+      "call_number": [
+        "G93 .Q317 1565"
+      ],
+      "contributors": [
+        "Qazwīnī, Zakarīyā ibn Muḥammad, approximately 1203-1283, author"
+      ],
+      "created_published": [
+        "973 [1565 or 1566]"
+      ],
+      "date": "1565",
+      "digital_id": [
+        "https://hdl.loc.gov/loc.amed/plmp.m067"
+      ],
+      "format": [
+        "manuscript"
+      ],
+      "language": [
+        "per"
+      ],
+      "location": [
+        "Washington (D.C.)"
+      ],
+      "medium": [
+        "348 leaves (21 lines), paper : bound ; 25 x 15.5 cm"
+      ],
+      "notes": [
+        "Manuscript.",
+        "Title from fol. 2a.",
+        "Scribe not identified.",
+        "Place of writing not determined; probably Iran or Turkey.",
+        "Paper; light cream color laid paper with no visible chain lines or watermarks; elaborate floral unwan in gold, blue and red; text enclosed in ruled border of blue and gold; numerous illustrations; black ink with rubrication and overlining; catchwords.",
+        "Naskh; 21 lines in written area 17 x 8.5 cm.",
+        "Numerous illustrations and tables on fol. 2-19; some small illustrations in body of text.",
+        "Fol. 2b-238a.",
+        "Library of Congress. Persian manuscript, [unnumbered].",
+        "Modern dark brown leather binding.",
+        "Also available in digital form on the Library of Congress website.",
+        "Persian."
+      ],
+      "other_title": [
+        "عجايب المخلوقات"
+      ],
+      "subjects": [
+        "Cosmography--Early works to 1800",
+        "Geography, Arab--Early works to 1800",
+        "Manuscripts, Persian--Washington (D.C.)",
+        "Iran",
+        "Turkey"
+      ],
+      "title": "ʻAjāʼib al-makhlūqāt"
+    },
+    "language": [
+      "persian"
+    ],
+    "languages": [
+      {
+        "persian": "https://www.loc.gov/search/?fa=language:persian&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "2017454465",
+    "location": [
+      "iran",
+      "washington d.c.",
+      "turkey"
+    ],
+    "location_country": [
+      "iran",
+      "turkey"
+    ],
+    "locations": [
+      {
+        "iran": "https://www.loc.gov/search/?fa=location:iran&fo=json"
+      },
+      {
+        "turkey": "https://www.loc.gov/search/?fa=location:turkey&fo=json"
+      },
+      {
+        "washington d.c.": "https://www.loc.gov/search/?fa=location:washington+d.c.&fo=json"
+      }
+    ],
+    "locations_country": [
+      {
+        "iran": "https://www.loc.gov/search/?fa=location_country:iran&fo=json"
+      },
+      {
+        "turkey": "https://www.loc.gov/search/?fa=location_country:turkey&fo=json"
+      }
+    ],
+    "medium": [
+      "348 leaves (21 lines), paper : bound ; 25 x 15.5 cm"
+    ],
+    "mime_type": [
+      "image/jpeg",
+      "application/pdf",
+      "image/jp2"
+    ],
+    "notes": [
+      "Manuscript.",
+      "Title from fol. 2a.",
+      "Scribe not identified.",
+      "Place of writing not determined; probably Iran or Turkey.",
+      "Paper; light cream color laid paper with no visible chain lines or watermarks; elaborate floral unwan in gold, blue and red; text enclosed in ruled border of blue and gold; numerous illustrations; black ink with rubrication and overlining; catchwords.",
+      "Naskh; 21 lines in written area 17 x 8.5 cm.",
+      "Numerous illustrations and tables on fol. 2-19; some small illustrations in body of text.",
+      "Fol. 2b-238a.",
+      "Library of Congress. Persian manuscript, [unnumbered].",
+      "Modern dark brown leather binding.",
+      "Also available in digital form on the Library of Congress website.",
+      "Persian."
+    ],
+    "number": [
+      "2026-06-15t14:44:38",
+      "http://www.loc.gov/resource/plmp.m067",
+      "2017454465"
+    ],
+    "number_former_id": [
+      "http://www.loc.gov/resource/plmp.m067"
+    ],
+    "number_lccn": [
+      "2017454465"
+    ],
+    "number_source_modified": [
+      "2026-06-15t14:44:38"
+    ],
+    "online_format": [
+      "image",
+      "pdf"
+    ],
+    "original_format": [
+      "manuscript/mixed material"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/2017454465/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/2017454465/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/2017454465/dc"
+      }
+    ],
+    "other_title": [
+      "عجايب المخلوقات"
+    ],
+    "partof": [
+      {
+        "count": 174,
+        "title": "persian manuscripts",
+        "url": "https://www.loc.gov/search/?fa=partof:persian+manuscripts&fo=json"
+      },
+      {
+        "count": 1027,
+        "title": "persian language rare materials",
+        "url": "https://www.loc.gov/collections/persian-language-rare-materials/?fo=json"
+      },
+      {
+        "count": 9333,
+        "title": "african and middle eastern division",
+        "url": "https://www.loc.gov/search/?fa=partof:african+and+middle+eastern+division&fo=json"
+      },
+      {
+        "count": 1902686,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "resources": [
+      {
+        "files": 713,
+        "former_urls": 1,
+        "image": "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m067:0040/full/pct:6.25/0/default.jpg",
+        "paprika_resource_path": "/sets/amed/amedlplmp-m067",
+        "pdf": "https://tile.loc.gov/storage-services/public/amed/amedlplmp-m067/amedlplmp-m067.pdf",
+        "representative_index": 39,
+        "schemaVersion": "v1",
+        "url": "https://www.loc.gov/resource/amed.amedlplmp-m067/",
+        "version": 1
+      }
+    ],
+    "rights": [
+      "<p>The contents of the Library of Congress Persian Language Manuscript Project are in the public domain or have no known copyright restrictions and are free to use and reuse.</p>\r\n<p>Credit Line: Library of Congress, African and Middle East Division, Near East Section Persian Manuscript Collection</p>"
+    ],
+    "score": 17.123657,
+    "shard": "01",
+    "shelf_id": "G93 .Q317 1565",
+    "site": [
+      "catalog"
+    ],
+    "source_modified": "2000-01-01T12:00:00Z",
+    "subject": [
+      "washington (d.c.)",
+      "manuscripts, persian",
+      "turkey",
+      "iran",
+      "early works to 1800",
+      "geography, arab",
+      "cosmography"
+    ],
+    "subject_headings": [
+      "Cosmography--Early works to 1800",
+      "Geography, Arab--Early works to 1800",
+      "Manuscripts, Persian--Washington (D.C.)",
+      "Iran",
+      "Turkey"
+    ],
+    "subjects": [
+      {
+        "cosmography": "https://www.loc.gov/search/?fa=subject:cosmography&fo=json"
+      },
+      {
+        "early works to 1800": "https://www.loc.gov/search/?fa=subject:early+works+to+1800&fo=json"
+      },
+      {
+        "geography, arab": "https://www.loc.gov/search/?fa=subject:geography,+arab&fo=json"
+      },
+      {
+        "iran": "https://www.loc.gov/search/?fa=subject:iran&fo=json"
+      },
+      {
+        "manuscripts, persian": "https://www.loc.gov/search/?fa=subject:manuscripts,+persian&fo=json"
+      },
+      {
+        "turkey": "https://www.loc.gov/search/?fa=subject:turkey&fo=json"
+      },
+      {
+        "washington (d.c.)": "https://www.loc.gov/search/?fa=subject:washington+%28d.c.%29&fo=json"
+      }
+    ],
+    "timestamp": "2026-07-04T13:53:25.600Z",
+    "title": "ʻAjāʼib al-makhlūqāt",
+    "type": [
+      "manuscript"
+    ],
+    "url": "https://www.loc.gov/item/2017454465/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2017406674",
+        "http://www.loc.gov/item/2017406674/",
+        "https://search.catalog.loc.gov/instances/e37ed787-5d52-58f8-a245-35954bec5566",
+        "http://www.loc.gov/resource/amed.2017406674/",
+        "https://hdl.loc.gov/loc.amed/amedscd.2017406674"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "qazwīnī, zakarīyā ibn muḥammad"
+      ],
+      "date": "1553",
+      "dates": [
+        "1553"
+      ],
+      "description": [
+        "Manuscript. Ms. lacks t.p. and an undetermined number of pages at the beginning. Scribe not identified. Written in Turkey. Paper; polished, light cream color laid paper with no visible chain lines or watermarks; text enclosed in ruled borer of one thin black and one thick gold line; black ink with rurication; catchwords. Naskh; 17 lines in written area 18 x 9.5 cm. Profusely illustrated with quarter, half and full page miniatures; charts and tables in red, with black lettering. Fol. 1a-149b. Library of Congress. Turkish manuscript, 185. Binding green calf with elaborate gold borders on inside of covers; dark green linen endpapers. Turkish Arabic script. Near East 39/41"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-06-09T08:56:20.074Z",
+      "group": [
+        "paprika-amed",
+        "catalog-split-05",
+        "catalog",
+        "main-catalog-split-05"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2017406674/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:amed:2017406674:0009/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:amed:2017406674:0009/full/pct:6.25/0/default.jpg#h=366&w=254",
+        "https://tile.loc.gov/image-services/iiif/public:amed:2017406674:0009/full/pct:12.5/0/default.jpg#h=732&w=509",
+        "https://tile.loc.gov/image-services/iiif/public:amed:2017406674:0009/full/pct:25.0/0/default.jpg#h=1465&w=1019",
+        "https://tile.loc.gov/image-services/iiif/public:amed:2017406674:0009/full/pct:50.0/0/default.jpg#h=2931&w=2039",
+        "https://tile.loc.gov/image-services/iiif/public:amed:2017406674:0009/full/pct:100.0/0/default.jpg#h=5862&w=4079"
+      ],
+      "index": 115,
+      "language": [
+        "turkish, ottoman (1500-1928)"
+      ],
+      "location": [
+        "washington d.c.",
+        "turkey"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2017406674",
+        "http://www.loc.gov/resource/amedscd.2017406674",
+        "2026-05-29t17:59:38"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "african and middle eastern division",
+        "selections of prayer materials from africa, the middle east and central asia",
+        "catalog"
+      ],
+      "score": 31.659143,
+      "shelf_id": "G93 .Q3185 1553",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "manuscripts, turkish",
+        "washington (d.c.)",
+        "pre-linnean works",
+        "illumination of books and manuscripts",
+        "turkey",
+        "zoology",
+        "science, medieval",
+        "geography, arab",
+        "cosmography"
+      ],
+      "timestamp": "2026-06-09T09:09:17.303Z",
+      "title": "[Incomplete manuscript of the Ottoman Turkish translation of ʻAjāʼib al-makhlūqāt of Qazwīnī]",
+      "type": [
+        "manuscript"
+      ],
+      "url": "https://www.loc.gov/item/2017406674/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2008401704",
+        "http://www.loc.gov/item/2008401704/",
+        "https://search.catalog.loc.gov/instances/0e09e2ff-a048-5cf4-999f-dcf500e14f61",
+        "https://hdl.loc.gov/loc.amed/amedscd.2008401704",
+        "https://hdl.loc.gov/loc.wdl/wdl.3138",
+        "http://www.loc.gov/resource/amed.2008401704/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "ibn muḥammad, ʻalī",
+        "qazwīnī, zakarīyā ibn muḥammad"
+      ],
+      "date": "1797",
+      "dates": [
+        "1797"
+      ],
+      "description": [
+        "The text is a section of ʻAjāʼib al-makhlūqāt by Zakarīyā ibn Muḥammad Qazwīnī. This text contains sections extracted from the second part of the well-known and highly popular work of cosmography known as ʻAjāʼib al-makhlūqāt, written in the 13th century (7th century AH) by Abū Yaḥyā Zakarīyā al-Qazwīnī. The work begins with a section on the sources and properties of gems and stones, followed by sections on herbs, seeds, nuts and fruits, spices, the body parts of animals, and so forth. It also contains geographical information, for example the names and locations of major bodies of water such as the Mediterranean Sea, and of islands, mountains, and other geographic features. Unlike many other known manuscripts of this work, this manuscript is not illustrated. World Digital Library."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-10-24T13:52:18.023Z",
+      "group": [
+        "amed/amedscd",
+        "catalog-split-10",
+        "catalog",
+        "paprika-amed",
+        "amed-scan-on-demand",
+        "main-catalog-split-10"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2008401704/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:amed:2008401704:0006/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:amed:2008401704:0006/full/pct:12.5/0/default.jpg#h=336&w=234",
+        "https://tile.loc.gov/image-services/iiif/public:amed:2008401704:0006/full/pct:25.0/0/default.jpg#h=672&w=469",
+        "https://tile.loc.gov/image-services/iiif/public:amed:2008401704:0006/full/pct:50.0/0/default.jpg#h=1344&w=939",
+        "https://tile.loc.gov/image-services/iiif/public:amed:2008401704:0006/full/pct:100.0/0/default.jpg#h=2688&w=1878"
+      ],
+      "index": 116,
+      "language": [
+        "arabic"
+      ],
+      "location": [
+        "washington d.c."
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2026-10-20t18:28:59.700000",
+        "2008401704",
+        "http://www.loc.gov/resource/amedscd.2008401704"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "other_title": [
+        "هاذا كتاب عجائب الدنيا و ما فيها /",
+        "Partie de Merveìlle du monde, Adjaib-i makhlukhat",
+        "ʻAjāʼib al-dunyā wa-mā fīhā"
+      ],
+      "partof": [
+        "african and middle eastern division",
+        "arabic language rare materials collection",
+        "catalog",
+        "world digital library"
+      ],
+      "score": 27.378754,
+      "shelf_id": "G93 .Q3123 1797",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "manuscripts, arabic",
+        "washington (d.c.)",
+        "early works to 1800",
+        "geography, arab",
+        "cosmography"
+      ],
+      "timestamp": "2026-10-24T13:53:37.410Z",
+      "title": "Hādhā kitāb ʻAjāʼib al-dunyā wa-mā fīhā",
+      "type": [
+        "manuscript"
+      ],
+      "url": "https://www.loc.gov/item/2008401704/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2012498163",
+        "http://www.loc.gov/item/2012498163/",
+        "https://search.catalog.loc.gov/instances/d6ff67bf-fa75-527b-a96d-ccc97291a22e",
+        "https://hdl.loc.gov/loc.wdl/wdl.11792",
+        "https://hdl.loc.gov/loc.amed/plmp.m036",
+        "http://www.loc.gov/resource/amed.amedlplmp-m036/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "jāmī"
+      ],
+      "date": "1616",
+      "dates": [
+        "1616"
+      ],
+      "description": [
+        "This Persian manuscript dated 1025 AH (1616) contains two works on prosody by Nūr al-Dīn 'Abd al-Rahmān Jāmī (1414-92), as well as an incomplete, anonymous work on astronomy. Jāmī was a great poet, scholar, and mystic who lived most of his life in Herat, present-day Afghanistan. The 69 leaves of the manuscript are on a variety of papers: thin, pink-colored laid paper (folios 1a-31b); cream-colored laid paper (folios 32a-35b); pink-colored laid paper (folios 36a-37b); cream-color laid paper (folios 38a-40b); light-green-colored laid paper (folios 41a-45b); tan unpolished paper (folios 46a-53b); orange-to-rose-colored unpolished paper (folios 54a-61b); and dark-yellow-colored paper (folios 62a-69b). The text is in a nastaʻliq script, but different numbers of lines are used in different parts of the manuscript: 14 lines (folios 1b-40b), 10 lines (folios 41a-45b), and 12 lines (folios 46a-69b). Certain pages have circular figures showing classical poetic metrical schemes. The binding is newer, in a flexible leather without ornamentation. World Digital Library. Two works on prosody by the poet Jāmī, 1414-1492; and an incomplete, anonymous work on astronomy."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-07-04T13:47:12.139Z",
+      "group": [
+        "amed/plmp",
+        "catalog-split-04",
+        "catalog",
+        "paprika-amed",
+        "persian-language-rare-materials",
+        "main-catalog-split-04"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2012498163/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m036:0130/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m036:0130/full/pct:12.5/0/default.jpg#h=511&w=322",
+        "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m036:0130/full/pct:25.0/0/default.jpg#h=1022&w=644",
+        "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m036:0130/full/pct:50.0/0/default.jpg#h=2045&w=1289",
+        "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m036:0130/full/pct:100.0/0/default.jpg#h=4091&w=2578"
+      ],
+      "index": 117,
+      "language": [
+        "persian"
+      ],
+      "location": [
+        "iran",
+        "washington d.c.",
+        "tajikistan",
+        "uzbekistan"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/plmp.m036",
+        "2012498163",
+        "2026-06-15t14:44:38.500000"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "other_title": [
+        "[عروض] مولانا جامى ؛ قافية مولانا جامى"
+      ],
+      "partof": [
+        "persian language rare materials",
+        "persian manuscripts",
+        "catalog",
+        "african and middle eastern division",
+        "world digital library"
+      ],
+      "score": 27.374758,
+      "shelf_id": "PK6357 .J36 1616",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "tajikistan",
+        "washington (d.c.)",
+        "uzbekistan",
+        "manuscripts, persian",
+        "astronomy",
+        "versification",
+        "iran",
+        "persian language",
+        "early works to 1800"
+      ],
+      "timestamp": "2026-07-04T13:48:23.279Z",
+      "title": "[ʻArūz̤-i] Mawlānā Jāmī ; Qāfiyah-ʼi Mawlānā Jāmī ; [Anonymous treatise on astronomy]",
+      "type": [
+        "manuscript"
+      ],
+      "url": "https://www.loc.gov/item/2012498163/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2012498356",
+        "http://www.loc.gov/item/2012498356/",
+        "https://search.catalog.loc.gov/instances/70db94fd-9bbd-5379-94e3-dc978bf5b6f4",
+        "https://hdl.loc.gov/loc.wdl/wdl.11788",
+        "https://hdl.loc.gov/loc.amed/plmp.m035",
+        "http://www.loc.gov/resource/amed.amedlplmp-m035/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "najātī, maḥmūd ibn ʻumar",
+        "ibn jamīl, muḥammad ʻārif",
+        "jāmī"
+      ],
+      "date": "1527",
+      "dates": [
+        "1527"
+      ],
+      "description": [
+        "This treatise discusses different aspects of the art of versification, including meters, verses, letters, syllables, patterns of rhythm, and other topics relating to the poetic arts in early modern Persian poetry. The author, who is identified on folio 2, Mahmud ibn ʻUmar al-Najati al-Nisaburi (died 1328), is also known as Hamid al-Din Mahmud bin ʻUmar Nijati Nishapuri. No information exists about his place and date of birth or about his death. He is known to have produced a translation of and commentary on Tārīkh-i Utubi, also known as Tārīkh-i Yamīnī (History of Yamini), an early 11th-century courtly chronicle recounting the political and military events of the early Ghaznavid sultans, especially of Sultan Mahmud (died 1030). Where and when this manuscript was made are unclear, but its calligraphic style and clear prose nastaʻliq script suggest that it could have been written in the 15th-16th centuries somewhere in the Persianate world, e.g., India, Afghanistan, Iran, or somewhere in Islamic Central Asia. The manuscript is organized around a five-line eulogistic note (folio 1) praising and thanking God, an eight-page preface (folios 1-8), and the main contents. In the preface, the author discusses Persian poetry and the usefulness of a treatise on Persian prosody, briefly touching upon the names and works of earlier prosodists, such as the 12th century al-Ustad al-Mutarzi al-Ganji (folios 4-5). He also mentions the relationship between holidays and festivities, such as Nawruz (Persian New Year) and the Islamic festival of Eid, and the composition of poetry. The main contents start on folio 9. The first two poetic verses discussed (folios 9-15 and 16-17) are from a famous longer qasidah (poem) of al-Ustad al-Murtarzi al-Ganji (also known as Qavami Ganjavai), said to exemplify the composition of a studious, elegant, and meaningful qasidah and the technical and conceptual contents of the first two lines of a long poem (referred to in Arabic and Persian poetic sciences as Husn-i Mutala-e and Nik Aghazi, (literally, \"elegant beginning\")). In addition to Husn-i Mutala-e, other technical aspects of prosody, such as meter and repetition, are discussed throughout the treatise. Although the work is written in Persian, the language is filled with dense Arabic grammar and vocabulary. All the poems discussed in the text have subheadings that appear in bold red font, indicating the author or the theme being discussed; the headings are always written in Arabic, while the discussion is in Persian. The paper is thin and light-cream colored. Chain lines run vertically and horizontally in a random manner throughout the text. The manuscript is written in black ink with rubrication; folio 1 is elaborately decorated in blue and gold. The writing is enclosed in thin gold borders edged in black. Two lines of an Ottoman Turkish poem appear at the end of the manuscript, although there is no evidence to suggest that these two lines are original; they might be a later addition, as might the title of the manuscript that appears on the flyleaf. There is no pagination. World Digital Library. Unnamed work on prosody by Maḥmūd ibn ʻUmar al-Najātī al-Nīsābūrī."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-07-04T13:47:18.989Z",
+      "group": [
+        "amed/plmp",
+        "catalog-split-08",
+        "catalog",
+        "paprika-amed",
+        "persian-language-rare-materials",
+        "main-catalog-split-08"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2012498356/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m035:0208/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m035:0208/full/pct:6.25/0/default.jpg#h=269&w=168",
+        "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m035:0208/full/pct:12.5/0/default.jpg#h=539&w=337",
+        "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m035:0208/full/pct:25.0/0/default.jpg#h=1078&w=674",
+        "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m035:0208/full/pct:50.0/0/default.jpg#h=2157&w=1348",
+        "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m035:0208/full/pct:100.0/0/default.jpg#h=4315&w=2696"
+      ],
+      "index": 118,
+      "language": [
+        "persian"
+      ],
+      "location": [
+        "iran",
+        "washington d.c."
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/plmp.m035",
+        "2012498356",
+        "2026-06-15t14:44:39.300000"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "other_title": [
+        "Title on bottom edge: Kitāb-i ʻarūz̤-i Jāmī"
+      ],
+      "partof": [
+        "persian language rare materials",
+        "persian manuscripts",
+        "catalog",
+        "african and middle eastern division",
+        "world digital library"
+      ],
+      "score": 27.374758,
+      "shelf_id": "PK6357 .N35 1527",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "washington (d.c.)",
+        "manuscripts, persian",
+        "iran",
+        "versification",
+        "early works to 1800",
+        "persian language"
+      ],
+      "timestamp": "2026-07-04T13:48:23.279Z",
+      "title": "[Unidentified treatise on prosody by Maḥmūd ibn ʻUmar al-Najātī al-Nīsābūrī]",
+      "type": [
+        "manuscript"
+      ],
+      "url": "https://www.loc.gov/item/2012498356/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2012498357",
+        "http://www.loc.gov/item/2012498357/",
+        "https://search.catalog.loc.gov/instances/b8360687-262c-501a-b136-b17ee4d714b4",
+        "https://hdl.loc.gov/loc.amed/plmp.m034",
+        "https://hdl.loc.gov/loc.wdl/wdl.11239",
+        "http://www.loc.gov/resource/amed.amedlplmp-m034/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "iskandar munshī",
+        "kāzarūnī, ghulām ḥusayn ibn ʻaṭṭār ʻalīʻaskar"
+      ],
+      "date": "1812",
+      "dates": [
+        "1812"
+      ],
+      "description": [
+        "History of Shāh ʻAbbas of the Safavid dynasty and his predecessors. This early 19th-century manuscript contains a history of Shāh ʻAbbas (1571-1629, reigned 1588-1629) and his predecessors, composed in the late 16th or early 17th century by a contemporary. The manuscript most likely was written in Iran. The paper is a light cream, glazed laid stock. The text is written in nasta'liq script, 23 lines to the page, in black ink, with red ink used for headings, keywords, and some punctuation. Catchwords appear on verso pages. ʻAbbās I, also known as ʻAbbās the Great, was one of the most successful rulers of the Safavid dynasty (1502-1736). He expelled Ottoman and Uzbek invaders from Persian soil and transferred the capital of the empire from Kazvin to Isfahan, which he then developed into one of the world's most beautiful cities. He introduced reforms that improved the lives of his subjects and cultivated new commercial and diplomatic relations with the European powers. Persian artistic achievement also reached its high point during his reign, as carpet weaving, ceramics, painting, and the production of illuminated manuscripts all flourished under his patronage. World Digital Library."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-07-04T13:47:14.163Z",
+      "group": [
+        "amed/plmp",
+        "catalog-split-09",
+        "catalog",
+        "paprika-amed",
+        "persian-language-rare-materials",
+        "main-catalog-split-09"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2012498357/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m034:0212/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m034:0212/full/pct:6.25/0/default.jpg#h=461&w=333",
+        "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m034:0212/full/pct:12.5/0/default.jpg#h=922&w=667",
+        "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m034:0212/full/pct:25.0/0/default.jpg#h=1844&w=1334",
+        "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m034:0212/full/pct:50.0/0/default.jpg#h=3688&w=2668",
+        "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m034:0212/full/pct:100.0/0/default.jpg#h=7376&w=5336"
+      ],
+      "index": 119,
+      "language": [
+        "persian"
+      ],
+      "location": [
+        "iran",
+        "washington d.c."
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/plmp.m034",
+        "2012498357",
+        "2026-06-15t14:44:38.300000"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "other_title": [
+        "كتاب تاريخ عالمأرا"
+      ],
+      "partof": [
+        "persian language rare materials",
+        "persian manuscripts",
+        "catalog",
+        "african and middle eastern division",
+        "world digital library"
+      ],
+      "score": 27.374758,
+      "shelf_id": "DS292.6 .I84 1812",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "kings and rulers",
+        "safavid dynasty",
+        "washington (d.c.)",
+        "biographies",
+        "manuscripts, persian",
+        "iran",
+        "biography",
+        "early works to 1800",
+        "shah of iran",
+        "history",
+        "i",
+        "ʻabbās"
+      ],
+      "timestamp": "2026-07-04T13:48:23.279Z",
+      "title": "Kitāb-i Tārīkh-i ʻĀlamʹāra",
+      "type": [
+        "manuscript"
+      ],
+      "url": "https://www.loc.gov/item/2012498357/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2016397708",
+        "http://www.loc.gov/item/2016397708/",
+        "https://search.catalog.loc.gov/instances/6e7eade7-c381-54ad-a02c-f8a8ce0909e5",
+        "https://hdl.loc.gov/loc.amed/plmp.m050",
+        "http://www.loc.gov/resource/amed.amedlplmp-m050/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "mīr khvānd, muḥammad ibn khāvandshāh",
+        "ibn fatḥ allāh mīrzā sayyid ṭabātabāʼī"
+      ],
+      "date": "1558",
+      "dates": [
+        "1558"
+      ],
+      "description": [
+        "A history of Iran."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-07-04T13:47:18.061Z",
+      "group": [
+        "amed/plmp",
+        "paprika-amed",
+        "catalog-split-11",
+        "catalog",
+        "persian-language-rare-materials",
+        "main-catalog-split-11"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2016397708/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m050:0002/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m050:0002/full/pct:6.25/0/default.jpg#h=444&w=323",
+        "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m050:0002/full/pct:12.5/0/default.jpg#h=889&w=647",
+        "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m050:0002/full/pct:25.0/0/default.jpg#h=1778&w=1295",
+        "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m050:0002/full/pct:50.0/0/default.jpg#h=3556&w=2591",
+        "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m050:0002/full/pct:100.0/0/default.jpg#h=7113&w=5183"
+      ],
+      "index": 120,
+      "language": [
+        "persian"
+      ],
+      "location": [
+        "iran",
+        "washington d.c."
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2026-06-15t14:44:37.700000",
+        "http://www.loc.gov/resource/plmp.m050",
+        "2016397708"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "other_title": [
+        "كتاب روضة الصفا"
+      ],
+      "partof": [
+        "persian manuscripts",
+        "african and middle eastern division",
+        "catalog",
+        "persian language rare materials"
+      ],
+      "score": 27.374758,
+      "shelf_id": "DS272 .M55 1558",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "washington (d.c.)",
+        "manuscripts, persian",
+        "iran",
+        "early works to 1800",
+        "history"
+      ],
+      "timestamp": "2026-07-04T13:51:00.228Z",
+      "title": "Kitāb-i Rawz̤at al-ṣafā",
+      "type": [
+        "manuscript"
+      ],
+      "url": "https://www.loc.gov/item/2016397708/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "amed/plmp",
+      "paprika-amed",
+      "catalog-split-06",
+      "catalog",
+      "persian-language-rare-materials",
+      "main-catalog-split-06",
+      "catalog-split-05",
+      "main-catalog-split-05",
+      "amed/amedscd",
+      "catalog-split-10",
+      "amed-scan-on-demand",
+      "main-catalog-split-10",
+      "catalog-split-04",
+      "main-catalog-split-04",
+      "catalog-split-08",
+      "main-catalog-split-08",
+      "catalog-split-09",
+      "main-catalog-split-09",
+      "catalog-split-11",
+      "main-catalog-split-11",
+      "amed/amedpllc",
+      "catalog-split-07",
+      "persian-language-rare-materials-lithographs",
+      "main-catalog-split-07",
+      "catalog-split-03",
+      "main-catalog-split-03",
+      "ndnp/ncu",
+      "university-of-north-carolina-chapel-hill-library-awardee",
+      "paprika-iabooks"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "amed.amedlplmp-m067",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 6.288140058517456,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/amed.amedlplmp-m067/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json&sp=115",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ],
+      "sp": [
+        "115"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/amed.amedlplmp-m067/?fo=json&sp=115",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": 115,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1796498462.9315894,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": "5796",
+      "info": "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m067:0115/info.json",
+      "levels": "6",
+      "mimetype": "image/jp2",
+      "other_name": "0115.jp2",
+      "segment_title": "",
+      "size": 4036292,
+      "url": "https://tile.loc.gov/storage-services/public/amed/amedlplmp-m067/0115.jp2",
+      "width": "3482"
+    },
+    {
+      "height": 5796,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m067:0115/full/pct:100.0/0/default.jpg",
+      "width": 3482
+    },
+    {
+      "height": 2898,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m067:0115/full/pct:50.0/0/default.jpg",
+      "width": 1741
+    },
+    {
+      "height": 1449,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m067:0115/full/pct:25.0/0/default.jpg",
+      "width": 870
+    },
+    {
+      "height": 724,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m067:0115/full/pct:12.5/0/default.jpg",
+      "width": 435
+    },
+    {
+      "height": 362,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m067:0115/full/pct:6.25/0/default.jpg",
+      "width": 217
+    }
+  ],
+  "pagination": {
+    "current": 115,
+    "first": "https://www.loc.gov/resource/amed.amedlplmp-m067/?fo=json&sp=1",
+    "from": 115,
+    "last": "https://www.loc.gov/resource/amed.amedlplmp-m067/?fo=json&sp=117",
+    "next": "https://www.loc.gov/resource/amed.amedlplmp-m067/?fo=json&sp=116",
+    "of": 713,
+    "page_list": [
+      {
+        "number": 1,
+        "url": "https://www.loc.gov/resource/amed.amedlplmp-m067/?fo=json&sp=1"
+      },
+      {
+        "number": "...",
+        "url": "https://www.loc.gov/resource/amed.amedlplmp-m067/?fo=json&sp=112"
+      },
+      {
+        "number": 113,
+        "url": "https://www.loc.gov/resource/amed.amedlplmp-m067/?fo=json&sp=113"
+      },
+      {
+        "number": 114,
+        "url": "https://www.loc.gov/resource/amed.amedlplmp-m067/?fo=json&sp=114"
+      },
+      {
+        "number": 115,
+        "url": null
+      },
+      {
+        "number": 116,
+        "url": "https://www.loc.gov/resource/amed.amedlplmp-m067/?fo=json&sp=116"
+      },
+      {
+        "number": 117,
+        "url": "https://www.loc.gov/resource/amed.amedlplmp-m067/?fo=json&sp=117"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": "https://www.loc.gov/resource/amed.amedlplmp-m067/?fo=json&sp=114",
+    "results": "115 - 115",
+    "to": 115,
+    "total": 713
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2007432441",
+        "http://www.loc.gov/item/2007432441/",
+        "https://search.catalog.loc.gov/instances/37dfca67-6d14-5587-9523-c13c821977c0",
+        "http://www.loc.gov/resource/amed.00406574532/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "ḥamd allāh mustawfī qazvīnī"
+      ],
+      "date": "1893",
+      "dates": [
+        "1893"
+      ],
+      "description": [
+        "\"Ḥasb al-farmāyish-i ʻālījāh Āqā Mīrzā Muḥammad Malik al-Kuttāb Shīrāzī bi-zīvzr-i ṭabʻ darʼāmad - bi-khaṭṭ-i Mīrzā Mahdī Shīrāzī\"--Colophon. Lithographed."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-09-10T11:19:40.388Z",
+      "group": [
+        "paprika-amed",
+        "catalog-split-11",
+        "catalog",
+        "main-catalog-split-11"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2007432441/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:amed:00406574532:0021/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:amed:00406574532:0021/full/pct:6.25/0/default.jpg#h=262&w=181",
+        "https://tile.loc.gov/image-services/iiif/public:amed:00406574532:0021/full/pct:12.5/0/default.jpg#h=524&w=362",
+        "https://tile.loc.gov/image-services/iiif/public:amed:00406574532:0021/full/pct:25.0/0/default.jpg#h=1048&w=724",
+        "https://tile.loc.gov/image-services/iiif/public:amed:00406574532:0021/full/pct:50.0/0/default.jpg#h=2097&w=1448",
+        "https://tile.loc.gov/image-services/iiif/public:amed:00406574532:0021/full/pct:100.0/0/default.jpg#h=4195&w=2897"
+      ],
+      "index": 115,
+      "language": [
+        "persian"
+      ],
+      "location": [
+        "iran"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "85059320",
+        "2017-10-03t10:50:56",
+        "2007432441"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "هذا کتاب نزهت القلوب /",
+        "Nuzhat al-qulūb"
+      ],
+      "partof": [
+        "african and middle eastern division",
+        "persian lithographs",
+        "persian language rare materials",
+        "catalog"
+      ],
+      "score": 23.508728,
+      "shelf_id": "G93 .H27 1893",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "pre-linnean works",
+        "description and travel",
+        "geography, arab",
+        "zoology",
+        "iran",
+        "science, medieval",
+        "geography, medieval",
+        "cosmography"
+      ],
+      "timestamp": "2026-09-10T11:22:25.730Z",
+      "title": "Hāz̲ā kitāb-i Nuzhat al-qulūb",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2007432441/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2016397281",
+        "http://www.loc.gov/item/2016397281/",
+        "https://search.catalog.loc.gov/instances/d19bf964-7f21-59e6-bae9-795458a081c7",
+        "https://hdl.loc.gov/loc.amed/amedpllc.00437030054",
+        "http://www.loc.gov/resource/amed.00437030054/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "qazwīnī, zakarīyā ibn muḥammad"
+      ],
+      "date": "1892",
+      "dates": [
+        "1892"
+      ],
+      "description": [
+        "Lithographed. In Persian; translated from Arabic."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-09-05T13:48:19.281Z",
+      "group": [
+        "amed/amedpllc",
+        "paprika-amed",
+        "catalog-split-07",
+        "catalog",
+        "persian-language-rare-materials-lithographs",
+        "main-catalog-split-07"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2016397281/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:amed:00437030054:0020/full/pct:3.125/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:amed:00437030054:0020/full/pct:3.125/0/default.jpg#h=257&w=167",
+        "https://tile.loc.gov/image-services/iiif/public:amed:00437030054:0020/full/pct:6.25/0/default.jpg#h=515&w=335",
+        "https://tile.loc.gov/image-services/iiif/public:amed:00437030054:0020/full/pct:12.5/0/default.jpg#h=1030&w=671",
+        "https://tile.loc.gov/image-services/iiif/public:amed:00437030054:0020/full/pct:25.0/0/default.jpg#h=2061&w=1343",
+        "https://tile.loc.gov/image-services/iiif/public:amed:00437030054:0020/full/pct:50.0/0/default.jpg#h=4122&w=2687",
+        "https://tile.loc.gov/image-services/iiif/public:amed:00437030054:0020/full/pct:100.0/0/default.jpg#h=8245&w=5374"
+      ],
+      "index": 116,
+      "language": [
+        "persian"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2016397281",
+        "507575310",
+        "2026-08-20t13:02:10.400000",
+        "http://www.loc.gov/resource/amedpllc.00437030054"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "عجائب أل-مخلوقات"
+      ],
+      "partof": [
+        "persian lithographs",
+        "african and middle eastern division",
+        "catalog",
+        "persian language rare materials"
+      ],
+      "score": 22.130642,
+      "shelf_id": "G93 .Q317 1892",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "pre-linnean works",
+        "zoology",
+        "science, medieval",
+        "geography, arab",
+        "cosmography"
+      ],
+      "timestamp": "2026-09-05T13:49:35.821Z",
+      "title": "ʻAjāʼib al-makhlūqāt",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2016397281/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2016397313",
+        "http://www.loc.gov/item/2016397313/",
+        "https://search.catalog.loc.gov/instances/5dd539cf-fc56-5094-8213-e1784d47c56e",
+        "https://hdl.loc.gov/loc.amed/amedpllc.00437031265",
+        "http://www.loc.gov/resource/amed.00437031265/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "khvānsārī, muḥammad naṣīr",
+        "qazwīnī, zakarīyā ibn muḥammad"
+      ],
+      "date": "1866",
+      "dates": [
+        "1866"
+      ],
+      "description": [
+        "Lithographed. In Persian; translated from Arabic."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-09-05T13:48:19.281Z",
+      "group": [
+        "amed/amedpllc",
+        "paprika-amed",
+        "catalog-split-03",
+        "catalog",
+        "persian-language-rare-materials-lithographs",
+        "main-catalog-split-03"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2016397313/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:amed:00437031265:0035/full/pct:3.125/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:amed:00437031265:0035/full/pct:3.125/0/default.jpg#h=269&w=160",
+        "https://tile.loc.gov/image-services/iiif/public:amed:00437031265:0035/full/pct:6.25/0/default.jpg#h=538&w=320",
+        "https://tile.loc.gov/image-services/iiif/public:amed:00437031265:0035/full/pct:12.5/0/default.jpg#h=1077&w=640",
+        "https://tile.loc.gov/image-services/iiif/public:amed:00437031265:0035/full/pct:25.0/0/default.jpg#h=2154&w=1280",
+        "https://tile.loc.gov/image-services/iiif/public:amed:00437031265:0035/full/pct:50.0/0/default.jpg#h=4308&w=2560",
+        "https://tile.loc.gov/image-services/iiif/public:amed:00437031265:0035/full/pct:100.0/0/default.jpg#h=8617&w=5120"
+      ],
+      "index": 117,
+      "language": [
+        "persian"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "40576912",
+        "2016397313",
+        "2026-08-19t19:36:26.900000",
+        "http://www.loc.gov/resource/amedpllc.00437031265"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "عجائب المخلوقات /"
+      ],
+      "partof": [
+        "persian lithographs",
+        "african and middle eastern division",
+        "catalog",
+        "persian language rare materials"
+      ],
+      "score": 22.130642,
+      "shelf_id": "G93 .Q317 1866",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "curiosities and wonders",
+        "pre-linnean works",
+        "zoology",
+        "science, medieval",
+        "geography, arab",
+        "cosmography"
+      ],
+      "timestamp": "2026-09-05T13:49:35.821Z",
+      "title": "ʻAjāʼib al-makhlūqāt",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2016397313/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/sn96027351/1868-01-01/ed-1/",
+        "http://www.loc.gov/resource/sn96027351/1868-01-01/ed-1/"
+      ],
+      "batch": [
+        "ncu_appling_ver02"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "university of north carolina at chapel hill library, chapel hill, nc"
+      ],
+      "date": "1868-01-01",
+      "dates": [
+        "1868-01-01"
+      ],
+      "description": [
+        "Washington, D.C."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-08-12T17:31:13.321Z",
+      "group": [
+        "ndnp/ncu",
+        "university-of-north-carolina-chapel-hill-library-awardee"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/sn96027351/1868-01-01/ed-1/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_appling_ver02:data:sn96027351:00332891613:1868010101:0001/full/pct:3.125/0/default.jpg#h=298&w=203",
+        "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_appling_ver02:data:sn96027351:00332891613:1868010101:0001/full/pct:6.25/0/default.jpg#h=597&w=407",
+        "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_appling_ver02:data:sn96027351:00332891613:1868010101:0001/full/pct:12.5/0/default.jpg#h=1194&w=815"
+      ],
+      "index": 118,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "washington d.c.",
+        "washington",
+        "united states",
+        "district of columbia"
+      ],
+      "mime_type": [
+        "image/jp2",
+        "application/pdf",
+        "text/xml",
+        "image/jpeg"
+      ],
+      "number": [
+        "1",
+        "sn96027351",
+        "00332891613"
+      ],
+      "numeric_shelf_id": 186801011,
+      "online_format": [
+        "image",
+        "pdf",
+        "online text"
+      ],
+      "original_format": [
+        "newspaper"
+      ],
+      "partof": [
+        "national savings bank (washington, d.c.) 1868-18?? [online resource]",
+        "chronicling america",
+        "serial and government publications division"
+      ],
+      "publication_frequency": [
+        "monthly"
+      ],
+      "score": 18.83241,
+      "shelf_id": "sn96027351, 1868-01-01, Edition 1",
+      "site": [
+        "chroniclingamerica"
+      ],
+      "subject": [
+        "washington (d.c.)",
+        "newspapers",
+        "african american",
+        "united states",
+        "african american banks",
+        "african americans",
+        "district of columbia",
+        "washington"
+      ],
+      "timestamp": "2023-08-12T19:43:38.893Z",
+      "title": "National savings bank (Washington, D.C.), January 1, 1868",
+      "type": [
+        "issue"
+      ],
+      "url": "https://www.loc.gov/item/sn96027351/1868-01-01/ed-1/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/ca18001224",
+        "http://www.loc.gov/item/ca18001224/",
+        "http://www.loc.gov/resource/gdcmassbookdig.voyagedelindechy00scot/",
+        "https://hdl.loc.gov/loc.gdc/scd0001.00102768140",
+        "http://www.loc.gov/resource/scd0001.00102768140/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "morier, james justinian",
+        "scott-waring, john"
+      ],
+      "date": "1813",
+      "dates": [
+        "1813"
+      ],
+      "description": [
+        "Also available in digital form."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-09-04T06:20:37.190Z",
+      "group": [
+        "paprika-iabooks",
+        "catalog-split-06",
+        "catalog",
+        "main-catalog-split-06"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/ca18001224/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:voyagedelindechy00scot:voyagedelindechy00scot_0009/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:voyagedelindechy00scot:voyagedelindechy00scot_0009/full/pct:12.5/0/default.jpg#h=494&w=295",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:voyagedelindechy00scot:voyagedelindechy00scot_0009/full/pct:25.0/0/default.jpg#h=989&w=590",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:voyagedelindechy00scot:voyagedelindechy00scot_0009/full/pct:50.0/0/default.jpg#h=1978&w=1181",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:voyagedelindechy00scot:voyagedelindechy00scot_0009/full/pct:100.0/0/default.jpg#h=3956&w=2363"
+      ],
+      "index": 119,
+      "language": [
+        "french"
+      ],
+      "location": [
+        "iran",
+        "turkey"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "text/plain",
+        "application/json",
+        "application/pdf"
+      ],
+      "number": [
+        "ca18001224",
+        "2019-01-27t10:14:18"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "selected digitized books",
+        "catalog",
+        "general collections"
+      ],
+      "score": 16.804369,
+      "shelf_id": "https://repo.loc.gov/access/public/gdcmassbookdig/voyagedelindechy00scot/.resource.json",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "social life and customs",
+        "iran",
+        "description and travel",
+        "turkey"
+      ],
+      "timestamp": "2025-09-04T10:55:31.670Z",
+      "title": "Voyage de l'Inde à Chyras,",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/ca18001224/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/77970148",
+        "http://www.loc.gov/item/77970148/",
+        "https://search.catalog.loc.gov/instances/ba56cf46-503a-58f5-a545-4e38e804f378",
+        "http://www.loc.gov/resource/amed.00204040059/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "javāhir kalām, ʻabd al-ʻazīz",
+        "kitābkhānah-ʼi ʻumūmī-i maʻārif"
+      ],
+      "date": "1934",
+      "dates": [
+        "1934"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-11-10T09:53:23.051Z",
+      "group": [
+        "paprika-amed",
+        "catalog-split-11",
+        "catalog",
+        "main-catalog-split-11"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/77970148/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:amed:00204040059:0089/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:amed:00204040059:0089/full/pct:12.5/0/default.jpg#h=465&w=324",
+        "https://tile.loc.gov/image-services/iiif/public:amed:00204040059:0089/full/pct:25.0/0/default.jpg#h=930&w=648",
+        "https://tile.loc.gov/image-services/iiif/public:amed:00204040059:0089/full/pct:50.0/0/default.jpg#h=1861&w=1297",
+        "https://tile.loc.gov/image-services/iiif/public:amed:00204040059:0089/full/pct:100.0/0/default.jpg#h=3722&w=2595"
+      ],
+      "index": 120,
+      "language": [
+        "persian"
+      ],
+      "location": [
+        "iran",
+        "tehran"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2020-11-12t16:05:49",
+        "77970148"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "فهرست کتابخانۀ عمومى معارف، کتب خطى"
+      ],
+      "partof": [
+        "african and middle eastern division",
+        "catalog",
+        "persian early imprints",
+        "persian language rare materials"
+      ],
+      "score": 15.314685,
+      "shelf_id": "Z6621.K573 P44",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "manuscripts, arabic",
+        "kitābkhānah-ʼi ʻumūmī-i maʻārif",
+        "catalogs",
+        "manuscripts, persian",
+        "iran",
+        "tehran"
+      ],
+      "timestamp": "2026-11-10T09:54:11.566Z",
+      "title": "Fihrist-i Kitābkhānah-ʼi ʻUmūmī-i Maʻārif, kutub-i khaṭṭī.",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/77970148/"
+    }
+  ],
+  "resource": {
+    "former_urls": [
+      "https://www.loc.gov/resource/plmp.m067"
+    ],
+    "iiif_manifest_url": "https://www.loc.gov/resource/amed.amedlplmp-m067/manifest.json",
+    "image": "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m067:0040/full/pct:6.25/0/default.jpg",
+    "paprika_resource_path": "/sets/amed/amedlplmp-m067",
+    "pdf": "https://tile.loc.gov/storage-services/public/amed/amedlplmp-m067/amedlplmp-m067.pdf",
+    "representative_index": 39,
+    "schemaVersion": "v1",
+    "segment_count": 713,
+    "url": "https://www.loc.gov/resource/amed.amedlplmp-m067/",
+    "version": 1
+  },
+  "resources": [
+    {
+      "former_urls": [
+        "https://www.loc.gov/resource/plmp.m067"
+      ],
+      "iiif_manifest_url": "https://www.loc.gov/resource/amed.amedlplmp-m067/manifest.json",
+      "image": "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m067:0040/full/pct:6.25/0/default.jpg",
+      "paprika_resource_path": "/sets/amed/amedlplmp-m067",
+      "pdf": "https://tile.loc.gov/storage-services/public/amed/amedlplmp-m067/amedlplmp-m067.pdf",
+      "representative_index": 39,
+      "schemaVersion": "v1",
+      "segment_count": 713,
+      "url": "https://www.loc.gov/resource/amed.amedlplmp-m067/",
+      "version": 1
+    }
+  ],
+  "segments": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/resource/amed.amedlplmp-m067/?sp=115"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "qazwīnī, zakarīyā ibn muḥammad"
+      ],
+      "date": "1565",
+      "dates": [
+        "1565"
+      ],
+      "description": [
+        ""
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-07-04T13:47:12.139Z",
+      "group": [
+        "amed/plmp",
+        "paprika-amed",
+        "catalog-split-06",
+        "catalog",
+        "persian-language-rare-materials",
+        "main-catalog-split-06"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/resource/amed.amedlplmp-m067/?sp=115",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m067:0115/full/pct:6.25/0/default.jpg#h=362&w=217",
+        "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m067:0115/full/pct:12.5/0/default.jpg#h=724&w=435",
+        "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m067:0115/full/pct:25.0/0/default.jpg#h=1449&w=870",
+        "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m067:0115/full/pct:50.0/0/default.jpg#h=2898&w=1741",
+        "https://tile.loc.gov/image-services/iiif/public:amed:amedlplmp-m067:0115/full/pct:100.0/0/default.jpg#h=5796&w=3482"
+      ],
+      "index": 115,
+      "language": [
+        "persian"
+      ],
+      "location": [
+        "iran",
+        "washington d.c.",
+        "turkey"
+      ],
+      "location_country": [
+        "iran",
+        "turkey"
+      ],
+      "mime_type": [
+        "image/jp2",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg"
+      ],
+      "number": [
+        "2026-06-15t14:44:38",
+        "0000000115",
+        "2017454465"
+      ],
+      "number_lccn": [
+        "2017454465"
+      ],
+      "number_page": [
+        "0000000115"
+      ],
+      "number_source_modified": [
+        "2026-06-15t14:44:38"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "other_title": [
+        "عجايب المخلوقات"
+      ],
+      "partof": [
+        "persian manuscripts",
+        "african and middle eastern division",
+        "catalog",
+        "persian language rare materials"
+      ],
+      "resources": [
+        {
+          "files": 1,
+          "url": "https://www.loc.gov/resource/amed.amedlplmp-m067/?sp=115"
+        }
+      ],
+      "segmentof": [
+        "http://www.loc.gov/resource/amed.amedlplmp-m067/"
+      ],
+      "shelf_id": "115",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "washington (d.c.)",
+        "manuscripts, persian",
+        "turkey",
+        "iran",
+        "early works to 1800",
+        "geography, arab",
+        "cosmography"
+      ],
+      "timestamp": "2026-07-04T13:53:22.543Z",
+      "title": "Image 115 of ʻAjāʼib al-makhlūqāt ",
+      "type": [
+        "segment"
+      ],
+      "url": "https://www.loc.gov/resource/amed.amedlplmp-m067/?sp=115"
+    }
+  ],
+  "timestamp": 1796498469220,
+  "type": "zoom",
+  "viewer_pagination": {
+    "current": 115,
+    "first": "https://www.loc.gov/resource/amed.amedlplmp-m067/?fo=json&sp=1",
+    "from": 115,
+    "last": "https://www.loc.gov/resource/amed.amedlplmp-m067/?fo=json&sp=117",
+    "next": "https://www.loc.gov/resource/amed.amedlplmp-m067/?fo=json&sp=116",
+    "of": 713,
+    "page_list": [
+      {
+        "number": 1,
+        "url": "https://www.loc.gov/resource/amed.amedlplmp-m067/?fo=json&sp=1"
+      },
+      {
+        "number": "...",
+        "url": "https://www.loc.gov/resource/amed.amedlplmp-m067/?fo=json&sp=112"
+      },
+      {
+        "number": 113,
+        "url": "https://www.loc.gov/resource/amed.amedlplmp-m067/?fo=json&sp=113"
+      },
+      {
+        "number": 114,
+        "url": "https://www.loc.gov/resource/amed.amedlplmp-m067/?fo=json&sp=114"
+      },
+      {
+        "number": 115,
+        "url": null
+      },
+      {
+        "number": 116,
+        "url": "https://www.loc.gov/resource/amed.amedlplmp-m067/?fo=json&sp=116"
+      },
+      {
+        "number": 117,
+        "url": "https://www.loc.gov/resource/amed.amedlplmp-m067/?fo=json&sp=117"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": "https://www.loc.gov/resource/amed.amedlplmp-m067/?fo=json&sp=114",
+    "results": "115 - 115",
+    "to": 115,
+    "total": 713
+  },
+  "views": {
+    "brief": "https://www.loc.gov/resource/amed.amedlplmp-m067/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/amed.amedlplmp-m067/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/amed.amedlplmp-m067/?fo=json&sp=3&st=gallery",
+    "grid": "https://www.loc.gov/resource/amed.amedlplmp-m067/?fo=json&sp=2&st=grid",
+    "image": "https://www.loc.gov/resource/amed.amedlplmp-m067/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/amed.amedlplmp-m067/?fo=json&sp=5&st=list",
+    "pdf": "https://www.loc.gov/resource/amed.amedlplmp-m067/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/amed.amedlplmp-m067/?fo=json&sp=115",
+    "slideshow": "https://www.loc.gov/resource/amed.amedlplmp-m067/?fo=json&sp=2&st=slideshow",
+    "text": "https://www.loc.gov/resource/amed.amedlplmp-m067/?fo=json&sp=115&st=text"
+  }
+}

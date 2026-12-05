@@ -1,0 +1,1759 @@
+{
+  "articles_and_essays": null,
+  "cite_this": {
+    "apa": "(1971) <cite>Boricua--Escucha a la voz de tu comunidad, escucha a Palante en radio</cite>. Puerto Rico, 1971. [Photograph] Retrieved from the Library of Congress, https://www.loc.gov/item/2017656355/.",
+    "chicago": "<cite>Boricua--Escucha a la voz de tu comunidad, escucha a Palante en radio</cite>. Puerto Rico, 1971. Photograph. https://www.loc.gov/item/2017656355/.",
+    "mla": "<cite>Boricua--Escucha a la voz de tu comunidad, escucha a Palante en radio</cite>. Photograph. Retrieved from the Library of Congress, &lt;www.loc.gov/item/2017656355/&gt;."
+  },
+  "item": {
+    "_version_": 1768252874304782336,
+    "access_restricted": false,
+    "aka": [
+      "https://www.loc.gov/pictures/item/2017656355/",
+      "http://www.loc.gov/item/2017656355/",
+      "http://www.loc.gov/pictures/item/2017656355/",
+      "https://www.loc.gov/pictures/collection/yan/item/2017656355/",
+      "http://www.loc.gov/pictures/collection/yan/item/2017656355/",
+      "https://hdl.loc.gov/loc.pnp/yan.1a37424",
+      "https://hdl.loc.gov/loc.pnp/yan.1a37424",
+      "http://www.loc.gov/resource/yan.1a37424/",
+      "http://lccn.loc.gov/2017656355"
+    ],
+    "call_number": "POS 6 - US, no. 1413 (C size) [P&P]",
+    "campaigns": [],
+    "control_number": "",
+    "created": "2017-11-28T03:36:05Z",
+    "created_published": [
+      "1971."
+    ],
+    "created_published_date": "1971.",
+    "date": "1971",
+    "dates": [
+      {
+        "1971": "https://www.loc.gov/search/?dates=1971/1971&fo=json"
+      }
+    ],
+    "description": [
+      "1 print : color ; (poster format)"
+    ],
+    "digital_id": [
+      "yan 1a37424 https://hdl.loc.gov/loc.pnp/yan.1a37424"
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2023-06-09T18:55:48.473Z",
+    "extract_urls": [
+      "http://www.loc.gov/pictures/collection/yan/item/2017656355/#yan",
+      "http://lccn.loc.gov/2017656355#catalog-split-08"
+    ],
+    "format": [
+      {
+        "photo, print, drawing": "https://www.loc.gov/search/?fa=original_format:photo,+print,+drawing&fo=json"
+      }
+    ],
+    "format_headings": [
+      "Abstract works--1970-1980.",
+      "Advertisements--1970-1980.",
+      "Posters--American--1970-1980.",
+      "Screen prints--Color--1970-1980."
+    ],
+    "genre": [
+      "Posters--American--1970-1980",
+      "Advertisements--1970-1980",
+      "Abstract works--1970-1980",
+      "Screen prints--Color--1970-1980"
+    ],
+    "group": [
+      "yan",
+      "catalog-split-08",
+      "catalog",
+      "yanker-posters",
+      "main-catalog-split-08",
+      "main-catalog"
+    ],
+    "hassegments": false,
+    "id": "http://www.loc.gov/item/2017656355/",
+    "image_url": [
+      "https://tile.loc.gov/storage-services/service/pnp/yan/1a37000/1a37400/1a37424_150px.jpg#h=150&w=107",
+      "https://tile.loc.gov/storage-services/service/pnp/yan/1a37000/1a37400/1a37424t.gif#h=150&w=107",
+      "https://tile.loc.gov/storage-services/service/pnp/yan/1a37000/1a37400/1a37424r.jpg#h=640&w=455",
+      "https://tile.loc.gov/storage-services/master/pnp/yan/1a37000/1a37400/1a37424r.jpg#h=640&w=455"
+    ],
+    "index": 1,
+    "item": {
+      "call_number": "POS 6 - US, no. 1413 (C size) [P&P]",
+      "control_number": "2017656355",
+      "created": "2017-11-28T03:36:05Z",
+      "created_published": "1971.",
+      "created_published_date": "1971.",
+      "date": "1971.",
+      "digital_id": [
+        "yan 1a37424 https://hdl.loc.gov/loc.pnp/yan.1a37424"
+      ],
+      "display_offsite": true,
+      "format": [
+        "still image"
+      ],
+      "formats": [
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=format&q=Abstract%20works--1970-1980.&co=yan",
+          "title": "Abstract works--1970-1980."
+        },
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=format&q=Advertisements--1970-1980.&co=yan",
+          "title": "Advertisements--1970-1980."
+        },
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=format&q=Posters--American--1970-1980.&co=yan",
+          "title": "Posters--American--1970-1980."
+        },
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=format&q=Screen%20prints--Color--1970-1980.&co=yan",
+          "title": "Screen prints--Color--1970-1980."
+        }
+      ],
+      "genre": [
+        "Posters--American--1970-1980",
+        "Advertisements--1970-1980",
+        "Abstract works--1970-1980",
+        "Screen prints--Color--1970-1980"
+      ],
+      "id": "2017656355",
+      "language": [
+        "spa"
+      ],
+      "link": "https://www.loc.gov/pictures/item/2017656355/",
+      "marc": "https://www.loc.gov/pictures/item/2017656355/marc/",
+      "medium": [
+        "1 print : color ; (poster format)"
+      ],
+      "medium_brief": "1 print :",
+      "mediums": [
+        "1 print : color ; (poster format)"
+      ],
+      "modified": "2017-11-28T03:36:05Z",
+      "notes": [
+        "Title from item.",
+        "\"JC 71.\"",
+        "Recorded on United States section of videodisc.",
+        "Gift; Gary Yanker; 1975-1983."
+      ],
+      "other_control_numbers": [
+        "19599035"
+      ],
+      "part_of": "Yanker poster collection (Library of Congress)",
+      "place": [
+        {
+          "latitude": "",
+          "link": "https://www.loc.gov/pictures/related/?fi=place&q=Puerto%20Rico&co=yan",
+          "longitude": "",
+          "title": "Puerto Rico"
+        }
+      ],
+      "raw_collections": [
+        "diof",
+        "pp",
+        "yan"
+      ],
+      "repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print",
+      "resource_links": [
+        "https://hdl.loc.gov/loc.pnp/yan.1a37424"
+      ],
+      "rights_advisory": "No known restrictions on publication. Published without copyright notice. For information see \"Yanker poster collection\" (http://lcweb.loc.gov/rr/print/res/250_yank.html).",
+      "rights_information": "No known restrictions on publication. Published without copyright notice. For information see \"Yanker poster collection\" (http://lcweb.loc.gov/rr/print/res/250_yank.html).",
+      "service_low": "https://tile.loc.gov/storage-services/service/pnp/yan/1a37000/1a37400/1a37424_150px.jpg",
+      "service_medium": "https://tile.loc.gov/storage-services/service/pnp/yan/1a37000/1a37400/1a37424r.jpg",
+      "sort_date": "1971",
+      "source_collection": [
+        "Yanker poster collection (Library of Congress)"
+      ],
+      "source_created": "2017-04-17T00:00:00Z",
+      "source_modified": "2017-11-24T08:45:35Z",
+      "subject_headings": [
+        "Radio broadcasting--1970-1980.",
+        "Puerto Rico.",
+        "Puerto Rico"
+      ],
+      "subjects": [
+        "Radio broadcasting--1970-1980",
+        "Puerto Rico"
+      ],
+      "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/yan/1a37000/1a37400/1a37424_150px.jpg",
+      "title": "Boricua--Escucha a la voz de tu comunidad, escucha a Palante en radio"
+    },
+    "language": [
+      "spanish",
+      "english"
+    ],
+    "languages": [
+      {
+        "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+      },
+      {
+        "spanish": "https://www.loc.gov/search/?fa=language:spanish&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "2017656355",
+    "link": "https://www.loc.gov/pictures/item/2017656355/",
+    "location": [
+      "puerto rico"
+    ],
+    "location_country": [
+      "puerto rico"
+    ],
+    "locations": [
+      {
+        "puerto rico": "https://www.loc.gov/search/?fa=location:puerto+rico&fo=json"
+      }
+    ],
+    "locations_country": [
+      {
+        "puerto rico": "https://www.loc.gov/search/?fa=location_country:puerto+rico&fo=json"
+      }
+    ],
+    "marc": "https://www.loc.gov/pictures/item/2017656355/marc/",
+    "medium": [
+      "1 print : color ; (poster format)"
+    ],
+    "medium_brief": "1 print :",
+    "mime_type": [
+      "image/gif",
+      "image/jpg",
+      "image/tif"
+    ],
+    "modified": "2017-11-28T03:36:05Z",
+    "notes": [
+      "Title from item.",
+      "\"JC 71.\"",
+      "Recorded on United States section of videodisc.",
+      "Gift; Gary Yanker; 1975-1983."
+    ],
+    "number": [
+      "sheet",
+      "http://www.loc.gov/item/19599035",
+      "2017656355",
+      "2017-11-24t08:45:35"
+    ],
+    "number_carrier_type": [
+      "sheet"
+    ],
+    "number_former_id": [
+      "http://www.loc.gov/item/19599035"
+    ],
+    "number_lccn": [
+      "2017656355"
+    ],
+    "number_source_modified": [
+      "2017-11-24t08:45:35"
+    ],
+    "online_format": [
+      "image"
+    ],
+    "original_format": [
+      "photo, print, drawing"
+    ],
+    "other_control_numbers": [
+      "19599035"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/2017656355/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/2017656355/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/2017656355/dc"
+      }
+    ],
+    "partof": [
+      {
+        "count": 3500,
+        "title": "posters: yanker poster collection",
+        "url": "https://www.loc.gov/collections/yanker-posters/?fo=json"
+      },
+      {
+        "count": 908303,
+        "title": "prints & photographs online catalog (library of congress)",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+%26+photographs+online+catalog+%28library+of+congress%29&fo=json"
+      },
+      {
+        "count": 1163601,
+        "title": "prints and photographs division",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+and+photographs+division&fo=json"
+      },
+      {
+        "count": 1902686,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "place": [
+      {
+        "latitude": "",
+        "link": "https://www.loc.gov/pictures/related/?fi=place&q=Puerto%20Rico&co=yan",
+        "longitude": "",
+        "title": "Puerto Rico"
+      }
+    ],
+    "raw_collections": [
+      "diof",
+      "pp",
+      "yan"
+    ],
+    "related": {
+      "neighbors": "https://www.loc.gov/pictures/related/?&co=yan&pk=2017656355&st=gallery&sb=call_number#focus"
+    },
+    "repository": [
+      "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print"
+    ],
+    "reproductions": [],
+    "resource_links": [
+      "https://hdl.loc.gov/loc.pnp/yan.1a37424"
+    ],
+    "resources": [
+      {
+        "caption": "digital file from intermediary roll film copy",
+        "files": 1,
+        "image": "https://tile.loc.gov/storage-services/service/pnp/yan/1a37000/1a37400/1a37424_150px.jpg",
+        "url": "https://www.loc.gov/resource/yan.1a37424/"
+      }
+    ],
+    "rights": [
+      "<p>The Library of Congress does not&nbsp;own rights to material  in its collections. Therefore, it does not license or charge permission fees  for use of such material and cannot grant or deny permission to publish or  otherwise distribute the material. </p>\n<p>Ultimately, it is the researcher's obligation to assess copyright or other use restrictions and  obtain permission from third parties when necessary before publishing or  otherwise distributing materials found in the Library's collections. </p>\n<p>For information about reproducing,  publishing, and citing material from this collection, as well as access to the  original items, see: <a href=\"https://www.loc.gov/rr/print/res/250_yank.html\">Yanker Poster Collection - Rights and Restrictions Information</a> </p>\n\n"
+    ],
+    "rights_advisory": "No known restrictions on publication. Published without copyright notice. For information see \"Yanker poster collection\" (http://lcweb.loc.gov/rr/print/res/250_yank.html).",
+    "rights_information": "No known restrictions on publication. Published without copyright notice. For information see \"Yanker poster collection\" (http://lcweb.loc.gov/rr/print/res/250_yank.html).",
+    "score": 19.47925,
+    "shard": "00",
+    "shelf_id": "POS 6 - US, no. 1413 (C size) [P&P]",
+    "site": [
+      "pictures",
+      "catalog"
+    ],
+    "sort_date": "1971",
+    "source_collection": "Yanker poster collection (Library of Congress)",
+    "source_created": "2017-04-17T00:00:00Z",
+    "source_modified": "2000-01-01T12:00:00Z",
+    "subject": [
+      "puerto rico",
+      "radio broadcasting",
+      "color",
+      "posters",
+      "abstract works",
+      "advertisements",
+      "american",
+      "screen prints"
+    ],
+    "subject_headings": [
+      "Radio broadcasting--1970-1980",
+      "Puerto Rico"
+    ],
+    "subjects": [
+      {
+        "abstract works": "https://www.loc.gov/search/?fa=subject:abstract+works&fo=json"
+      },
+      {
+        "advertisements": "https://www.loc.gov/search/?fa=subject:advertisements&fo=json"
+      },
+      {
+        "american": "https://www.loc.gov/search/?fa=subject:american&fo=json"
+      },
+      {
+        "color": "https://www.loc.gov/search/?fa=subject:color&fo=json"
+      },
+      {
+        "posters": "https://www.loc.gov/search/?fa=subject:posters&fo=json"
+      },
+      {
+        "puerto rico": "https://www.loc.gov/search/?fa=subject:puerto+rico&fo=json"
+      },
+      {
+        "radio broadcasting": "https://www.loc.gov/search/?fa=subject:radio+broadcasting&fo=json"
+      },
+      {
+        "screen prints": "https://www.loc.gov/search/?fa=subject:screen+prints&fo=json"
+      }
+    ],
+    "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/yan/1a37000/1a37400/1a37424_150px.jpg",
+    "timestamp": "2023-06-09T19:02:30.948Z",
+    "title": "Boricua--Escucha a la voz de tu comunidad, escucha a Palante en radio",
+    "type": [
+      "still image"
+    ],
+    "unrestricted": true,
+    "url": "https://www.loc.gov/item/2017656355/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": true,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2017645783/",
+        "http://www.loc.gov/item/2017645783/",
+        "http://www.loc.gov/pictures/item/2017645783/",
+        "https://www.loc.gov/pictures/collection/yan/item/2017645783/",
+        "http://www.loc.gov/pictures/collection/yan/item/2017645783/",
+        "https://hdl.loc.gov/loc.pnp/yan.1a38939",
+        "https://hdl.loc.gov/loc.pnp/yan.1a38939",
+        "http://www.loc.gov/resource/yan.1a38939/",
+        "http://lccn.loc.gov/2017645783"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "la raza silkscreen center"
+      ],
+      "date": "1965",
+      "dates": [
+        "1965"
+      ],
+      "description": [
+        "1 print : color ; (poster format)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-06-09T18:55:53.795Z",
+      "group": [
+        "yan",
+        "catalog-split-11",
+        "catalog",
+        "yanker-posters",
+        "main-catalog-split-11",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2017645783/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/yan/1a38000/1a38900/1a38939_150px.jpg#h=150&w=121"
+      ],
+      "index": 1,
+      "language": [
+        "spanish",
+        "english"
+      ],
+      "location": [
+        "puerto rico"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "sheet",
+        "2017-06-01t11:42:42",
+        "2017645783",
+        "http://www.loc.gov/item/19431442"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "posters: yanker poster collection",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 37.57416,
+      "shelf_id": "POS 6 - US, no. 1197 (C size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "puerto rico",
+        "lebrón, lolita",
+        "color",
+        "posters",
+        "american",
+        "autonomy",
+        "screen prints"
+      ],
+      "timestamp": "2023-06-09T19:00:27.275Z",
+      "title": "Lolita Lebron : todos somos pequenos, solo la patria es grande y esta encarcelada : viva Puerto Rico libre!",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2017645783/"
+    },
+    {
+      "access_restricted": true,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2016649218/",
+        "http://www.loc.gov/item/2016649218/",
+        "http://www.loc.gov/pictures/item/2016649218/",
+        "https://www.loc.gov/pictures/collection/yan/item/2016649218/",
+        "http://www.loc.gov/pictures/collection/yan/item/2016649218/",
+        "https://hdl.loc.gov/loc.pnp/yan.1a38562",
+        "https://hdl.loc.gov/loc.pnp/yan.1a38562",
+        "http://www.loc.gov/resource/yan.1a38562/",
+        "http://lccn.loc.gov/2016649218"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "la raza silkscreen center"
+      ],
+      "date": "1978",
+      "dates": [
+        "1978"
+      ],
+      "description": [
+        "1 print : color ; (poster format)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-06-09T18:55:51.376Z",
+      "group": [
+        "yan",
+        "catalog-split-07",
+        "catalog",
+        "yanker-posters",
+        "main-catalog-split-07",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2016649218/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/yan/1a38000/1a38500/1a38562_150px.jpg#h=150&w=115"
+      ],
+      "index": 2,
+      "language": [
+        "spanish",
+        "english"
+      ],
+      "location": [
+        "puerto rico"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/19122882",
+        "sheet",
+        "2017-06-02t11:29:46",
+        "2016649218"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "posters: yanker poster collection",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 37.57416,
+      "shelf_id": "POS 6 - US, no. 817 (C size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "nationalism",
+        "puerto rico",
+        "lebrón, lolita",
+        "color",
+        "american",
+        "posters",
+        "screen prints"
+      ],
+      "timestamp": "2023-06-09T18:58:59.975Z",
+      "title": "Lolita Lebron : ¡Que viva Puerto Rico libre!",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2016649218/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2002712197",
+        "http://www.loc.gov/resource/cph.3b49627/",
+        "https://hdl.loc.gov/loc.pnp/cph.3b49627",
+        "http://www.loc.gov/item/2002712197/",
+        "https://www.loc.gov/pictures/item/2002712197/",
+        "http://www.loc.gov/pictures/item/2002712197/",
+        "https://www.loc.gov/pictures/collection/pos/item/2002712197/",
+        "http://www.loc.gov/pictures/collection/pos/item/2002712197/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "glenny, alice russell"
+      ],
+      "date": "1895-01-01",
+      "dates": [
+        "1895"
+      ],
+      "description": [
+        "Woman, head-and-shoulders portrait, facing front, with roses in her hair and a ribbon encircling her head."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2020-09-19T11:18:37.162Z",
+      "group": [
+        "awhbib",
+        "pos",
+        "catalog-split-15",
+        "catalog",
+        "american-womens-history",
+        "artist-posters",
+        "main-catalog-split-15",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2002712197/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b49000/3b49600/3b49627_150px.jpg#h=150&w=92",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b49000/3b49600/3b49627t.gif#h=150&w=92",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b40000/3b49000/3b49600/3b49627r.jpg#h=640&w=393"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "new york",
+        "buffalo"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/12848471",
+        "2002712197",
+        "2014-01-28t09:09:43",
+        "http://www.loc.gov/item/2002712197"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)",
+        "american women: a gateway to library of congress resources for the study of women's history and culture in the united states",
+        "posters: artist posters"
+      ],
+      "score": 36.62111,
+      "shelf_id": "POS - US .G593, no. 1",
+      "site": [
+        "catalog",
+        "pictures"
+      ],
+      "subject": [
+        "new york (state)",
+        "newspapers",
+        "color",
+        "advertisements",
+        "women",
+        "posters",
+        "american",
+        "portrait prints",
+        "lithographs",
+        "buffalo"
+      ],
+      "timestamp": "2022-12-10T04:46:15.761Z",
+      "title": "Women's edition (Buffalo) Courier",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2002712197/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2016651746/",
+        "http://www.loc.gov/item/2016651746/",
+        "http://www.loc.gov/pictures/item/2016651746/",
+        "https://www.loc.gov/pictures/collection/yan/item/2016651746/",
+        "http://www.loc.gov/pictures/collection/yan/item/2016651746/",
+        "https://hdl.loc.gov/loc.pnp/ds.13465",
+        "https://hdl.loc.gov/loc.pnp/ds.13465",
+        "https://hdl.loc.gov/loc.pnp/yan.1a38795",
+        "https://hdl.loc.gov/loc.pnp/yan.1a38795",
+        "http://www.loc.gov/resource/ds.13465/",
+        "http://www.loc.gov/resource/yan.1a38795/",
+        "http://lccn.loc.gov/2016651746"
+      ],
+      "campaigns": [],
+      "date": "1965",
+      "dates": [
+        "1965"
+      ],
+      "description": [
+        "1 print : color ; (poster format)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-06-09T18:55:43.521Z",
+      "group": [
+        "yan",
+        "catalog-split-06",
+        "catalog",
+        "yanker-posters",
+        "main-catalog-split-06",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2016651746/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ds/13400/13465_150px.jpg#h=150&w=97",
+        "https://tile.loc.gov/storage-services/service/pnp/ds/13400/13465r.jpg#h=640&w=413",
+        "https://tile.loc.gov/storage-services/service/pnp/ds/13400/13465v.jpg#h=1024&w=661"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "illinois",
+        "united states",
+        "chicago"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2016651746",
+        "http://www.loc.gov/item/19401912",
+        "sheet",
+        "2019-10-02t17:53:46"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "posters: yanker poster collection",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 34.757805,
+      "shelf_id": "POS 6 - US, no. 1050 (C size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "political participation",
+        "audiovisual materials",
+        "united states",
+        "illinois",
+        "color",
+        "women",
+        "advertisements",
+        "posters",
+        "american",
+        "labor unions",
+        "screen prints",
+        "chicago"
+      ],
+      "timestamp": "2023-06-09T19:00:09.555Z",
+      "title": "Chicago women's labor history",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2016651746/"
+    },
+    {
+      "access_restricted": true,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2017649919/",
+        "http://www.loc.gov/item/2017649919/",
+        "http://www.loc.gov/pictures/item/2017649919/",
+        "https://www.loc.gov/pictures/collection/yan/item/2017649919/",
+        "http://www.loc.gov/pictures/collection/yan/item/2017649919/",
+        "https://hdl.loc.gov/loc.pnp/yan.1a36017",
+        "https://hdl.loc.gov/loc.pnp/yan.1a36017",
+        "http://www.loc.gov/resource/yan.1a36017/",
+        "http://lccn.loc.gov/2017649919"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "ortega verbal, hector felipe",
+        "biblioteca luis-ángel arango",
+        "biblioteca luis-angel arango"
+      ],
+      "date": "1977",
+      "dates": [
+        "1977"
+      ],
+      "description": [
+        "1 print : color ; (poster format)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-06-09T18:55:50.404Z",
+      "group": [
+        "yan",
+        "catalog-split-00",
+        "catalog",
+        "yanker-posters",
+        "main-catalog-split-00",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2017649919/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/yan/1a36000/1a36000/1a36017_150px.jpg#h=150&w=112"
+      ],
+      "index": 5,
+      "language": [
+        "spanish",
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2017649919",
+        "sheet",
+        "http://www.loc.gov/item/19593861",
+        "2017-05-11t17:50:52"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "posters: yanker poster collection",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 33.21184,
+      "shelf_id": "POS 6 - Colombia, no. 3 (C size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "ortega verbal, hector felipe",
+        "color",
+        "posters",
+        "abstract works",
+        "bas-reliefs",
+        "colombian",
+        "exhibitions",
+        "screen prints"
+      ],
+      "timestamp": "2023-06-09T19:02:30.948Z",
+      "title": "Relieves en metal forjado, Hector Felipe Ortega Verbal : Biblioteca Luis-Angel Arango del Banco de la Republica, Abril 1e a 17 de 1977, Bogota, Colombia ...",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2017649919/"
+    },
+    {
+      "access_restricted": true,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2017649926/",
+        "http://www.loc.gov/item/2017649926/",
+        "http://www.loc.gov/pictures/item/2017649926/",
+        "https://www.loc.gov/pictures/collection/yan/item/2017649926/",
+        "http://www.loc.gov/pictures/collection/yan/item/2017649926/",
+        "https://hdl.loc.gov/loc.pnp/yan.1a36024",
+        "https://hdl.loc.gov/loc.pnp/yan.1a36024",
+        "http://www.loc.gov/resource/yan.1a36024/",
+        "http://lccn.loc.gov/2017649926"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "sivickas, nijole",
+        "biblioteca luis-ángel arango",
+        "biblioteca luis-angel arango"
+      ],
+      "date": "1977",
+      "dates": [
+        "1977"
+      ],
+      "description": [
+        "1 print : color ; (poster format)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-06-09T18:55:50.889Z",
+      "group": [
+        "yan",
+        "catalog-split-14",
+        "catalog",
+        "yanker-posters",
+        "main-catalog-split-14",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2017649926/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/yan/1a36000/1a36000/1a36024_150px.jpg#h=113&w=150"
+      ],
+      "index": 6,
+      "language": [
+        "spanish",
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2017-05-11t17:57:04",
+        "sheet",
+        "2017649926",
+        "http://www.loc.gov/item/19594037"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "posters: yanker poster collection",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 33.21184,
+      "shelf_id": "POS 6 - Colombia, no. 10 (C size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "sivickas, nijole",
+        "color",
+        "posters",
+        "abstract works",
+        "colombian",
+        "sculpture",
+        "exhibitions",
+        "murals",
+        "screen prints"
+      ],
+      "timestamp": "2023-06-09T19:02:30.948Z",
+      "title": "Esculturas y murales, Nijole Sivickas : Biblioteca Luis-Angel Arango del Banco de la Republica, Abril 19 a Mayo 6, 1977, Bogota Colombia ...",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2017649926/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "yan",
+      "catalog-split-08",
+      "catalog",
+      "yanker-posters",
+      "main-catalog-split-08",
+      "main-catalog",
+      "catalog-split-11",
+      "main-catalog-split-11",
+      "catalog-split-07",
+      "main-catalog-split-07",
+      "awhbib",
+      "pos",
+      "catalog-split-15",
+      "american-womens-history",
+      "artist-posters",
+      "main-catalog-split-15",
+      "catalog-split-06",
+      "main-catalog-split-06",
+      "catalog-split-00",
+      "main-catalog-split-00",
+      "catalog-split-14",
+      "main-catalog-split-14",
+      "hlas-annotations",
+      "collections-portal",
+      "catalog-split-01",
+      "main-catalog-split-01",
+      "gdc/webcasts",
+      "cataloged-event-videos",
+      "catalog-split-03",
+      "main-catalog-split-03"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "yan.1a37424",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 2.2748095989227295,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/yan.1a37424/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/yan.1a37424/?fo=json",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": null,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1796498711.0224984,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": 0,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 2239602,
+      "url": "https://tile.loc.gov/storage-services/master/pnp/yan/1a37000/1a37400/1a37424u.tif",
+      "width": 0
+    },
+    {
+      "height": 150,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 7096,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/yan/1a37000/1a37400/1a37424_150px.jpg",
+      "width": 107
+    },
+    {
+      "height": 150,
+      "levels": 1,
+      "mimetype": "image/gif",
+      "size": 15372,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/yan/1a37000/1a37400/1a37424t.gif",
+      "width": 107
+    },
+    {
+      "height": 640,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 76400,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/yan/1a37000/1a37400/1a37424r.jpg",
+      "width": 455
+    },
+    {
+      "height": 640,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 76400,
+      "url": "https://tile.loc.gov/storage-services/master/pnp/yan/1a37000/1a37400/1a37424r.jpg",
+      "width": 455
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": null,
+    "previous": null,
+    "total": 1
+  },
+  "related": {
+    "group_record": null,
+    "lot_link": null,
+    "neighbors": "https://www.loc.gov/pictures/related/?&co=yan&pk=2017656355&st=gallery&sb=call_number#focus",
+    "survey_link": null
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/hlas-bi93001211/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "martínez-vergne, teresita",
+        "torregrosa, josé luis"
+      ],
+      "date": "1991",
+      "dates": [
+        "1991"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-11T12:53:47.090Z",
+      "group": [
+        "hlas-annotations"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/hlas-bi93001211/",
+      "image_url": [],
+      "index": 1,
+      "language": [
+        "spanish"
+      ],
+      "location": [
+        "puerto rico"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "latin american, caribbean, and european division",
+        "handbook of latin american studies",
+        "hlas volume 54",
+        "history--the caribbean, the guianas, the spanish borderlands (hln)"
+      ],
+      "score": 15.7261,
+      "shelf_id": "54:hln:hlas-bi93001211",
+      "site": [
+        "handbook of latin american studies"
+      ],
+      "subject": [
+        "history",
+        "puerto rico",
+        "radio broadcasting"
+      ],
+      "timestamp": "2026-08-11T20:13:43.446Z",
+      "title": "Historia de la radio en Puerto Rico / José Luis Torregrosa",
+      "type": [
+        "unannotated"
+      ],
+      "url": "https://www.loc.gov/item/hlas-bi93001211/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/collections/john-philip-sousa/about-this-collection/",
+        "http://www.loc.gov/collections/sousa/",
+        "https://lccn.loc.gov/2006579404",
+        "https://www.loc.gov/item/2006579404",
+        "http://lccn.loc.gov/2006579404",
+        "http://www.loc.gov/item/2006579404/",
+        "https://search.catalog.loc.gov/instances/c80bbeb7-6d9d-596d-b642-9098317c8828"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "sousa, john philip"
+      ],
+      "count": 678,
+      "date": "1849",
+      "dates": [
+        "[1854 TO 1932]",
+        "1849"
+      ],
+      "description": [
+        "Painting of Sousa during US Marine Band era, [n.d.]. Performing Arts Reading Room."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-05T06:16:38.131Z",
+      "group": [
+        "collections-portal"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/collections/john-philip-sousa/about-this-collection/",
+      "image_url": [
+        "https://www.loc.gov/static/collections/john-philip-sousa/500_500.jpg"
+      ],
+      "index": 2,
+      "items": "https://www.loc.gov/collections/john-philip-sousa/",
+      "language": [
+        "english",
+        "french"
+      ],
+      "location": [
+        "united states"
+      ],
+      "number": [
+        "2006579404",
+        "2025-06-07t01:29:44.600000"
+      ],
+      "original_format": [
+        "collection",
+        "notated music",
+        "sound recording",
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "the march king: john philip sousa",
+        "music division",
+        "digital collections"
+      ],
+      "score": 14.089971,
+      "shelf_id": "~/collections/john-philip-sousa/about-this-collection/",
+      "subject": [
+        "sousa band",
+        "military music",
+        "incidental music",
+        "scores",
+        "personal correspondence",
+        "marches and military music",
+        "popular music",
+        "photographs",
+        "recordings",
+        "art",
+        "programs (publications)",
+        "music",
+        "performing arts",
+        "music manuscripts",
+        "advertisements",
+        "marches (music)",
+        "autographs (manuscripts)",
+        "excerpts",
+        "dance music",
+        "songs",
+        "arrangements (music)",
+        "posters",
+        "royalty statements",
+        "arts and culture",
+        "writings (documents)",
+        "contracts",
+        "suites",
+        "parts (music)",
+        "periodicals",
+        "business correspondence",
+        "sousa, john philip",
+        "financial records",
+        "drafts (documents)",
+        "operas",
+        "musical sketches"
+      ],
+      "timestamp": "2026-12-05T08:57:45.830Z",
+      "title": "The March King: John Philip Sousa",
+      "type": [
+        "collection"
+      ],
+      "url": "https://www.loc.gov/collections/john-philip-sousa/about-this-collection/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2023655253",
+        "http://www.loc.gov/item/2023655253/",
+        "https://search.catalog.loc.gov/instances/a0f35f1c-98dc-51b3-8648-6f9a3ef91dc9",
+        "https://hdl.loc.gov/loc.afc/collafc.afc2022008"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "rodriguez, krys",
+        "amy, jose picu",
+        "arroyo, gustavo enrique",
+        "masini, angela",
+        "oliver, russell g.",
+        "rodriguez, remy a.",
+        "alicea, joaquin (alicea torres)",
+        "vidal, marian martinez",
+        "andrew w. mellon foundation",
+        "atienza, roberto e.",
+        "morales, bernardo (jose bernardo)",
+        "soto cáez, juan carlos",
+        "pagan, raul",
+        "cruz, ruth m.",
+        "carrion, keren",
+        "american folklife center",
+        "suárez, mariana (suárez gonzalez)",
+        "bengoa, karen b.",
+        "albino, angel luis",
+        "muñoz, pablo (muñoz zequeira)",
+        "pintado, ignacio (pintado garcia)",
+        "giuliani, joseph (giuliani giorgi)",
+        "trabada, eduardo",
+        "rodriguez, alejandra m. (rodriguez delgado)",
+        "muñoz, rafael (muñoz arjona)",
+        "cardona, guillermo a.",
+        "rodriguez, idelfonso",
+        "roig, luis (roig franceschini)",
+        "pardue, douglas m.",
+        "beauchamp, gabriel a.",
+        "serrano, fito (serrano pérez)",
+        "roig, tato (roig franceschini)"
+      ],
+      "date": "2022",
+      "dates": [
+        "2022"
+      ],
+      "description": [
+        "In 2022, filmmaker Russell Oliver was awarded an American Folklife Center Community Collections Grant for his project, Documenting the Stories, Agricultural Traditions, and Culture of Specialty Coffee Farmers in Puerto Rico. The resultant audiovisual collection, Specialty Coffee Farmers in Puerto Rico, documents the traditions of coffee growing and production in the mountains of central Puerto Rico, mainly through interview videos and photographs representing the perspective of coffee farmers and specialists. In particular, the collection comprises over two dozen interviews, thousands of photographs, and hours of footage featuring well-known haciendas and farmland of Ciales, Yauco, Guayanilla, Adjuntas, Jayuya, Maricao, Lares, and Utuado. Through the careful selection of ripe cherries to the rhythmic drying of beans under the Caribbean sun, the collection highlights how coffee sustains families and fuels the island’s spirit. It also brings to light the challenges of farming alongside moments of triumph, revealing how Puerto Rico’s coffee farmers preserve tradition while adapting for the future."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-06-16T06:37:21.799Z",
+      "group": [
+        "catalog-split-01",
+        "catalog",
+        "main-catalog-split-01"
+      ],
+      "hassegments": false,
+      "id": "http://lccn.loc.gov/2023655253",
+      "image_url": [],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "jayuya",
+        "puerto rico",
+        "adjuntas",
+        "lares",
+        "ponce",
+        "guayanilla",
+        "utuado",
+        "maricao",
+        "san juan",
+        "ciales",
+        "yauco"
+      ],
+      "number": [
+        "2023655253",
+        "2026-06-15t13:46:03.300000"
+      ],
+      "original_format": [
+        "manuscript/mixed material",
+        "collection"
+      ],
+      "partof": [
+        "american folklife center",
+        "catalog"
+      ],
+      "score": 12.33035,
+      "shelf_id": "http://lccn.loc.gov/2023655253",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "puerto rico",
+        "coffee",
+        "maricao (p.r.)",
+        "video recordings",
+        "ponce (p.r.)",
+        "harvesting",
+        "ciales (p.r.)",
+        "san juan (p.r.)",
+        "oral histories",
+        "guayanilla (p.r.)",
+        "sound recordings",
+        "lares (p.r.)",
+        "jayuya (p.r.)",
+        "economic aspects",
+        "farm life",
+        "digital photographs",
+        "yauco (p.r.)",
+        "coffee industry",
+        "color",
+        "utuado (p.r.)",
+        "agriculturists",
+        "processing",
+        "coffee roasting industry",
+        "coffee growers",
+        "coffee plantation workers",
+        "adjuntas (p.r.)",
+        "agricultural extension workers",
+        "interviews",
+        "social life and customs",
+        "hurricane maria"
+      ],
+      "timestamp": "2026-06-16T07:09:11.517Z",
+      "title": "Specialty Coffee Farmers in Puerto Rico : Community Collections Grant Project, 2022-2023",
+      "type": [
+        "manuscript"
+      ],
+      "url": "//lccn.loc.gov/2023655253"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2021689856",
+        "http://www.loc.gov/item/2021689856/",
+        "https://hdl.loc.gov/loc.gdc/gdcwebcasts.150803law1300",
+        "http://www.loc.gov/resource/gdcwebcasts.150803law1300/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "library of congress",
+        "library of congress. prints and photographs division",
+        "law library of congress (u.s.)"
+      ],
+      "date": "2015",
+      "dates": [
+        "2015"
+      ],
+      "description": [
+        "Photographer Bob Adelman joined Ira Glasser in a program reflecting on the ongoing struggle for human rights in America."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-04-28T19:52:13.522Z",
+      "group": [
+        "gdc/webcasts",
+        "catalog-split-15",
+        "catalog",
+        "cataloged-event-videos",
+        "main-catalog-split-15"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2021689856/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gdc/gdcwebcasts/15/08/03/la/w1/30/0/150803law1300/150803law1300_612.0_thumb.jpg"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "video/mp4",
+        "image/jpeg",
+        "application/xml"
+      ],
+      "number": [
+        "2021689856",
+        "http://www.loc.gov/item/webcast-7163",
+        "online resource",
+        "2022-11-09t14:48:27"
+      ],
+      "online_format": [
+        "video",
+        "image",
+        "online text"
+      ],
+      "original_format": [
+        "film, video"
+      ],
+      "partof": [
+        "event videos",
+        "catalog",
+        "prints and photographs division",
+        "law library of congress",
+        "general collections"
+      ],
+      "score": 10.217449,
+      "shelf_id": "http://lccn.loc.gov/2021689856",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "america",
+        "american",
+        "american history",
+        "human rights",
+        "human rights in america",
+        "civil liberty",
+        "biography, history",
+        "american liberty"
+      ],
+      "timestamp": "2025-05-09T16:14:18.400Z",
+      "title": "Visions of Liberty",
+      "type": [
+        "moving image"
+      ],
+      "url": "https://www.loc.gov/item/2021689856/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/collections/visual-image-web-archive/about-this-collection/",
+        "http://www.loc.gov/collections/visimage/",
+        "http://www.loc.gov/collections/visual-image-website-archives/",
+        "https://lccn.loc.gov/2007700166",
+        "https://www.loc.gov/item/2007700166",
+        "http://lccn.loc.gov/2007700166",
+        "http://www.loc.gov/item/2007700166/",
+        "https://search.catalog.loc.gov/instances/876b6312-0d3c-5fda-8cb1-0677608fb01e",
+        "https://hdl.loc.gov/loc.natlib/collnatlib.00000014"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "library of congress",
+        "library of congress. prints and photographs division"
+      ],
+      "count": 19,
+      "date": "2008",
+      "dates": [
+        "2008"
+      ],
+      "description": [
+        "Like books and magazines in the Library's general collections, this set of websites complements the original and historical visual material held in the Prints &amp; Photographs Division. Included are sites for photographers and cartoonists represented in P&amp;P (e.g., Kuper, Prokudin-Gorskii, Rogovin, and Telnaes). Also, websites for new digital image formats (e.g., Wrist photography, Reicholdarts cell phone photos, and Micah Wright remix posters). Other sites document new ways of displaying the visual arts through virtual galleries (e.g., Alternative Museum) and new ways of representing architectural work and the built environment (e.g., McKissack, Pritzker Prize, Vergara's Invincible Cities, and Vi&#241;oly). Major then-current event themes include views of Kurdistan and the Iraq War."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-05T06:16:38.131Z",
+      "group": [
+        "collections-portal"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/collections/visual-image-web-archive/about-this-collection/",
+      "image_url": [
+        "https://www.loc.gov/static/collections/visual-image-web-archive/500_500.jpg"
+      ],
+      "index": 5,
+      "items": "https://www.loc.gov/collections/visual-image-web-archive/",
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states",
+        "russian federation",
+        "kurdistan"
+      ],
+      "number": [
+        "online resource",
+        "2007700166",
+        "2025-06-07t02:33:55.400000"
+      ],
+      "original_format": [
+        "collection",
+        "web archive"
+      ],
+      "partof": [
+        "visual image web archive",
+        "digital collections",
+        "prints and photographs division"
+      ],
+      "score": 9.699859,
+      "shelf_id": "~/collections/visual-image-web-archive/about-this-collection/",
+      "subject": [
+        "photographs",
+        "digital photographs",
+        "ethnographic photographs",
+        "portraits",
+        "cartoons (commentary)",
+        "caricatures",
+        "illustrated works",
+        "color",
+        "illustrations",
+        "arts and culture",
+        "art & architecture",
+        "cartoons (humor)",
+        "photographs, prints & posters",
+        "political cartoons"
+      ],
+      "timestamp": "2026-12-05T08:57:49.755Z",
+      "title": "Visual Image Web Archive",
+      "type": [
+        "collection"
+      ],
+      "url": "https://www.loc.gov/collections/visual-image-web-archive/about-this-collection/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2013655247",
+        "http://www.loc.gov/item/2013655247/",
+        "https://search.catalog.loc.gov/instances/a5bb724c-8d9e-5000-8155-f858d5fcd5ce",
+        "https://hdl.loc.gov/loc.afc/afc2012003"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "curiel, alfredo",
+        "rawls, mary l.",
+        "frazier, john",
+        "oklahoma oral history research program",
+        "curiel, moira",
+        "occupational folklife project",
+        "cavallini, traci",
+        "kosu (radio station : stillwater, okla.)",
+        "pirtle, zefta m.",
+        "american folklife center",
+        "hamilton, dudley",
+        "henderson, martha moore",
+        "mashburn, joel",
+        "parkinson, terry loter",
+        "rawls, robert j.",
+        "rawls, david",
+        "fulton, michael s.",
+        "nykolaiszyn, juliana",
+        "sink, thomas e.",
+        "moos, donna",
+        "finchum, tanya",
+        "royal, jim",
+        "mendez, carol rawls",
+        "baggett, charles h.",
+        "loyal, luciana",
+        "parra, kristin",
+        "loter, william e.",
+        "loter, faye marie",
+        "jones, jillian",
+        "kellogg, irene c.",
+        "silverlake, b. k.",
+        "cannon, mark",
+        "byrd, barbara miller",
+        "moore, michael"
+      ],
+      "date": "2011",
+      "dates": [
+        "2011"
+      ],
+      "description": [
+        "Collection of field recordings of oral history interviews conducted by Tanya D. Finchum and Juliana M. Nykolaiszyn from June 2011 through May 2013 with circus workers for a project titled: The \"Big Top\" Show Goes On: An Oral History of Occupations Inside and Outside the Canvas Circus Tent, sponsored by the Oklahoma Oral History Research Program, Oklahoma State University. Most of the recordings were made in Hugo, Oklahoma, where many circus performers and workers from small, family-owned circuses spend their winter months. The collection includes digital copies of photographs belonging to various interviewees, originally dated from circa 1945 to 2010 and digital images of historical circus posters, brochures, advertisements and related materials, plus transcripts and interview logs for all the recordings. Participants worked in the Kelly Miller Circus, Carson & Barnes Circus, Clark & Walters Circus, Fisher Brothers Circus, and the Culpeper & Merriweather Circus. In addition, the fieldworkers produced several short radio programs for the show \"Then and Now\" on KOSU, with excerpts from the interviews; the radio programs are included in the collection. The project was supported in part by an Archie Green Fellowship from the American Folklife Center at the Library of Congress."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-06-16T06:38:05.340Z",
+      "group": [
+        "catalog-split-03",
+        "catalog",
+        "main-catalog-split-03"
+      ],
+      "hassegments": false,
+      "id": "http://lccn.loc.gov/2013655247",
+      "image_url": [],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states",
+        "texas",
+        "oklahoma",
+        "hugo"
+      ],
+      "number": [
+        "2013655247",
+        "2026-06-15t15:21:10.900000"
+      ],
+      "original_format": [
+        "manuscript/mixed material",
+        "collection"
+      ],
+      "other_title": [
+        "Big Top show goes on"
+      ],
+      "partof": [
+        "american folklife center",
+        "occupational folklife project",
+        "catalog"
+      ],
+      "score": 9.513992,
+      "shelf_id": "http://lccn.loc.gov/2013655247",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "circus",
+        "circus workers",
+        "circus animals",
+        "oral histories",
+        "leaflets",
+        "sound recordings",
+        "advertisements",
+        "hugo (okla.)",
+        "digital photographs",
+        "oklahoma",
+        "united states",
+        "color",
+        "texas",
+        "circus posters",
+        "funeral processions",
+        "field recordings",
+        "circus performers",
+        "interviews",
+        "transcripts",
+        "social life and customs"
+      ],
+      "timestamp": "2026-06-16T06:54:37.446Z",
+      "title": "The \"Big Top\" show goes on : Archie Green Fellows Project, 2011-2012",
+      "type": [
+        "manuscript"
+      ],
+      "url": "//lccn.loc.gov/2013655247"
+    }
+  ],
+  "reproductions": "<p>If an image is displaying, you can download it yourself. (Some images \ndisplay only as thumbnails outside the Library of Congress because of rights \nconsiderations, but you have access to larger size images on site.)\n</p>\n\n<p>  \nAlternatively, you can purchase copies of various types through Library \nof Congress Duplication Services</a>.\n</p>\n\n<p> \n<ol>\n<p>\n<li><strong>If a digital image is displaying:</strong> The qualities of the digital image \npartially depend on whether it was made from the original or an \nintermediate such as a copy negative or transparency. If the Reproduction \nNumber field above includes a reproduction number that starts with \nLC-DIG..., then there is a digital image that was made directly \nfrom the original and is of sufficient resolution for most publication\n purposes.\n</li> \n</p>\n\n<li><strong>If there is information listed in the Reproduction Number field above:</strong> \nYou can use the reproduction number to purchase a copy from Duplication \nServices.  It will be made from the source listed in the parentheses after\n the number.  \n<p> \nIf only black-and-white (&quot;b&w&quot;) sources are listed and you \n desire a copy showing color or tint (assuming the original has any), \n you can generally purchase a quality copy of the original in color by \n citing the Call Number listed above and including the catalog record \n (&quot;About This Item&quot;) with your request.\n </p>\n</li>\n\n<li><strong>If there is no information listed in the Reproduction Number field \nabove:</strong> You can generally purchase a quality copy through \nDuplication Services. Cite the Call Number listed above and include the catalog record (&quot;About This Item&quot;) with \n your request.\n</li>\n</ol>\n</p>\n\n<p> \nPrice lists, contact information, and order forms are available on the\n <a href=\"https://www.loc.gov/duplicationservices/\">Duplication Services Web site</a>.  \n</p>\n\n\n\n",
+  "resource": {
+    "caption": "digital file from intermediary roll film copy",
+    "image": "https://tile.loc.gov/storage-services/service/pnp/yan/1a37000/1a37400/1a37424_150px.jpg",
+    "segment_count": 1,
+    "url": "https://www.loc.gov/resource/yan.1a37424/"
+  },
+  "resources": [
+    {
+      "caption": "digital file from intermediary roll film copy",
+      "image": "https://tile.loc.gov/storage-services/service/pnp/yan/1a37000/1a37400/1a37424_150px.jpg",
+      "segment_count": 1,
+      "url": "https://www.loc.gov/resource/yan.1a37424/"
+    }
+  ],
+  "thesaurus_entry": null,
+  "timestamp": 1796498713297,
+  "type": "legacyzoom",
+  "unrestricted": true,
+  "views": {
+    "brief": "https://www.loc.gov/resource/yan.1a37424/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/yan.1a37424/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/yan.1a37424/?fo=json&st=gallery",
+    "grid": "https://www.loc.gov/resource/yan.1a37424/?fo=json&st=grid",
+    "image": "https://www.loc.gov/resource/yan.1a37424/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/yan.1a37424/?fo=json&st=list",
+    "pdf": "https://www.loc.gov/resource/yan.1a37424/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/yan.1a37424/?fo=json",
+    "slideshow": "https://www.loc.gov/resource/yan.1a37424/?fo=json&st=slideshow",
+    "text": "https://www.loc.gov/resource/yan.1a37424/?fo=json&st=text"
+  }
+}

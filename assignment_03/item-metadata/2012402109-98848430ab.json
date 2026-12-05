@@ -1,0 +1,1669 @@
+{
+  "articles_and_essays": [
+    {
+      "score": 6.617543,
+      "title": "Discovering the Library’s Older Chinese Collection, Online",
+      "url": "https://blogs.loc.gov/international-collections/2017/12/discovering-the-librarys-older-chinese-collection-online/"
+    },
+    {
+      "score": 6.617543,
+      "title": "Pic of the Week: Ancient China Edition",
+      "url": "https://blogs.loc.gov/loc/2019/06/pic-of-the-week-ancient-china-edition/"
+    }
+  ],
+  "cite_this": {
+    "apa": "Baocheng, S., Wang, B. &amp; Chinese Rare Book Collection. (1465) <cite>Shi Shi Yuan Liu Ying Hua Shi Ji: Si Juan</cite>. [China: s.n., ming chenghua jian, i.e] [Image] Retrieved from the Library of Congress, https://www.loc.gov/item/2012402109/.",
+    "chicago": "Baocheng, Shi, Bo Wang, and  Chinese Rare Book Collection. <cite>Shi Shi Yuan Liu Ying Hua Shi Ji: Si Juan</cite>. [China: s.n., ming chenghua jian, i.e, 1465] Image. https://www.loc.gov/item/2012402109/.",
+    "mla": "Baocheng, Shi, Bo Wang, and  Chinese Rare Book Collection. <cite>Shi Shi Yuan Liu Ying Hua Shi Ji: Si Juan</cite>. [China: s.n., ming chenghua jian, i.e, 1465] Image. Retrieved from the Library of Congress, &lt;www.loc.gov/item/2012402109/&gt;."
+  },
+  "item": {
+    "_version_": 1865826232664326144,
+    "access_restricted": false,
+    "aka": [
+      "http://lccn.loc.gov/2012402109",
+      "http://www.loc.gov/item/2012402109/",
+      "https://search.catalog.loc.gov/instances/3d026486-5f97-5cbd-b06a-286fff8d2cde",
+      "https://hdl.loc.gov/loc.wdl/wdl.293",
+      "https://hdl.loc.gov/loc.asian/lcnclscd.2012402109",
+      "http://www.loc.gov/resource/lcnclscd.2012402109/",
+      "http://www.loc.gov/resource/lcnclscd.2012402109.1A000/",
+      "http://www.loc.gov/resource/lcnclscd.2012402109.1A001/",
+      "http://www.loc.gov/resource/lcnclscd.2012402109.1A002/",
+      "http://www.loc.gov/resource/lcnclscd.2012402109.1A003/",
+      "http://www.loc.gov/resource/lcnclscd.2012402109.1A004/"
+    ],
+    "campaigns": [],
+    "contributor_names": [
+      "Baocheng, Shi",
+      "Wang, Bo",
+      "Chinese Rare Book Collection (Library of Congress)"
+    ],
+    "contributors": [
+      {
+        "baocheng": "https://www.loc.gov/search/?fa=contributor:baocheng&fo=json"
+      },
+      {
+        "chinese rare book collection (library of congress)": "https://www.loc.gov/search/?fa=contributor:chinese+rare+book+collection+%28library+of+congress%29&fo=json"
+      },
+      {
+        "wang, bo": "https://www.loc.gov/search/?fa=contributor:wang,+bo&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created_published": [
+      "[China : s.n., Ming Chenghua jian, i.e. between 1465 and 1487]"
+    ],
+    "date": "1465",
+    "dates": [
+      {
+        "1465": "https://www.loc.gov/search/?dates=1465/1465&fo=json"
+      }
+    ],
+    "description": [
+      "The vivid colors in this Chinese book are reminiscent of the pictures in medieval European manuscripts. Liu Ruoyu (Ming dynasty) records this edition in his Neiban jingshu jilue (Outline record of imperial editions): \"Life and Activities of Shakyamuni Incarnate: Four volumes, 440 pages.\" The original book, by the Ming monk Baocheng, is in six juan (sections) and is titled Shijia rulai yinghua lu (Record of the teachings of the thus-come Śākyamuni Buddha), which indicates that the book was revised and combined with other texts before the printing blocks for it were carved. At the beginning is a text, \"A Record of the Thus-Come Śākyamuni Buddha's Achievement of the Way and His Teachings\" by Wang Bo (Tang dynasty). Someone of a later generation inscribed the \"by Wang Bo\" on the book, which is a mistake. World Digital Library."
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2026-05-21T18:38:06.695Z",
+    "extract_urls": [
+      "http://lccn.loc.gov/2012402109#asian/asiancrb",
+      "http://lccn.loc.gov/2012402109#catalog-split-05"
+    ],
+    "format": [
+      {
+        "book": "https://www.loc.gov/search/?fa=original_format:book&fo=json"
+      }
+    ],
+    "group": [
+      "asian/asiancrb",
+      "catalog-split-05",
+      "catalog",
+      "chinese-rare-books",
+      "main-catalog-split-05"
+    ],
+    "hassegments": true,
+    "id": "http://www.loc.gov/item/2012402109/",
+    "image_url": [
+      "https://tile.loc.gov/image-services/iiif/service:asian:lcnclscd:2012402109:1A000:00001a/full/pct:6.25/0/default.jpg",
+      "https://tile.loc.gov/image-services/iiif/service:asian:lcnclscd:2012402109:1A000:00001a/full/pct:6.25/0/default.jpg#h=291&w=301",
+      "https://tile.loc.gov/image-services/iiif/service:asian:lcnclscd:2012402109:1A000:00001a/full/pct:12.5/0/default.jpg#h=582&w=602",
+      "https://tile.loc.gov/image-services/iiif/service:asian:lcnclscd:2012402109:1A000:00001a/full/pct:25/0/default.jpg#h=1164&w=1205",
+      "https://tile.loc.gov/image-services/iiif/service:asian:lcnclscd:2012402109:1A000:00001a/full/pct:50/0/default.jpg#h=2329&w=2410",
+      "https://tile.loc.gov/image-services/iiif/service:asian:lcnclscd:2012402109:1A000:00001a/full/pct:100/0/default.jpg#h=4659&w=4820"
+    ],
+    "index": 19,
+    "item": {
+      "contributors": [
+        "Baocheng, Shi",
+        "Wang, Bo",
+        "Chinese Rare Book Collection (Library of Congress)"
+      ],
+      "created_published": [
+        "[China : s.n., Ming Chenghua jian, i.e. between 1465 and 1487]"
+      ],
+      "date": "1465",
+      "format": [
+        "text"
+      ],
+      "language": [
+        "chi"
+      ],
+      "medium": [
+        "4 v. : col. ill."
+      ],
+      "notes": [
+        "Also available in digital form.",
+        "Bequest Mary L. McClure December 20, 1944.",
+        "十四行二十三字. Fourteen lines with twenty-three characters per line.",
+        "御製序云:「此朕於寶成釋氏源流一書，幾務暇，偶爾一觀，不得不嘉其用心之勤也。茲欲重新繡梓，以廣其傳。」劉若愚內板經書紀略有:釋氏源流應化事蹟四本，四百四十葉」，即此本是也。按寶成原書凡六卷，題為「釋迦如來應化錄」，由此可知此本付梓前，已有改編與合併。每一故事，插畫一幅，蓋先雕印輪廓，後鋪彩色，其顏色之鮮明，與歐洲中古時代之寫本書插畫極相似，故西人極寶愛之。卷端載王勃釋迦如來成道應化事蹟記一文，後人因此題王勃撰者，誤也。御製(序)成化二十二年.",
+        "明成化間刻本。四卷. Ming woodblock print, ca. 1465-1487.",
+        "Miss Mary McClure, of Fenchow, Shansi, China, has placed on deposit a Ming edition of the Buddhist work, Shi shi yuan liu ying hua shi ji (The origin of Buddhism and its development in China), originally issued under the auspices of the Emperor Chenghua (成化) in 1486. This work, in 4 juan, and 4 volumes (each page 23 by 41 cm), is ascribed in the imperial preface to a priest, Baocheng, who probably lived in the early Ming since the narrative itself is carried through the close of Yuan. According to Baocheng, there were six chapters in the original version of this work, with the title Shi jia ru lai ying hua lu. Volume I depicts the life of Gautama Buddha through the period of enlightenment; volume II his ministry; volume III the spread of Buddhism to China; and volume IV the reception accorded to this religion by Chinese emperors and officials of various dynasties. Each volume contains 100 paintings colored by hand, each painting accompanied by a page of quotation from other works dealing with the episode in question. These paintings, including the 200 which have their setting in India, are almost wholly Chinese in background, architecture, costumes, utensils, etc. According to a note at the close of volume I this copy was formerly deposited in the now ruined monastery of Tian ning si in the east suburb of Fenzhou, in Shanxi Sheng, where Miss McClure obtained it. During the years 1787-93 the drawings in the first two volumes were redone in black and white under the auspices of a Manchu prince of the blood, Yongshan, who died in 1797. These represent a considerable departure from the original, and the accompanying text is curtailed. This abridged edition was printed in 1808 by Prince Youfeng under the title Chong hui Shi jia ru lai ying hua shi ji, indicating that the pictures were redrawn and that the work deals with the rise and spread of Buddhism in India. Included is an essay by Wang Bo with the title Shi jia ru lai cheng dao ying hua shi ji ji."
+      ],
+      "other_title": [
+        "釋氏源流應化事蹟 : 四卷",
+        "Shijia Rulai ying hua shi ji"
+      ],
+      "summary": [
+        "The vivid colors in this Chinese book are reminiscent of the pictures in medieval European manuscripts. Liu Ruoyu (Ming dynasty) records this edition in his Neiban jingshu jilue (Outline record of imperial editions): \"Life and Activities of Shakyamuni Incarnate: Four volumes, 440 pages.\" The original book, by the Ming monk Baocheng, is in six juan (sections) and is titled Shijia rulai yinghua lu (Record of the teachings of the thus-come Śākyamuni Buddha), which indicates that the book was revised and combined with other texts before the printing blocks for it were carved. At the beginning is a text, \"A Record of the Thus-Come Śākyamuni Buddha's Achievement of the Way and His Teachings\" by Wang Bo (Tang dynasty). Someone of a later generation inscribed the \"by Wang Bo\" on the book, which is a mistake. World Digital Library."
+      ],
+      "title": "Shi shi yuan liu ying hua shi ji : si juan"
+    },
+    "language": [
+      "chinese"
+    ],
+    "languages": [
+      {
+        "chinese": "https://www.loc.gov/search/?fa=language:chinese&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "2012402109",
+    "medium": [
+      "4 v. : col. ill."
+    ],
+    "mime_type": [
+      "image/tiff",
+      "image/jpeg",
+      "image/jp2"
+    ],
+    "notes": [
+      "Also available in digital form.",
+      "Bequest Mary L. McClure December 20, 1944.",
+      "十四行二十三字. Fourteen lines with twenty-three characters per line.",
+      "御製序云:「此朕於寶成釋氏源流一書，幾務暇，偶爾一觀，不得不嘉其用心之勤也。茲欲重新繡梓，以廣其傳。」劉若愚內板經書紀略有:釋氏源流應化事蹟四本，四百四十葉」，即此本是也。按寶成原書凡六卷，題為「釋迦如來應化錄」，由此可知此本付梓前，已有改編與合併。每一故事，插畫一幅，蓋先雕印輪廓，後鋪彩色，其顏色之鮮明，與歐洲中古時代之寫本書插畫極相似，故西人極寶愛之。卷端載王勃釋迦如來成道應化事蹟記一文，後人因此題王勃撰者，誤也。御製(序)成化二十二年.",
+      "明成化間刻本。四卷. Ming woodblock print, ca. 1465-1487.",
+      "Miss Mary McClure, of Fenchow, Shansi, China, has placed on deposit a Ming edition of the Buddhist work, Shi shi yuan liu ying hua shi ji (The origin of Buddhism and its development in China), originally issued under the auspices of the Emperor Chenghua (成化) in 1486. This work, in 4 juan, and 4 volumes (each page 23 by 41 cm), is ascribed in the imperial preface to a priest, Baocheng, who probably lived in the early Ming since the narrative itself is carried through the close of Yuan. According to Baocheng, there were six chapters in the original version of this work, with the title Shi jia ru lai ying hua lu. Volume I depicts the life of Gautama Buddha through the period of enlightenment; volume II his ministry; volume III the spread of Buddhism to China; and volume IV the reception accorded to this religion by Chinese emperors and officials of various dynasties. Each volume contains 100 paintings colored by hand, each painting accompanied by a page of quotation from other works dealing with the episode in question. These paintings, including the 200 which have their setting in India, are almost wholly Chinese in background, architecture, costumes, utensils, etc. According to a note at the close of volume I this copy was formerly deposited in the now ruined monastery of Tian ning si in the east suburb of Fenzhou, in Shanxi Sheng, where Miss McClure obtained it. During the years 1787-93 the drawings in the first two volumes were redone in black and white under the auspices of a Manchu prince of the blood, Yongshan, who died in 1797. These represent a considerable departure from the original, and the accompanying text is curtailed. This abridged edition was printed in 1808 by Prince Youfeng under the title Chong hui Shi jia ru lai ying hua shi ji, indicating that the pictures were redrawn and that the work deals with the rise and spread of Buddhism in India. Included is an essay by Wang Bo with the title Shi jia ru lai cheng dao ying hua shi ji ji."
+    ],
+    "number": [
+      "2012402109",
+      "2024-12-31t19:06:23",
+      "2025-06-07t05:26:56.100000"
+    ],
+    "number_lccn": [
+      "2012402109"
+    ],
+    "number_source_modified": [
+      "2025-06-07t05:26:56.100000",
+      "2024-12-31t19:06:23"
+    ],
+    "online_format": [
+      "image"
+    ],
+    "original_format": [
+      "book"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/2012402109/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/2012402109/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/2012402109/dc"
+      }
+    ],
+    "other_title": [
+      "釋氏源流應化事蹟 : 四卷",
+      "Shijia Rulai ying hua shi ji"
+    ],
+    "partof": [
+      {
+        "count": 2030,
+        "title": "chinese rare book digital collection",
+        "url": "https://www.loc.gov/collections/chinese-rare-books/?fo=json"
+      },
+      {
+        "count": 17902,
+        "title": "asian division",
+        "url": "https://www.loc.gov/search/?fa=partof:asian+division&fo=json"
+      },
+      {
+        "count": 20945,
+        "title": "world digital library",
+        "url": "https://www.loc.gov/collections/world-digital-library/?fo=json"
+      },
+      {
+        "count": 1902686,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "resources": [
+      {
+        "caption": "Preface/Table of Contents",
+        "files": 9,
+        "image": "https://tile.loc.gov/image-services/iiif/service:asian:lcnclscd:2012402109:1A000:00001a/full/pct:6.25/0/default.jpg",
+        "url": "https://www.loc.gov/resource/lcnclscd.2012402109.1A000/"
+      },
+      {
+        "caption": "Volume 1",
+        "files": 103,
+        "image": "https://tile.loc.gov/image-services/iiif/service:asian:lcnclscd:2012402109:1A001:00001a/full/pct:6.25/0/default.jpg",
+        "url": "https://www.loc.gov/resource/lcnclscd.2012402109.1A001/"
+      },
+      {
+        "caption": "Volume 2",
+        "files": 104,
+        "image": "https://tile.loc.gov/image-services/iiif/service:asian:lcnclscd:2012402109:1A002:00001a/full/pct:6.25/0/default.jpg",
+        "url": "https://www.loc.gov/resource/lcnclscd.2012402109.1A002/"
+      },
+      {
+        "caption": "Volume 3",
+        "files": 103,
+        "image": "https://tile.loc.gov/image-services/iiif/service:asian:lcnclscd:2012402109:1A003:00001a/full/pct:6.25/0/default.jpg",
+        "url": "https://www.loc.gov/resource/lcnclscd.2012402109.1A003/"
+      },
+      {
+        "caption": "Volume 4",
+        "files": 104,
+        "image": "https://tile.loc.gov/image-services/iiif/service:asian:lcnclscd:2012402109:1A004:00001a/full/pct:6.25/0/default.jpg",
+        "url": "https://www.loc.gov/resource/lcnclscd.2012402109.1A004/"
+      }
+    ],
+    "rights": [
+      "<p>The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse. Researchers are encouraged to review the source information attached to each item. For information on contacting WDL partner organizations, <a href=\"https://webarchive.loc.gov/all/2/https://www.wdl.org/en/partners/\">see this archived list of partners</a></p>\n<p>The Library asks that researchers approach the materials in this collection with respect for the culture and sensibilities of the people whose lives, ideas, and creativity are documented here.</p>\n<p>Credit Line: [Original Source citation], World Digital Library</p>\n<p>More about <a href=\"/legal/\">Copyright and other Restrictions</a></p>\n<p>For additional information and contact information for many of the partner organizations, see this archived <a href=\"/item/lcwaN0018836/\">capture of the World Digital Library site</a> from 2021.</p>\n<p>For guidance about compiling full citations consult <a href=\"/programs/teachers/getting-started-with-primary-sources/citing/\">Citing Primary Sources</a>.</p>"
+    ],
+    "score": 8.561829,
+    "shard": "01",
+    "shelf_id": "http://lccn.loc.gov/2012402109",
+    "site": [
+      "catalog"
+    ],
+    "source_modified": "2000-01-01T12:00:00Z",
+    "summary": [
+      "The vivid colors in this Chinese book are reminiscent of the pictures in medieval European manuscripts. Liu Ruoyu (Ming dynasty) records this edition in his Neiban jingshu jilue (Outline record of imperial editions): \"Life and Activities of Shakyamuni Incarnate: Four volumes, 440 pages.\" The original book, by the Ming monk Baocheng, is in six juan (sections) and is titled Shijia rulai yinghua lu (Record of the teachings of the thus-come Śākyamuni Buddha), which indicates that the book was revised and combined with other texts before the printing blocks for it were carved. At the beginning is a text, \"A Record of the Thus-Come Śākyamuni Buddha's Achievement of the Way and His Teachings\" by Wang Bo (Tang dynasty). Someone of a later generation inscribed the \"by Wang Bo\" on the book, which is a mistake. World Digital Library."
+    ],
+    "timestamp": "2026-05-21T19:09:16.827Z",
+    "title": "Shi shi yuan liu ying hua shi ji : si juan",
+    "type": [
+      "text"
+    ],
+    "url": "https://www.loc.gov/item/2012402109/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2012402578",
+        "http://www.loc.gov/item/2012402578/",
+        "https://search.catalog.loc.gov/instances/77bc4aba-e4d9-51db-aeb4-12419f545dbc",
+        "http://www.loc.gov/resource/asian.2012402578_1C002/",
+        "http://www.loc.gov/resource/asian.2012402578_1L002/",
+        "http://www.loc.gov/resource/asian.2012402578_1F001/",
+        "http://www.loc.gov/resource/asian.2012402578_1J002/",
+        "http://www.loc.gov/resource/asian.2012402578_1I002/",
+        "http://www.loc.gov/resource/asian.2012402578_1B002/",
+        "http://www.loc.gov/resource/asian.2012402578_1A002/",
+        "http://www.loc.gov/resource/asian.2012402578_1G001/",
+        "http://www.loc.gov/resource/asian.2012402578_1G002/",
+        "http://www.loc.gov/resource/asian.2012402578_1B001/",
+        "http://www.loc.gov/resource/asian.2012402578_1E002/",
+        "http://www.loc.gov/resource/asian.2012402578_1I001/",
+        "http://www.loc.gov/resource/asian.2012402578_1F002/",
+        "http://www.loc.gov/resource/asian.2012402578_1H002/",
+        "http://www.loc.gov/resource/asian.2012402578_1K002/",
+        "http://www.loc.gov/resource/asian.2012402578_1J001/",
+        "http://www.loc.gov/resource/asian.2012402578_1H001/",
+        "http://www.loc.gov/resource/asian.2012402578_1C001/",
+        "http://www.loc.gov/resource/asian.2012402578_1A001/",
+        "http://www.loc.gov/resource/asian.2012402578_1D001/",
+        "http://www.loc.gov/resource/asian.2012402578_1K001/",
+        "http://www.loc.gov/resource/asian.2012402578_1A000/",
+        "http://www.loc.gov/resource/asian.2012402578_1E001/",
+        "http://www.loc.gov/resource/asian.2012402578_1D002/",
+        "http://www.loc.gov/resource/asian.2012402578_1L001/",
+        "https://hdl.loc.gov/loc.asian/lcnclscd.2012402578"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "wang, bo",
+        "yang, jiong",
+        "du, shenyan",
+        "chen, zi'ang",
+        "luo, binwang",
+        "zheng, neng",
+        "song, zhiwen",
+        "lu, zhaolin",
+        "meng, haoran",
+        "cen, shen",
+        "chinese rare book collection (library of congress)",
+        "gao, changshi",
+        "wang, wei",
+        "xu, zichang",
+        "shen, quanqi"
+      ],
+      "date": "1603",
+      "dates": [
+        "1603"
+      ],
+      "description": [
+        "Also available in digital form on the Library of Congress Web site. March 17, 1939 543271. 十六冊二函. Sixteen volumes in two cases. 明萬曆間鄭能刻本 四周單欄 白口 單魚尾 版匡高22.4寬13.6公分. 九行十九字. Nine lines, with nineteen characters per line. 補：卷前有前唐十二家爵里詳節。首葉版心刻\"張祐\". 原題:「晉安鄭能拙卿重鐫」。按重鐫者蓋謂依嘉靖三十一年張遜業所編東璧圖書府重刻也。茲列其目如後:王勃集二卷 楊炯集二卷 盧照鄰集二卷 駱賓王集二卷 陳子昂集二卷 杜審言集二卷 沈佺期集二卷 宋之問集二卷 孟浩然集二卷 王摩詰集二卷 高常侍集二卷 岑嘉州集二卷 許自昌(序)萬曆三十一年(1603). 王勃集 : 二卷 -- 楊炯集 : 二卷 -- 盧照鄰集 : 二卷 -- 駱賓王集 : 二卷 -- 陳子昂集 : 二 -- 杜審言集 : 二卷 -- 沈佺期集 : 二卷 -- 宋之問集 : 二卷 -- 孟浩然集 : 二卷 -- 王摩詰集 : 二卷 -- 高常侍集 : 二卷 -- 岑嘉州集 : 二卷."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-11-13T09:18:11.901Z",
+      "group": [
+        "paprika-asian",
+        "catalog-split-15",
+        "catalog",
+        "main-catalog-split-15"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2012402578/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:asian:2012402578_1A000:00001a/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:asian:2012402578_1A000:00001a/full/pct:12.5/0/default.jpg#h=399&w=422",
+        "https://tile.loc.gov/image-services/iiif/public:asian:2012402578_1A000:00001a/full/pct:25.0/0/default.jpg#h=799&w=845",
+        "https://tile.loc.gov/image-services/iiif/public:asian:2012402578_1A000:00001a/full/pct:50.0/0/default.jpg#h=1599&w=1690",
+        "https://tile.loc.gov/image-services/iiif/public:asian:2012402578_1A000:00001a/full/pct:100.0/0/default.jpg#h=3198&w=3380"
+      ],
+      "index": 19,
+      "language": [
+        "chinese"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2012402578",
+        "http://www.loc.gov/resource/lcnclscd.2012402578.1e002",
+        "http://www.loc.gov/resource/lcnclscd.2012402578.1j001",
+        "http://www.loc.gov/resource/lcnclscd.2012402578.1g002",
+        "http://www.loc.gov/resource/lcnclscd.2012402578.1h002",
+        "http://www.loc.gov/resource/lcnclscd.2012402578.1e001",
+        "http://www.loc.gov/resource/lcnclscd.2012402578.1g001",
+        "online resource",
+        "http://www.loc.gov/resource/lcnclscd.2012402578.1k002",
+        "2026-11-09t17:24:17.800000",
+        "http://www.loc.gov/resource/lcnclscd.2012402578.1f002",
+        "http://www.loc.gov/resource/lcnclscd.2012402578.1b002",
+        "http://www.loc.gov/resource/lcnclscd.2012402578.1k001",
+        "http://www.loc.gov/resource/lcnclscd.2012402578.1h001",
+        "http://www.loc.gov/resource/lcnclscd.2012402578.1l002",
+        "http://www.loc.gov/resource/lcnclscd.2012402578.1d002",
+        "http://www.loc.gov/resource/lcnclscd.2012402578.1f001",
+        "http://www.loc.gov/resource/lcnclscd.2012402578.1j002",
+        "http://www.loc.gov/resource/lcnclscd.2012402578.1a001",
+        "http://www.loc.gov/resource/lcnclscd.2012402578.1l001",
+        "http://www.loc.gov/resource/lcnclscd.2012402578.1d001",
+        "http://www.loc.gov/resource/lcnclscd.2012402578.1i002",
+        "http://www.loc.gov/resource/lcnclscd.2012402578.1b001",
+        "http://www.loc.gov/resource/lcnclscd.2012402578.1c001",
+        "http://www.loc.gov/resource/lcnclscd.2012402578.1a000",
+        "http://www.loc.gov/resource/lcnclscd.2012402578.1c002",
+        "http://www.loc.gov/resource/lcnclscd.2012402578.1a002",
+        "http://www.loc.gov/resource/lcnclscd.2012402578.1i001"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "前唐十二家詩 : 二十四卷 /",
+        "Title on spine of case: Qian Tang shi er jia ji"
+      ],
+      "partof": [
+        "catalog",
+        "chinese rare book digital collection",
+        "asian division"
+      ],
+      "score": 12.01668,
+      "shelf_id": "http://lccn.loc.gov/2012402578#catalog-split-15",
+      "site": [
+        "catalog"
+      ],
+      "timestamp": "2026-11-13T09:49:51.997Z",
+      "title": "Qian Tang shi er jia shi : er shi si juan",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2012402578/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://hdl.loc.gov/loc.wdl/wdl.300",
+        "http://www.loc.gov/resource/wdl.300/",
+        "http://lccn.loc.gov/2012402899",
+        "http://www.loc.gov/item/2012402899/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "chinese rare book collection (library of congress)",
+        "fang, guancheng",
+        "qianlong"
+      ],
+      "date": "1766",
+      "dates": [
+        "1766"
+      ],
+      "description": [
+        "Fang Guancheng created the paintings and poems in this book. The essays inside the book were created to correspond with the illustrations. The book praises the fine cotton that grew near the capital which was used to weave good cloth and was sold to the regions of Yellow River Valley and Korea, and reports to the Emperor verify that this was true. Each illustration is accompanied by two poems and an essay about the techniques of planting and weaving cotton. One poem was composed the by Emperor Ganlong (Qianlong), the other by Fang. Each illustration has its own title."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-06-02T19:00:32.906Z",
+      "group": [
+        "catalog-split-05",
+        "catalog",
+        "main-catalog-split-05",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://lccn.loc.gov/2012402899",
+      "image_url": [],
+      "index": 20,
+      "language": [
+        "chinese"
+      ],
+      "location": [
+        "china"
+      ],
+      "number": [
+        "2018-02-12t17:15:08",
+        "2012402899"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "棉花圖",
+        "Yu ti Mian hua tu"
+      ],
+      "partof": [
+        "catalog",
+        "world digital library"
+      ],
+      "score": 8.678761,
+      "shelf_id": "http://lccn.loc.gov/2012402899",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "china",
+        "cotton growing",
+        "pictorial works"
+      ],
+      "timestamp": "2023-07-07T19:27:21.152Z",
+      "title": "Mian hua tu.",
+      "type": [
+        "text"
+      ],
+      "url": "//lccn.loc.gov/2012402899"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/2012402858/",
+        "http://lccn.loc.gov/2012402858",
+        "https://hdl.loc.gov/loc.wdl/wdl.9734",
+        "http://www.loc.gov/resource/wdl.9734/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "chinese rare book collection (library of congress)",
+        "shanxi sheng (china). pingyang fu",
+        "yunyadaoren"
+      ],
+      "date": "1515",
+      "dates": [
+        "1515"
+      ],
+      "description": [
+        "Printed by Pingyan Fu, Shanxi Sheng, during the Zhengde Period of the Ming Dynasty (1506-1521), and later reprinted by Wang Qixiao in Changzhou; a similar collection \"Baosheng Xinjian\" preserved in Jing chu tang with a postscript written by Shao Yuanjie, a Taoist priest who was highly trusted by the Emperor Shizong in the Jiajing period (1522-1566) helped identify when this edition was printed. \"Tong ren zhen jiu jing\" is the first section of the original version of \"Yang sheng dao yin fa\"; this is a copy print edition from Pingyang in Shanxi Sheng; the original version is held by the National Central Library of Taiwan."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-06-02T15:43:36.814Z",
+      "group": [
+        "catalog-split-00",
+        "catalog",
+        "main-catalog-split-00",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://lccn.loc.gov/2012402858",
+      "image_url": [],
+      "index": 21,
+      "language": [
+        "chinese"
+      ],
+      "number": [
+        "2018-04-02t17:27:37",
+        "2012402858"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "新刊銅人鍼灸經 : 七卷. 養生導引法 : 一卷. 修真秘要 : 一卷",
+        "Tong ren zhen jiu fa, Yang sheng dao yin fa"
+      ],
+      "partof": [
+        "catalog",
+        "world digital library"
+      ],
+      "score": 8.678761,
+      "shelf_id": "http://lccn.loc.gov/2012402858",
+      "site": [
+        "catalog"
+      ],
+      "timestamp": "2023-07-07T06:15:28.837Z",
+      "title": "Xin kan tong ren zhen jiu jing : qi juan. Yang sheng dao yin fa : yi juan. Xiu zhen mi yao : yi juan",
+      "type": [
+        "text"
+      ],
+      "url": "//lccn.loc.gov/2012402858"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2012402896",
+        "http://www.loc.gov/resource/wdl.9753/",
+        "http://www.loc.gov/item/2012402896/",
+        "https://hdl.loc.gov/loc.wdl/wdl.9753"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "chinese rare book collection (library of congress)",
+        "bulantai",
+        "yu, yuanshi",
+        "zhu, gang"
+      ],
+      "date": "1726",
+      "dates": [
+        "1726"
+      ],
+      "description": [
+        "In Zhu Gang's introduction notes that he collected and compiled the important aspects for the identification of corpses from \"Xi yuan lu\" and \"Wu yuan lu\", as recorded in the work entitled \"Xi yuan ji shuo\"; the wound marks on the bodies and the depictions of corpses were verified in accord with the new regulations by the Department of Punishment (Xing bu)."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-06-02T15:36:24.908Z",
+      "group": [
+        "catalog-split-02",
+        "catalog",
+        "main-catalog-split-02",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://lccn.loc.gov/2012402896",
+      "image_url": [],
+      "index": 22,
+      "language": [
+        "chinese"
+      ],
+      "number": [
+        "2012402896",
+        "2018-04-30t15:00:39"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "檢屍考要 /"
+      ],
+      "partof": [
+        "catalog",
+        "world digital library"
+      ],
+      "score": 8.678761,
+      "shelf_id": "http://lccn.loc.gov/2012402896",
+      "site": [
+        "catalog"
+      ],
+      "timestamp": "2023-07-07T06:13:41.205Z",
+      "title": "Jian shi kao yao",
+      "type": [
+        "text"
+      ],
+      "url": "//lccn.loc.gov/2012402896"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/2012402840/",
+        "http://lccn.loc.gov/2012402840",
+        "http://www.loc.gov/resource/wdl.2352/",
+        "https://hdl.loc.gov/loc.wdl/wdl.2352"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "liu, yan",
+        "chinese rare book collection (library of congress)",
+        "chen, tao",
+        "he, ying",
+        "xu, yuantai"
+      ],
+      "date": "1573",
+      "dates": [
+        "1573"
+      ],
+      "description": [
+        "Caption title. 21x13.8 cm. Also available in digital form. Description based on online resource. 不著撰人姓氏. Anonymous. 十三冊三函. Thirteen volumes in three cases. 十行二十二字 雙行二十二小字. Ten lines, with twenty-two characters per line; also paired lines of twenty-two small characters per line. a 原書不著撰人姓氏。卷內所題校刊人銜名與萬曆十九年蜀刻少微通鑑全編同，蓋同為赫瀛、徐元太、陳〓、曹樓等所校刊者。按是書原為明劉剡撰，持與正德間司禮監所刊資治通鑑節要續編相較，多「史臣曰」及邱瓊山、周靜軒二家，邱、周並為劉剡以後人。按孫氏平津館所藏正德已巳京兆劉氏慎獨齋刊本，改題：「先儒陳〓纂述，中和處士釋義木石山人校正」，木石山人即劉宏毅竄入邱、周二窺，王元善通攷，及當時諸儒著述改提此名。吳真子據真氏、祝氏、蔡氏、趙氏之書，纂為四書集成，自以為善矣，而胡炳文、陳櫟重訂之；胡氏、陳氏自以為善矣，而倪士毅又重訂之；倪氏自以為善矣，而剡又重訂之；自剡之後重訂者又不知凡幾！而大〓皆曰前人未善，吾不得已而作焉，實則轉相剽襲，改換其〓貌，更易其名目而已」。所論正可移之是書，剡〓是書，困於王逄，逄因於陳櫟；剡以為善矣，而正德間武宗儒臣與劉宏毅各訂之，萬曆間曹樓又訂之，此其可知者，其未知者尚不知凡幾也。是書書題，北平圖書館藏景泰刻本作增修附註資治通鑑節要續編，司禮監本作資治通鑑節要續編，劉宏毅本作續資治通鑑節要，此本又改題今名。所謂「續編」者，續司馬光書，所謂「宋元通鑑」者，謂接司馬氏通鑑，其實一也。卷內有「徐印夢麟」方印。偶檢排韻增廣事類氏族大全，其皇名人文內，有劉剡小傳。蓋皇名人文補自書林先生周尚文手，而剡為建陽人，因著二鑑，有名書林，故為立傳也。傳作「琰」與字用章文義相應，然原書實題作剡。過庭訓分省人物攷卷一百有劉剡，襄陽人，別是一人。茲錄尚文所撰小傳於後。劉剡字用章建陽人，翺十七世孫家貧力學考究經史不干仕進教授鄉閭嘗纂修多少微宋元二鑑以四書大全加入考行於世."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-06-02T19:02:02.713Z",
+      "group": [
+        "catalog-split-07",
+        "catalog",
+        "main-catalog-split-07",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://lccn.loc.gov/2012402840",
+      "image_url": [],
+      "index": 23,
+      "language": [
+        "chinese"
+      ],
+      "number": [
+        "2018-02-20t17:18:13",
+        "2012402840"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "新刊憲臺考正宋元通鑑全編 : 二十一卷 /",
+        "Zi zhi tong jian",
+        "Song Yuan tong jian quan bian"
+      ],
+      "partof": [
+        "catalog",
+        "world digital library"
+      ],
+      "score": 8.678761,
+      "shelf_id": "http://lccn.loc.gov/2012402840",
+      "site": [
+        "catalog"
+      ],
+      "timestamp": "2023-07-13T11:45:39.382Z",
+      "title": "Xin kan xian tai kao zheng Song Yuan tong jian quan bian : er shi yi juan",
+      "type": [
+        "text"
+      ],
+      "url": "//lccn.loc.gov/2012402840"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2002530058",
+        "http://www.loc.gov/item/2002530058/",
+        "https://search.catalog.loc.gov/instances/c4750929-37f8-5942-8ea8-7a160ba3e20e",
+        "http://www.loc.gov/resource/asian.2002530058_1A000/",
+        "http://www.loc.gov/resource/asian.2002530058_1A003/",
+        "http://www.loc.gov/resource/asian.2002530058_1A001/",
+        "http://www.loc.gov/resource/asian.2002530058_1A002/",
+        "https://hdl.loc.gov/loc.wdl/wdl.4454",
+        "https://hdl.loc.gov/loc.asian/lcnclscd.2002530058"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "chinese rare book collection (library of congress)",
+        "shen, dingzhi",
+        "wu, guofu"
+      ],
+      "date": "1638",
+      "dates": [
+        "1638"
+      ],
+      "description": [
+        "The maps are process printed with red and black ink. Chen Zilong wrote the introduction in 1638 and the preface in 1643. The three-volume work composed of maps with detailed texts was compiled by Wu Guofu of the Ming dynasty, based on a work done by Shen Dingzhi. The maps are executed in chromatography in red and black. There are two prefaces: one by Wu Guofu, dated 1638, and another by Chen Zilong, dated 1643. World Digital Library."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-10-21T11:20:21.616Z",
+      "group": [
+        "paprika-asian",
+        "catalog-split-09",
+        "catalog",
+        "main-catalog-split-09"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2002530058/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:asian:2002530058_1A000:00001a/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:asian:2002530058_1A000:00001a/full/pct:12.5/0/default.jpg#h=434&w=502",
+        "https://tile.loc.gov/image-services/iiif/public:asian:2002530058_1A000:00001a/full/pct:25.0/0/default.jpg#h=868&w=1005",
+        "https://tile.loc.gov/image-services/iiif/public:asian:2002530058_1A000:00001a/full/pct:50.0/0/default.jpg#h=1736&w=2010",
+        "https://tile.loc.gov/image-services/iiif/public:asian:2002530058_1A000:00001a/full/pct:100.0/0/default.jpg#h=3472&w=4020"
+      ],
+      "index": 24,
+      "language": [
+        "chinese"
+      ],
+      "location": [
+        "china"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/lcnclscd.2002530058.1a002",
+        "2002530058",
+        "http://www.loc.gov/resource/lcnclscd.2002530058.1a003",
+        "2026-10-19t18:11:19.500000",
+        "http://www.loc.gov/resource/lcnclscd.2002530058.1a000",
+        "http://www.loc.gov/resource/lcnclscd.2002530058.1a001"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "今古輿地圖 : [三卷] /",
+        "Jin gu yu di tu shuo"
+      ],
+      "partof": [
+        "world digital library",
+        "catalog",
+        "chinese rare book digital collection",
+        "asian division"
+      ],
+      "score": 8.475967,
+      "shelf_id": "G2306",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "china",
+        "maps",
+        "historical geography",
+        "di li lei",
+        "shi bu",
+        "zong zhi",
+        "early works to 1800"
+      ],
+      "timestamp": "2026-10-21T11:24:59.491Z",
+      "title": "Jin gu yu di tu : [san juan]",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2002530058/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "asian/asiancrb",
+      "catalog-split-05",
+      "catalog",
+      "chinese-rare-books",
+      "main-catalog-split-05",
+      "paprika-asian",
+      "catalog-split-15",
+      "main-catalog-split-15",
+      "main-catalog",
+      "catalog-split-00",
+      "main-catalog-split-00",
+      "catalog-split-02",
+      "main-catalog-split-02",
+      "catalog-split-07",
+      "main-catalog-split-07",
+      "catalog-split-09",
+      "main-catalog-split-09",
+      "ggbain",
+      "bain",
+      "catalog-split-04",
+      "main-catalog-split-04",
+      "catalog-split-13",
+      "main-catalog-split-13",
+      "catalog-split-12",
+      "main-catalog-split-12",
+      "catalog-split-14",
+      "main-catalog-split-14"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "lcnclscd.2012402109.1A002",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 5.025691986083984,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/lcnclscd.2012402109.1A002/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json&sp=19",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ],
+      "sp": [
+        "19"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/lcnclscd.2012402109.1A002/?fo=json&sp=19",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": 19,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1796498436.6266234,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": 291,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:asian:lcnclscd:2012402109:1A002:18b19a/full/pct:6.25/0/default.jpg",
+      "width": 297
+    },
+    {
+      "height": 582,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:asian:lcnclscd:2012402109:1A002:18b19a/full/pct:12.5/0/default.jpg",
+      "width": 595
+    },
+    {
+      "height": 1164,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:asian:lcnclscd:2012402109:1A002:18b19a/full/pct:25/0/default.jpg",
+      "width": 1190
+    },
+    {
+      "height": 2329,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:asian:lcnclscd:2012402109:1A002:18b19a/full/pct:50/0/default.jpg",
+      "width": 2380
+    },
+    {
+      "height": 4659,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:asian:lcnclscd:2012402109:1A002:18b19a/full/pct:100/0/default.jpg",
+      "width": 4760
+    },
+    {
+      "height": 4659,
+      "info": "https://tile.loc.gov/image-services/iiif/service:asian:lcnclscd:2012402109:1A002:18b19a/info.json",
+      "levels": 6,
+      "mimetype": "image/jp2",
+      "size": 5433760,
+      "url": "https://tile.loc.gov/storage-services/service/asian/lcnclscd/2012402109/1A002/18b19a.jp2",
+      "width": 4760
+    },
+    {
+      "height": null,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 66532022,
+      "url": "https://tile.loc.gov/storage-services/master/asian/lcnclscd/2012402109/1A002/18b19a.tif",
+      "width": null
+    }
+  ],
+  "pagination": {
+    "current": 19,
+    "first": "https://www.loc.gov/resource/lcnclscd.2012402109.1A002/?fo=json&sp=1",
+    "from": 19,
+    "last": "https://www.loc.gov/resource/lcnclscd.2012402109.1A002/?fo=json&sp=21",
+    "next": "https://www.loc.gov/resource/lcnclscd.2012402109.1A002/?fo=json&sp=20",
+    "of": 104,
+    "page_list": [
+      {
+        "number": 1,
+        "url": "https://www.loc.gov/resource/lcnclscd.2012402109.1A002/?fo=json&sp=1"
+      },
+      {
+        "number": "...",
+        "url": "https://www.loc.gov/resource/lcnclscd.2012402109.1A002/?fo=json&sp=16"
+      },
+      {
+        "number": 17,
+        "url": "https://www.loc.gov/resource/lcnclscd.2012402109.1A002/?fo=json&sp=17"
+      },
+      {
+        "number": 18,
+        "url": "https://www.loc.gov/resource/lcnclscd.2012402109.1A002/?fo=json&sp=18"
+      },
+      {
+        "number": 19,
+        "url": null
+      },
+      {
+        "number": 20,
+        "url": "https://www.loc.gov/resource/lcnclscd.2012402109.1A002/?fo=json&sp=20"
+      },
+      {
+        "number": 21,
+        "url": "https://www.loc.gov/resource/lcnclscd.2012402109.1A002/?fo=json&sp=21"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": "https://www.loc.gov/resource/lcnclscd.2012402109.1A002/?fo=json&sp=18",
+    "results": "19 - 19",
+    "to": 19,
+    "total": 104
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2014682547",
+        "http://www.loc.gov/item/2014682547/",
+        "https://search.catalog.loc.gov/instances/9a009ad7-269d-5e72-9712-bebb28deb611",
+        "https://hdl.loc.gov/loc.pnp/ggbain.02552",
+        "http://www.loc.gov/resource/ggbain.02552/",
+        "http://www.loc.gov/pictures/collection/ggbain/item/2014682547/",
+        "http://www.loc.gov/pictures/item/2014682547/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "bain news service"
+      ],
+      "date": "1900",
+      "dates": [
+        "1900"
+      ],
+      "description": [
+        "Title from unverified data provided by the Bain News Service on the negatives or caption cards. General information about the George Grantham Bain Collection is available at http://hdl.loc.gov/loc.pnp/pp.ggbain Forms part of: George Grantham Bain Collection (Library of Congress)."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-04T09:36:54.023Z",
+      "group": [
+        "catalog-split-07",
+        "catalog",
+        "ggbain",
+        "main-catalog-split-07",
+        "bain"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2014682547/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ggbain/02500/02552_150px.jpg#h=120&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/ggbain/02500/02552t.gif#h=120&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/ggbain/02500/02552r.jpg#h=514&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/ggbain/02500/02552v.jpg#h=822&w=1024"
+      ],
+      "index": 19,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2026-12-02t13:49:29",
+        "online resource",
+        "http://www.loc.gov/item/20287234",
+        "http://www.loc.gov/item/ggb2004002552",
+        "http://www.loc.gov/item/2014682547",
+        "sheet",
+        "2014682547"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "southeast asian digital collection",
+        "bain collection",
+        "prints and photographs division",
+        "asian division",
+        "catalog",
+        "world digital library"
+      ],
+      "score": 9.3110695,
+      "shelf_id": "LC-B22- 509-15",
+      "site": [
+        "catalog",
+        "pictures"
+      ],
+      "subject": [
+        "glass negatives",
+        "burma"
+      ],
+      "timestamp": "2026-12-04T10:17:47.052Z",
+      "title": "Burmah: elephant working",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2014682547/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://hdl.loc.gov/loc.wdl/wdl.9737",
+        "http://www.loc.gov/resource/wdl.9737/",
+        "http://www.loc.gov/item/2012402898/",
+        "http://lccn.loc.gov/2012402898"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "wang, jin",
+        "chinese rare book collection (library of congress)"
+      ],
+      "date": "1368",
+      "dates": [
+        "1368"
+      ],
+      "description": [
+        "Preface written by Wang Jin in 1127; the title \"Chan yu bao qing ji\" is given in the contents, however the main contents differ from \"Chan yu bao qing fang\" as found in the \"Yongle da dian\"; it is likely that this version was circulated in the Yuan Dynasty, and then first printed in the Ming Dynasty."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-06-02T18:55:42.844Z",
+      "group": [
+        "catalog-split-04",
+        "catalog",
+        "main-catalog-split-04",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://lccn.loc.gov/2012402898",
+      "image_url": [],
+      "index": 20,
+      "language": [
+        "chinese"
+      ],
+      "number": [
+        "2012402898",
+        "2018-04-30t13:52:07"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "other_title": [
+        "治室女婦人產寶百問 : 二卷. 產寶雜論 : 一卷",
+        "Chan yu bao qing ji"
+      ],
+      "partof": [
+        "catalog",
+        "world digital library"
+      ],
+      "score": 8.678761,
+      "shelf_id": "http://lccn.loc.gov/2012402898",
+      "site": [
+        "catalog"
+      ],
+      "timestamp": "2023-07-07T19:23:14.614Z",
+      "title": "Zhi shi nü fu ren chan bao bai wen : er juan. Chan bao za lun : yi juan.",
+      "type": [
+        "manuscript"
+      ],
+      "url": "//lccn.loc.gov/2012402898"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://hdl.loc.gov/loc.wdl/wdl.4661",
+        "http://www.loc.gov/resource/wdl.4661/",
+        "http://lccn.loc.gov/2012402891",
+        "http://www.loc.gov/item/2012402891/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "chinese rare book collection (library of congress)"
+      ],
+      "date": "1600",
+      "dates": [
+        "1600"
+      ],
+      "description": [
+        "Ms. In case. Also available in digital form. Description based on online resource. 九行二十一字. Nine lines, with twenty-one characters per line. 是編收集遼陽馬鳴佩及其子雄鎮孫世濟曾孫國楨事蹟，冠以誥諭祭文，卹典行述，並附鳴佩燕譽堂遺稿，雄鎮擊笏樓遺稿，世濟務本齋賸藁，國楨承恩堂賸藁，四代事蹟，記載頗詳，實可與正史相參證，而補其闕遺。此為馬氏家藏孤本，至可寶也. 冊一 「兵部尚書兩江總督馬鳴珮事蹟」1600-1666；詰命；諭祭文；國史館移取履歷；事蹟；碑銘傳， 附燕譽堂遺稿 -- 冊二　「太子少保兵部尚書廣西殉難巡撫謚文敘馬雄鎮事蹟」1634-1677 -- 冊三　「太子少保兵部尚書廣西殉難巡撫謚文敘馬雄鎮事蹟」 -- 冊四　「兵部侍郎漕連總督馬世濟事蹟」1650-1714 -- 冊五　「江南江常鎮參議道馬國禎事蹟」 -- 冊六　「江南江常鎮參議道馬國禎事蹟」1666-1720."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-06-02T21:47:19.778Z",
+      "group": [
+        "catalog-split-13",
+        "catalog",
+        "main-catalog-split-13",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://lccn.loc.gov/2012402891",
+      "image_url": [],
+      "index": 21,
+      "language": [
+        "chinese"
+      ],
+      "number": [
+        "2018-02-27t17:51:40",
+        "2012402891"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "other_title": [
+        "馬氏家譜 : 不分卷"
+      ],
+      "partof": [
+        "catalog",
+        "world digital library"
+      ],
+      "score": 8.678761,
+      "shelf_id": "http://lccn.loc.gov/2012402891",
+      "site": [
+        "catalog"
+      ],
+      "timestamp": "2023-07-10T11:30:46.468Z",
+      "title": "Ma shi jia pu : bu fen juan.",
+      "type": [
+        "manuscript"
+      ],
+      "url": "//lccn.loc.gov/2012402891"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2014514069",
+        "http://www.loc.gov/item/2014514069/",
+        "https://search.catalog.loc.gov/instances/1e69a0ac-346f-5725-82ed-6ae4ba735b9a",
+        "https://hdl.loc.gov/loc.wdl/wdl.298",
+        "https://hdl.loc.gov/loc.asian/lcnclscd.2014514069",
+        "http://www.loc.gov/resource/lcnclscd.2014514069/",
+        "http://www.loc.gov/resource/lcnclscd.2014514069.1A001/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "chinese rare book collection (library of congress)",
+        "fangting"
+      ],
+      "date": "1786",
+      "dates": [
+        "1786"
+      ],
+      "description": [
+        "Preface by Fangting says that the work was initiated when he began his duties as an official in Qian (Guizhou) in the year 1784; color paintings on the right leaf, annotation of local customs on the left leaf; paintings show the differing customs and culture of the Miao and Han Peoples. This book contains 41 illustrations, with texts on the left and illustrations on the right. The painting is meticulous, the engraving and drawing lively, the people lifelike, and the colors rich, retaining their freshness after more than 200 years. The illustrations show that in the region depicted, the Miao, Lao, and Han Chinese lived in mixed communities and had customs that were quite different from those in other places in China. The illustrations, organized by category, give a picture of the area and the people's way of life in a single album. World Digital Library."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-05-21T18:40:06.804Z",
+      "group": [
+        "asian/asiancrb",
+        "catalog-split-00",
+        "catalog",
+        "chinese-rare-books",
+        "main-catalog-split-00"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2014514069/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:asian:lcnclscd:2014514069:1A001:00001a/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:asian:lcnclscd:2014514069:1A001:00001a/full/pct:6.25/0/default.jpg#h=239&w=332",
+        "https://tile.loc.gov/image-services/iiif/service:asian:lcnclscd:2014514069:1A001:00001a/full/pct:12.5/0/default.jpg#h=478&w=665",
+        "https://tile.loc.gov/image-services/iiif/service:asian:lcnclscd:2014514069:1A001:00001a/full/pct:25/0/default.jpg#h=956&w=1330",
+        "https://tile.loc.gov/image-services/iiif/service:asian:lcnclscd:2014514069:1A001:00001a/full/pct:50/0/default.jpg#h=1912&w=2660",
+        "https://tile.loc.gov/image-services/iiif/service:asian:lcnclscd:2014514069:1A001:00001a/full/pct:100/0/default.jpg#h=3825&w=5320"
+      ],
+      "index": 22,
+      "language": [
+        "chinese"
+      ],
+      "location": [
+        "china",
+        "guizhou sheng"
+      ],
+      "mime_type": [
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "online resource",
+        "2024-12-31t19:08:02",
+        "2014514069",
+        "2025-06-07t06:35:00.500000"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "other_title": [
+        "苗蠻圖冊頁 : 不分卷 /"
+      ],
+      "partof": [
+        "world digital library",
+        "catalog",
+        "chinese rare book digital collection",
+        "asian division"
+      ],
+      "score": 8.475967,
+      "shelf_id": "http://lccn.loc.gov/2014514069",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "social life and customs",
+        "china",
+        "description and travel",
+        "hmong (asian people)",
+        "guizhou sheng",
+        "貴州省(china)",
+        "guizhou sheng (china)"
+      ],
+      "timestamp": "2026-05-21T19:45:50.199Z",
+      "title": "Miao Man tu ce ye : bu fen juan",
+      "type": [
+        "manuscript"
+      ],
+      "url": "https://www.loc.gov/item/2014514069/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2014514254",
+        "http://www.loc.gov/item/2014514254/",
+        "https://search.catalog.loc.gov/instances/15c2c29d-fb8f-53fc-8b24-de22885d741a",
+        "https://hdl.loc.gov/loc.wdl/wdl.4727",
+        "https://hdl.loc.gov/loc.asian/lcnclscd.2014514254",
+        "http://www.loc.gov/resource/lcnclscd.2014514254/",
+        "http://www.loc.gov/resource/lcnclscd.2014514254.1A000/",
+        "http://www.loc.gov/resource/lcnclscd.2014514254.1A001/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "chinese rare book collection (library of congress)",
+        "chen, meng"
+      ],
+      "date": "1628",
+      "dates": [
+        "1628"
+      ],
+      "description": [
+        "Stories about high officials following the reign of Emperor Chongzhen at the end of the Ming Dynasty. The compiler of this work was Chen Meng of the late Ming dynasty. Chen, a historian and renowned calligrapher, received his jin shi degree in 1622 and became a tutor at the Imperial Academy. He was relieved from his post for a period of time because of his proposed topics for the civil examinations, which incurred the displeasure of the court. He settled down in Nanjing, and later in the Chongzhen period he was again given a number of posts, including in the Bureau of Civil Office, at the Hanlin Academy, and in the Bureau of Rites. After the collapse of the Ming dynasty he became a monk. He wrote Chongzhen ge chen xing lue (Brief accounts of the deeds of the Chongzhen cabinet ministers). The book presented here, Ge chen shi lue (Biographical sketches of the Chongzhen cabinet ministers), is a continuation of the earlier work that contains sketches of 14 ministers of the last Ming emperor, Chongzhen (reigned 1628-44). These prominent officials all achieved the jin shi degree and became ministers at one or two of the six bureaus (Military Affairs, Justice, Revenue, Personnel, Rites, and Public Works). Some of these men also became the grand secretaries. As the Ming dynasty collapsed, they joined Zhu Yihai (1618-62), prince of Lu and member of the imperial Ming family, who fled to the south to organize anti-Manchu resistance and an uprising in Zhoushan, Ningbo. Many of them were killed in battles that took place between 1646 and 1652 or committed suicide when their efforts were crushed. The 14 ministers are: Xiong Rulin (jin shi 1631), Sun Jiaji (1604-46), Zheng Zunqian (died 1646), Yu Huang (jin shi 1625), Yu Zengyuan (jin shi 1643), Qian Sule (1606-48), Shen Chenquan (1615-52), Shen Lüxiang (jin shi 1637), Shen Tingyang (1594-1647), Liu Zhongzao (1605-49), Zhu Jizuo (1593-1649), Lin Ruzhu (died 1647), Li Ci (1606-47), and Li Xiangzhong (jin shi 1640). World Digital Library."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-05-21T18:36:53.058Z",
+      "group": [
+        "asian/asiancrb",
+        "catalog-split-12",
+        "catalog",
+        "chinese-rare-books",
+        "main-catalog-split-12"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2014514254/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:asian:lcnclscd:2014514254:1A000:00001a/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:asian:lcnclscd:2014514254:1A000:00001a/full/pct:12.5/0/default.jpg#h=391&w=377",
+        "https://tile.loc.gov/image-services/iiif/service:asian:lcnclscd:2014514254:1A000:00001a/full/pct:25/0/default.jpg#h=783&w=755",
+        "https://tile.loc.gov/image-services/iiif/service:asian:lcnclscd:2014514254:1A000:00001a/full/pct:50/0/default.jpg#h=1567&w=1510",
+        "https://tile.loc.gov/image-services/iiif/service:asian:lcnclscd:2014514254:1A000:00001a/full/pct:100/0/default.jpg#h=3134&w=3020"
+      ],
+      "index": 23,
+      "language": [
+        "chinese"
+      ],
+      "mime_type": [
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "online resource",
+        "2014514254",
+        "2024-12-31t19:08:43",
+        "2025-06-07t07:18:23.200000"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "other_title": [
+        "崇禎閣臣事略 : 一卷 /",
+        "Title on title page: Ge chen shi lüe"
+      ],
+      "partof": [
+        "world digital library",
+        "catalog",
+        "chinese rare book digital collection",
+        "asian division"
+      ],
+      "score": 8.475967,
+      "shelf_id": "http://lccn.loc.gov/2014514254",
+      "site": [
+        "catalog"
+      ],
+      "timestamp": "2026-05-21T19:54:12.909Z",
+      "title": "Chongzhen ge chen shi lüe : yi juan",
+      "type": [
+        "manuscript"
+      ],
+      "url": "https://www.loc.gov/item/2014514254/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2014514256",
+        "http://www.loc.gov/item/2014514256/",
+        "https://search.catalog.loc.gov/instances/cc3fcb86-0d9a-54f7-bdac-099925a8fb2c",
+        "https://hdl.loc.gov/loc.wdl/wdl.4734",
+        "https://hdl.loc.gov/loc.asian/lcnclscd.2014514256",
+        "http://www.loc.gov/resource/lcnclscd.2014514256/",
+        "http://www.loc.gov/resource/lcnclscd.2014514256.1A000/",
+        "http://www.loc.gov/resource/lcnclscd.2014514256.1A001/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "chinese rare book collection (library of congress)",
+        "ma, boliang"
+      ],
+      "date": "1797",
+      "dates": [
+        "1797"
+      ],
+      "description": [
+        "Collection of essays about Muslim beliefs and rites, appearing in both Chinese and Arabic, translated and compiled by Muslim scholar Ma Boliang ca. 1678. This manuscript work in two volumes was translated and edited by Ma Boliang (1640-1711), an influential Islamic scholar from Jining, Shandong Province. It deals with the basics of Islam and instructs readers on how to identify unorthodox ideas and deeds. To accommodate some readers, Ma also provided Arabic letters for a few of the most important expressions and terms as well as Chinese characters. The work became very popular in the Muslim community, which constituted a large minority population in China. It has a preface and a postscript, but the postscript, written by Ma Boliang, is incomplete. The inscription provides the names of other Islamic students and scholars who participated in authenticating the work, including Li Yongshou, Wen Yingshi, Yang Jiu'en, Ma Minggao, and Ma Zhilin. The date of this manuscript copy is the second year of the Jiaqing reign (1797). The book collector's seal impression indicates that it was originally in the collection of Wang Qisun (1755-1817), an official and calligrapher. World Digital Library."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-05-21T18:33:49.701Z",
+      "group": [
+        "asian/asiancrb",
+        "catalog-split-14",
+        "catalog",
+        "chinese-rare-books",
+        "main-catalog-split-14"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2014514256/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:asian:lcnclscd:2014514256:1A000:00001a/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:asian:lcnclscd:2014514256:1A000:00001a/full/pct:12.5/0/default.jpg#h=495&w=465",
+        "https://tile.loc.gov/image-services/iiif/service:asian:lcnclscd:2014514256:1A000:00001a/full/pct:25/0/default.jpg#h=990&w=930",
+        "https://tile.loc.gov/image-services/iiif/service:asian:lcnclscd:2014514256:1A000:00001a/full/pct:50/0/default.jpg#h=1981&w=1860",
+        "https://tile.loc.gov/image-services/iiif/service:asian:lcnclscd:2014514256:1A000:00001a/full/pct:100/0/default.jpg#h=3962&w=3720"
+      ],
+      "index": 24,
+      "language": [
+        "chinese",
+        "arabic"
+      ],
+      "mime_type": [
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2025-06-07t07:18:26",
+        "online resource",
+        "2014514256",
+        "81836785",
+        "2024-12-31t19:08:43"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "other_title": [
+        "教欵捷要 : 一卷 /",
+        "Title on label on box: Chao ben jiao kuan jie yao"
+      ],
+      "partof": [
+        "world digital library",
+        "catalog",
+        "chinese rare book digital collection",
+        "asian division"
+      ],
+      "score": 8.475967,
+      "shelf_id": "http://lccn.loc.gov/2014514256",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "islam"
+      ],
+      "timestamp": "2026-05-21T19:54:12.909Z",
+      "title": "Jiao kuan jie yao : yi juan",
+      "type": [
+        "manuscript"
+      ],
+      "url": "https://www.loc.gov/item/2014514256/"
+    }
+  ],
+  "resource": {
+    "caption": "Volume 2",
+    "iiif_manifest_url": "https://www.loc.gov/resource/lcnclscd.2012402109.1A002/manifest.json",
+    "image": "https://tile.loc.gov/image-services/iiif/service:asian:lcnclscd:2012402109:1A002:00001a/full/pct:6.25/0/default.jpg",
+    "segment_count": 104,
+    "url": "https://www.loc.gov/resource/lcnclscd.2012402109.1A002/"
+  },
+  "resources": [
+    {
+      "caption": "Volume 2",
+      "iiif_manifest_url": "https://www.loc.gov/resource/lcnclscd.2012402109.1A002/manifest.json",
+      "image": "https://tile.loc.gov/image-services/iiif/service:asian:lcnclscd:2012402109:1A002:00001a/full/pct:6.25/0/default.jpg",
+      "segment_count": 104,
+      "url": "https://www.loc.gov/resource/lcnclscd.2012402109.1A002/"
+    }
+  ],
+  "segments": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/resource/lcnclscd.2012402109.1A002/?sp=19"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "chinese rare book collection (library of congress)",
+        "wang, bo",
+        "baocheng"
+      ],
+      "date": "1465",
+      "dates": [
+        "1465"
+      ],
+      "description": [
+        ""
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-05-21T18:38:06.695Z",
+      "group": [
+        "asian/asiancrb",
+        "catalog-split-05",
+        "catalog",
+        "chinese-rare-books",
+        "main-catalog-split-05"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/resource/lcnclscd.2012402109.1A002/?sp=19",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:asian:lcnclscd:2012402109:1A002:18b19a/full/pct:6.25/0/default.jpg#h=291&w=297",
+        "https://tile.loc.gov/image-services/iiif/service:asian:lcnclscd:2012402109:1A002:18b19a/full/pct:12.5/0/default.jpg#h=582&w=595",
+        "https://tile.loc.gov/image-services/iiif/service:asian:lcnclscd:2012402109:1A002:18b19a/full/pct:25/0/default.jpg#h=1164&w=1190",
+        "https://tile.loc.gov/image-services/iiif/service:asian:lcnclscd:2012402109:1A002:18b19a/full/pct:50/0/default.jpg#h=2329&w=2380",
+        "https://tile.loc.gov/image-services/iiif/service:asian:lcnclscd:2012402109:1A002:18b19a/full/pct:100/0/default.jpg#h=4659&w=4760"
+      ],
+      "index": 19,
+      "language": [
+        "chinese"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jp2",
+        "image/tiff"
+      ],
+      "number": [
+        "2012402109",
+        "2024-12-31t19:06:23",
+        "2025-06-07t05:26:56.100000",
+        "0000000019"
+      ],
+      "number_lccn": [
+        "2012402109"
+      ],
+      "number_page": [
+        "0000000019"
+      ],
+      "number_source_modified": [
+        "2025-06-07t05:26:56.100000",
+        "2024-12-31t19:06:23"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "釋氏源流應化事蹟 : 四卷",
+        "Shijia Rulai ying hua shi ji"
+      ],
+      "partof": [
+        "world digital library",
+        "catalog",
+        "chinese rare book digital collection",
+        "asian division"
+      ],
+      "resources": [
+        {
+          "files": 1,
+          "url": "https://www.loc.gov/resource/lcnclscd.2012402109.1A002/?sp=19"
+        }
+      ],
+      "segmentof": [
+        "http://www.loc.gov/resource/lcnclscd.2012402109.1A002/"
+      ],
+      "shelf_id": "019",
+      "site": [
+        "catalog"
+      ],
+      "timestamp": "2026-05-21T19:09:15.790Z",
+      "title": "Image 19 of Volume 2 ",
+      "type": [
+        "segment"
+      ],
+      "url": "https://www.loc.gov/resource/lcnclscd.2012402109.1A002/?sp=19"
+    }
+  ],
+  "timestamp": 1796498441652,
+  "type": "zoom",
+  "viewer_pagination": {
+    "current": 19,
+    "first": "https://www.loc.gov/resource/lcnclscd.2012402109.1A002/?fo=json&sp=1",
+    "from": 19,
+    "last": "https://www.loc.gov/resource/lcnclscd.2012402109.1A002/?fo=json&sp=21",
+    "next": "https://www.loc.gov/resource/lcnclscd.2012402109.1A002/?fo=json&sp=20",
+    "of": 104,
+    "page_list": [
+      {
+        "number": 1,
+        "url": "https://www.loc.gov/resource/lcnclscd.2012402109.1A002/?fo=json&sp=1"
+      },
+      {
+        "number": "...",
+        "url": "https://www.loc.gov/resource/lcnclscd.2012402109.1A002/?fo=json&sp=16"
+      },
+      {
+        "number": 17,
+        "url": "https://www.loc.gov/resource/lcnclscd.2012402109.1A002/?fo=json&sp=17"
+      },
+      {
+        "number": 18,
+        "url": "https://www.loc.gov/resource/lcnclscd.2012402109.1A002/?fo=json&sp=18"
+      },
+      {
+        "number": 19,
+        "url": null
+      },
+      {
+        "number": 20,
+        "url": "https://www.loc.gov/resource/lcnclscd.2012402109.1A002/?fo=json&sp=20"
+      },
+      {
+        "number": 21,
+        "url": "https://www.loc.gov/resource/lcnclscd.2012402109.1A002/?fo=json&sp=21"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": "https://www.loc.gov/resource/lcnclscd.2012402109.1A002/?fo=json&sp=18",
+    "results": "19 - 19",
+    "to": 19,
+    "total": 104
+  },
+  "views": {
+    "brief": "https://www.loc.gov/resource/lcnclscd.2012402109.1A002/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/lcnclscd.2012402109.1A002/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/lcnclscd.2012402109.1A002/?fo=json&sp=1&st=gallery",
+    "grid": "https://www.loc.gov/resource/lcnclscd.2012402109.1A002/?fo=json&sp=1&st=grid",
+    "image": "https://www.loc.gov/resource/lcnclscd.2012402109.1A002/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/lcnclscd.2012402109.1A002/?fo=json&sp=1&st=list",
+    "pdf": "https://www.loc.gov/resource/lcnclscd.2012402109.1A002/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/lcnclscd.2012402109.1A002/?fo=json&sp=19",
+    "slideshow": "https://www.loc.gov/resource/lcnclscd.2012402109.1A002/?fo=json&sp=1&st=slideshow",
+    "text": "https://www.loc.gov/resource/lcnclscd.2012402109.1A002/?fo=json&sp=19&st=text"
+  }
+}

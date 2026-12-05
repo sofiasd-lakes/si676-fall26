@@ -1,0 +1,1750 @@
+{
+  "articles_and_essays": [
+    {
+      "score": 11.95907,
+      "title": "Today in History - February 1",
+      "url": "https://www.loc.gov/item/today-in-history/february-01/"
+    },
+    {
+      "score": 5.4997168,
+      "title": "Look Again: Challenging Students to Develop Close Observation Skills",
+      "url": "https://blogs.loc.gov/teachers/2011/06/look-again-challenging-students-to-develop-close-observation-skills/"
+    },
+    {
+      "score": 5.4997168,
+      "title": "Booker T. Washington and the Atlanta Compromise",
+      "url": "https://blogs.loc.gov/teachers/2011/07/booker-t-washington-and-the-atlanta-compromise/"
+    },
+    {
+      "score": 5.4997168,
+      "title": "The Power of Slowing Down",
+      "url": "https://blogs.loc.gov/teachers/2024/02/the-power-of-slowing-down/"
+    },
+    {
+      "score": 5.4997168,
+      "title": "Celebrating Fifty Years of Hip-Hop with Children’s Literature and Activities",
+      "url": "https://blogs.loc.gov/families/2023/11/celebrating-fifty-years-of-hip-hop-with-childrens-literature-and-activities/"
+    },
+    {
+      "score": 5.4997168,
+      "title": "Teen Interns Reflect: Literature, Poetry, and Art in the Library’s Collections",
+      "url": "https://blogs.loc.gov/families/2025/08/teen-interns-reflect-literature-poetry-and-art-in-the-librarys-collections/"
+    },
+    {
+      "score": 5.4997168,
+      "title": "Today in History - September 18",
+      "url": "https://www.loc.gov/item/today-in-history/september-18/"
+    }
+  ],
+  "cite_this": {
+    "apa": "(1941) <cite>Drafts of Langston Hughes's poem \"Ballad of Booker T.,\" 30 May-1 June</cite>. 30-31 May first and second drafts; 1 June 1. [Manuscript/Mixed Material] Retrieved from the Library of Congress, https://www.loc.gov/item/mcc.024/.",
+    "chicago": "<cite>Drafts of Langston Hughes's poem \"Ballad of Booker T.,\" 30 May-1 June</cite>. 30-31 May first and second drafts; 1 June 1, 1941. Manuscript/Mixed Material. https://www.loc.gov/item/mcc.024/.",
+    "mla": "<cite>Drafts of Langston Hughes's poem \"Ballad of Booker T.,\" 30 May-1 June</cite>. 30-31 May first and second drafts; 1 June 1, 1941. Manuscript/Mixed Material. Retrieved from the Library of Congress, &lt;www.loc.gov/item/mcc.024/&gt;."
+  },
+  "item": {
+    "_version_": 1782022412831817728,
+    "access_restricted": false,
+    "aka": [
+      "http://www.loc.gov/item/mcc00033/",
+      "http://www.loc.gov/resource/mcc.024/",
+      "http://www.loc.gov/item/mcc.024/"
+    ],
+    "campaigns": [],
+    "created_published": [
+      "30-31 May 1941 (first and second drafts); 1 June 1"
+    ],
+    "date": "1941-05-30",
+    "dates": [
+      {
+        "1941-05-30 to 1941-05-31": "https://www.loc.gov/search/?dates=1941-05-30/1941-05-31&fo=json"
+      }
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2023-11-08T18:42:39.986Z",
+    "extract_urls": [
+      "https://c2vlpdmt01.loc.gov/data-management-tool/export_group_xml/mcc/mcc00033.xml#mcc"
+    ],
+    "format": [
+      {
+        "manuscript/mixed material": "https://www.loc.gov/search/?fa=original_format:manuscript/mixed+material&fo=json"
+      }
+    ],
+    "genre": [
+      "Manuscripts"
+    ],
+    "group": [
+      "mcc",
+      "words-and-deeds"
+    ],
+    "hassegments": true,
+    "id": "http://www.loc.gov/item/mcc.024/",
+    "image_url": [
+      "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:024:0001/full/pct:6.25/0/default.jpg#h=339&w=225",
+      "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:024:0001/full/pct:12.5/0/default.jpg#h=678&w=451",
+      "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:024:0001/full/pct:25/0/default.jpg#h=1357&w=903",
+      "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:024:0001/full/pct:50/0/default.jpg#h=2714&w=1806",
+      "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:024:0001/full/pct:100/0/default.jpg#h=5428&w=3612"
+    ],
+    "index": 1,
+    "item": {
+      "created_published": [
+        "30-31 May 1941 (first and second drafts); 1 June 1"
+      ],
+      "date": "19410530/19410531",
+      "format": "Manuscript",
+      "genre": [
+        "Manuscripts"
+      ],
+      "language": [
+        "eng"
+      ],
+      "notes": [
+        "Reproduction number: A57 (color slide; first and second drafts); A58 (color slide; final draft)",
+        "Langston Hughes (1902-1967), known for his lyric poetry, often wrote insightful commentaries about African-American culture and race relations in the United States. In this 1941 poem he makes a case for the vindication of educator Booker T. Washington (1856-1915), the former slave and founder of Tuskegee Institute (1881) and the National Negro Business League (1900) who was harshly criticized by many people for emphasizing vocational education as the prerequisite for the political empowerment of black people. In his poem, Hughes stresses the fact that Washington wanted to train the head, the heart, and the hand. He focuses on Washington's practicality and explains the educator's strategy with the statement, \"Sometimes he had / compromise in his talk-- / for a man must crawl / before he can walk / and in Alabama in '85 / a joker was lucky / to be alive.\"",
+        "Because the Library holds several dated drafts of the \"Ballad of Booker T.,\" as well as the signed, finished version, researchers can learn how Hughes crafted his words so that the rhythm and the rhyme were syncopated, smooth, and flowing."
+      ],
+      "repository": "Manuscript Division",
+      "rights": "No known restrictions on use or reproduction.",
+      "source_collection": "Langston Hughes Collection",
+      "subjects": [
+        "African Americans",
+        "Poets",
+        "Education",
+        "Poems",
+        "Literature",
+        "Alabama",
+        "Hughes, Langston (1902-1967)",
+        "Tuskegee Institute",
+        "Manuscripts"
+      ],
+      "title": "Drafts of Langston Hughes's poem \"Ballad of Booker T.,\" 30 May-1 June 1941."
+    },
+    "language": [
+      "english"
+    ],
+    "languages": [
+      {
+        "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+      }
+    ],
+    "mime_type": [
+      "application/pdf",
+      "image/tiff",
+      "image/jpeg",
+      "image/jp2"
+    ],
+    "notes": [
+      "Reproduction number: A57 (color slide; first and second drafts); A58 (color slide; final draft)",
+      "Langston Hughes (1902-1967), known for his lyric poetry, often wrote insightful commentaries about African-American culture and race relations in the United States. In this 1941 poem he makes a case for the vindication of educator Booker T. Washington (1856-1915), the former slave and founder of Tuskegee Institute (1881) and the National Negro Business League (1900) who was harshly criticized by many people for emphasizing vocational education as the prerequisite for the political empowerment of black people. In his poem, Hughes stresses the fact that Washington wanted to train the head, the heart, and the hand. He focuses on Washington's practicality and explains the educator's strategy with the statement, \"Sometimes he had / compromise in his talk-- / for a man must crawl / before he can walk / and in Alabama in '85 / a joker was lucky / to be alive.\"",
+      "Because the Library holds several dated drafts of the \"Ballad of Booker T.,\" as well as the signed, finished version, researchers can learn how Hughes crafted his words so that the rhythm and the rhyme were syncopated, smooth, and flowing."
+    ],
+    "online_format": [
+      "pdf",
+      "image"
+    ],
+    "original_format": [
+      "manuscript/mixed material"
+    ],
+    "other_formats": [],
+    "partof": [
+      {
+        "count": 1,
+        "title": "langston hughes collection",
+        "url": "https://www.loc.gov/search/?fa=partof:langston+hughes+collection&fo=json"
+      },
+      {
+        "count": 87,
+        "title": "words and deeds in american history: selected documents celebrating the manuscript division's first 100 years",
+        "url": "https://www.loc.gov/search/?fa=partof:words+and+deeds+in+american+history:+selected+documents+celebrating+the+manuscript+division%27s+first+100+years&fo=json"
+      },
+      {
+        "count": 170680,
+        "title": "manuscript division",
+        "url": "https://www.loc.gov/search/?fa=partof:manuscript+division&fo=json"
+      }
+    ],
+    "repository": [
+      "Manuscript Division"
+    ],
+    "resources": [
+      {
+        "files": 5,
+        "image": "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:024:0001/full/pct:6.25/0/default.jpg",
+        "pdf": "https://tile.loc.gov/storage-services/service/mss/mssmcc/024/024.pdf",
+        "url": "https://www.loc.gov/resource/mcc.024/"
+      }
+    ],
+    "rights": [],
+    "score": 19.47925,
+    "shard": "00",
+    "shelf_id": "mcc00033",
+    "source_collection": "Langston Hughes Collection",
+    "source_modified": "2000-01-01T12:00:00Z",
+    "subject": [
+      "poems",
+      "poets",
+      "manuscripts",
+      "african americans",
+      "education",
+      "alabama",
+      "literature",
+      "hughes, langston",
+      "tuskegee institute"
+    ],
+    "subject_headings": [
+      "African Americans",
+      "Poets",
+      "Education",
+      "Poems",
+      "Literature",
+      "Alabama",
+      "Hughes, Langston (1902-1967)",
+      "Tuskegee Institute",
+      "Manuscripts"
+    ],
+    "subjects": [
+      {
+        "african americans": "https://www.loc.gov/search/?fa=subject:african+americans&fo=json"
+      },
+      {
+        "alabama": "https://www.loc.gov/search/?fa=subject:alabama&fo=json"
+      },
+      {
+        "education": "https://www.loc.gov/search/?fa=subject:education&fo=json"
+      },
+      {
+        "hughes, langston": "https://www.loc.gov/search/?fa=subject:hughes,+langston&fo=json"
+      },
+      {
+        "literature": "https://www.loc.gov/search/?fa=subject:literature&fo=json"
+      },
+      {
+        "manuscripts": "https://www.loc.gov/search/?fa=subject:manuscripts&fo=json"
+      },
+      {
+        "poems": "https://www.loc.gov/search/?fa=subject:poems&fo=json"
+      },
+      {
+        "poets": "https://www.loc.gov/search/?fa=subject:poets&fo=json"
+      },
+      {
+        "tuskegee institute": "https://www.loc.gov/search/?fa=subject:tuskegee+institute&fo=json"
+      }
+    ],
+    "timestamp": "2023-11-08T18:43:26.290Z",
+    "title": "Drafts of Langston Hughes's poem \"Ballad of Booker T.,\" 30 May-1 June 1941.",
+    "type": [
+      "Manuscript"
+    ],
+    "url": "https://www.loc.gov/item/mcc.024/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/mcc00045/",
+        "http://www.loc.gov/resource/mcc.033/",
+        "http://www.loc.gov/item/mcc.033/"
+      ],
+      "campaigns": [],
+      "date": "1840",
+      "dates": [
+        "1840"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-11-08T18:42:39.986Z",
+      "group": [
+        "mcc",
+        "words-and-deeds"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/mcc.033/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:033:0001/full/pct:6.25/0/default.jpg#h=376&w=308",
+        "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:033:0001/full/pct:12.5/0/default.jpg#h=752&w=616",
+        "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:033:0001/full/pct:25/0/default.jpg#h=1504&w=1232",
+        "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:033:0001/full/pct:50/0/default.jpg#h=3009&w=2465",
+        "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:033:0001/full/pct:100/0/default.jpg#h=6019&w=4930"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "application/pdf",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "online_format": [
+        "pdf",
+        "image"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "henry wadsworth longfellow collection",
+        "manuscript division",
+        "words and deeds in american history: selected documents celebrating the manuscript division's first 100 years"
+      ],
+      "score": 22.34518,
+      "shelf_id": "mcc00045",
+      "subject": [
+        "blacksmiths",
+        "poems",
+        "abolitionists",
+        "poets",
+        "educators",
+        "manuscripts",
+        "hogan, francis joseph",
+        "literature",
+        "longfellow, henry wadsworth"
+      ],
+      "timestamp": "2023-11-08T18:43:26.290Z",
+      "title": "\"The Village Blacksmith,\" poem by Henry Wadsworth Longfellow, ca. 1840, published 1841 in Ballads and Other Poems.",
+      "type": [
+        "Manuscript"
+      ],
+      "url": "https://www.loc.gov/item/mcc.033/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/mcc00081/",
+        "http://www.loc.gov/resource/mcc.055/",
+        "http://www.loc.gov/item/mcc.055/"
+      ],
+      "campaigns": [],
+      "date": "1888-02-09",
+      "dates": [
+        "1888-02-09"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-11-08T18:42:39.986Z",
+      "group": [
+        "mcc",
+        "words-and-deeds"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/mcc.055/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:055:0001/full/pct:12.5/0/default.jpg#h=352&w=233",
+        "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:055:0001/full/pct:25/0/default.jpg#h=704&w=466",
+        "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:055:0001/full/pct:50/0/default.jpg#h=1409&w=933",
+        "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:055:0001/full/pct:100/0/default.jpg#h=2818&w=1866"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "application/pdf",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "online_format": [
+        "pdf",
+        "image"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "walt whitman collection",
+        "manuscript division",
+        "words and deeds in american history: selected documents celebrating the manuscript division's first 100 years"
+      ],
+      "score": 22.34518,
+      "shelf_id": "mcc00081",
+      "subject": [
+        "poems",
+        "poets",
+        "cite>leaves of grass",
+        "assassinations",
+        "cite",
+        "manuscripts",
+        "traubel, horace",
+        "literature",
+        "o captain, my captain!\" (poem)",
+        "cite>riverside literature series",
+        "lincoln, abraham",
+        "civil war",
+        "presidents"
+      ],
+      "timestamp": "2023-11-08T18:43:26.290Z",
+      "title": "Letter and corrected reprint of Walt Whitman's \"O Captain, My Captain\" with comments by author, 9 February 1888.",
+      "type": [
+        "Manuscript"
+      ],
+      "url": "https://www.loc.gov/item/mcc.055/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://hdl.loc.gov/loc.mss/eadmss.ms998017",
+        "https://hdl.loc.gov/loc.mss/eadmss.ms998017",
+        "https://findingaids.loc.gov/db/search/xq/searchMfer02.xq?_id=loc.mss.eadmss.ms998017&_faSection=overview&_faSubsection=did&_dmdid="
+      ],
+      "campaigns": [],
+      "contributor": [
+        "washington, booker t."
+      ],
+      "date": "1853",
+      "dates": [
+        "[1853 TO 1946]"
+      ],
+      "description": [
+        "African-American leader, educator, and author. Correspondence, memoranda, book drafts and notes, articles, speeches, reports, minutes, financial papers, scrapbooks, and other papers relating chiefly to the early history and administration of Tuskegee Institute, Tuskegee, Ala., founded by Booker T. Washington in 1881, as well as to the National Negro Business League which he organized in 1900, the General Education Board, New York, N.Y., Hampton Institute, Hampton, Va., other African-American schools, education in general, and Washington's personal and family life."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-12-28T06:29:51.896Z",
+      "group": [
+        "findingaids"
+      ],
+      "hassegments": false,
+      "id": "http://hdl.loc.gov/loc.mss/eadmss.ms998017",
+      "image_url": [],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "application/pdf",
+        "text/html"
+      ],
+      "online_format": [
+        "pdf",
+        "web page"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "finding aids",
+        "manuscript division"
+      ],
+      "score": 21.976675,
+      "shelf_id": "http://hdl.loc.gov/loc.mss/eadmss.ms998017",
+      "site": [
+        "findingaids"
+      ],
+      "subject": [
+        "moton, robert russa",
+        "hampton",
+        "fortune, timothy thomas",
+        "baldwin, william henry, jr",
+        "carnegie, andrew",
+        "page, walter hines",
+        "tulane, v. h. (victor h.)",
+        "tuskegee",
+        "low, seth",
+        "african americans",
+        "education",
+        "murphy, edgar gardner",
+        "civil rights leaders",
+        "dillard, j. h. (james hardy)",
+        "carver, george washington",
+        "du bois, w. e. b. (william edward burghardt)",
+        "moore, fred r. (frederick randolph)",
+        "scott, emmett j. (emmett jay)",
+        "stokes, anson phelps",
+        "african american businesspeople",
+        "african american universities and colleges",
+        "frissell, hollis burke",
+        "endowments",
+        "general education board (new york, n.y.)",
+        "tuskegee institute",
+        "clarkson, james sullivan",
+        "correspondence",
+        "murray, daniel alexander payne",
+        "hunt, leigh s. j.",
+        "douglass, frederick",
+        "grant, abraham",
+        "virginia",
+        "ogden, robert c. (robert curtis)",
+        "hampton institute",
+        "rosenwald, julius",
+        "race relations",
+        "united states",
+        "educators",
+        "taft, william h. (william howard)",
+        "alabama",
+        "eliot, charles william",
+        "reconstruction (u.s. history,)",
+        "rockefeller, john d. (john davison)",
+        "washington family",
+        "peabody, george foster",
+        "burroughs, nannie helen",
+        "universities and colleges",
+        "root, elihu",
+        "roosevelt, theodore",
+        "villard, oswald garrison",
+        "national negro business league (u.s.)",
+        "buttrick, wallace",
+        "garvey, marcus"
+      ],
+      "timestamp": "2025-12-28T07:24:22.006Z",
+      "title": "Booker T. Washington papers, 1853-1946",
+      "type": [
+        "mixed material"
+      ],
+      "url": "//hdl.loc.gov/loc.mss/eadmss.ms998017"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://hdl.loc.gov/loc.mss/eadmss.ms022010",
+        "https://hdl.loc.gov/loc.mss/eadmss.ms022010",
+        "https://findingaids.loc.gov/db/search/xq/searchMfer02.xq?_id=loc.mss.eadmss.ms022010&_faSection=overview&_faSubsection=did&_dmdid="
+      ],
+      "campaigns": [],
+      "contributor": [
+        "snowden, anna jean, approximately 1895"
+      ],
+      "date": "1910",
+      "dates": [
+        "[1910 TO 1949]"
+      ],
+      "description": [
+        "African American educator and Howard University graduate. Clippings, correspondence, diaries and journals, notes, photographs, and school papers relating to Snowden's personal life and professional career."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-12-28T06:58:58.661Z",
+      "group": [
+        "findingaids"
+      ],
+      "hassegments": false,
+      "id": "http://hdl.loc.gov/loc.mss/eadmss.ms022010",
+      "image_url": [],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "application/pdf",
+        "text/html"
+      ],
+      "online_format": [
+        "pdf",
+        "web page"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "finding aids",
+        "manuscript division"
+      ],
+      "score": 21.976675,
+      "shelf_id": "http://hdl.loc.gov/loc.mss/eadmss.ms022010",
+      "site": [
+        "findingaids"
+      ],
+      "subject": [
+        "students",
+        "snowden, josephine, approximately 1875",
+        "history",
+        "tuskegee",
+        "african americans",
+        "education",
+        "bazley, lillian snowden",
+        "african american professional employees",
+        "african american universities and colleges",
+        "david, george f. (george franklin), ii",
+        "tuskegee institute",
+        "correspondence",
+        "snowden family",
+        "20th century",
+        "united states",
+        "educators",
+        "alabama",
+        "middle class african americans",
+        "howard university",
+        "faculty",
+        "social conditions",
+        "washington (d.c.)",
+        "new york (n.y.)",
+        "dawson, william l. (william levi)"
+      ],
+      "timestamp": "2025-12-28T07:24:17.194Z",
+      "title": "Anna Jean Snowden papers, 1910-1949",
+      "type": [
+        "mixed material"
+      ],
+      "url": "//hdl.loc.gov/loc.mss/eadmss.ms022010"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://hdl.loc.gov/loc.mss/eadmss.ms003041",
+        "https://hdl.loc.gov/loc.mss/eadmss.ms003041",
+        "https://findingaids.loc.gov/db/search/xq/searchMfer02.xq?_id=loc.mss.eadmss.ms003041&_faSection=overview&_faSubsection=did&_dmdid="
+      ],
+      "campaigns": [],
+      "contributor": [
+        "emanuel, james a."
+      ],
+      "date": "1922",
+      "dates": [
+        "[1922 TO 2018]"
+      ],
+      "description": [
+        "Poet and educator. Appointment calendars, biographical material, correspondence, poems, interviews, material relating to poetry festivals and readings, anthologies and collections, subject files, teaching material, photographs, textbooks, and writings by others relating primarily to Emanuel's career."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-12-28T06:30:45.232Z",
+      "group": [
+        "findingaids"
+      ],
+      "hassegments": false,
+      "id": "http://hdl.loc.gov/loc.mss/eadmss.ms003041",
+      "image_url": [],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "application/pdf",
+        "text/html"
+      ],
+      "online_format": [
+        "pdf",
+        "web page"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "finding aids",
+        "manuscript division"
+      ],
+      "score": 20.28249,
+      "shelf_id": "http://hdl.loc.gov/loc.mss/eadmss.ms003041",
+      "site": [
+        "findingaids"
+      ],
+      "subject": [
+        "new york (state)",
+        "randall, dudley",
+        "anderson, keith o.",
+        "african americans",
+        "elections",
+        "franklin, john hope",
+        "université de grenoble",
+        "gross, theodore l.",
+        "du bois, w. e. b. (william edward burghardt)",
+        "publishers and publishing",
+        "davis, benjamin o.",
+        "sanchez, sonia",
+        "united states. army",
+        "murphy, beatrice m.",
+        "giovanni, nikki",
+        "bone, robert",
+        "african american authors",
+        "american literature",
+        "williams, john a.",
+        "fuller, hoyt",
+        "correspondence",
+        "city university of new york. city college",
+        "watson, doug",
+        "mane, robert",
+        "mount vernon (westchester county)",
+        "suter, anthony",
+        "breman, paul",
+        "mciver, jean p.",
+        "lamotte, nicole",
+        "poets",
+        "educators",
+        "poetry",
+        "weixlmann, joseph",
+        "hughes, langston",
+        "brooks, gwendolyn",
+        "ellison, ralph",
+        "cultural relations",
+        "o'daniel, therman b. (therman benjamin)",
+        "fabre, michel",
+        "madhubuti, haki r.",
+        "festivals",
+        "periodicals",
+        "faculty",
+        "hudson, theodore r.",
+        "davis, ossie",
+        "gayle, addison, jr",
+        "african american arts",
+        "baker, houston a., jr",
+        "intellectual life",
+        "interviews",
+        "bontemps, arna",
+        "madgett, naomi cornelia long",
+        "migrenne, jean"
+      ],
+      "timestamp": "2025-12-28T07:22:39.070Z",
+      "title": "James A. Emanuel papers, 1922-2018",
+      "type": [
+        "mixed material"
+      ],
+      "url": "//hdl.loc.gov/loc.mss/eadmss.ms003041"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/mm78044669",
+        "http://www.loc.gov/item/mm78044669/",
+        "https://search.catalog.loc.gov/instances/d69788d7-a1ab-5a33-b432-d9c4be9749ad",
+        "https://rotunda.upress.virginia.edu/founders/BTWN.html",
+        "https://go.gale.com/ps/aboutThisCollection?userGroupName=loc_main&inPS=true&mCode=4LKS&prodId=GDSC",
+        "https://hdl.loc.gov/loc.mss/eadmss.ms998017.001"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "washington, booker t."
+      ],
+      "description": [
+        "Correspondence, memoranda, book drafts and notes, articles, speeches, reports, minutes, financial papers, scrapbooks, printed material, clippings, blueprints, maps, drawings, prints, photographs, negatives, and other papers relating chiefly to the early history and administration of Tuskegee Institute, Tuskegee, Ala., founded by Washington in 1881; the National Negro Business League which he organized in 1900; the General Education Board, New York, N.Y.; Hampton Institute, Hampton, Va.; other African American schools; funding for the education of African Americans; education; and Washington's personal and family life. Subjects include race relations as well as social and political developments between Reconstruction and World War I. Correspondents include William Henry Baldwin, Jr., Nannie Helen Burroughs, Wallace Buttrick, Andrew Carnegie, George Washington Carver, James Sullivan Clarkson, J.H. Dillard, Frederick Douglass, W.E.B. DuBois, Charles William Eliot, Timothy Thomas Fortune, Hollis Burke Frissell, Marcus Garvey, Abraham Grant, Leigh S.J. Hunt, Seth Low, Fred R. Moore, Robert Russa Moton, Edgar Gardiner Murphy, Daniel Alexander Payne Murray, Robert C. Ogden, Walter Hines Page, George Foster Peabody, John D. Rockefeller, Theodore Roosevelt, Elihu Root, Julius Rosenwald, Emmett J. Scott, Anson Phelps Stokes, William H. Taft, V.H. Tulane, and Oswald Garrison Villard."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-05-26T14:12:32.780Z",
+      "group": [
+        "catalog-split-06",
+        "catalog",
+        "main-catalog-split-06"
+      ],
+      "hassegments": false,
+      "id": "http://lccn.loc.gov/mm78044669",
+      "image_url": [],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "hampton",
+        "united states",
+        "tuskegee",
+        "alabama",
+        "virginia"
+      ],
+      "number": [
+        "mm78044669",
+        "2026-05-22t22:06:53.600000"
+      ],
+      "original_format": [
+        "manuscript/mixed material",
+        "collection"
+      ],
+      "partof": [
+        "manuscript division",
+        "catalog"
+      ],
+      "score": 18.898273,
+      "shelf_id": "http://lccn.loc.gov/mm78044669",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "robert curtis)",
+        "moton, robert russa",
+        "taft, william h.",
+        "fortune, timothy thomas",
+        "page, walter hines",
+        "carnegie, andrew",
+        "hampton",
+        "tuskegee",
+        "low, seth",
+        "african americans",
+        "education",
+        "murphy, edgar gardner",
+        "frederick randolph)",
+        "carver, george washington",
+        "william howard)",
+        "stokes, anson phelps",
+        "african american businesspeople",
+        "african american universities and colleges",
+        "scott, emmett j.",
+        "politics and government",
+        "james hardy)",
+        "frissell, hollis burke",
+        "endowments",
+        "general education board (new york, n.y.)",
+        "moore, fred r.",
+        "tuskegee institute",
+        "clarkson, james sullivan",
+        "correspondence",
+        "murray, daniel alexander payne",
+        "john davison)",
+        "hunt, leigh s. j.",
+        "emmett jay)",
+        "grant, abraham",
+        "douglass, frederick",
+        "virginia",
+        "ogden, robert c.",
+        "rockefeller, john d.",
+        "hampton institute",
+        "rosenwald, julius",
+        "race relations",
+        "united states",
+        "alabama",
+        "baldwin, william henry",
+        "eliot, charles william",
+        "reconstruction (u.s. history,)",
+        "dillard, j. h.",
+        "washington family",
+        "peabody, george foster",
+        "burroughs, nannie helen",
+        "universities and colleges",
+        "root, elihu",
+        "social conditions",
+        "du bois, w. e. b.",
+        "william edward burghardt)",
+        "roosevelt, theodore",
+        "villard, oswald garrison",
+        "victor h.)",
+        "national negro business league (u.s.)",
+        "buttrick, wallace",
+        "jr",
+        "tulane, v. h.",
+        "garvey, marcus"
+      ],
+      "timestamp": "2026-05-26T15:24:46.202Z",
+      "title": "Booker T. Washington papers, 1853-1946",
+      "type": [
+        "manuscript"
+      ],
+      "url": "//lccn.loc.gov/mm78044669"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "mcc",
+      "words-and-deeds",
+      "findingaids",
+      "catalog-split-06",
+      "catalog",
+      "main-catalog-split-06",
+      "catalog-split-10",
+      "cph",
+      "main-catalog-split-10",
+      "main-catalog",
+      "miscellaneous-items-high-demand",
+      "catalog-split-12",
+      "main-catalog-split-12",
+      "catalog-split-03",
+      "main-catalog-split-03",
+      "catalog-split-11",
+      "main-catalog-split-11",
+      "fbj",
+      "catalog-split-00",
+      "frances-benjamin-johnston",
+      "main-catalog-split-00"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "mcc.024",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 1.2534143924713135,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/mcc.024/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json&sp=1",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ],
+      "sp": [
+        "1"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/mcc.024/?fo=json&sp=1",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": 1,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1796499143.0429132,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": 339,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:024:0001/full/pct:6.25/0/default.jpg",
+      "width": 225
+    },
+    {
+      "height": 678,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:024:0001/full/pct:12.5/0/default.jpg",
+      "width": 451
+    },
+    {
+      "height": 1357,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:024:0001/full/pct:25/0/default.jpg",
+      "width": 903
+    },
+    {
+      "height": 2714,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:024:0001/full/pct:50/0/default.jpg",
+      "width": 1806
+    },
+    {
+      "height": 5428,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:024:0001/full/pct:100/0/default.jpg",
+      "width": 3612
+    },
+    {
+      "height": 5428,
+      "info": "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:024:0001/info.json",
+      "levels": 6,
+      "mimetype": "image/jp2",
+      "size": 1781113,
+      "url": "https://tile.loc.gov/storage-services/service/mss/mssmcc/024/0001.jp2",
+      "width": 3612
+    },
+    {
+      "height": null,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 58838752,
+      "url": "https://tile.loc.gov/storage-services/master/mss/mssmcc/024/0001.tif",
+      "width": null
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "first": null,
+    "from": 1,
+    "last": "https://www.loc.gov/resource/mcc.024/?fo=json&sp=3",
+    "next": "https://www.loc.gov/resource/mcc.024/?fo=json&sp=2",
+    "of": 5,
+    "page_list": [
+      {
+        "number": 1,
+        "url": null
+      },
+      {
+        "number": 2,
+        "url": "https://www.loc.gov/resource/mcc.024/?fo=json&sp=2"
+      },
+      {
+        "number": 3,
+        "url": "https://www.loc.gov/resource/mcc.024/?fo=json&sp=3"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": null,
+    "results": "1 - 1",
+    "to": 1,
+    "total": 5
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2014646487",
+        "http://www.loc.gov/item/2014646487/",
+        "https://hdl.loc.gov/loc.pnp/ds.05695",
+        "http://www.loc.gov/resource/ds.05695/",
+        "https://www.loc.gov/pictures/item/2014646487/",
+        "http://www.loc.gov/pictures/item/2014646487/",
+        "https://www.loc.gov/pictures/collection/cph/item/2014646487/",
+        "http://www.loc.gov/pictures/collection/cph/item/2014646487/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "johnston, frances benjamin"
+      ],
+      "date": "1902-01-01",
+      "dates": [
+        "1902"
+      ],
+      "description": [
+        "Photograph shows students from Tuskegee Institute harvesting sugarcane at the Marshall Farm, Tuskegee, Alabama."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-02-18T12:01:00.263Z",
+      "group": [
+        "catalog-split-10",
+        "catalog",
+        "cph",
+        "main-catalog-split-10",
+        "main-catalog",
+        "miscellaneous-items-high-demand"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2014646487/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ds/05600/05695_150px.jpg#h=121&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/ds/05600/05695r.jpg#h=517&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/ds/05600/05695v.jpg#h=828&w=1024"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "alabama",
+        "tuskegee"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/18225509",
+        "sheet",
+        "2021-11-02t11:22:55",
+        "2014646487"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "miscellaneous items in high demand",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 18.898273,
+      "shelf_id": "LC-J694- 185 [item]",
+      "site": [
+        "catalog",
+        "pictures"
+      ],
+      "subject": [
+        "sugarcane",
+        "glass negatives",
+        "students",
+        "farming",
+        "tuskegee",
+        "african americans",
+        "education",
+        "alabama",
+        "tuskegee institute",
+        "people"
+      ],
+      "timestamp": "2023-02-18T12:18:14.313Z",
+      "title": "[Cutting sugar cane on the Marshall Farm, Tuskegee, Ala.]",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2014646487/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2014646489",
+        "http://www.loc.gov/item/2014646489/",
+        "https://hdl.loc.gov/loc.pnp/ds.05693",
+        "http://www.loc.gov/resource/ds.05693/",
+        "https://www.loc.gov/pictures/item/2014646489/",
+        "http://www.loc.gov/pictures/item/2014646489/",
+        "https://www.loc.gov/pictures/collection/cph/item/2014646489/",
+        "http://www.loc.gov/pictures/collection/cph/item/2014646489/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "johnston, frances benjamin"
+      ],
+      "date": "1902-01-01",
+      "dates": [
+        "1902"
+      ],
+      "description": [
+        "Photograph shows students of the Tuskegee Institute, Tuskegee, Alabama building a roof."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-02-18T12:10:00.071Z",
+      "group": [
+        "catalog-split-12",
+        "catalog",
+        "cph",
+        "main-catalog-split-12",
+        "main-catalog",
+        "miscellaneous-items-high-demand"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2014646489/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ds/05600/05693_150px.jpg#h=121&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/ds/05600/05693r.jpg#h=518&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/ds/05600/05693v.jpg#h=829&w=1024"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "alabama",
+        "tuskegee"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/18225377",
+        "sheet",
+        "2021-11-02t11:23:55",
+        "2014646489"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "miscellaneous items in high demand",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 18.898273,
+      "shelf_id": "LC-J694- 107 [item]",
+      "site": [
+        "catalog",
+        "pictures"
+      ],
+      "subject": [
+        "glass negatives",
+        "building construction",
+        "students",
+        "tuskegee",
+        "african americans",
+        "education",
+        "alabama",
+        "tuskegee institute",
+        "people"
+      ],
+      "timestamp": "2023-02-18T12:14:31.154Z",
+      "title": "[Roof construction by students at Tuskegee Institute, ca. 1902]",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2014646489/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2014647902",
+        "http://www.loc.gov/item/2014647902/",
+        "https://hdl.loc.gov/loc.pnp/ds.05725",
+        "http://www.loc.gov/resource/ds.05725/",
+        "https://www.loc.gov/pictures/item/2014647902/",
+        "http://www.loc.gov/pictures/item/2014647902/",
+        "https://www.loc.gov/pictures/collection/cph/item/2014647902/",
+        "http://www.loc.gov/pictures/collection/cph/item/2014647902/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "johnston, frances benjamin"
+      ],
+      "date": "1902-01-01",
+      "dates": [
+        "1902"
+      ],
+      "description": [
+        "Photograph shows African American students at the Tuskegee Institute, Tuskegee, Alabama working in a wood workshop."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-02-18T12:03:57.376Z",
+      "group": [
+        "catalog-split-03",
+        "catalog",
+        "cph",
+        "main-catalog-split-03",
+        "main-catalog",
+        "miscellaneous-items-high-demand"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2014647902/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ds/05700/05725_150px.jpg#h=120&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/ds/05700/05725r.jpg#h=513&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/ds/05700/05725v.jpg#h=822&w=1024"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "alabama",
+        "tuskegee"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/18247540",
+        "sheet",
+        "2014647902",
+        "2021-11-02t11:24:22"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "miscellaneous items in high demand",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 18.898273,
+      "shelf_id": "LC-J694- 112 [item]",
+      "site": [
+        "catalog",
+        "pictures"
+      ],
+      "subject": [
+        "woodworking",
+        "glass negatives",
+        "students",
+        "tuskegee",
+        "african americans",
+        "education",
+        "alabama",
+        "tuskegee institute",
+        "people"
+      ],
+      "timestamp": "2023-02-18T12:06:01.104Z",
+      "title": "[Wood workshop at Tuskegee Institute, ca. 1902]",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2014647902/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2014646488/",
+        "http://www.loc.gov/item/2014646488/",
+        "http://www.loc.gov/pictures/item/2014646488/",
+        "https://www.loc.gov/pictures/collection/cph/item/2014646488/",
+        "http://www.loc.gov/pictures/collection/cph/item/2014646488/",
+        "https://hdl.loc.gov/loc.pnp/ds.05694",
+        "https://hdl.loc.gov/loc.pnp/ds.05694",
+        "http://www.loc.gov/resource/ds.05694/",
+        "http://lccn.loc.gov/2014646488"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "johnston, frances benjamin"
+      ],
+      "date": "1902-01-01",
+      "dates": [
+        "1902"
+      ],
+      "description": [
+        "1 photograph : glass negative; plate  22 x 27 cm   (8 x 10 format) | Photograph shows Wallace Augustus Rayfield and students in a mechanical drawing class at Tuskegee Institute, Tuskegee, Alabama."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-03-14T15:18:40.874Z",
+      "group": [
+        "cph",
+        "catalog-split-11",
+        "catalog",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-11",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2014646488/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ds/05600/05694_150px.jpg#h=121&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/ds/05600/05694r.jpg#h=516&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/ds/05600/05694v.jpg#h=826&w=1024"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "alabama",
+        "tuskegee"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/18225497",
+        "2014646488",
+        "sheet",
+        "2022-12-19t12:17:05"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "miscellaneous items in high demand",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 18.898273,
+      "shelf_id": "LC-J694- 109 [item] [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "glass negatives",
+        "students",
+        "tuskegee",
+        "african americans",
+        "rayfield, wallace a.",
+        "education",
+        "alabama",
+        "tuskegee institute",
+        "classrooms",
+        "wallace augustus)",
+        "people"
+      ],
+      "timestamp": "2023-03-14T15:47:58.134Z",
+      "title": "[Mechanical drawing class at Tuskegee Institute, ca. 1902]",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2014646488/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/fbj/item/98503043/",
+        "http://www.loc.gov/item/98503043/",
+        "http://www.loc.gov/pictures/item/98503043/",
+        "https://hdl.loc.gov/loc.pnp/cph.3b12301",
+        "http://www.loc.gov/resource/cph.3b12301/",
+        "http://lccn.loc.gov/98503043"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "johnston, frances benjamin"
+      ],
+      "date": "1902-01-01",
+      "dates": [
+        "1902"
+      ],
+      "description": [
+        "1 photographic print."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T23:28:23.383Z",
+      "group": [
+        "fbj",
+        "catalog-split-00",
+        "catalog",
+        "frances-benjamin-johnston",
+        "main-catalog-split-00",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/98503043/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b10000/3b12000/3b12300/3b12301_150px.jpg#h=120&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b10000/3b12000/3b12300/3b12301t.gif#h=120&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b10000/3b12000/3b12300/3b12301r.jpg#h=513&w=640"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "alabama",
+        "tuskegee"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/11710720",
+        "2009-09-17t17:26:41",
+        "98503043",
+        "http://www.loc.gov/item/98503043"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "lot 2962",
+        "johnston (frances benjamin) collection",
+        "catalog",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)"
+      ],
+      "score": 18.898273,
+      "shelf_id": "LOT 2962 [item] [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "students",
+        "history",
+        "tuskegee",
+        "african americans",
+        "education",
+        "alabama",
+        "tuskegee institute",
+        "classrooms",
+        "photographic prints",
+        "people"
+      ],
+      "timestamp": "2022-04-27T04:20:52.863Z",
+      "title": "[History class, Tuskegee Institute, Tuskegee, Alabama]",
+      "url": "https://www.loc.gov/item/98503043/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/fbj/item/2014646471/",
+        "http://www.loc.gov/item/2014646471/",
+        "http://www.loc.gov/pictures/item/2014646471/",
+        "https://hdl.loc.gov/loc.pnp/ds.05586",
+        "http://www.loc.gov/resource/ds.05586/",
+        "http://lccn.loc.gov/2014646471"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "johnston, frances benjamin"
+      ],
+      "date": "1902-01-01",
+      "dates": [
+        "1902"
+      ],
+      "description": [
+        "1 negative : glass ; 8 x 10  in. | Photograph shows interior view of chemistry laboratory/classroom with students at the Tuskegee Institute, Tuskegee, Alabama. George Washington Carver stands second from right, facing front (framed by doorway). (Source: catalog record for print of negative in LOT 2962-1)."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T23:28:20.495Z",
+      "group": [
+        "fbj",
+        "catalog-split-03",
+        "catalog",
+        "frances-benjamin-johnston",
+        "main-catalog-split-03",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2014646471/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ds/05500/05586_150px.jpg#h=125&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/ds/05500/05586r.jpg#h=532&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/ds/05500/05586v.jpg#h=851&w=1024"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "alabama",
+        "tuskegee"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/18153850",
+        "2021-08-31t09:59:18",
+        "2014646471"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "prints & photographs online catalog (library of congress)",
+        "johnston (frances benjamin) collection",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 18.898273,
+      "shelf_id": "LC-J694-161 [item] [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "laboratories",
+        "facilities",
+        "glass negatives",
+        "students",
+        "group portraits",
+        "tuskegee",
+        "african americans",
+        "classrooms",
+        "education",
+        "alabama",
+        "tuskegee institute",
+        "portrait photographs",
+        "chemistry",
+        "carver, george washington"
+      ],
+      "timestamp": "2022-04-27T04:15:52.180Z",
+      "title": "[Chemistry laboratory at Tuskegee Institute, ca. 1902]",
+      "url": "https://www.loc.gov/item/2014646471/"
+    }
+  ],
+  "resource": {
+    "caption": "",
+    "iiif_manifest_url": "https://www.loc.gov/resource/mcc.024/manifest.json",
+    "image": "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:024:0001/full/pct:6.25/0/default.jpg",
+    "pdf": "https://tile.loc.gov/storage-services/service/mss/mssmcc/024/024.pdf",
+    "segment_count": 5,
+    "url": "https://www.loc.gov/resource/mcc.024/"
+  },
+  "resources": [
+    {
+      "caption": "",
+      "iiif_manifest_url": "https://www.loc.gov/resource/mcc.024/manifest.json",
+      "image": "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:024:0001/full/pct:6.25/0/default.jpg",
+      "pdf": "https://tile.loc.gov/storage-services/service/mss/mssmcc/024/024.pdf",
+      "segment_count": 5,
+      "url": "https://www.loc.gov/resource/mcc.024/"
+    }
+  ],
+  "segments": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/resource/mcc.024/?sp=1"
+      ],
+      "campaigns": [],
+      "date": "1941-05-30",
+      "dates": [
+        "[1941-05-30 TO 1941-05-31]"
+      ],
+      "description": [
+        ""
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-11-08T18:42:39.986Z",
+      "group": [
+        "mcc",
+        "words-and-deeds"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/resource/mcc.024/?sp=1",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:024:0001/full/pct:6.25/0/default.jpg#h=339&w=225",
+        "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:024:0001/full/pct:12.5/0/default.jpg#h=678&w=451",
+        "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:024:0001/full/pct:25/0/default.jpg#h=1357&w=903",
+        "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:024:0001/full/pct:50/0/default.jpg#h=2714&w=1806",
+        "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:024:0001/full/pct:100/0/default.jpg#h=5428&w=3612"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jp2",
+        "image/tiff"
+      ],
+      "number": [
+        "0000000001"
+      ],
+      "number_page": [
+        "0000000001"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "langston hughes collection",
+        "manuscript division",
+        "words and deeds in american history: selected documents celebrating the manuscript division's first 100 years"
+      ],
+      "resources": [
+        {
+          "files": 1,
+          "url": "https://www.loc.gov/resource/mcc.024/?sp=1"
+        }
+      ],
+      "segmentof": [
+        "http://www.loc.gov/resource/mcc.024/"
+      ],
+      "shelf_id": "1",
+      "subject": [
+        "poems",
+        "poets",
+        "manuscripts",
+        "african americans",
+        "education",
+        "alabama",
+        "literature",
+        "hughes, langston",
+        "tuskegee institute"
+      ],
+      "timestamp": "2023-11-08T18:43:18.405Z",
+      "title": "Image 1 of Drafts of Langston Hughes's poem \"Ballad of Booker T.,\" 30 May-1 June 1941. ",
+      "type": [
+        "segment"
+      ],
+      "url": "https://www.loc.gov/resource/mcc.024/?sp=1"
+    }
+  ],
+  "timestamp": 1796499144296,
+  "type": "zoom",
+  "viewer_pagination": {
+    "current": 1,
+    "first": null,
+    "from": 1,
+    "last": "https://www.loc.gov/resource/mcc.024/?fo=json&sp=3",
+    "next": "https://www.loc.gov/resource/mcc.024/?fo=json&sp=2",
+    "of": 5,
+    "page_list": [
+      {
+        "number": 1,
+        "url": null
+      },
+      {
+        "number": 2,
+        "url": "https://www.loc.gov/resource/mcc.024/?fo=json&sp=2"
+      },
+      {
+        "number": 3,
+        "url": "https://www.loc.gov/resource/mcc.024/?fo=json&sp=3"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": null,
+    "results": "1 - 1",
+    "to": 1,
+    "total": 5
+  },
+  "views": {
+    "brief": "https://www.loc.gov/resource/mcc.024/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/mcc.024/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/mcc.024/?fo=json&sp=1&st=gallery",
+    "grid": "https://www.loc.gov/resource/mcc.024/?fo=json&sp=1&st=grid",
+    "image": "https://www.loc.gov/resource/mcc.024/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/mcc.024/?fo=json&sp=1&st=list",
+    "pdf": "https://www.loc.gov/resource/mcc.024/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/mcc.024/?fo=json&sp=1",
+    "slideshow": "https://www.loc.gov/resource/mcc.024/?fo=json&sp=1&st=slideshow",
+    "text": "https://www.loc.gov/resource/mcc.024/?fo=json&sp=1&st=text"
+  }
+}

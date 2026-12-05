@@ -1,0 +1,1814 @@
+{
+  "articles_and_essays": null,
+  "cite_this": {
+    "apa": "Yajima, G. () <cite>Kyōka Hachi Taika</cite>. Japan,. [Photograph] Retrieved from the Library of Congress, https://www.loc.gov/item/2009615093/.",
+    "chicago": "Yajima, Gogaku, Active 19Th Century, Artist. <cite>Kyōka Hachi Taika</cite>. Japan,. Photograph. https://www.loc.gov/item/2009615093/.",
+    "mla": "Yajima, Gogaku, Active 19Th Century, Artist. <cite>Kyōka Hachi Taika</cite>. Photograph. Retrieved from the Library of Congress, &lt;www.loc.gov/item/2009615093/&gt;."
+  },
+  "item": {
+    "_version_": 1731411524364271616,
+    "access_advisory": "Restricted access; material extremely fragile; please use online digital image.",
+    "access_restricted": false,
+    "aka": [
+      "http://www.loc.gov/pictures/collection/jpd/item/2009615093/",
+      "http://www.loc.gov/item/2009615093/",
+      "http://www.loc.gov/pictures/item/2009615093/",
+      "https://hdl.loc.gov/loc.pnp/jpd.00101",
+      "http://www.loc.gov/resource/jpd.00101/",
+      "http://lccn.loc.gov/2009615093"
+    ],
+    "call_number": "FP 2 - JPD, no. 98 (A size) [P&P]",
+    "campaigns": [],
+    "contributor_names": [
+      "Yajima, Gogaku, active 19th century, artist"
+    ],
+    "contributors": [
+      {
+        "yajima, gogaku": "https://www.loc.gov/search/?fa=contributor:yajima,+gogaku&fo=json"
+      },
+      {
+        "yajima, gogaku, active 19th century": "https://www.loc.gov/search/?fa=contributor:yajima,+gogaku,+active+19th+century&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created": "2016-04-20 10:26:55",
+    "created_published": [
+      "[between 1818 and 1824]"
+    ],
+    "created_published_date": "[between 1818 and 1824]",
+    "date": "1818-01-01",
+    "description": [
+      "1 print : woodcut, color ; 18.3 x 25.4 cm. | Print shows four men (poets) looking at a scroll."
+    ],
+    "digital_id": [
+      "jpd 00101 //hdl.loc.gov/loc.pnp/jpd.00101"
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2021-09-01T22:52:44.036Z",
+    "extract_urls": [
+      "http://www.loc.gov/pictures/collection/jpd/item/2009615093/#jpd",
+      "http://lccn.loc.gov/2009615093#catalog-split-03"
+    ],
+    "format": [
+      {
+        "photo, print, drawing": "https://www.loc.gov/search/?fa=original_format:photo,+print,+drawing&fo=json"
+      }
+    ],
+    "format_headings": [
+      "Ukiyo-e--Japanese--1810-1830.",
+      "Woodcuts--Japanese--Color--1810-1830."
+    ],
+    "genre": [
+      "Ukiyo-e--Japanese--1810-1830",
+      "Woodcuts--Japanese--Color--1810-1830"
+    ],
+    "group": [
+      "jpd",
+      "catalog-split-03",
+      "catalog",
+      "japanese-fine-prints-pre-1915",
+      "main-catalog-split-03",
+      "main-catalog"
+    ],
+    "hassegments": false,
+    "id": "http://www.loc.gov/item/2009615093/",
+    "image_url": [
+      "https://tile.loc.gov/storage-services/service/pnp/jpd/00100/00101_150px.jpg#h=109&w=150",
+      "https://tile.loc.gov/storage-services/service/pnp/jpd/00100/00101t.gif#h=109&w=150",
+      "https://tile.loc.gov/storage-services/service/pnp/jpd/00100/00101r.jpg#h=464&w=640",
+      "https://tile.loc.gov/storage-services/service/pnp/jpd/00100/00101v.jpg#h=742&w=1024"
+    ],
+    "index": 1,
+    "item": {
+      "access_advisory": "Restricted access; material extremely fragile; please use online digital image.",
+      "call_number": "FP 2 - JPD, no. 98 (A size) [P&P]",
+      "contributors": [
+        "Yajima, Gogaku, active 19th century, artist."
+      ],
+      "control_number": "2009615093",
+      "created": "2016-04-20 10:26:55",
+      "created_published": "[between 1818 and 1824]",
+      "created_published_date": "[between 1818 and 1824]",
+      "creators": [
+        {
+          "link": "//www.loc.gov/pictures/related/?fi=name&q=Yajima%2C%20Gogaku%2C%20active%2019th%20century&co=jpd",
+          "role": "artist",
+          "title": "Yajima, Gogaku, active 19th century"
+        }
+      ],
+      "date": "[between 1818 and 1824]",
+      "digital_id": [
+        "jpd 00101 //hdl.loc.gov/loc.pnp/jpd.00101"
+      ],
+      "display_offsite": true,
+      "format": [
+        "still image"
+      ],
+      "formats": [
+        {
+          "link": "//www.loc.gov/pictures/related/?fi=format&q=Ukiyo-e--Japanese--1810-1830.&co=jpd",
+          "title": "Ukiyo-e--Japanese--1810-1830."
+        },
+        {
+          "link": "//www.loc.gov/pictures/related/?fi=format&q=Woodcuts--Japanese--Color--1810-1830.&co=jpd",
+          "title": "Woodcuts--Japanese--Color--1810-1830."
+        }
+      ],
+      "genre": [
+        "Ukiyo-e--Japanese--1810-1830",
+        "Woodcuts--Japanese--Color--1810-1830"
+      ],
+      "id": "2009615093",
+      "language": [
+        "jpn"
+      ],
+      "link": "//www.loc.gov/pictures/item/2009615093/",
+      "location": [
+        "Japan"
+      ],
+      "marc": "//www.loc.gov/pictures/item/2009615093/marc/",
+      "medium": [
+        "1 print : woodcut, color ; 18.3 x 25.4 cm."
+      ],
+      "medium_brief": "1 print :",
+      "mediums": [
+        "1 print : woodcut, color ; 18.3 x 25.4 cm."
+      ],
+      "modified": "2016-04-20 10:26:55",
+      "notes": [
+        "Title and other descriptive information compiled by Nichibunken-sponsored Edo print specialists in 2005-2006.",
+        "Format: color printed Kyōka book.",
+        "Part (frontispiece?) of an illustrated Kyōkabon. Center cut evidencing original book format.",
+        "Attributed to: Gakutei Harunobu.",
+        "Forms part of: Japanese prints and drawings (Library of Congress)."
+      ],
+      "number_former_id": [
+        "https://www.loc.gov/item/2009615093",
+        "https://www.loc.gov/item/jpd2005000098"
+      ],
+      "other_title": [
+        "Eight great Kyōka poets."
+      ],
+      "place": [
+        {
+          "latitude": "",
+          "link": "//www.loc.gov/pictures/related/?fi=place&q=Japan&co=jpd",
+          "longitude": "",
+          "title": "Japan"
+        }
+      ],
+      "repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print",
+      "reproduction_number": "LC-DIG-jpd-00101 (digital file from original print)",
+      "resource_links": [
+        "//hdl.loc.gov/loc.pnp/jpd.00101"
+      ],
+      "restriction": "Restricted access; material extremely fragile; please use online digital image.",
+      "rights_advisory": "No known restrictions on publication.",
+      "rights_information": "No known restrictions on publication.",
+      "service_low": "https://tile.loc.gov/storage-services/service/pnp/jpd/00100/00101_150px.jpg",
+      "service_medium": "https://tile.loc.gov/storage-services/service/pnp/jpd/00100/00101r.jpg",
+      "sort_date": "1818",
+      "source_created": "2005-02-03 00:00:00",
+      "source_modified": "2013-06-04 12:13:01",
+      "subject_headings": [
+        "Poets--Japan--1810-1830.",
+        "Reading--Japan--1810-1830.",
+        "Scrolls (Visual works)--1810-1830.",
+        "Japan"
+      ],
+      "subjects": [
+        "Poets--Japan--1810-1830",
+        "Reading--Japan--1810-1830",
+        "Scrolls (Visual works)--1810-1830"
+      ],
+      "summary": "Print shows four men (poets) looking at a scroll.",
+      "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/jpd/00100/00101_150px.jpg",
+      "title": "Kyōka hachi taika",
+      "translated_title": [
+        "Eight great Kyōka poets."
+      ]
+    },
+    "language": [
+      "english",
+      "japanese"
+    ],
+    "languages": [
+      {
+        "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+      },
+      {
+        "japanese": "https://www.loc.gov/search/?fa=language:japanese&fo=json"
+      }
+    ],
+    "latlong": [
+      36.1333333333,
+      139.383333333
+    ],
+    "library_of_congress_control_number": "2009615093",
+    "link": "//www.loc.gov/pictures/item/2009615093/",
+    "location": [
+      "japan"
+    ],
+    "location_str": "",
+    "locations": [
+      {
+        "japan": "https://www.loc.gov/search/?fa=location:japan&fo=json"
+      }
+    ],
+    "locations_str": [
+      null
+    ],
+    "lonlat": [
+      139.383333333,
+      36.1333333333
+    ],
+    "marc": "//www.loc.gov/pictures/item/2009615093/marc/",
+    "medium": [
+      "1 print : woodcut, color ; 18.3 x 25.4 cm."
+    ],
+    "medium_brief": "1 print :",
+    "mime_type": [
+      "image/gif",
+      "image/jpg",
+      "image/tif"
+    ],
+    "modified": "2016-04-20 10:26:55",
+    "notes": [
+      "Title and other descriptive information compiled by Nichibunken-sponsored Edo print specialists in 2005-2006.",
+      "Format: color printed Kyōka book.",
+      "Part (frontispiece?) of an illustrated Kyōkabon. Center cut evidencing original book format.",
+      "Attributed to: Gakutei Harunobu.",
+      "Forms part of: Japanese prints and drawings (Library of Congress)."
+    ],
+    "number": [
+      "2013-06-04t12:13:01",
+      "http://www.loc.gov/item/2009615093",
+      "http://www.loc.gov/item/jpd2005000098",
+      "2009615093"
+    ],
+    "number_former_id": [
+      "http://www.loc.gov/item/2009615093",
+      "http://www.loc.gov/item/jpd2005000098"
+    ],
+    "number_lccn": [
+      "2009615093"
+    ],
+    "number_source_modified": [
+      "2013-06-04t12:13:01"
+    ],
+    "online_format": [
+      "image"
+    ],
+    "original_format": [
+      "photo, print, drawing"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/2009615093/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/2009615093/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/2009615093/dc"
+      }
+    ],
+    "other_title": [
+      "Eight great Kyōka poets."
+    ],
+    "partof": [
+      {
+        "count": 2788,
+        "title": "fine prints: japanese, pre-1915",
+        "url": "https://www.loc.gov/collections/japanese-fine-prints-pre-1915/?fo=json"
+      },
+      {
+        "count": 908303,
+        "title": "prints & photographs online catalog (library of congress)",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+%26+photographs+online+catalog+%28library+of+congress%29&fo=json"
+      },
+      {
+        "count": 1163601,
+        "title": "prints and photographs division",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+and+photographs+division&fo=json"
+      },
+      {
+        "count": 1902686,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "place": [
+      {
+        "latitude": "",
+        "link": "//www.loc.gov/pictures/related/?fi=place&q=Japan&co=jpd",
+        "longitude": "",
+        "title": "Japan"
+      }
+    ],
+    "related": {
+      "neighbors": "//www.loc.gov/pictures/related/?&co=jpd&pk=2009615093&st=gallery&sb=call_number#focus"
+    },
+    "repository": [
+      "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print"
+    ],
+    "reproduction_number": "LC-DIG-jpd-00101 (digital file from original print)",
+    "reproductions": [],
+    "resource_links": [
+      "//hdl.loc.gov/loc.pnp/jpd.00101"
+    ],
+    "resources": [
+      {
+        "caption": "digital file from original print",
+        "files": 1,
+        "image": "https://tile.loc.gov/storage-services/service/pnp/jpd/00100/00101_150px.jpg",
+        "url": "https://www.loc.gov/resource/jpd.00101/"
+      }
+    ],
+    "restriction": "Restricted access; material extremely fragile; please use online digital image.",
+    "rights": [
+      "<p>The Library of Congress does not&nbsp;own rights to material  in its collections. Therefore, it does not license or charge permission fees  for use of such material and cannot grant or deny permission to publish or  otherwise distribute the material. </p>\n<p>Ultimately, it is the researcher's obligation to assess copyright or other use restrictions and  obtain permission from third parties when necessary before publishing or  otherwise distributing materials found in the Library's collections. </p>\n<p>For information about reproducing,  publishing, and citing material from this collection, as well as access to the  original items, see: <a href=\"https://www.loc.gov/rr/print/res/371_japa.html\">Japanese Fine Prints and Drawings, pre-1915 - Rights and Restrictions Information</a> </p>\n\n"
+    ],
+    "rights_advisory": "No known restrictions on publication.",
+    "rights_information": "No known restrictions on publication.",
+    "score": 19.47925,
+    "shard": "00",
+    "shelf_id": "FP 2 - JPD, no. 98 (A size) [P&P]",
+    "site": [
+      "pictures",
+      "catalog"
+    ],
+    "sort_date": "1818",
+    "source_created": "2005-02-03 00:00:00",
+    "source_modified": "2013-06-04 12:13:01",
+    "subject": [
+      "japan",
+      "ukiyo-e",
+      "woodcuts",
+      "reading",
+      "scrolls (visual works)",
+      "color",
+      "japanese",
+      "poets"
+    ],
+    "subject_headings": [
+      "Poets--Japan--1810-1830",
+      "Reading--Japan--1810-1830",
+      "Scrolls (Visual works)--1810-1830"
+    ],
+    "subjects": [
+      {
+        "color": "https://www.loc.gov/search/?fa=subject:color&fo=json"
+      },
+      {
+        "japan": "https://www.loc.gov/search/?fa=subject:japan&fo=json"
+      },
+      {
+        "japanese": "https://www.loc.gov/search/?fa=subject:japanese&fo=json"
+      },
+      {
+        "poets": "https://www.loc.gov/search/?fa=subject:poets&fo=json"
+      },
+      {
+        "reading": "https://www.loc.gov/search/?fa=subject:reading&fo=json"
+      },
+      {
+        "scrolls (visual works)": "https://www.loc.gov/search/?fa=subject:scrolls+%28visual+works%29&fo=json"
+      },
+      {
+        "ukiyo-e": "https://www.loc.gov/search/?fa=subject:ukiyo-e&fo=json"
+      },
+      {
+        "woodcuts": "https://www.loc.gov/search/?fa=subject:woodcuts&fo=json"
+      }
+    ],
+    "summary": "Print shows four men (poets) looking at a scroll.",
+    "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/jpd/00100/00101_150px.jpg",
+    "timestamp": "2022-04-29T03:25:01.789Z",
+    "title": "Kyōka hachi taika",
+    "translated_title": [
+      "Eight great Kyōka poets."
+    ],
+    "unrestricted": true,
+    "url": "https://www.loc.gov/item/2009615093/"
+  },
+  "locations": [
+    [
+      {
+        "geometry": {
+          "coordinates": [
+            139.38333333333333,
+            36.13333333333333
+          ],
+          "type": "Point"
+        },
+        "properties": {
+          "admin": [
+            {
+              "alternate_names": "Japan JPN",
+              "feature_code": "ADM0",
+              "id": "b0be89ea8dea3f25",
+              "name": "Japan"
+            },
+            {
+              "alternate_names": "",
+              "feature_code": "ADM1",
+              "id": "4db3c0222e51a6d2",
+              "name": "Saitama"
+            }
+          ],
+          "alternate": [
+            {
+              "name": "Kumagaya-machi (Japan)"
+            },
+            {
+              "name": "Kumagaya, Japan",
+              "type": "historical"
+            }
+          ],
+          "area": null,
+          "feature_code": "PPL",
+          "feature_code_name": "populated place",
+          "id": "c89ae0a348cc4ddc",
+          "importance": null,
+          "is_composite": null,
+          "is_primary": true,
+          "name": "Kumagaya-shi (Japan)",
+          "population": null,
+          "timeframe": {},
+          "uris": [
+            "http://id.loc.gov/authorities/names/n82010215"
+          ]
+        },
+        "type": "Feature"
+      }
+    ]
+  ],
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/jpd/item/2009615095/",
+        "http://www.loc.gov/item/2009615095/",
+        "http://www.loc.gov/pictures/item/2009615095/",
+        "https://hdl.loc.gov/loc.pnp/jpd.00103",
+        "http://www.loc.gov/resource/jpd.00103/",
+        "http://lccn.loc.gov/2009615095"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "yajima, gogaku, active 19th century",
+        "yajima, gogaku"
+      ],
+      "date": "1818-01-01",
+      "description": [
+        "1 print : woodcut, color ; 17.4 x 25.4 cm. | Print shows four men (poets) sitting around a table with an open book."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T22:52:44.036Z",
+      "group": [
+        "jpd",
+        "catalog-split-05",
+        "catalog",
+        "japanese-fine-prints-pre-1915",
+        "main-catalog-split-05",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2009615095/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/jpd/00100/00103_150px.jpg#h=106&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/jpd/00100/00103t.gif#h=106&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/jpd/00100/00103r.jpg#h=454&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/jpd/00100/00103v.jpg#h=726&w=1024"
+      ],
+      "index": 1,
+      "language": [
+        "english",
+        "japanese"
+      ],
+      "latlong": [
+        36.1333333333,
+        139.383333333
+      ],
+      "location": [
+        "japan"
+      ],
+      "location_str": "",
+      "lonlat": [
+        139.383333333,
+        36.1333333333
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2009615095",
+        "http://www.loc.gov/item/jpd2005000100",
+        "2013-06-04t12:13:03",
+        "http://www.loc.gov/item/2009615095"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "fine prints: japanese, pre-1915",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)"
+      ],
+      "score": 60.62567,
+      "shelf_id": "FP 2 - JPD, no. 100 (A size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "japan",
+        "poets",
+        "screens",
+        "ukiyo-e",
+        "woodcuts",
+        "reading",
+        "screen paintings",
+        "color",
+        "japanese",
+        "clothing & dress"
+      ],
+      "timestamp": "2022-04-29T03:25:01.789Z",
+      "title": "Kyōka hachi taika sono ni",
+      "url": "https://www.loc.gov/item/2009615095/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/jpd/item/2009615092/",
+        "http://www.loc.gov/item/2009615092/",
+        "http://www.loc.gov/pictures/item/2009615092/",
+        "https://hdl.loc.gov/loc.pnp/jpd.00100",
+        "http://www.loc.gov/resource/jpd.00100/",
+        "http://lccn.loc.gov/2009615092"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "yajima, gogaku, active 19th century",
+        "yajima, gogaku"
+      ],
+      "date": "1818-01-01",
+      "description": [
+        "1 print : woodcut, color ; 18.2 x 25.4 cm. | Print shows four men (poets)."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T22:52:44.036Z",
+      "group": [
+        "jpd",
+        "catalog-split-02",
+        "catalog",
+        "japanese-fine-prints-pre-1915",
+        "main-catalog-split-02",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2009615092/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/jpd/00100/00100_150px.jpg#h=110&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/jpd/00100/00100t.gif#h=110&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/jpd/00100/00100r.jpg#h=468&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/jpd/00100/00100v.jpg#h=749&w=1024"
+      ],
+      "index": 2,
+      "language": [
+        "english",
+        "japanese"
+      ],
+      "latlong": [
+        36.1333333333,
+        139.383333333
+      ],
+      "location": [
+        "japan"
+      ],
+      "location_str": "",
+      "lonlat": [
+        139.383333333,
+        36.1333333333
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2013-06-04t12:12:59",
+        "http://www.loc.gov/item/2009615092",
+        "http://www.loc.gov/item/jpd2005000097",
+        "2009615092"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "fine prints: japanese, pre-1915",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)"
+      ],
+      "score": 54.971973,
+      "shelf_id": "FP 2 - JPD, no. 97 (A size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "japan",
+        "poets",
+        "ukiyo-e",
+        "woodcuts",
+        "japanese",
+        "color",
+        "men",
+        "clothing & dress"
+      ],
+      "timestamp": "2022-04-29T03:25:01.789Z",
+      "title": "Kyōka hassen",
+      "url": "https://www.loc.gov/item/2009615092/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/jpd/item/2009615094/",
+        "http://www.loc.gov/item/2009615094/",
+        "http://www.loc.gov/pictures/item/2009615094/",
+        "https://hdl.loc.gov/loc.pnp/jpd.00102",
+        "http://www.loc.gov/resource/jpd.00102/",
+        "http://lccn.loc.gov/2009615094"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "yajima, gogaku, active 19th century",
+        "yajima, gogaku"
+      ],
+      "date": "1818-01-01",
+      "description": [
+        "1 print : woodcut, color ; 18.3 x 25 cm. | Print shows three men and a woman (poets); one man is standing behind a low screen, reading; another is sitting on the floor in front of the screen, feeding a turtle from a bowl; the third man and the woman are standing on the left."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T22:52:44.036Z",
+      "group": [
+        "jpd",
+        "catalog-split-04",
+        "catalog",
+        "japanese-fine-prints-pre-1915",
+        "main-catalog-split-04",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2009615094/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/jpd/00100/00102_150px.jpg#h=111&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/jpd/00100/00102t.gif#h=111&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/jpd/00100/00102r.jpg#h=472&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/jpd/00100/00102v.jpg#h=755&w=1024"
+      ],
+      "index": 3,
+      "language": [
+        "english",
+        "japanese"
+      ],
+      "latlong": [
+        36.1333333333,
+        139.383333333
+      ],
+      "location": [
+        "japan"
+      ],
+      "location_str": "",
+      "lonlat": [
+        139.383333333,
+        36.1333333333
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2013-06-04t12:13:02",
+        "http://www.loc.gov/item/jpd2005000099",
+        "http://www.loc.gov/item/2009615094",
+        "2009615094"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "fine prints: japanese, pre-1915",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)"
+      ],
+      "score": 54.971973,
+      "shelf_id": "FP 2 - JPD, no. 99 (A size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "japan",
+        "poets",
+        "screens",
+        "herons",
+        "ukiyo-e",
+        "woodcuts",
+        "screen paintings",
+        "color",
+        "japanese",
+        "clothing & dress"
+      ],
+      "timestamp": "2022-04-29T03:25:01.789Z",
+      "title": "Kyōka hassen sono ni",
+      "url": "https://www.loc.gov/item/2009615094/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/jpd/item/2009615080/",
+        "http://www.loc.gov/item/2009615080/",
+        "http://www.loc.gov/pictures/item/2009615080/",
+        "https://hdl.loc.gov/loc.pnp/jpd.00088",
+        "http://www.loc.gov/resource/jpd.00088/",
+        "http://lccn.loc.gov/2009615080"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "yajima, gogaku, active 19th century",
+        "yajima, gogaku"
+      ],
+      "date": "1818-01-01",
+      "description": [
+        "1 print : woodcut, color ; 20.7 x 18.3 cm. | Print shows a woman playing a koto with a dragon curled around her."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T22:52:44.036Z",
+      "group": [
+        "jpd",
+        "catalog-split-15",
+        "catalog",
+        "japanese-fine-prints-pre-1915",
+        "main-catalog-split-15",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2009615080/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/jpd/00000/00088_150px.jpg#h=150&w=134",
+        "https://tile.loc.gov/storage-services/service/pnp/jpd/00000/00088t.gif#h=150&w=134",
+        "https://tile.loc.gov/storage-services/service/pnp/jpd/00000/00088r.jpg#h=640&w=573",
+        "https://tile.loc.gov/storage-services/service/pnp/jpd/00000/00088v.jpg#h=1024&w=916"
+      ],
+      "index": 4,
+      "language": [
+        "english",
+        "japanese"
+      ],
+      "latlong": [
+        36.1333333333,
+        139.383333333
+      ],
+      "location": [
+        "japan"
+      ],
+      "location_str": "",
+      "lonlat": [
+        139.383333333,
+        36.1333333333
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/2009615080",
+        "2009615080",
+        "http://www.loc.gov/item/jpd2005000085",
+        "2013-06-04t12:12:42"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "fine prints: japanese, pre-1915",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)"
+      ],
+      "score": 51.51026,
+      "shelf_id": "FP 2 - JPD, no. 85 (A size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "japan",
+        "music",
+        "kotos (japanese zither)",
+        "ukiyo-e",
+        "musicians",
+        "women",
+        "reproductions",
+        "woodcuts",
+        "dragons",
+        "color",
+        "japanese"
+      ],
+      "timestamp": "2022-04-29T03:25:01.789Z",
+      "title": "Ryū ko niban",
+      "url": "https://www.loc.gov/item/2009615080/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/jpd/item/2009615105/",
+        "http://www.loc.gov/item/2009615105/",
+        "http://www.loc.gov/pictures/item/2009615105/",
+        "https://hdl.loc.gov/loc.pnp/jpd.00113",
+        "http://www.loc.gov/resource/jpd.00113/",
+        "http://lccn.loc.gov/2009615105"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "yajima, gogaku, active 19th century",
+        "yajima, gogaku"
+      ],
+      "date": "1815-01-01",
+      "description": [
+        "1 print : woodcut, color ; 18.4 x 22.2 cm."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T22:52:44.036Z",
+      "group": [
+        "jpd",
+        "catalog-split-13",
+        "catalog",
+        "japanese-fine-prints-pre-1915",
+        "main-catalog-split-13",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2009615105/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/jpd/00100/00113_150px.jpg#h=126&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/jpd/00100/00113t.gif#h=126&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/jpd/00100/00113r.jpg#h=536&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/jpd/00100/00113v.jpg#h=858&w=1024"
+      ],
+      "index": 5,
+      "language": [
+        "english",
+        "japanese"
+      ],
+      "latlong": [
+        36.1333333333,
+        139.383333333
+      ],
+      "location": [
+        "japan"
+      ],
+      "location_str": "",
+      "lonlat": [
+        139.383333333,
+        36.1333333333
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2015-11-23t07:38:38",
+        "http://www.loc.gov/item/2009615105",
+        "http://www.loc.gov/item/jpd2005000110",
+        "2009615105"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "fine prints: japanese, pre-1915",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)"
+      ],
+      "score": 51.51026,
+      "shelf_id": "FP 2 - JPD, no. 110 (AA size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "japan",
+        "ukiyo-e",
+        "woodcuts",
+        "shelving",
+        "books",
+        "writing materials",
+        "color",
+        "japanese"
+      ],
+      "timestamp": "2022-04-29T03:25:01.789Z",
+      "title": "Shodana to fuzukue to ume",
+      "url": "https://www.loc.gov/item/2009615105/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/jpd/item/2009615212/",
+        "http://www.loc.gov/item/2009615212/",
+        "http://www.loc.gov/pictures/item/2009615212/",
+        "https://hdl.loc.gov/loc.pnp/jpd.00221",
+        "http://www.loc.gov/resource/jpd.00221/",
+        "http://lccn.loc.gov/2009615212"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "yajima, gogaku, active 19th century",
+        "yajima, gogaku"
+      ],
+      "date": "1818-01-01",
+      "description": [
+        "1 print : woodcut, color ; 17.9 x 27.6 cm. | Print shows several people walking in a garden among blossoming plum trees, also, on the left, a building with thatched-roof."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T22:52:44.541Z",
+      "group": [
+        "jpd",
+        "catalog-split-12",
+        "catalog",
+        "japanese-fine-prints-pre-1915",
+        "main-catalog-split-12",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2009615212/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/jpd/00200/00221_150px.jpg#h=99&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/jpd/00200/00221t.gif#h=99&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/jpd/00200/00221r.jpg#h=421&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/jpd/00200/00221v.jpg#h=673&w=1024"
+      ],
+      "index": 6,
+      "language": [
+        "english",
+        "japanese"
+      ],
+      "latlong": [
+        36.1333333333,
+        139.383333333
+      ],
+      "location": [
+        "japan"
+      ],
+      "location_str": "",
+      "lonlat": [
+        139.383333333,
+        36.1333333333
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/jpd2005000218",
+        "http://www.loc.gov/item/2009615212",
+        "2013-06-04t12:20:06",
+        "2009615212"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "catalog",
+        "fine prints: japanese, pre-1915",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)"
+      ],
+      "score": 51.51026,
+      "shelf_id": "FP 2 - JPD, no. 218 (A size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "plum trees",
+        "japan",
+        "thatched roof buildings",
+        "ukiyo-e",
+        "woodcuts",
+        "leisure",
+        "gardens",
+        "color",
+        "japanese"
+      ],
+      "timestamp": "2022-04-29T03:25:37.130Z",
+      "title": "Ume saku(?) niwa",
+      "url": "https://www.loc.gov/item/2009615212/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "jpd",
+      "catalog-split-03",
+      "catalog",
+      "japanese-fine-prints-pre-1915",
+      "main-catalog-split-03",
+      "main-catalog",
+      "catalog-split-05",
+      "main-catalog-split-05",
+      "catalog-split-02",
+      "main-catalog-split-02",
+      "catalog-split-04",
+      "main-catalog-split-04",
+      "catalog-split-15",
+      "main-catalog-split-15",
+      "catalog-split-13",
+      "main-catalog-split-13",
+      "catalog-split-12",
+      "main-catalog-split-12",
+      "wdlpartner",
+      "catalog-split-10",
+      "world-digital-library-partners",
+      "main-catalog-split-10",
+      "catalog-split-14",
+      "main-catalog-split-14"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "jpd.00101",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 5.874679803848267,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/jpd.00101/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/jpd.00101/?fo=json",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": null,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1796498617.2989702,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": 0,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 76198748,
+      "url": "https://tile.loc.gov/storage-services/master/pnp/jpd/00100/00101u.tif",
+      "width": 0
+    },
+    {
+      "height": 109,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 6101,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/jpd/00100/00101_150px.jpg",
+      "width": 150
+    },
+    {
+      "height": 109,
+      "levels": 1,
+      "mimetype": "image/gif",
+      "size": 15921,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/jpd/00100/00101t.gif",
+      "width": 150
+    },
+    {
+      "height": 464,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 76218,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/jpd/00100/00101r.jpg",
+      "width": 640
+    },
+    {
+      "height": 742,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 200653,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/jpd/00100/00101v.jpg",
+      "width": 1024
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": null,
+    "previous": null,
+    "total": 1
+  },
+  "related": {
+    "group_record": null,
+    "lot_link": null,
+    "neighbors": "//www.loc.gov/pictures/related/?&co=jpd&pk=2009615093&st=gallery&sb=call_number#focus",
+    "survey_link": null
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/resource/wdl.2929/",
+        "http://www.loc.gov/resource/gdcwdl.wdl_02929/",
+        "http://www.loc.gov/item/2021666120/",
+        "http://lccn.loc.gov/2021666120",
+        "https://hdl.loc.gov/loc.wdl/wdl.2929"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "hishikawa, moronobu",
+        "fujiwara, sadaie"
+      ],
+      "date": "1680-01-01",
+      "dates": [
+        "1680"
+      ],
+      "description": [
+        "This illustrated book of Ogura hyakunin isshu (One hundred poets, one hundred poems) is a collection of one hundred 31-syllable classical Japanese poems (waka), each by a different poet. The collection is organized chronologically from Emperor Tenji (626-671) to Emperor Juntoku (1197-1242). Each of the poets is depicted by a woodblock print created by Hishikawa Moronobu (1618-circa 1694). Morobonu is often considered the first Ukiyo-e artist."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-07-23T19:06:37.740Z",
+      "group": [
+        "wdlpartner",
+        "catalog-split-10",
+        "catalog",
+        "world-digital-library-partners",
+        "main-catalog-split-10",
+        "main-catalog"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2021666120/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:02:92:9:wdl_02929:010-00-017/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:02:92:9:wdl_02929:010-00-017/full/pct:12.5/0/default.jpg#h=202&w=260",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:02:92:9:wdl_02929:010-00-017/full/pct:25/0/default.jpg#h=405&w=520",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:02:92:9:wdl_02929:010-00-017/full/pct:50/0/default.jpg#h=811&w=1041",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:02:92:9:wdl_02929:010-00-017/full/pct:100/0/default.jpg#h=1623&w=2083"
+      ],
+      "index": 1,
+      "language": [
+        "japanese"
+      ],
+      "location": [
+        "japan"
+      ],
+      "mime_type": [
+        "application/zip",
+        "application/pdf",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2021666120",
+        "2021-03-03t15:39:31"
+      ],
+      "online_format": [
+        "compressed data",
+        "pdf",
+        "image"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "world digital library - partner items",
+        "catalog",
+        "national diet library",
+        "world digital library"
+      ],
+      "score": 21.228466,
+      "shelf_id": "http://lccn.loc.gov/2021666120",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "600 to 1299",
+        "japanese poetry",
+        "poetry",
+        "japan",
+        "ukiyo-e",
+        "picture books",
+        "woodcuts"
+      ],
+      "timestamp": "2022-09-11T20:59:29.895Z",
+      "title": "100 Poems by 100 Poets.",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2021666120/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://hdl.loc.gov/loc.wdl/wdl.17828",
+        "http://www.loc.gov/resource/wdl.17828/",
+        "http://lccn.loc.gov/2021666490",
+        "http://www.loc.gov/resource/gdcwdl.wdl_17828/",
+        "http://www.loc.gov/item/2021666490/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "kitao, masayoshi"
+      ],
+      "date": "1790-01-01",
+      "dates": [
+        "1790"
+      ],
+      "description": [
+        "Raikin zui (Pictures of imported birds, also seen as Pictures of birds imported from abroad) is a color-printed picture book that depicts birds that were shipped to Japan from overseas during the Edo period. The pictures were painted by the Ukiyo-e artist Kitao Masayoshi (Kuwagata Keisai, 1764-1824). The book was published in 1790. During the Tenmei (1781-89) and Kansei (1789-1801) periods, many sumptuously detailed color-printed picture books were published in Japan. They used advanced and time-consuming printing techniques, such as kirazuri (application of metallic pigments and mica), karazuri (blind-printing), and bokashi (graduation of color). This book is considered to be the finest example of such books. It consists of two pictures of the Chinese man from Nanking who supplied the rare birds from which the illustrations were made, and ten pictures that combine birds and plants in skillful compositions. This version in the National Diet Library is missing one picture of the Chinese supplier, the introduction, explanatory notes, and the colophon. Many picture books depicting plants and animals were made during the Edo period, the result of a concurrence of the deepening of honzōgaku (traditional pharmacognosy--the knowledge of medical substances of biological origin, particularly from plants) from China and the arrival of knowledge of Western natural history from Holland. This work was intended not only to be enjoyed as a beautiful picture book; it also is thought to have fulfilled the role, as a document that accurately depicted rare birds, of satisfying the growing popular interest in natural history."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-07-23T21:23:39.166Z",
+      "group": [
+        "wdlpartner",
+        "catalog-split-04",
+        "catalog",
+        "world-digital-library-partners",
+        "main-catalog-split-04",
+        "main-catalog"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2021666490/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:82:8:wdl_17828:0015/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:82:8:wdl_17828:0015/full/pct:6.25/0/default.jpg#h=285&w=416",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:82:8:wdl_17828:0015/full/pct:12.5/0/default.jpg#h=571&w=833",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:82:8:wdl_17828:0015/full/pct:25/0/default.jpg#h=1143&w=1666",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:82:8:wdl_17828:0015/full/pct:50/0/default.jpg#h=2287&w=3332",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:82:8:wdl_17828:0015/full/pct:100/0/default.jpg#h=4574&w=6664"
+      ],
+      "index": 2,
+      "language": [
+        "japanese"
+      ],
+      "location": [
+        "japan"
+      ],
+      "mime_type": [
+        "application/zip",
+        "application/pdf",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2021666490",
+        "2021-05-26t13:43:12"
+      ],
+      "online_format": [
+        "compressed data",
+        "pdf",
+        "image"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "world digital library - partner items",
+        "catalog",
+        "national diet library",
+        "world digital library"
+      ],
+      "score": 21.228466,
+      "shelf_id": "http://lccn.loc.gov/2021666490",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "edo period",
+        "block printing",
+        "japan",
+        "plants",
+        "ukiyo-e",
+        "birds",
+        "woodcuts",
+        "flowers"
+      ],
+      "timestamp": "2022-09-11T21:10:14.463Z",
+      "title": "Pictures of Imported Birds.",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2021666490/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/resource/gdcwdl.wdl_20166/",
+        "http://www.loc.gov/item/2021667499/",
+        "http://lccn.loc.gov/2021667499",
+        "http://www.loc.gov/resource/wdl.20166/",
+        "https://hdl.loc.gov/loc.wdl/wdl.20166"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "tsuyuki, iitsu, 1893"
+      ],
+      "date": "1800-01-01",
+      "dates": [
+        "1800"
+      ],
+      "description": [
+        "This picture is of Katsushika Hokusai (1760-1849), the ukiyo-e artist who painted such works as 36 Views of Mount Fuji and Hokusai Manga, and his daughter Oei (years of birth and death unknown). The old man who is kneeling, brush in hand, about to paint, is Hokusai. Oei is sitting beside him holding a kiseru (an oriental smoking pipe with a long straight shank and a small bowl) and gazing at her father. Oei was also an ukiyo-e artist who painted under the artist name of Katsushika Oi. The picture is accompanied by text describing their lives together. The narrative informs us that Hokusai never left his kotatsu (low, covered table with a heat source underneath) from autumn to early summer. He painted and slept there, even meeting people while ensconced underneath the table as rubbish piled up in a corner of the room. From the address given in the text, it can be assumed that it depicts Hokusai in the late 1840s. The author, Tsuyuki Iitsu (died circa 1893), was one of Hokusai's disciples and inherited Iitsu, one of Hokusai's artist names, from him. This picture was sent by Tsuyuki to Iijima Kyoshin (1841-1901), who found it useful when writing his biography of Katsushika Hokusai, which was published in 1893."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-07-24T02:09:51.914Z",
+      "group": [
+        "wdlpartner",
+        "catalog-split-14",
+        "catalog",
+        "world-digital-library-partners",
+        "main-catalog-split-14",
+        "main-catalog"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2021667499/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:16:6:wdl_20166:00000016/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:16:6:wdl_20166:00000016/full/pct:6.25/0/default.jpg#h=278&w=204",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:16:6:wdl_20166:00000016/full/pct:12.5/0/default.jpg#h=557&w=408",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:16:6:wdl_20166:00000016/full/pct:25/0/default.jpg#h=1115&w=817",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:16:6:wdl_20166:00000016/full/pct:50/0/default.jpg#h=2231&w=1634",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:16:6:wdl_20166:00000016/full/pct:100/0/default.jpg#h=4463&w=3269"
+      ],
+      "index": 3,
+      "language": [
+        "japanese"
+      ],
+      "location": [
+        "japan",
+        "tokyo"
+      ],
+      "mime_type": [
+        "application/zip",
+        "application/pdf",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2021667499",
+        "2021-05-27t18:19:08"
+      ],
+      "online_format": [
+        "compressed data",
+        "pdf",
+        "image"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "world digital library - partner items",
+        "catalog",
+        "national diet library",
+        "world digital library"
+      ],
+      "score": 14.581061,
+      "shelf_id": "http://lccn.loc.gov/2021667499",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "japan",
+        "1840 to 1849",
+        "katsushika, hokusai",
+        "ukiyo-e",
+        "painters",
+        "tokyo"
+      ],
+      "timestamp": "2022-09-11T21:31:35.766Z",
+      "title": "Illustration of Hokusai's Temporary Lodgings.",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2021667499/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/resource/gdcwdl.wdl_11832/",
+        "http://lccn.loc.gov/2021666418",
+        "http://www.loc.gov/resource/wdl.11832/",
+        "http://www.loc.gov/item/2021666418/",
+        "https://hdl.loc.gov/loc.wdl/wdl.11832"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "kitagawa, utamaro"
+      ],
+      "date": "1788-01-01",
+      "dates": [
+        "1788"
+      ],
+      "description": [
+        "Ehon mushi-erami (The insect book) is by the ukiyo-e painter Kitagawa Utamaro (circa 1753-1806). It was created by him before he produced the bijin-ga (pictures of beautiful women) for which he is famous. Each double page of the book contains a painted illustration of a plant and two species of insects, along with two kyōka (a poem style originating from waka, literally, Japanese poems). The kyōka are ostensibly insect-themed love poems. In all, 15 colored wood-block prints are included. The work demonstrates Utamaro's skill at drawing, as well as the high-quality printing techniques of the day. The book was published by Tsutaya Juzaburō (1750-97), a press mogul in the late Edo period (1600-1868)."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-07-23T21:09:08.776Z",
+      "group": [
+        "wdlpartner",
+        "catalog-split-04",
+        "catalog",
+        "world-digital-library-partners",
+        "main-catalog-split-04",
+        "main-catalog"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2021666418/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:11:83:2:wdl_11832:1288345_R0000007/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:11:83:2:wdl_11832:1288345_R0000007/full/pct:12.5/0/default.jpg#h=403&w=512",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:11:83:2:wdl_11832:1288345_R0000007/full/pct:25/0/default.jpg#h=807&w=1024",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:11:83:2:wdl_11832:1288345_R0000007/full/pct:50/0/default.jpg#h=1614&w=2049",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:11:83:2:wdl_11832:1288345_R0000007/full/pct:100/0/default.jpg#h=3228&w=4099"
+      ],
+      "index": 4,
+      "language": [
+        "japanese"
+      ],
+      "location": [
+        "japan"
+      ],
+      "mime_type": [
+        "application/zip",
+        "application/pdf",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2021-05-26t11:44:28",
+        "2021666418"
+      ],
+      "online_format": [
+        "compressed data",
+        "pdf",
+        "image"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "world digital library - partner items",
+        "catalog",
+        "national diet library",
+        "world digital library"
+      ],
+      "score": 14.581061,
+      "shelf_id": "http://lccn.loc.gov/2021666418",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "japanese poetry",
+        "block printing",
+        "poetry",
+        "japan",
+        "plants",
+        "insects",
+        "ukiyo-e",
+        "flowers"
+      ],
+      "timestamp": "2022-09-11T21:08:21.977Z",
+      "title": "The Insect Book.",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2021666418/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://hdl.loc.gov/loc.wdl/wdl.11848",
+        "http://www.loc.gov/resource/wdl.11848/",
+        "http://www.loc.gov/item/2021666426/",
+        "http://lccn.loc.gov/2021666426",
+        "http://www.loc.gov/resource/gdcwdl.wdl_11848/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "hishikawa, moronobu"
+      ],
+      "date": "1680-01-01",
+      "dates": [
+        "1680"
+      ],
+      "description": [
+        "This picture book is by Hishikawa Moronobu (died 1694) a representative artist in the earliest days of ukiyo-e. It consists of 20 pictures depicting popular scenes from classical Japanese literature, including Ise monogatari (The tales of Ise), Genji monogatari (The tale of Genji), and yōkyoku (chants of Noh plays). Moronobu was the first artist who put his signature on printed books. On the colophon of this work, he identifies himself as Yamato-e-shi (artist of classical Japanese paintings), thereby showing his professional confidence in himself as an artist. The National Diet Library holds the first edition of the work, with brush coloring added later."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-07-23T21:09:08.776Z",
+      "group": [
+        "wdlpartner",
+        "catalog-split-03",
+        "catalog",
+        "world-digital-library-partners",
+        "main-catalog-split-03",
+        "main-catalog"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2021666426/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:11:84:8:wdl_11848:1288363_R0000003/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:11:84:8:wdl_11848:1288363_R0000003/full/pct:12.5/0/default.jpg#h=222&w=286",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:11:84:8:wdl_11848:1288363_R0000003/full/pct:25/0/default.jpg#h=445&w=572",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:11:84:8:wdl_11848:1288363_R0000003/full/pct:50/0/default.jpg#h=891&w=1144",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:11:84:8:wdl_11848:1288363_R0000003/full/pct:100/0/default.jpg#h=1782&w=2288"
+      ],
+      "index": 5,
+      "language": [
+        "japanese"
+      ],
+      "location": [
+        "japan"
+      ],
+      "mime_type": [
+        "application/zip",
+        "application/pdf",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2021666426",
+        "2021-05-26t11:49:39"
+      ],
+      "online_format": [
+        "compressed data",
+        "pdf",
+        "image"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "world digital library - partner items",
+        "catalog",
+        "national diet library",
+        "world digital library"
+      ],
+      "score": 14.581061,
+      "shelf_id": "http://lccn.loc.gov/2021666426",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "block printing",
+        "japan",
+        "nō plays",
+        "ukiyo-e",
+        "japanese literature",
+        "the tale of genji",
+        "the tales of ise",
+        "1600 to 1699"
+      ],
+      "timestamp": "2022-09-11T21:08:21.977Z",
+      "title": "A Collection of Japanese Paintings.",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2021666426/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/2021666427/",
+        "http://www.loc.gov/resource/wdl.11850/",
+        "http://www.loc.gov/resource/gdcwdl.wdl_11850/",
+        "http://lccn.loc.gov/2021666427",
+        "https://hdl.loc.gov/loc.wdl/wdl.11850",
+        "http://www.loc.gov/resource/gdcwdl.wdl_11850_001/",
+        "http://www.loc.gov/resource/gdcwdl.wdl_11850_002/",
+        "http://www.loc.gov/resource/gdcwdl.wdl_11850_003/",
+        "http://www.loc.gov/resource/gdcwdl.wdl_11850_004/",
+        "http://www.loc.gov/resource/gdcwdl.wdl_11850_005/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "suzuki, harunobu"
+      ],
+      "date": "1770-01-01",
+      "dates": [
+        "1770"
+      ],
+      "description": [
+        "Seirō Bijin Awase (Beauties of Yoshiwara) is one of the finest multicolored woodblock printed books in Japan. It was published in 1770. The book depicts 166 courtesans of the Yoshiwara, the pleasure quarter in Edo (present-day Tokyo), with the names of the courtesans and the brothels where they worked, with a haiku (a short poem) in the background of each illustration. The work consists of five sections in five chapters. The original title slip on which the book title and the volume title were printed is attached to the center of the front cover. Each chapter is compiled according to the subject of the haiku: volume 1 for sakura (cherry blossoms), volume 2 for hototogisu (little cuckoo), volume 3 for tsuki (the moon), volume 4 for momiji (the beautifully tinted autumn leaves), and volume 5 for yuki (snow). At the end of volume 5 is the colophon, which shows the publication date, the publisher's name, and the engraver's name. Although the designer's name is not directly mentioned, Suzuki Harunobu (circa 1725-70) is mentioned in the preface and is thought to have designed the illustrations. Harunobu was a leading ukiyo-e artist in the Meiwa era (1764-71) of the Edo period, known for his skill in depicting beautiful young women. In addition to his paintings, he produced a number of works of printed art and is said to have been the pioneer of nishiki-e (multicolored woodblock prints of ukiyo-e)."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-07-23T21:12:05.283Z",
+      "group": [
+        "wdlpartner",
+        "catalog-split-04",
+        "catalog",
+        "world-digital-library-partners",
+        "main-catalog-split-04",
+        "main-catalog"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2021666427/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:11:85:0_:00:1:wdl_11850_001:1286776_R0000014/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:11:85:0_:00:1:wdl_11850_001:1286776_R0000014/full/pct:6.25/0/default.jpg#h=205&w=263",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:11:85:0_:00:1:wdl_11850_001:1286776_R0000014/full/pct:12.5/0/default.jpg#h=410&w=526",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:11:85:0_:00:1:wdl_11850_001:1286776_R0000014/full/pct:25/0/default.jpg#h=820&w=1053",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:11:85:0_:00:1:wdl_11850_001:1286776_R0000014/full/pct:50/0/default.jpg#h=1641&w=2107",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:11:85:0_:00:1:wdl_11850_001:1286776_R0000014/full/pct:100/0/default.jpg#h=3282&w=4214"
+      ],
+      "index": 6,
+      "language": [
+        "japanese"
+      ],
+      "location": [
+        "japan",
+        "tokyo"
+      ],
+      "mime_type": [
+        "application/zip",
+        "application/pdf",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2021666427",
+        "2021-05-26t11:49:35"
+      ],
+      "online_format": [
+        "compressed data",
+        "pdf",
+        "image"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "world digital library - partner items",
+        "catalog",
+        "national diet library",
+        "world digital library"
+      ],
+      "score": 14.581061,
+      "shelf_id": "http://lccn.loc.gov/2021666427",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "japanese poetry",
+        "block printing",
+        "poetry",
+        "japan",
+        "portraits",
+        "clothing and dress",
+        "ukiyo-e",
+        "tokyo",
+        "women",
+        "feminine beauty (aesthetics)",
+        "brothels",
+        "courtesans"
+      ],
+      "timestamp": "2022-09-11T21:08:21.977Z",
+      "title": "Beauties of Yoshiwara.",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2021666427/"
+    }
+  ],
+  "reproductions": "<p>If an image is displaying, you can download it yourself. (Some images \r\ndisplay only as thumbnails outside the Library of Congress because of rights \r\nconsiderations, but you have access to larger size images on site.)\r\n</p>\r\n\r\n<p>  \r\nAlternatively, you can purchase copies of various types through Library \r\nof Congress Duplication Services</a>.\r\n</p>\r\n\r\n<p> \r\n<ol>\r\n<p>\r\n<li><strong>If a digital image is displaying:</strong> The qualities of the digital image \r\npartially depend on whether it was made from the original or an \r\nintermediate such as a copy negative or transparency. If the Reproduction \r\nNumber field above includes a reproduction number that starts with \r\nLC-DIG..., then there is a digital image that was made directly \r\nfrom the original and is of sufficient resolution for most publication\r\n purposes.\r\n</li> \r\n</p>\r\n\r\n<li><strong>If there is information listed in the Reproduction Number field above:</strong> \r\nYou can use the reproduction number to purchase a copy from Duplication \r\nServices.  It will be made from the source listed in the parentheses after\r\n the number.  \r\n<p> \r\nIf only black-and-white (&quot;b&w&quot;) sources are listed and you \r\n desire a copy showing color or tint (assuming the original has any), \r\n you can generally purchase a quality copy of the original in color by \r\n citing the Call Number listed above and including the catalog record \r\n (&quot;About This Item&quot;) with your request.\r\n </p>\r\n</li>\r\n\r\n<li><strong>If there is no information listed in the Reproduction Number field \r\nabove:</strong> You can generally purchase a quality copy through \r\nDuplication Services. Cite the Call Number listed above and include the catalog record (&quot;About This Item&quot;) with \r\n your request.\r\n</li>\r\n</ol>\r\n</p>\r\n\r\n<p> \r\nPrice lists, contact information, and order forms are available on the\r\n <a href=\"//lcweb.loc.gov/preserv/pds/\">Duplication Services Web site</a>.  \r\n</p>\r\n\r\n\r\n\r\n",
+  "resource": {
+    "caption": "digital file from original print",
+    "image": "https://tile.loc.gov/storage-services/service/pnp/jpd/00100/00101_150px.jpg",
+    "segment_count": 1,
+    "url": "https://www.loc.gov/resource/jpd.00101/"
+  },
+  "resources": [
+    {
+      "caption": "digital file from original print",
+      "image": "https://tile.loc.gov/storage-services/service/pnp/jpd/00100/00101_150px.jpg",
+      "segment_count": 1,
+      "url": "https://www.loc.gov/resource/jpd.00101/"
+    }
+  ],
+  "thesaurus_entry": null,
+  "timestamp": 1796498623174,
+  "type": "legacyzoom",
+  "unrestricted": true,
+  "views": {
+    "brief": "https://www.loc.gov/resource/jpd.00101/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/jpd.00101/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/jpd.00101/?fo=json&st=gallery",
+    "grid": "https://www.loc.gov/resource/jpd.00101/?fo=json&st=grid",
+    "image": "https://www.loc.gov/resource/jpd.00101/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/jpd.00101/?fo=json&st=list",
+    "pdf": "https://www.loc.gov/resource/jpd.00101/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/jpd.00101/?fo=json",
+    "slideshow": "https://www.loc.gov/resource/jpd.00101/?fo=json&st=slideshow",
+    "text": "https://www.loc.gov/resource/jpd.00101/?fo=json&st=text"
+  }
+}

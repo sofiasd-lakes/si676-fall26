@@ -1,0 +1,1599 @@
+{
+  "articles_and_essays": [
+    {
+      "score": 12.681829,
+      "title": "Today in History - December 17",
+      "url": "https://www.loc.gov/item/today-in-history/december-17/"
+    },
+    {
+      "score": 6.222476,
+      "title": "Celebrate National Aviation Month with the Wright Brothers and Primary Sources",
+      "url": "https://blogs.loc.gov/teachers/2019/11/celebrate-national-aviation-month-with-the-wright-brothers-and-primary-sources/"
+    }
+  ],
+  "cite_this": {
+    "apa": "(1903) <cite>Telegram, Orville Wright to Bishop Milton Wright announcing the first successful powered flight, 17 December</cite>. 17 December. [Manuscript/Mixed Material] Retrieved from the Library of Congress, https://www.loc.gov/item/mcc.061/.",
+    "chicago": "<cite>Telegram, Orville Wright to Bishop Milton Wright announcing the first successful powered flight, 17 December</cite>. 17 December, 1903. Manuscript/Mixed Material. https://www.loc.gov/item/mcc.061/.",
+    "mla": "<cite>Telegram, Orville Wright to Bishop Milton Wright announcing the first successful powered flight, 17 December</cite>. 17 December, 1903. Manuscript/Mixed Material. Retrieved from the Library of Congress, &lt;www.loc.gov/item/mcc.061/&gt;."
+  },
+  "item": {
+    "_version_": 1782022413003784192,
+    "access_restricted": false,
+    "aka": [
+      "http://www.loc.gov/item/mcc00087/",
+      "http://www.loc.gov/resource/mcc.061/",
+      "http://www.loc.gov/item/mcc.061/"
+    ],
+    "campaigns": [],
+    "created_published": [
+      "17 December 1903"
+    ],
+    "date": "1903-12-17",
+    "dates": [
+      {
+        "1903-12-17": "https://www.loc.gov/search/?dates=1903-12-17/1903-12-17&fo=json"
+      }
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2023-11-08T18:42:39.986Z",
+    "extract_urls": [
+      "https://c2vlpdmt01.loc.gov/data-management-tool/export_group_xml/mcc/mcc00087.xml#mcc"
+    ],
+    "format": [
+      {
+        "manuscript/mixed material": "https://www.loc.gov/search/?fa=original_format:manuscript/mixed+material&fo=json"
+      }
+    ],
+    "genre": [
+      "Manuscripts"
+    ],
+    "group": [
+      "mcc",
+      "words-and-deeds"
+    ],
+    "hassegments": false,
+    "id": "http://www.loc.gov/item/mcc.061/",
+    "image_url": [
+      "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:061:0001/full/pct:12.5/0/default.jpg#h=273&w=418",
+      "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:061:0001/full/pct:25/0/default.jpg#h=547&w=836",
+      "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:061:0001/full/pct:50/0/default.jpg#h=1095&w=1672",
+      "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:061:0001/full/pct:100/0/default.jpg#h=2190&w=3344"
+    ],
+    "index": 1,
+    "item": {
+      "created_published": [
+        "17 December 1903"
+      ],
+      "date": "19031217",
+      "format": "Manuscript",
+      "genre": [
+        "Manuscripts"
+      ],
+      "language": [
+        "eng"
+      ],
+      "notes": [
+        "Reproduction number: A88 (color slide); LC-MSS-46706-5 (B&W negative)",
+        "Before crashing and damaging their flying machine, Orville Wright (1871-1948) and his brother Wilbur Wright (1867-1912) achieved partial aviation success on 14 December 1903 with a flight of 112 feet. The brothers did not consider this achievement a true flight, however, and they repaired the damage and awaited favorable flying weather. Three days later, they successfully launched their plane several times, and on the fourth flight achieved a distance of 852 feet, with Wilbur Wright staying airborne for fifty-nine seconds. After the plane was brought back to camp, it was caught by a powerful wind gust, which forcefully slammed it into the ground. The resulting damage was so severe that the 1903 flight season ended that morning.",
+        "The brothers were ambivalent about how much to tell the world of their breakthrough achievement, but after eating lunch, they walked four miles to the Kitty Hawk, North Carolina, weather station and sent this telegram to their father, instructing him to \"inform press.\" The message went from this station to Norfolk, Virginia, where it was relayed to Western Union for transmittal to Dayton, Ohio. In transmission the fifty-nine seconds became fifty-seven, and Orville Wright's first name was spelled \"Orevelle.\" The Wright family had anticipated success and had a strategy for disseminating the information. Lorin Wright, Wilbur and Orville's brother, took the telegram and copies of a typewritten statement, which had already been prepared by their father, to local newspaper editors, who gave the story limited exposure. In the meantime, the Norfolk telegraph operator leaked the story to the city's Virginian-Pilot, which not only gave it banner treatment, but exaggerated details and introduced fictions, which later became hard to eradicate."
+      ],
+      "repository": "Manuscript Division",
+      "rights": "No known restrictions on use or reproduction.",
+      "source_collection": "Wright Brothers Papers",
+      "subjects": [
+        "Inventors",
+        "Inventions",
+        "Aeronautics",
+        "Airplanes",
+        "Kitty Hawk (N.C.)",
+        "North Carolina",
+        "Telegrams",
+        "Wright, Orville (1871-1948)",
+        "Manuscripts"
+      ],
+      "title": "Telegram, Orville Wright to Bishop Milton Wright announcing the first successful powered flight, 17 December [1903]."
+    },
+    "language": [
+      "english"
+    ],
+    "languages": [
+      {
+        "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+      }
+    ],
+    "mime_type": [
+      "application/pdf",
+      "image/tiff",
+      "image/jpeg",
+      "image/jp2"
+    ],
+    "notes": [
+      "Reproduction number: A88 (color slide); LC-MSS-46706-5 (B&W negative)",
+      "Before crashing and damaging their flying machine, Orville Wright (1871-1948) and his brother Wilbur Wright (1867-1912) achieved partial aviation success on 14 December 1903 with a flight of 112 feet. The brothers did not consider this achievement a true flight, however, and they repaired the damage and awaited favorable flying weather. Three days later, they successfully launched their plane several times, and on the fourth flight achieved a distance of 852 feet, with Wilbur Wright staying airborne for fifty-nine seconds. After the plane was brought back to camp, it was caught by a powerful wind gust, which forcefully slammed it into the ground. The resulting damage was so severe that the 1903 flight season ended that morning.",
+      "The brothers were ambivalent about how much to tell the world of their breakthrough achievement, but after eating lunch, they walked four miles to the Kitty Hawk, North Carolina, weather station and sent this telegram to their father, instructing him to \"inform press.\" The message went from this station to Norfolk, Virginia, where it was relayed to Western Union for transmittal to Dayton, Ohio. In transmission the fifty-nine seconds became fifty-seven, and Orville Wright's first name was spelled \"Orevelle.\" The Wright family had anticipated success and had a strategy for disseminating the information. Lorin Wright, Wilbur and Orville's brother, took the telegram and copies of a typewritten statement, which had already been prepared by their father, to local newspaper editors, who gave the story limited exposure. In the meantime, the Norfolk telegraph operator leaked the story to the city's Virginian-Pilot, which not only gave it banner treatment, but exaggerated details and introduced fictions, which later became hard to eradicate."
+    ],
+    "online_format": [
+      "pdf",
+      "image"
+    ],
+    "original_format": [
+      "manuscript/mixed material"
+    ],
+    "other_formats": [],
+    "partof": [
+      {
+        "count": 1,
+        "title": "wright brothers papers",
+        "url": "https://www.loc.gov/search/?fa=partof:wright+brothers+papers&fo=json"
+      },
+      {
+        "count": 87,
+        "title": "words and deeds in american history: selected documents celebrating the manuscript division's first 100 years",
+        "url": "https://www.loc.gov/search/?fa=partof:words+and+deeds+in+american+history:+selected+documents+celebrating+the+manuscript+division%27s+first+100+years&fo=json"
+      },
+      {
+        "count": 170680,
+        "title": "manuscript division",
+        "url": "https://www.loc.gov/search/?fa=partof:manuscript+division&fo=json"
+      }
+    ],
+    "repository": [
+      "Manuscript Division"
+    ],
+    "resources": [
+      {
+        "files": 1,
+        "image": "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:061:0001/full/pct:12.5/0/default.jpg",
+        "pdf": "https://tile.loc.gov/storage-services/service/mss/mssmcc/061/061.pdf",
+        "url": "https://www.loc.gov/resource/mcc.061/"
+      }
+    ],
+    "rights": [],
+    "score": 19.47925,
+    "shard": "00",
+    "shelf_id": "mcc00087",
+    "source_collection": "Wright Brothers Papers",
+    "source_modified": "2000-01-01T12:00:00Z",
+    "subject": [
+      "airplanes",
+      "wright, orville",
+      "aeronautics",
+      "inventions",
+      "north carolina",
+      "telegrams",
+      "manuscripts",
+      "kitty hawk (n.c.)",
+      "inventors"
+    ],
+    "subject_headings": [
+      "Inventors",
+      "Inventions",
+      "Aeronautics",
+      "Airplanes",
+      "Kitty Hawk (N.C.)",
+      "North Carolina",
+      "Telegrams",
+      "Wright, Orville (1871-1948)",
+      "Manuscripts"
+    ],
+    "subjects": [
+      {
+        "aeronautics": "https://www.loc.gov/search/?fa=subject:aeronautics&fo=json"
+      },
+      {
+        "airplanes": "https://www.loc.gov/search/?fa=subject:airplanes&fo=json"
+      },
+      {
+        "inventions": "https://www.loc.gov/search/?fa=subject:inventions&fo=json"
+      },
+      {
+        "inventors": "https://www.loc.gov/search/?fa=subject:inventors&fo=json"
+      },
+      {
+        "kitty hawk (n.c.)": "https://www.loc.gov/search/?fa=subject:kitty+hawk+%28n.c.%29&fo=json"
+      },
+      {
+        "manuscripts": "https://www.loc.gov/search/?fa=subject:manuscripts&fo=json"
+      },
+      {
+        "north carolina": "https://www.loc.gov/search/?fa=subject:north+carolina&fo=json"
+      },
+      {
+        "telegrams": "https://www.loc.gov/search/?fa=subject:telegrams&fo=json"
+      },
+      {
+        "wright, orville": "https://www.loc.gov/search/?fa=subject:wright,+orville&fo=json"
+      }
+    ],
+    "timestamp": "2023-11-08T18:43:26.290Z",
+    "title": "Telegram, Orville Wright to Bishop Milton Wright announcing the first successful powered flight, 17 December [1903].",
+    "type": [
+      "Manuscript"
+    ],
+    "url": "https://www.loc.gov/item/mcc.061/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/mcc00014/",
+        "http://www.loc.gov/resource/mcc.006/",
+        "http://www.loc.gov/item/mcc.006/"
+      ],
+      "campaigns": [],
+      "date": "1900-05-13",
+      "dates": [
+        "1900-05-13"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-11-08T18:42:39.986Z",
+      "group": [
+        "mcc",
+        "words-and-deeds"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/mcc.006/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:006:0001/full/pct:6.25/0/default.jpg#h=284&w=222",
+        "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:006:0001/full/pct:12.5/0/default.jpg#h=569&w=444",
+        "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:006:0001/full/pct:25/0/default.jpg#h=1139&w=888",
+        "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:006:0001/full/pct:50/0/default.jpg#h=2279&w=1776",
+        "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:006:0001/full/pct:100/0/default.jpg#h=4558&w=3552"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "application/pdf",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "online_format": [
+        "pdf",
+        "image"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "words and deeds in american history: selected documents celebrating the manuscript division's first 100 years",
+        "manuscript division",
+        "octave chanute papers"
+      ],
+      "score": 38.109608,
+      "shelf_id": "mcc00014",
+      "subject": [
+        "airplanes",
+        "wright, orville",
+        "aeronautics",
+        "inventions",
+        "manuscripts",
+        "transportation",
+        "inventors",
+        "engineering",
+        "chanute, octave"
+      ],
+      "timestamp": "2023-11-08T18:43:26.290Z",
+      "title": "Letter, Wilbur Wright to Octave Chanute concerning the Wright brothers' aviation experiments, 13 May 1900.",
+      "type": [
+        "Manuscript"
+      ],
+      "url": "https://www.loc.gov/item/mcc.006/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://hdl.loc.gov/loc.mss/eadmss.ms998012",
+        "https://hdl.loc.gov/loc.mss/eadmss.ms998012",
+        "https://findingaids.loc.gov/db/search/xq/searchMfer02.xq?_id=loc.mss.eadmss.ms998012&_faSection=overview&_faSubsection=did&_dmdid="
+      ],
+      "campaigns": [],
+      "date": "1809",
+      "dates": [
+        "[1809 TO 1979]"
+      ],
+      "description": [
+        "Aviation pioneers and inventors. Correspondence, diaries, notebooks, business accounts, legal papers, minutes, reports, printed matter, photographs, blueprints, scrapbooks, and other papers relating primarily to the invention of the airplane and the development of aviation."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-12-28T06:29:51.896Z",
+      "group": [
+        "findingaids"
+      ],
+      "hassegments": false,
+      "id": "http://hdl.loc.gov/loc.mss/eadmss.ms998012",
+      "image_url": [],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "application/pdf",
+        "text/html"
+      ],
+      "online_format": [
+        "pdf",
+        "web page"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "manuscript division",
+        "finding aids"
+      ],
+      "score": 29.117678,
+      "shelf_id": "http://hdl.loc.gov/loc.mss/eadmss.ms998012",
+      "site": [
+        "findingaids"
+      ],
+      "subject": [
+        "procurement",
+        "bicycle industry",
+        "wright family",
+        "aeronautics",
+        "wright flyer (airplane)",
+        "berg, hart o.",
+        "signal corps no. 1 (airplane)",
+        "foulois, benjamin d.",
+        "wright company",
+        "wright, lorin",
+        "wright, milton",
+        "printing",
+        "langley, s. p. (samuel pierpont)",
+        "smithsonian institution",
+        "united states",
+        "aviators",
+        "brewer, griffith",
+        "flint and company",
+        "wright, reuchlin",
+        "college park (md.)",
+        "kitty hawk (n.c.)",
+        "lahm, frank purdy",
+        "inventors",
+        "rolls, charles stewart",
+        "airplanes",
+        "montgomery (ala.)",
+        "knabenshue, roy",
+        "lindbergh, charles a. (charles augustus)",
+        "thierry brothers",
+        "findley, earl n. (earl nelson)",
+        "arnold, henry harley",
+        "martin, glenn l. (glenn luther)",
+        "france",
+        "great britain",
+        "dayton",
+        "chanute, octave",
+        "brewer and son",
+        "spratt, g. a. (george alexander)",
+        "united states. army",
+        "flight",
+        "ohio",
+        "haskell, katharine wright",
+        "patents",
+        "loening, grover",
+        "tissandier, paul",
+        "collier, robert j. (robert joseph)",
+        "kelly, fred c. (fred charters)",
+        "toulmin, harry a. (harry aubrey)",
+        "williamson, pliny w.",
+        "correspondence",
+        "aircraft industry",
+        "germany"
+      ],
+      "timestamp": "2025-12-28T07:24:22.006Z",
+      "title": "Wilbur Wright and Orville Wright papers, 1809-1979",
+      "type": [
+        "mixed material"
+      ],
+      "url": "//hdl.loc.gov/loc.mss/eadmss.ms998012"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://hdl.loc.gov/loc.mss/eadmss.ms007101",
+        "https://hdl.loc.gov/loc.mss/eadmss.ms007101",
+        "https://findingaids.loc.gov/db/search/xq/searchMfer02.xq?_id=loc.mss.eadmss.ms007101&_faSection=overview&_faSubsection=did&_dmdid="
+      ],
+      "campaigns": [],
+      "contributor": [
+        "loening, grover"
+      ],
+      "date": "1900",
+      "dates": [
+        "[1900 TO 1975]"
+      ],
+      "description": [
+        "Businessman, engineer, airplane manufacturer, and author. Correspondence, memoranda, reports, minutes, plans and drawings, notes, photographs, patents, legal documents, speeches and writings, scrapbooks, clippings, and printed matter documenting Loening's career in aviation."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-12-28T06:32:12.064Z",
+      "group": [
+        "findingaids"
+      ],
+      "hassegments": false,
+      "id": "http://hdl.loc.gov/loc.mss/eadmss.ms007101",
+      "image_url": [],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "application/pdf",
+        "text/html"
+      ],
+      "online_format": [
+        "pdf",
+        "web page"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "manuscript division",
+        "finding aids"
+      ],
+      "score": 26.393486,
+      "shelf_id": "http://hdl.loc.gov/loc.mss/eadmss.ms007101",
+      "site": [
+        "findingaids"
+      ],
+      "subject": [
+        "united states. war production board",
+        "united states. national advisory committee for aeronautics",
+        "aeronautics",
+        "mellon, andrew w. (andrew william)",
+        "eaker, ira",
+        "rickenbacker, eddie",
+        "rockefeller, winthrop",
+        "platt-lepage aircraft corporation",
+        "helicopters",
+        "antarctica",
+        "aircraft manufacturers",
+        "united states. army. signal corps. aviation section",
+        "students",
+        "astor, vincent",
+        "smithsonian institution",
+        "united states",
+        "inventions",
+        "wright, wilbur",
+        "aeronautics, commercial",
+        "authors",
+        "wright aeronautical corporation",
+        "all american aviation (firm)",
+        "fairchild engine and airplane corporation",
+        "united states. president's air policy commission",
+        "new york airways, inc",
+        "wright, orville",
+        "sturtevant aeroplane company",
+        "airplanes",
+        "vanderbilt, harold s. (harold stirling)",
+        "aldrich, winthrop w. (winthrop williams)",
+        "aeronautics, military",
+        "lindbergh, charles a. (charles augustus)",
+        "mitchell, william",
+        "world war",
+        "arnold, henry harley",
+        "national air museum (u.s.)",
+        "grover loening aircraft company",
+        "design and construction",
+        "aviation consultants",
+        "pan american airways corporation",
+        "flight",
+        "curtiss-wright corporation",
+        "patents",
+        "aircraft industry",
+        "correspondence",
+        "grumman aircraft engineering corporation",
+        "columbia university",
+        "sikorsky, igor ivan",
+        "aerial operations",
+        "engineers",
+        "hopkins, harry l. (harry lloyd)",
+        "businessmen",
+        "byrd, richard evelyn",
+        "kennedy, joseph p. (joseph patrick)"
+      ],
+      "timestamp": "2025-12-28T07:22:48.592Z",
+      "title": "Grover Cleveland Loening papers, 1900-1975",
+      "type": [
+        "mixed material"
+      ],
+      "url": "//hdl.loc.gov/loc.mss/eadmss.ms007101"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/mm78046706",
+        "http://www.loc.gov/item/mm78046706/",
+        "https://hdl.loc.gov/loc.mss/collmss.ms000022"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "wright, orville",
+        "united states. national advisory committee for aeronautics",
+        "wright cycle company",
+        "wright, wilbur",
+        "wright and wright",
+        "mcfarland, marvin wilks",
+        "wright, milton"
+      ],
+      "description": [
+        "Correspondence, diaries, minutes, notebooks, writings, reports, business and legal papers, genealogical material, printed matter, patents, blueprints, photographs, and other papers relating primarily to the invention of the airplane and the development of aviation.  Documents the lives and work of the Wright brothers who designed, built, and piloted the first machine to achieve powered, sustained flight in 1903 and the first practical airplane in 1905. The papers include scientific data, formulas, and computations related to aerodynamic and design factors and describe the brothers' experimentation with flight at Kitty Hawk, N.C., 1900-1903, at College Park, Md., in 1909, and at Montgomery, Ala., in 1910, and their trips abroad making flight demonstrations.  Subjects include the sale of the Wright airplane to the U.S. Army and others; business concerns involving the Wright Company, Flint and Company, Brewer and Son, Thierry Brothers, and companies established in Great Britain, France, and Germany to produce and sell Wright aircraft; the Wright brothers' patents in the U.S. and abroad as well as airplane patents by others; and the brothers' dispute with Smithsonian Institution over whether S.P. Langley had created an aircraft capable of flight prior to the Wrights' flight in December 1903. Also includes journals and ledgers from Wright and Wright printing company and Wright Cycle Company; records of the U.S. National Advisory Committee for Aeronautics; typescripts, research material, and photographs collected for The Papers of Wilbur and Orville Wright, edited by Marvin Wilks McFarland and published in 1953; and Wright family papers including transcripts of Milton Wright's diaries, 1901-1907.  The 2019 Addition includes a 1919 letter from Orville Wright concerning his test flight of the first military airplane, Signal Corps No. 1, on July 30, 1909. Wright family correspondents include Katharine Wright Haskell, Lorin Wright, Milton Wright, and Reuchlin Wright.  Other correspondents include Henry Harley Arnold, Hart O. Berg, Griffith Brewer, Octave Chanute, Robert J. Collier, Earl N. Findley, Benjamin D. Foulois, Fred C. Kelly, Roy Knabenshue, Frank Purdy Lahm, Charles A. Lindbergh, Grover Cleveland Loening, Glenn L. Martin, Charles Stewart Rolls, G.A. Spratt, Paul Tissandier, Harry A. Toulmin, and Pliny W. Williamson."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-04-30T05:56:07.865Z",
+      "group": [
+        "catalog-split-00",
+        "catalog",
+        "main-catalog-split-00"
+      ],
+      "hassegments": false,
+      "id": "http://lccn.loc.gov/mm78046706",
+      "image_url": [],
+      "index": 4,
+      "language": [
+        "french",
+        "english",
+        "german"
+      ],
+      "location": [
+        "kitty hawk",
+        "ohio",
+        "united states",
+        "alabama",
+        "college park",
+        "north carolina",
+        "dayton",
+        "france",
+        "great britain",
+        "maryland",
+        "germany",
+        "montgomery"
+      ],
+      "number": [
+        "mm78046706",
+        "2025-04-28t11:22:12"
+      ],
+      "original_format": [
+        "manuscript/mixed material",
+        "collection"
+      ],
+      "other_title": [
+        "Wilbur and Orville Wright papers",
+        "Wilbur Wright papers",
+        "Orville Wright papers"
+      ],
+      "partof": [
+        "manuscript division",
+        "catalog"
+      ],
+      "score": 20.100044,
+      "shelf_id": "http://lccn.loc.gov/mm78046706",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "procurement",
+        "bicycle industry",
+        "lindbergh, charles a.",
+        "wright family",
+        "aeronautics",
+        "wright flyer (airplane)",
+        "berg, hart o.",
+        "signal corps no. 1 (airplane)",
+        "foulois, benjamin d.",
+        "toulmin, harry a.",
+        "history",
+        "samuel pierpont)",
+        "wright, lorin",
+        "wright, milton",
+        "wright company",
+        "printing",
+        "smithsonian institution",
+        "langley, s. p.",
+        "united states",
+        "brewer, griffith",
+        "flint and company",
+        "wright, reuchlin",
+        "college park (md.)",
+        "earl nelson)",
+        "kitty hawk (n.c.)",
+        "lahm, frank purdy",
+        "fred charters)",
+        "rolls, charles stewart",
+        "spratt, g. a.",
+        "airplanes",
+        "montgomery (ala.)",
+        "knabenshue, roy",
+        "great britain",
+        "thierry brothers",
+        "france",
+        "arnold, henry harley",
+        "george alexander)",
+        "dayton",
+        "martin, glenn l.",
+        "chanute, octave",
+        "charles augustus)",
+        "robert joseph)",
+        "brewer and son",
+        "kelly, fred c.",
+        "harry aubrey)",
+        "findley, earl n.",
+        "army",
+        "ohio",
+        "haskell, katharine wright",
+        "flight",
+        "patents",
+        "loening, grover",
+        "tissandier, paul",
+        "williamson, pliny w.",
+        "aircraft industry",
+        "correspondence",
+        "glenn luther)",
+        "collier, robert j.",
+        "germany"
+      ],
+      "timestamp": "2025-04-30T05:58:59.353Z",
+      "title": "Wilbur Wright and Orville Wright papers, 1809-1979",
+      "type": [
+        "manuscript"
+      ],
+      "url": "//lccn.loc.gov/mm78046706"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/mcc00006/",
+        "http://www.loc.gov/resource/mcc.004/",
+        "http://www.loc.gov/item/mcc.004/"
+      ],
+      "campaigns": [],
+      "date": "1876",
+      "dates": [
+        "1876"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-11-08T18:42:39.986Z",
+      "group": [
+        "mcc",
+        "words-and-deeds"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/mcc.004/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:004:0001/full/pct:6.25/0/default.jpg#h=483&w=302",
+        "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:004:0001/full/pct:12.5/0/default.jpg#h=966&w=604",
+        "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:004:0001/full/pct:25/0/default.jpg#h=1932&w=1209",
+        "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:004:0001/full/pct:50/0/default.jpg#h=3864&w=2419",
+        "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:004:0001/full/pct:100/0/default.jpg#h=7728&w=4838"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "application/pdf",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "online_format": [
+        "pdf",
+        "image"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "words and deeds in american history: selected documents celebrating the manuscript division's first 100 years",
+        "manuscript division",
+        "alexander graham bell family papers"
+      ],
+      "score": 19.973843,
+      "shelf_id": "mcc00006",
+      "subject": [
+        "inventions",
+        "bell, alexander graham",
+        "manuscripts",
+        "communications",
+        "inventors",
+        "telegraph",
+        "electromagnetism",
+        "symonds, edward",
+        "symonds, frances m.",
+        "australia"
+      ],
+      "timestamp": "2023-11-08T18:43:26.290Z",
+      "title": "Alexander Graham Bell's design sketch of the telephone, ca. 1876.",
+      "type": [
+        "Manuscript"
+      ],
+      "url": "https://www.loc.gov/item/mcc.004/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/mcc00018/",
+        "http://www.loc.gov/resource/mcc.010/",
+        "http://www.loc.gov/item/mcc.010/"
+      ],
+      "campaigns": [],
+      "date": "1915",
+      "dates": [
+        "1915"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-11-08T18:42:39.986Z",
+      "group": [
+        "mcc",
+        "words-and-deeds"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/mcc.010/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:010:0001/full/pct:6.25/0/default.jpg#h=422&w=328",
+        "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:010:0001/full/pct:12.5/0/default.jpg#h=844&w=657",
+        "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:010:0001/full/pct:25/0/default.jpg#h=1688&w=1314",
+        "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:010:0001/full/pct:50/0/default.jpg#h=3376&w=2628",
+        "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:010:0001/full/pct:100/0/default.jpg#h=6753&w=5256"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "application/pdf",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "online_format": [
+        "pdf",
+        "image"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "words and deeds in american history: selected documents celebrating the manuscript division's first 100 years",
+        "lee de forest papers",
+        "manuscript division"
+      ],
+      "score": 19.973843,
+      "shelf_id": "mcc00018",
+      "subject": [
+        "radio",
+        "electronics",
+        "inventions",
+        "manuscripts",
+        "communications",
+        "inventors",
+        "de forest, lee",
+        "sketches",
+        "audion"
+      ],
+      "timestamp": "2023-11-08T18:43:26.290Z",
+      "title": "Lee De Forest's schematic diagrams and scientific notes on hotel stationery, ca. 1915.",
+      "type": [
+        "Manuscript"
+      ],
+      "url": "https://www.loc.gov/item/mcc.010/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "mcc",
+      "words-and-deeds",
+      "findingaids",
+      "catalog-split-00",
+      "catalog",
+      "main-catalog-split-00",
+      "catalog-split-14",
+      "guide",
+      "coll",
+      "main-catalog-split-14",
+      "guide-records",
+      "groups-of-images",
+      "wri",
+      "catalog-split-03",
+      "wright-brothers-negatives",
+      "main-catalog-split-03",
+      "main-catalog",
+      "catalog-split-04",
+      "main-catalog-split-04",
+      "catalog-split-07",
+      "main-catalog-split-07",
+      "catalog-split-08",
+      "main-catalog-split-08"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "mcc.061",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 0.8288369178771973,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/mcc.061/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/mcc.061/?fo=json",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": null,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1796498691.095969,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": 273,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:061:0001/full/pct:12.5/0/default.jpg",
+      "width": 418
+    },
+    {
+      "height": 547,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:061:0001/full/pct:25/0/default.jpg",
+      "width": 836
+    },
+    {
+      "height": 1095,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:061:0001/full/pct:50/0/default.jpg",
+      "width": 1672
+    },
+    {
+      "height": 2190,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:061:0001/full/pct:100/0/default.jpg",
+      "width": 3344
+    },
+    {
+      "height": 2190,
+      "info": "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:061:0001/info.json",
+      "levels": 6,
+      "mimetype": "image/jp2",
+      "size": 1633712,
+      "url": "https://tile.loc.gov/storage-services/service/mss/mssmcc/061/0001.jp2",
+      "width": 3344
+    },
+    {
+      "height": null,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 21992004,
+      "url": "https://tile.loc.gov/storage-services/master/mss/mssmcc/061/0001.tif",
+      "width": null
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": null,
+    "previous": null,
+    "total": 1
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/00649999",
+        "http://www.loc.gov/item/00649999/",
+        "https://search.catalog.loc.gov/instances/9702878d-ac03-57b1-bb58-5f73e29bb5c3",
+        "https://hdl.loc.gov/loc.pnp/pp.wri",
+        "https://www.loc.gov/pictures/item/00649999/",
+        "http://www.loc.gov/pictures/item/00649999/",
+        "https://www.loc.gov/pictures/collection/guide/item/00649999/",
+        "http://www.loc.gov/pictures/collection/guide/item/00649999/",
+        "https://www.loc.gov/pictures/collection/coll/item/00649999/",
+        "http://www.loc.gov/pictures/collection/coll/item/00649999/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "wright, orville",
+        "wright, wilbur"
+      ],
+      "date": "1897",
+      "dates": [
+        "1897"
+      ],
+      "description": [
+        "Subjects depicted include portraits of the Wright brothers and their family members; friends and associates; views of the Wright family home at 7 Hawthorn St., Dayton, Ohio; Orville Wright's home \"Hawthorne Hill\", Dayton; family gatherings; the brothers performing gliding experiments and powered flight tests at Kitty Hawk, N.C., and at Huffman Prairie, Dayton, Ohio, (including views of the first flight at Kitty Hawk, Dec. 17, 1903). Also includes images of the Wright camp at Kitty Hawk; airplane motors; a few views of the Wright Company plant; portraits of Orville Wright's dog Scipio; some landscape views of areas around Dayton, Ohio, and Kitty Hawk, N.C. Also, Charles Lindbergh at Wilbur Wright Field, 1927; photographs of documents relating to a legal case against Bishop Milton Wright."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-11-23T13:03:14.522Z",
+      "group": [
+        "catalog-split-14",
+        "catalog",
+        "guide",
+        "coll",
+        "main-catalog-split-14",
+        "guide-records",
+        "groups-of-images"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/00649999/",
+      "image_url": [
+        "https://www.loc.gov/static/images/original-format/group-of-images.svg"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "kitty hawk",
+        "ohio",
+        "united states",
+        "north carolina",
+        "dayton"
+      ],
+      "number": [
+        "00649999",
+        "sheet",
+        "2026-11-22t22:50:35.300000",
+        "http://www.loc.gov/item/11955167",
+        "http://www.loc.gov/item/00649999"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "other_title": [
+        "Glass negatives from the Papers of Wilbur and Orville Wright",
+        "Visual materials from the Papers of Wilbur and Orville Wright"
+      ],
+      "partof": [
+        "lot 11512",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 22.508047,
+      "shelf_id": "LOT 11512",
+      "site": [
+        "catalog",
+        "pictures"
+      ],
+      "subject": [
+        "landscape photographs",
+        "wright family",
+        "aeronautics",
+        "north carolina",
+        "families",
+        "flight testing",
+        "group portraits",
+        "united states",
+        "wright, wilbur",
+        "nitrate negatives",
+        "dogs",
+        "gliders",
+        "wright, orville",
+        "airplanes",
+        "friends & associates",
+        "dayton",
+        "pets",
+        "kitty hawk",
+        "ohio",
+        "portrait photographs",
+        "glass negatives"
+      ],
+      "timestamp": "2026-11-23T13:04:25.825Z",
+      "title": "Wright brothers glass-plate negative collection",
+      "type": [
+        "still image"
+      ],
+      "url": "//lccn.loc.gov/00649999"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/wri/item/2001696443/",
+        "http://www.loc.gov/item/2001696443/",
+        "http://www.loc.gov/pictures/item/2001696443/",
+        "https://hdl.loc.gov/loc.pnp/ppprs.00548",
+        "http://www.loc.gov/resource/ppprs.00548/",
+        "http://lccn.loc.gov/2001696443"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "wright, orville",
+        "wright, wilbur"
+      ],
+      "date": "1900-01-01",
+      "description": [
+        "1 negative : glass, dry plate ; 4 x 5 in."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T23:13:48.724Z",
+      "group": [
+        "wri",
+        "catalog-split-03",
+        "catalog",
+        "wright-brothers-negatives",
+        "main-catalog-split-03",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2001696443/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppprs/00500/00548_150px.jpg#h=120&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/ppprs/00500/00548t.gif#h=120&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/ppprs/00500/00548r.jpg#h=513&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/ppprs/00500/00548v.jpg#h=821&w=1024"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "latlong": [
+        36.0647222222,
+        -75.7058333333
+      ],
+      "location": [
+        "kitty hawk",
+        "north carolina"
+      ],
+      "location_str": "",
+      "lonlat": [
+        -75.7058333333,
+        36.0647222222
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/12356751",
+        "2014-04-11t16:49:55",
+        "http://www.loc.gov/item/2001696443",
+        "2001696443"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "wright brothers negatives",
+        "catalog",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)"
+      ],
+      "score": 21.503252,
+      "shelf_id": "LC-W85- 89 [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "kitty hawk",
+        "wright, orville",
+        "wright, wilbur",
+        "north carolina",
+        "dry plate negatives",
+        "kitty hawk (n.c.)",
+        "dunes"
+      ],
+      "timestamp": "2023-01-04T16:13:03.821Z",
+      "title": "[View of Kitty Hawk, North Carolina, photographed by the Wright brothers in the vicinity of their 1900 camp, where they conducted their first gliding experiments in October]",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2001696443/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/wri/item/2001696444/",
+        "http://www.loc.gov/item/2001696444/",
+        "http://www.loc.gov/pictures/item/2001696444/",
+        "https://hdl.loc.gov/loc.pnp/ppprs.00549",
+        "http://www.loc.gov/resource/ppprs.00549/",
+        "http://lccn.loc.gov/2001696444"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "wright, orville",
+        "wright, wilbur"
+      ],
+      "date": "1900-01-01",
+      "description": [
+        "1 negative : glass, dry plate ; 4 x 5 in."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T23:13:48.724Z",
+      "group": [
+        "wri",
+        "catalog-split-04",
+        "catalog",
+        "wright-brothers-negatives",
+        "main-catalog-split-04",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2001696444/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppprs/00500/00549_150px.jpg#h=120&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/ppprs/00500/00549t.gif#h=120&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/ppprs/00500/00549r.jpg#h=510&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/ppprs/00500/00549v.jpg#h=817&w=1024"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "latlong": [
+        36.0647222222,
+        -75.7058333333
+      ],
+      "location": [
+        "kitty hawk",
+        "north carolina"
+      ],
+      "location_str": "",
+      "lonlat": [
+        -75.7058333333,
+        36.0647222222
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2001696444",
+        "http://www.loc.gov/item/12356756",
+        "2014-04-11t16:46:01",
+        "http://www.loc.gov/item/2001696444"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "wright brothers negatives",
+        "catalog",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)"
+      ],
+      "score": 21.503252,
+      "shelf_id": "LC-W85- 90 [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "kitty hawk",
+        "wright, orville",
+        "wright, wilbur",
+        "north carolina",
+        "dry plate negatives",
+        "kitty hawk (n.c.)",
+        "dunes"
+      ],
+      "timestamp": "2023-01-04T16:13:03.821Z",
+      "title": "[The Wright brothers' camp near Kitty Hawk, taken from the north, two groups of trees to the left, side view of their tent to the right]",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2001696444/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/wri/item/2001696447/",
+        "http://www.loc.gov/item/2001696447/",
+        "http://www.loc.gov/pictures/item/2001696447/",
+        "https://hdl.loc.gov/loc.pnp/ppprs.00552",
+        "http://www.loc.gov/resource/ppprs.00552/",
+        "http://lccn.loc.gov/2001696447"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "wright, orville",
+        "wright, wilbur"
+      ],
+      "date": "1900-01-01",
+      "description": [
+        "1 negative : glass, dry plate ; 4 x 5 in."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T23:13:48.724Z",
+      "group": [
+        "wri",
+        "catalog-split-07",
+        "catalog",
+        "wright-brothers-negatives",
+        "main-catalog-split-07",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2001696447/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppprs/00500/00552_150px.jpg#h=150&w=120",
+        "https://tile.loc.gov/storage-services/service/pnp/ppprs/00500/00552t.gif#h=150&w=120",
+        "https://tile.loc.gov/storage-services/service/pnp/ppprs/00500/00552r.jpg#h=640&w=513",
+        "https://tile.loc.gov/storage-services/service/pnp/ppprs/00500/00552v.jpg#h=1024&w=821"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "latlong": [
+        36.0647222222,
+        -75.7058333333
+      ],
+      "location": [
+        "kitty hawk",
+        "north carolina"
+      ],
+      "location_str": "",
+      "lonlat": [
+        -75.7058333333,
+        36.0647222222
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2001696447",
+        "2014-04-11t16:49:50",
+        "http://www.loc.gov/item/12358193",
+        "http://www.loc.gov/item/2001696447"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "wright brothers negatives",
+        "catalog",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)"
+      ],
+      "score": 21.503252,
+      "shelf_id": "LC-W85- 93 [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "kitty hawk",
+        "wright, orville",
+        "landscape photographs",
+        "wright, wilbur",
+        "north carolina",
+        "dry plate negatives",
+        "kitty hawk (n.c.)",
+        "dunes"
+      ],
+      "timestamp": "2023-01-04T16:13:03.821Z",
+      "title": "[View of Kitty Hawk, North Carolina, photographed by the Wright brothers in the vicinity of their 1900 camp, where they conducted their first gliding experiments in October]",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2001696447/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/wri/item/2001696448/",
+        "http://www.loc.gov/item/2001696448/",
+        "http://www.loc.gov/pictures/item/2001696448/",
+        "https://hdl.loc.gov/loc.pnp/ppprs.00553",
+        "http://www.loc.gov/resource/ppprs.00553/",
+        "http://lccn.loc.gov/2001696448"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "wright, orville",
+        "wright, wilbur"
+      ],
+      "date": "1900-01-01",
+      "description": [
+        "1 negative : glass, dry plate ; 4 x 5 in."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T23:13:48.724Z",
+      "group": [
+        "wri",
+        "catalog-split-08",
+        "catalog",
+        "wright-brothers-negatives",
+        "main-catalog-split-08",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2001696448/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppprs/00500/00553_150px.jpg#h=119&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/ppprs/00500/00553t.gif#h=119&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/ppprs/00500/00553r.jpg#h=508&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/ppprs/00500/00553v.jpg#h=813&w=1024"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "latlong": [
+        36.0647222222,
+        -75.7058333333
+      ],
+      "location": [
+        "kitty hawk",
+        "north carolina"
+      ],
+      "location_str": "",
+      "lonlat": [
+        -75.7058333333,
+        36.0647222222
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/12358202",
+        "2001696448",
+        "2014-04-11t16:50:58",
+        "http://www.loc.gov/item/2001696448"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "wright brothers negatives",
+        "catalog",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)"
+      ],
+      "score": 21.503252,
+      "shelf_id": "LC-W85- 94 [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "kitty hawk",
+        "wright, orville",
+        "beaches",
+        "seas",
+        "wright, wilbur",
+        "north carolina",
+        "dry plate negatives",
+        "kitty hawk (n.c.)"
+      ],
+      "timestamp": "2023-01-04T16:13:03.821Z",
+      "title": "[Surf at Kitty Hawk, North Carolina]",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2001696448/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/wri/item/2001696452/",
+        "http://www.loc.gov/item/2001696452/",
+        "http://www.loc.gov/pictures/item/2001696452/",
+        "https://hdl.loc.gov/loc.pnp/ppprs.00557",
+        "http://www.loc.gov/resource/ppprs.00557/",
+        "http://lccn.loc.gov/2001696452"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "wright, orville",
+        "wright, wilbur"
+      ],
+      "date": "1900-01-01",
+      "description": [
+        "1 negative : glass, dry plate ; 4 x 5 in."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T23:13:48.724Z",
+      "group": [
+        "wri",
+        "catalog-split-03",
+        "catalog",
+        "wright-brothers-negatives",
+        "main-catalog-split-03",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2001696452/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppprs/00500/00557_150px.jpg#h=120&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/ppprs/00500/00557t.gif#h=120&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/ppprs/00500/00557r.jpg#h=513&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/ppprs/00500/00557v.jpg#h=821&w=1024"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "latlong": [
+        36.0647222222,
+        -75.7058333333
+      ],
+      "location": [
+        "kitty hawk",
+        "north carolina"
+      ],
+      "location_str": "",
+      "lonlat": [
+        -75.7058333333,
+        36.0647222222
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2001696452",
+        "2014-04-11t16:20:07",
+        "http://www.loc.gov/item/2001696452",
+        "http://www.loc.gov/item/12358251"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "wright brothers negatives",
+        "catalog",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)"
+      ],
+      "score": 21.503252,
+      "shelf_id": "LC-W85- 98 [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "kitty hawk",
+        "wright, orville",
+        "landscape photographs",
+        "beaches",
+        "wright, wilbur",
+        "north carolina",
+        "dry plate negatives",
+        "kitty hawk (n.c.)"
+      ],
+      "timestamp": "2023-01-04T16:13:03.821Z",
+      "title": "[Long-range view of the Kitty Hawk Lifesaving Station and Weather Bureau Station]",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2001696452/"
+    }
+  ],
+  "resource": {
+    "caption": "",
+    "iiif_manifest_url": "https://www.loc.gov/resource/mcc.061/manifest.json",
+    "image": "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:061:0001/full/pct:12.5/0/default.jpg",
+    "pdf": "https://tile.loc.gov/storage-services/service/mss/mssmcc/061/061.pdf",
+    "segment_count": 1,
+    "url": "https://www.loc.gov/resource/mcc.061/"
+  },
+  "resources": [
+    {
+      "caption": "",
+      "iiif_manifest_url": "https://www.loc.gov/resource/mcc.061/manifest.json",
+      "image": "https://tile.loc.gov/image-services/iiif/service:mss:mssmcc:061:0001/full/pct:12.5/0/default.jpg",
+      "pdf": "https://tile.loc.gov/storage-services/service/mss/mssmcc/061/061.pdf",
+      "segment_count": 1,
+      "url": "https://www.loc.gov/resource/mcc.061/"
+    }
+  ],
+  "timestamp": 1796498691925,
+  "type": "zoom",
+  "views": {
+    "brief": "https://www.loc.gov/resource/mcc.061/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/mcc.061/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/mcc.061/?fo=json&st=gallery",
+    "grid": "https://www.loc.gov/resource/mcc.061/?fo=json&st=grid",
+    "image": "https://www.loc.gov/resource/mcc.061/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/mcc.061/?fo=json&st=list",
+    "pdf": "https://www.loc.gov/resource/mcc.061/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/mcc.061/?fo=json",
+    "slideshow": "https://www.loc.gov/resource/mcc.061/?fo=json&st=slideshow",
+    "text": "https://www.loc.gov/resource/mcc.061/?fo=json&st=text"
+  }
+}

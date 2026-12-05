@@ -1,0 +1,1415 @@
+{
+  "articles_and_essays": null,
+  "cite_this": {
+    "apa": "(1911) <cite>Votes for Women Broadside: Saint George and the Dragon</cite>. Women's Political Union, New York City, New York, 3-4- 0:00. [Online Text] Retrieved from the Library of Congress, https://www.loc.gov/item/rbcmiller002546/.",
+    "chicago": "<cite>Votes for Women Broadside: Saint George and the Dragon</cite>. Women's Political Union, New York City, New York, 3-4- 0:00, 1911. Online Text. https://www.loc.gov/item/rbcmiller002546/.",
+    "mla": "<cite>Votes for Women Broadside: Saint George and the Dragon</cite>. Women's Political Union, New York City, New York, 3-4- 0:00, 1911. Online Text. Retrieved from the Library of Congress, &lt;www.loc.gov/item/rbcmiller002546/&gt;."
+  },
+  "fulltext_service": "https://tile.loc.gov/text-services/word-coordinates-service?segment=/master/rbc/rbcmil/scrp7005601/001.txt&format=plain_text&full_text=1",
+  "item": {
+    "_version_": 1771779063841554432,
+    "access_restricted": false,
+    "aka": [
+      "http://www.loc.gov/item/rbcmiller002546/",
+      "https://hdl.loc.gov/loc.rbc/rbcmil.scrp7005601",
+      "http://www.loc.gov/resource/rbcmil.scrp7005601/",
+      "http://www.loc.gov/item/rbcmil.scrp7005601/"
+    ],
+    "call_number": [
+      "JK1881 .N357 sec. XVI, no. 3-9 NAWSA Coll",
+      "series: Miller NAWSA Suffrage Scrapbooks, 1897-1911; Scrapbook 9 (1910-1911)"
+    ],
+    "campaigns": [],
+    "created_published": [
+      "Women's Political Union, New York City, New York, 3-4-1911 0:00"
+    ],
+    "date": "1911-03-04",
+    "dates": [
+      {
+        "1911-03-04": "https://www.loc.gov/search/?dates=1911-03-04/1911-03-04&fo=json"
+      }
+    ],
+    "digital_id": [
+      "http://hdl.loc.gov/loc.rbc/rbcmil.scrp7005601"
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2023-07-18T17:04:16.951Z",
+    "extract_urls": [
+      "http://c2vlpdmtool01.loc.gov/data-management-tool/export_group_xml/rbcmiller/rbcmiller002546.xml#rbcmiller"
+    ],
+    "format": [
+      {
+        "book": "https://www.loc.gov/search/?fa=original_format:book&fo=json"
+      }
+    ],
+    "genre": [
+      "Drawings",
+      "Broadsides"
+    ],
+    "group": [
+      "rbcmiller",
+      "national-american-woman-suffrage-association"
+    ],
+    "hassegments": true,
+    "id": "http://www.loc.gov/item/rbcmiller002546/",
+    "image_url": [
+      "https://tile.loc.gov/storage-services/service/rbc/rbcmil/scrp7005601/001.gif",
+      "https://tile.loc.gov/storage-services/service/rbc/rbcmil/scrp7005601/001.gif#h=937&w=600",
+      "https://tile.loc.gov/storage-services/master/rbc/rbcmil/scrp7005601/001.jpg#h=4272&w=2736"
+    ],
+    "index": 1,
+    "item": {
+      "call_number": [
+        "JK1881 .N357 sec. XVI, no. 3-9 NAWSA Coll",
+        "series: Miller NAWSA Suffrage Scrapbooks, 1897-1911; Scrapbook 9 (1910-1911)"
+      ],
+      "created_published": [
+        "Women's Political Union, New York City, New York, 3-4-1911 0:00"
+      ],
+      "date": "19110304",
+      "digital_id": [
+        "http://hdl.loc.gov/loc.rbc/rbcmil.scrp7005601"
+      ],
+      "format": "text",
+      "genre": [
+        "Drawings",
+        "Broadsides"
+      ],
+      "language": "eng",
+      "medium": [
+        "broadside with cartoon; 33.6 x 21.1 cm."
+      ],
+      "notes": [
+        "Suffrage cartoon shows Judge Ben Lindsay slaying the anti suffragist dragon of prejudice and misrepresentation. Inspired by Linsay's support of woman suffrage during Albany suffrage hearings based on experience with women voting in Colorado."
+      ],
+      "repository": "Rare Book And Special Collections Division",
+      "rights": "No known restrictions on use or reproduction",
+      "source_collection": "Miller NAWSA Suffrage Scrapbooks, 1897-1911",
+      "subjects": [
+        "men support woman suffrage",
+        "anti-suffragists",
+        "suffrage cartoon",
+        "College Equal Suffrage League",
+        "Colorado woman suffrage",
+        "Pankhurst, Sylvia",
+        "Cooke, Marjorie Benton",
+        "Bryn, Martha, artist",
+        "Linday, Judge Ben B.",
+        "Howe, Marie Jenny",
+        "Drawings",
+        "Broadsides"
+      ],
+      "title": "Votes for Women Broadside: Saint George and the Dragon"
+    },
+    "language": [
+      "english"
+    ],
+    "languages": [
+      {
+        "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+      }
+    ],
+    "medium": [
+      "broadside with cartoon; 33.6 x 21.1 cm."
+    ],
+    "mime_type": [
+      "image/gif",
+      "text/plain",
+      "image/jpeg"
+    ],
+    "notes": [
+      "Suffrage cartoon shows Judge Ben Lindsay slaying the anti suffragist dragon of prejudice and misrepresentation. Inspired by Linsay's support of woman suffrage during Albany suffrage hearings based on experience with women voting in Colorado."
+    ],
+    "online_format": [
+      "image",
+      "online text"
+    ],
+    "original_format": [
+      "book"
+    ],
+    "other_formats": [],
+    "partof": [
+      {
+        "count": 236,
+        "title": "miller nawsa suffrage scrapbooks, 1897-1911: miller nawsa suffrage scrapbooks, 1897-1911; scrapbook 9 (1910-1911)",
+        "url": "https://www.loc.gov/search/?fa=partof:miller+nawsa+suffrage+scrapbooks,+1897-1911:+miller+nawsa+suffrage+scrapbooks,+1897-1911%3B+scrapbook+9+%281910-1911%29&fo=json"
+      },
+      {
+        "count": 1807,
+        "title": "miller nawsa suffrage scrapbooks, 1897-1911",
+        "url": "https://www.loc.gov/search/?fa=partof:miller+nawsa+suffrage+scrapbooks,+1897-1911&fo=json"
+      },
+      {
+        "count": 1937,
+        "title": "national american woman suffrage association collection",
+        "url": "https://www.loc.gov/collections/national-american-woman-suffrage-association/?fo=json"
+      },
+      {
+        "count": 29927,
+        "title": "rare book and special collections division",
+        "url": "https://www.loc.gov/search/?fa=partof:rare+book+and+special+collections+division&fo=json"
+      },
+      {
+        "count": 419428,
+        "title": "american memory",
+        "url": "https://www.loc.gov/search/?fa=partof:american+memory&fo=json"
+      }
+    ],
+    "repository": [
+      "Rare Book And Special Collections Division"
+    ],
+    "resources": [
+      {
+        "files": 2,
+        "image": "https://tile.loc.gov/storage-services/service/rbc/rbcmil/scrp7005601/001.gif",
+        "url": "https://www.loc.gov/resource/rbcmil.scrp7005601/",
+        "word_coordinates": "https://tile.loc.gov/text-services/word-coordinates-service"
+      }
+    ],
+    "rights": [
+      "<p>The Library of Congress is not aware of any copyright restrictions in the National Women Suffrage Association Collection. Researchers should watch for modern documents (for example, foreign works and works published in the United States less than 95 years ago, or unpublished if the author died less than 70 years ago) that may be copyrighted.</p>\r\n<p>Responsibility for determining the legal status of an item and securing any necessary permissions ultimately rests with persons desiring to use the item.</p>\r\n<p>More about <a href=\"/legal/\">Copyright and other Restrictions</a></p>\r\n<p>For guidance about compiling full citations consult <a href=\"https://www.loc.gov/teachers/usingprimarysources/citing.html\">Citing Primary Sources</a>.</p>\r\n<p>Credit Line: Library of Congress, Rare Book and Special Collections Division, National American Woman Suffrage Association Collection.</p>\r\n"
+    ],
+    "score": 19.47925,
+    "shard": "00",
+    "shelf_id": "JK1881 .N357 sec. XVI, no. 3-9 NAWSA Coll",
+    "source_collection": "Miller NAWSA Suffrage Scrapbooks, 1897-1911",
+    "source_modified": "2000-01-01T12:00:00Z",
+    "subject": [
+      "suffrage cartoon",
+      "linday, judge ben b.",
+      "cooke, marjorie benton",
+      "howe, marie jenny",
+      "colorado woman suffrage",
+      "bryn, martha, artist",
+      "college equal suffrage league",
+      "men support woman suffrage",
+      "pankhurst, sylvia",
+      "broadsides",
+      "drawings",
+      "anti-suffragists"
+    ],
+    "subject_headings": [
+      "men support woman suffrage",
+      "anti-suffragists",
+      "suffrage cartoon",
+      "College Equal Suffrage League",
+      "Colorado woman suffrage",
+      "Pankhurst, Sylvia",
+      "Cooke, Marjorie Benton",
+      "Bryn, Martha, artist",
+      "Linday, Judge Ben B",
+      "Howe, Marie Jenny",
+      "Drawings",
+      "Broadsides"
+    ],
+    "subjects": [
+      {
+        "anti-suffragists": "https://www.loc.gov/search/?fa=subject:anti-suffragists&fo=json"
+      },
+      {
+        "broadsides": "https://www.loc.gov/search/?fa=subject:broadsides&fo=json"
+      },
+      {
+        "bryn, martha, artist": "https://www.loc.gov/search/?fa=subject:bryn,+martha,+artist&fo=json"
+      },
+      {
+        "college equal suffrage league": "https://www.loc.gov/search/?fa=subject:college+equal+suffrage+league&fo=json"
+      },
+      {
+        "colorado woman suffrage": "https://www.loc.gov/search/?fa=subject:colorado+woman+suffrage&fo=json"
+      },
+      {
+        "cooke, marjorie benton": "https://www.loc.gov/search/?fa=subject:cooke,+marjorie+benton&fo=json"
+      },
+      {
+        "drawings": "https://www.loc.gov/search/?fa=subject:drawings&fo=json"
+      },
+      {
+        "howe, marie jenny": "https://www.loc.gov/search/?fa=subject:howe,+marie+jenny&fo=json"
+      },
+      {
+        "linday, judge ben b.": "https://www.loc.gov/search/?fa=subject:linday,+judge+ben+b.&fo=json"
+      },
+      {
+        "men support woman suffrage": "https://www.loc.gov/search/?fa=subject:men+support+woman+suffrage&fo=json"
+      },
+      {
+        "pankhurst, sylvia": "https://www.loc.gov/search/?fa=subject:pankhurst,+sylvia&fo=json"
+      },
+      {
+        "suffrage cartoon": "https://www.loc.gov/search/?fa=subject:suffrage+cartoon&fo=json"
+      }
+    ],
+    "timestamp": "2023-07-18T17:09:47.387Z",
+    "title": "Votes for Women Broadside: Saint George and the Dragon",
+    "type": [
+      "text"
+    ],
+    "url": "https://www.loc.gov/item/rbcmiller002546/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/rbcmiller002536/",
+        "https://hdl.loc.gov/loc.rbc/rbcmil.scrp7005001",
+        "http://www.loc.gov/resource/rbcmil.scrp7005001/",
+        "http://www.loc.gov/item/rbcmil.scrp7005001/"
+      ],
+      "campaigns": [],
+      "date": "1911-01-21",
+      "dates": [
+        "1911-01-21"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-07-18T17:04:16.951Z",
+      "group": [
+        "rbcmiller",
+        "national-american-woman-suffrage-association"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/rbcmiller002536/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/rbc/rbcmil/scrp7005001/001.gif",
+        "https://tile.loc.gov/storage-services/service/rbc/rbcmil/scrp7005001/001.gif#h=954&w=600",
+        "https://tile.loc.gov/storage-services/master/rbc/rbcmil/scrp7005001/001.jpg#h=4150&w=2609"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "text/plain",
+        "image/jpeg"
+      ],
+      "online_format": [
+        "image",
+        "online text"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "american memory",
+        "miller nawsa suffrage scrapbooks, 1897-1911: miller nawsa suffrage scrapbooks, 1897-1911; scrapbook 9 (1910-1911)",
+        "rare book and special collections division",
+        "miller nawsa suffrage scrapbooks, 1897-1911",
+        "national american woman suffrage association collection"
+      ],
+      "score": 48.12212,
+      "shelf_id": "JK1881 .N357 sec. XVI, no. 3-9 NAWSA Coll",
+      "subject": [
+        "drawings",
+        "williams, henria leach",
+        "suffrage cartoon",
+        "brady, governor of idaho",
+        "townsend, mrs. arthur",
+        "bryn, patty, artist",
+        "grady, senator thomas f.",
+        "lewishon, misses",
+        "national council of women voters of the united states",
+        "men support woman suffrage",
+        "women's political union",
+        "clark, mary",
+        "broadsides",
+        "suffrage demonstration",
+        "england-suffragists"
+      ],
+      "timestamp": "2023-07-18T17:09:47.387Z",
+      "title": "Votes for Women Broadside with graphic of men rocking cradle",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/rbcmiller002536/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/rbcmiller002555/",
+        "https://hdl.loc.gov/loc.rbc/rbcmil.scrp7006601",
+        "http://www.loc.gov/resource/rbcmil.scrp7006601/",
+        "http://www.loc.gov/item/rbcmil.scrp7006601/"
+      ],
+      "campaigns": [],
+      "date": "1911-04",
+      "dates": [
+        "1911-04"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-07-18T17:04:16.951Z",
+      "group": [
+        "rbcmiller",
+        "national-american-woman-suffrage-association"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/rbcmiller002555/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/rbc/rbcmil/scrp7006601/001.gif",
+        "https://tile.loc.gov/storage-services/service/rbc/rbcmil/scrp7006601/001.gif#h=827&w=600",
+        "https://tile.loc.gov/storage-services/master/rbc/rbcmil/scrp7006601/001.jpg#h=3691&w=2678"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "text/plain",
+        "image/jpeg"
+      ],
+      "online_format": [
+        "image",
+        "online text"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "american memory",
+        "miller nawsa suffrage scrapbooks, 1897-1911: miller nawsa suffrage scrapbooks, 1897-1911; scrapbook 9 (1910-1911)",
+        "rare book and special collections division",
+        "miller nawsa suffrage scrapbooks, 1897-1911",
+        "national american woman suffrage association collection"
+      ],
+      "score": 45.959137,
+      "shelf_id": "JK1881 .N357 sec. XVI, no. 3-9 NAWSA Coll",
+      "subject": [
+        "gregori, elsa",
+        "suffrage cartoon",
+        "bryn, martha, artist",
+        "suffrage parade",
+        "women's political union",
+        "suffrage songs",
+        "parades & processions",
+        "broadsides",
+        "new york legislature-voting record on suffrage"
+      ],
+      "timestamp": "2023-07-18T17:09:47.387Z",
+      "title": "Women's Political Union Broadside: Trumpeter Awakening New York",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/rbcmiller002555/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/rbcmiller002522/",
+        "https://hdl.loc.gov/loc.rbc/rbcmil.scrp7003401",
+        "http://www.loc.gov/resource/rbcmil.scrp7003401/",
+        "http://www.loc.gov/item/rbcmil.scrp7003401/"
+      ],
+      "campaigns": [],
+      "date": "1911-01-28",
+      "dates": [
+        "1911-01-28"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-07-18T17:04:16.951Z",
+      "group": [
+        "rbcmiller",
+        "national-american-woman-suffrage-association"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/rbcmiller002522/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/rbc/rbcmil/scrp7003401/001.gif",
+        "https://tile.loc.gov/storage-services/service/rbc/rbcmil/scrp7003401/001.gif#h=895&w=600",
+        "https://tile.loc.gov/storage-services/master/rbc/rbcmil/scrp7003401/001.jpg#h=3946&w=2646"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "text/plain",
+        "image/jpeg"
+      ],
+      "online_format": [
+        "image",
+        "online text"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "american memory",
+        "miller nawsa suffrage scrapbooks, 1897-1911: miller nawsa suffrage scrapbooks, 1897-1911; scrapbook 9 (1910-1911)",
+        "rare book and special collections division",
+        "miller nawsa suffrage scrapbooks, 1897-1911",
+        "national american woman suffrage association collection"
+      ],
+      "score": 44.75723,
+      "shelf_id": "JK1881 .N357 sec. XVI, no. 3-9 NAWSA Coll",
+      "subject": [
+        "suffrage cartoon",
+        "new york state constitution-suffrage resolution",
+        "new york senate",
+        "baxter, martin",
+        "white, horace",
+        "suffrage arguments",
+        "ex-convicts",
+        "women's political union",
+        "pankhurst, sylvia",
+        "broadsides"
+      ],
+      "timestamp": "2023-07-18T17:09:47.387Z",
+      "title": "Votes for Women Broadside. Women's Political Union",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/rbcmiller002522/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/rbcmiller002523/",
+        "https://hdl.loc.gov/loc.rbc/rbcmil.scrp7003801",
+        "http://www.loc.gov/resource/rbcmil.scrp7003801/",
+        "http://www.loc.gov/item/rbcmil.scrp7003801/"
+      ],
+      "campaigns": [],
+      "date": "1911-02-14",
+      "dates": [
+        "1911-02-14"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-07-18T17:04:16.951Z",
+      "group": [
+        "rbcmiller",
+        "national-american-woman-suffrage-association"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/rbcmiller002523/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/rbc/rbcmil/scrp7003801/001.gif",
+        "https://tile.loc.gov/storage-services/service/rbc/rbcmil/scrp7003801/001.gif#h=905&w=600",
+        "https://tile.loc.gov/storage-services/master/rbc/rbcmil/scrp7003801/001.jpg#h=3006&w=1992"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "text/plain",
+        "image/jpeg"
+      ],
+      "online_format": [
+        "image",
+        "online text"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "american memory",
+        "miller nawsa suffrage scrapbooks, 1897-1911: miller nawsa suffrage scrapbooks, 1897-1911; scrapbook 9 (1910-1911)",
+        "rare book and special collections division",
+        "miller nawsa suffrage scrapbooks, 1897-1911",
+        "national american woman suffrage association collection"
+      ],
+      "score": 29.086536,
+      "shelf_id": "JK1881 .N357 sec. XVI, no. 3-9 NAWSA Coll",
+      "subject": [
+        "programs",
+        "pankhurst, sylvia"
+      ],
+      "timestamp": "2023-07-18T17:09:47.387Z",
+      "title": "Free To All: Address by Sylvia Pankhurst. February 14, 1911 speech at Smith Opera House, Geneva, New York",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/rbcmiller002523/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/rbcmiller002526/",
+        "https://hdl.loc.gov/loc.rbc/rbcmil.scrp7004003",
+        "http://www.loc.gov/resource/rbcmil.scrp7004003/",
+        "http://www.loc.gov/item/rbcmil.scrp7004003/"
+      ],
+      "campaigns": [],
+      "date": "1911-02-14",
+      "dates": [
+        "1911-02-14"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-07-18T17:04:16.951Z",
+      "group": [
+        "rbcmiller",
+        "national-american-woman-suffrage-association"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/rbcmiller002526/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/rbc/rbcmil/scrp7004003/001.gif",
+        "https://tile.loc.gov/storage-services/service/rbc/rbcmil/scrp7004003/001.gif#h=866&w=600",
+        "https://tile.loc.gov/storage-services/master/rbc/rbcmil/scrp7004003/001.jpg#h=3100&w=2147"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "text/plain",
+        "image/jpeg"
+      ],
+      "online_format": [
+        "image",
+        "online text"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "american memory",
+        "miller nawsa suffrage scrapbooks, 1897-1911: miller nawsa suffrage scrapbooks, 1897-1911; scrapbook 9 (1910-1911)",
+        "rare book and special collections division",
+        "miller nawsa suffrage scrapbooks, 1897-1911",
+        "national american woman suffrage association collection"
+      ],
+      "score": 29.086536,
+      "shelf_id": "JK1881 .N357 sec. XVI, no. 3-9 NAWSA Coll",
+      "subject": [
+        "geneva (new york) political equality club",
+        "hobart college",
+        "programs",
+        "o'malley, mayor patrick o.",
+        "suffrage quotation",
+        "craigie, mary e. (mrs. charles o. h.)",
+        "pankhurst, sylvia",
+        "musical performance"
+      ],
+      "timestamp": "2023-07-18T17:09:47.387Z",
+      "title": "Geneva Political Equality Club Program: Sylvia Pankhurst",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/rbcmiller002526/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/rbcmiller002544/",
+        "https://hdl.loc.gov/loc.rbc/rbcmil.scrp7005501",
+        "http://www.loc.gov/resource/rbcmil.scrp7005501/",
+        "http://www.loc.gov/item/rbcmil.scrp7005501/"
+      ],
+      "campaigns": [],
+      "date": "1911-02-21",
+      "dates": [
+        "1911-02-21"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-07-18T17:04:16.951Z",
+      "group": [
+        "rbcmiller",
+        "national-american-woman-suffrage-association"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/rbcmiller002544/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/rbc/rbcmil/scrp7005501/001.gif",
+        "https://tile.loc.gov/storage-services/service/rbc/rbcmil/scrp7005501/001.gif#h=788&w=600",
+        "https://tile.loc.gov/storage-services/master/rbc/rbcmil/scrp7005501/001.jpg#h=2320&w=1766"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "text/plain",
+        "image/jpeg"
+      ],
+      "online_format": [
+        "image",
+        "online text"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "american memory",
+        "miller nawsa suffrage scrapbooks, 1897-1911: miller nawsa suffrage scrapbooks, 1897-1911; scrapbook 9 (1910-1911)",
+        "rare book and special collections division",
+        "miller nawsa suffrage scrapbooks, 1897-1911",
+        "national american woman suffrage association collection"
+      ],
+      "score": 29.086536,
+      "shelf_id": "JK1881 .N357 sec. XVI, no. 3-9 NAWSA Coll",
+      "subject": [
+        "eastman, max",
+        "woman suffrage party",
+        "kelley, florence",
+        "equal franchise league",
+        "men's league for woman suffrage",
+        "programs",
+        "new york legislature-suffrage hearings",
+        "shaw, anna howard",
+        "lexow, caroline",
+        "spencer, rev. anna garlin",
+        "women's political union",
+        "pankhurst, sylvia"
+      ],
+      "timestamp": "2023-07-18T17:09:47.387Z",
+      "title": "Suffrage Week in Albany, February 21-28",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/rbcmiller002544/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "rbcmiller",
+      "national-american-woman-suffrage-association"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "rbcmil.scrp7005601",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 1.788973331451416,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/rbcmil.scrp7005601/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json&sp=1",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ],
+      "sp": [
+        "1"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/rbcmil.scrp7005601/?fo=json&sp=1",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": 1,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1796498687.8944414,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": 937,
+      "levels": 1,
+      "mimetype": "image/gif",
+      "size": 220421,
+      "url": "https://tile.loc.gov/storage-services/service/rbc/rbcmil/scrp7005601/001.gif",
+      "width": 600
+    },
+    {
+      "height": 4272,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 2019700,
+      "url": "https://tile.loc.gov/storage-services/master/rbc/rbcmil/scrp7005601/001.jpg",
+      "width": 2736
+    },
+    {
+      "height": null,
+      "levels": null,
+      "mimetype": "text/plain",
+      "size": 1518,
+      "url": "https://tile.loc.gov/storage-services/master/rbc/rbcmil/scrp7005601/001.txt",
+      "width": null
+    },
+    {
+      "fulltext_service": "https://tile.loc.gov/text-services/word-coordinates-service?segment=/master/rbc/rbcmil/scrp7005601/001.txt&format=plain_text&full_text=1",
+      "mimetype": "text/plain",
+      "use": "text"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "first": null,
+    "from": 1,
+    "last": "https://www.loc.gov/resource/rbcmil.scrp7005601/?fo=json&sp=2",
+    "next": "https://www.loc.gov/resource/rbcmil.scrp7005601/?fo=json&sp=2",
+    "of": 2,
+    "page_list": [
+      {
+        "number": 1,
+        "url": null
+      },
+      {
+        "number": 2,
+        "url": "https://www.loc.gov/resource/rbcmil.scrp7005601/?fo=json&sp=2"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": null,
+    "results": "1 - 1",
+    "to": 1,
+    "total": 2
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/rbcmiller002688/",
+        "https://hdl.loc.gov/loc.rbc/rbcmil.scrp7007101",
+        "http://www.loc.gov/resource/rbcmil.scrp7007101/",
+        "http://www.loc.gov/item/rbcmil.scrp7007101/"
+      ],
+      "campaigns": [],
+      "date": "1911-05-06",
+      "dates": [
+        "1911-05-06"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-07-18T17:04:17.162Z",
+      "group": [
+        "rbcmiller",
+        "national-american-woman-suffrage-association"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/rbcmiller002688/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/rbc/rbcmil/scrp7007101/001.gif",
+        "https://tile.loc.gov/storage-services/service/rbc/rbcmil/scrp7007101/001.gif#h=975&w=600",
+        "https://tile.loc.gov/storage-services/master/rbc/rbcmil/scrp7007101/001.jpg#h=3659&w=2252"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "text/plain",
+        "image/jpeg"
+      ],
+      "online_format": [
+        "image",
+        "online text"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "american memory",
+        "miller nawsa suffrage scrapbooks, 1897-1911: miller nawsa suffrage scrapbooks, 1897-1911; scrapbook 9 (1910-1911)",
+        "rare book and special collections division",
+        "miller nawsa suffrage scrapbooks, 1897-1911",
+        "national american woman suffrage association collection"
+      ],
+      "score": 37.953465,
+      "shelf_id": "JK1881 .N357 sec. XVI, no. 3-9 NAWSA Coll",
+      "subject": [
+        "new york state woman suffrage association",
+        "mackay, katherine duer (mrs. clarence)",
+        "union square, new york city",
+        "mills, harriet may",
+        "equal franchise league",
+        "clippings",
+        "college equal suffrage league",
+        "brannan, dana eunice",
+        "nathan, maud, (mrs. frederick)",
+        "belmont, alva (mrs. o.h.p.)",
+        "anti-suffragists",
+        "new york legislature-voting record on suffrage"
+      ],
+      "timestamp": "2023-07-18T17:09:54.714Z",
+      "title": "Suffragists Parade to Union Square; page 2",
+      "type": [
+        "Manuscript"
+      ],
+      "url": "https://www.loc.gov/item/rbcmiller002688/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/rbcmiller004019/",
+        "https://hdl.loc.gov/loc.rbc/rbcmil.scrp7005701",
+        "http://www.loc.gov/resource/rbcmil.scrp7005701/",
+        "http://www.loc.gov/item/rbcmil.scrp7005701/"
+      ],
+      "campaigns": [],
+      "date": "1911-03-01",
+      "dates": [
+        "1911-03-01"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-07-18T17:04:18.505Z",
+      "group": [
+        "rbcmiller",
+        "national-american-woman-suffrage-association"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/rbcmiller004019/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/rbc/rbcmil/scrp7005701/001.gif",
+        "https://tile.loc.gov/storage-services/service/rbc/rbcmil/scrp7005701/001.gif#h=1645&w=600",
+        "https://tile.loc.gov/storage-services/master/rbc/rbcmil/scrp7005701/001.jpg#h=2341&w=854"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "text/plain",
+        "image/jpeg"
+      ],
+      "online_format": [
+        "image",
+        "online text"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "american memory",
+        "miller nawsa suffrage scrapbooks, 1897-1911: miller nawsa suffrage scrapbooks, 1897-1911; scrapbook 9 (1910-1911)",
+        "rare book and special collections division",
+        "miller nawsa suffrage scrapbooks, 1897-1911",
+        "national american woman suffrage association collection"
+      ],
+      "score": 36.6428,
+      "shelf_id": "series: Miller NAWSA Suffrage Scrapbooks, 1897-1911; Scrapbook 9 (1910-1911)",
+      "subject": [
+        "new york state joint committee on the judiciary",
+        "haley, j. m.",
+        "suffrage constitutional amendment-new york",
+        "o'brien, william smith",
+        "lewis, alfred g.",
+        "levy, honorable aaron j.",
+        "geneva (n.y.) political equality club",
+        "miller, anne fitzhugh",
+        "blatch, harriot stanton",
+        "men support woman suffrage",
+        "o' malley, patrick",
+        "geneva (new york)",
+        "wright, preston",
+        "tracey, m. f.",
+        "cook, edward j.",
+        "anti-suffragists",
+        "clippings"
+      ],
+      "timestamp": "2023-07-18T17:10:57.932Z",
+      "title": "Women Suffrage Bill is Considered Today",
+      "type": [
+        "Manuscript"
+      ],
+      "url": "https://www.loc.gov/item/rbcmiller004019/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/rbcmiller003857/",
+        "https://hdl.loc.gov/loc.rbc/rbcmil.scrp6012101",
+        "http://www.loc.gov/resource/rbcmil.scrp6012101/",
+        "http://www.loc.gov/item/rbcmil.scrp6012101/"
+      ],
+      "campaigns": [],
+      "date": "1909-11",
+      "dates": [
+        "1909-11"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-07-18T17:04:18.261Z",
+      "group": [
+        "rbcmiller",
+        "national-american-woman-suffrage-association"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/rbcmiller003857/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/rbc/rbcmil/scrp6012101/001.gif",
+        "https://tile.loc.gov/storage-services/service/rbc/rbcmil/scrp6012101/001.gif#h=864&w=600",
+        "https://tile.loc.gov/storage-services/master/rbc/rbcmil/scrp6012101/001.jpg#h=3815&w=2648"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "text/plain",
+        "image/jpeg"
+      ],
+      "online_format": [
+        "image",
+        "online text"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "american memory",
+        "rare book and special collections division",
+        "miller nawsa suffrage scrapbooks, 1897-1911",
+        "miller nawsa suffrage scrapbooks, 1897-1911: miller nawsa suffrage scrapbooks, 1897-1911; scrapbook 8 (1909-1910)",
+        "national american woman suffrage association collection"
+      ],
+      "score": 30.994059,
+      "shelf_id": "JK1881 .N357 sec. XVI, no. 3-9 NAWSA Coll",
+      "subject": [
+        "mackay, katherine duer (mrs. clarence)",
+        "woman suffrage party",
+        "colorado woman suffrage",
+        "education of women",
+        "carnegie hall",
+        "prints",
+        "shaw, anna howard",
+        "election poll watching",
+        "national american woman suffrage association",
+        "blatch, harriot stanton",
+        "men support woman suffrage",
+        "belmont, alva (mrs. o.h.p.)",
+        "potter, frances squire",
+        "peabody, george foster",
+        "aylesworth, prof. barton o.",
+        "clippings"
+      ],
+      "timestamp": "2023-07-18T17:10:46.159Z",
+      "title": "Mrs. Belmont Presiding At Carnegie Hall Suffrage Meeting",
+      "type": [
+        "Manuscript"
+      ],
+      "url": "https://www.loc.gov/item/rbcmiller003857/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/rbcmiller003859/",
+        "https://hdl.loc.gov/loc.rbc/rbcmil.scrp6012202",
+        "http://www.loc.gov/resource/rbcmil.scrp6012202/",
+        "http://www.loc.gov/item/rbcmil.scrp6012202/"
+      ],
+      "campaigns": [],
+      "date": "1909-11",
+      "dates": [
+        "1909-11"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-07-18T17:04:18.261Z",
+      "group": [
+        "rbcmiller",
+        "national-american-woman-suffrage-association"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/rbcmiller003859/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/rbc/rbcmil/scrp6012202/001.gif",
+        "https://tile.loc.gov/storage-services/service/rbc/rbcmil/scrp6012202/001.gif#h=2162&w=600",
+        "https://tile.loc.gov/storage-services/master/rbc/rbcmil/scrp6012202/001.jpg#h=3020&w=838"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "text/plain",
+        "image/jpeg"
+      ],
+      "online_format": [
+        "image",
+        "online text"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "american memory",
+        "rare book and special collections division",
+        "miller nawsa suffrage scrapbooks, 1897-1911",
+        "miller nawsa suffrage scrapbooks, 1897-1911: miller nawsa suffrage scrapbooks, 1897-1911; scrapbook 8 (1909-1910)",
+        "national american woman suffrage association collection"
+      ],
+      "score": 30.994059,
+      "shelf_id": "JK1881 .N357 sec. XVI, no. 3-9 NAWSA Coll",
+      "subject": [
+        "colorado woman suffrage",
+        "education of women",
+        "election poll watching",
+        "national american woman suffrage association",
+        "blatch, harriot stanton",
+        "men support woman suffrage",
+        "potter, frances squire",
+        "aylesworth, prof. barton o.",
+        "peabody, george foster",
+        "clippings"
+      ],
+      "timestamp": "2023-07-18T17:10:46.159Z",
+      "title": "Mrs. Belmont Presiding At Carnegie Hall Suffrage Meeting; page 2",
+      "type": [
+        "Manuscript"
+      ],
+      "url": "https://www.loc.gov/item/rbcmiller003859/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/rbcmiller002545/",
+        "https://hdl.loc.gov/loc.rbc/rbcmil.scrp7005502",
+        "http://www.loc.gov/resource/rbcmil.scrp7005502/",
+        "http://www.loc.gov/item/rbcmil.scrp7005502/"
+      ],
+      "campaigns": [],
+      "date": "1911-02-21",
+      "dates": [
+        "1911-02-21"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-07-18T17:04:16.951Z",
+      "group": [
+        "rbcmiller",
+        "national-american-woman-suffrage-association"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/rbcmiller002545/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/rbc/rbcmil/scrp7005502/001.gif",
+        "https://tile.loc.gov/storage-services/service/rbc/rbcmil/scrp7005502/001.gif#h=826&w=600",
+        "https://tile.loc.gov/storage-services/master/rbc/rbcmil/scrp7005502/001.jpg#h=2259&w=1640"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "text/plain",
+        "image/jpeg"
+      ],
+      "online_format": [
+        "image",
+        "online text"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "american memory",
+        "miller nawsa suffrage scrapbooks, 1897-1911: miller nawsa suffrage scrapbooks, 1897-1911; scrapbook 9 (1910-1911)",
+        "rare book and special collections division",
+        "miller nawsa suffrage scrapbooks, 1897-1911",
+        "national american woman suffrage association collection"
+      ],
+      "score": 30.548775,
+      "shelf_id": "JK1881 .N357 sec. XVI, no. 3-9 NAWSA Coll",
+      "subject": [
+        "cooke, marjorie benton",
+        "equal franchise society",
+        "how the vote was won\"",
+        "la follette, folla",
+        "spiellberg, mrs. harold",
+        "miscellaneous documents",
+        "newcomb, mrs. josiah t."
+      ],
+      "timestamp": "2023-07-18T17:09:47.387Z",
+      "title": "The Equal Franchise Society",
+      "type": [
+        "Manuscript"
+      ],
+      "url": "https://www.loc.gov/item/rbcmiller002545/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/rbcmiller002693/",
+        "https://hdl.loc.gov/loc.rbc/rbcmil.scrp7007401",
+        "http://www.loc.gov/resource/rbcmil.scrp7007401/",
+        "http://www.loc.gov/item/rbcmil.scrp7007401/"
+      ],
+      "campaigns": [],
+      "date": "1911-05-06",
+      "dates": [
+        "1911-05-06"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-07-18T17:04:17.394Z",
+      "group": [
+        "rbcmiller",
+        "national-american-woman-suffrage-association"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/rbcmiller002693/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/rbc/rbcmil/scrp7007401/001.gif",
+        "https://tile.loc.gov/storage-services/service/rbc/rbcmil/scrp7007401/001.gif#h=2810&w=600",
+        "https://tile.loc.gov/storage-services/master/rbc/rbcmil/scrp7007401/001.jpg#h=3592&w=767"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "text/plain",
+        "image/jpeg"
+      ],
+      "online_format": [
+        "image",
+        "online text"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "american memory",
+        "miller nawsa suffrage scrapbooks, 1897-1911: miller nawsa suffrage scrapbooks, 1897-1911; scrapbook 9 (1910-1911)",
+        "rare book and special collections division",
+        "miller nawsa suffrage scrapbooks, 1897-1911",
+        "national american woman suffrage association collection"
+      ],
+      "score": 29.242022,
+      "shelf_id": "JK1881 .N357 sec. XVI, no. 3-9 NAWSA Coll",
+      "subject": [
+        "saunders, mrs. m. a.",
+        "new york association opposed to woman suffrage",
+        "clippings",
+        "woerreshoffer, carola",
+        "college equal suffrage league",
+        "women's political union",
+        "peck, annie",
+        "penfield, mrs. william",
+        "laidlaw, mrs. james lee",
+        "new york legislature-voting record on suffrage"
+      ],
+      "timestamp": "2023-07-18T17:10:05.522Z",
+      "title": "Militant Suffragists Line Up for Grand March in Crusade for Votes; page 2",
+      "type": [
+        "Manuscript"
+      ],
+      "url": "https://www.loc.gov/item/rbcmiller002693/"
+    }
+  ],
+  "resource": {
+    "caption": "",
+    "fulltext_file": "https://tile.loc.gov/text-services/word-coordinates-service?segment=/master/rbc/rbcmil/scrp7005601/001.txt&format=plain_text&full_text=1",
+    "image": "https://tile.loc.gov/storage-services/service/rbc/rbcmil/scrp7005601/001.gif",
+    "segment_count": 2,
+    "url": "https://www.loc.gov/resource/rbcmil.scrp7005601/",
+    "word_coordinates": "https://tile.loc.gov/text-services/word-coordinates-service"
+  },
+  "resources": [
+    {
+      "caption": "",
+      "fulltext_file": "https://tile.loc.gov/text-services/word-coordinates-service?segment=/master/rbc/rbcmil/scrp7005601/001.txt&format=plain_text&full_text=1",
+      "image": "https://tile.loc.gov/storage-services/service/rbc/rbcmil/scrp7005601/001.gif",
+      "segment_count": 2,
+      "url": "https://www.loc.gov/resource/rbcmil.scrp7005601/",
+      "word_coordinates": "https://tile.loc.gov/text-services/word-coordinates-service"
+    }
+  ],
+  "segment_id": "/master/rbc/rbcmil/scrp7005601/001.txt",
+  "segments": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/resource/rbcmil.scrp7005601/?sp=1"
+      ],
+      "campaigns": [],
+      "date": "1911-03-04",
+      "dates": [
+        "1911-03-04"
+      ],
+      "description": [
+        "r Broadside LrrcL Published by the WOMENS POLITICAL UNION I WHEN EVENTS DEMAND SAINT GEORGE AND THE DRAGON Jn Wednesday Februnry ziA the antisuffrasrists at the hearing in the Assembly Chamber at Albany made an attack upon the women voters of Coloiado Exactly fortyeight hours later Judge Ben B Lindsay stood in the same Assembly Chamber and in a counter attack of two hours beat to Ihe ground every false statement TO BELIEVE AND TO KNOW I S of Judge Ben B Lindsays dramatic P at Albany the story of his onslaught 1 gamers of half the voters of his State ranking contrast to the attitude of the Wxt in woman suffrage The believer reactions Hehopes AtmosthepropheL8 Lindsay has experienced woman H gards it as a natural necessary Ptnie democracy He did not argue the right of women to the vote SAINT GEORGE RODE OUT OF THE WEST NOT TO CHAMPION A CAUSE BUT TO SLAY A SLANDER This is the new chivalry the defense of women not as women but as citizens And the defense was in no way colored by the oldtime spirit of gallantry it was prompted by loyalty to a State and to a political group"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-07-18T17:04:16.951Z",
+      "group": [
+        "rbcmiller",
+        "national-american-woman-suffrage-association"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/resource/rbcmil.scrp7005601/?sp=1",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/rbc/rbcmil/scrp7005601/001.gif#h=937&w=600",
+        "https://tile.loc.gov/storage-services/master/rbc/rbcmil/scrp7005601/001.jpg#h=4272&w=2736",
+        "https://tile.loc.gov/text-services/word-coordinates-service?segment=/master/rbc/rbcmil/scrp7005601/001.txt&format=plain_text"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpeg",
+        "text/plain",
+        "text/plain"
+      ],
+      "number": [
+        "0000000001"
+      ],
+      "number_page": [
+        "0000000001"
+      ],
+      "online_format": [
+        "image",
+        "online text"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "american memory",
+        "miller nawsa suffrage scrapbooks, 1897-1911: miller nawsa suffrage scrapbooks, 1897-1911; scrapbook 9 (1910-1911)",
+        "rare book and special collections division",
+        "miller nawsa suffrage scrapbooks, 1897-1911",
+        "national american woman suffrage association collection"
+      ],
+      "resources": [
+        {
+          "files": 1,
+          "url": "https://www.loc.gov/resource/rbcmil.scrp7005601/?sp=1"
+        }
+      ],
+      "segmentof": [
+        "http://www.loc.gov/resource/rbcmil.scrp7005601/"
+      ],
+      "shelf_id": "1",
+      "subject": [
+        "suffrage cartoon",
+        "linday, judge ben b.",
+        "cooke, marjorie benton",
+        "howe, marie jenny",
+        "colorado woman suffrage",
+        "bryn, martha, artist",
+        "college equal suffrage league",
+        "men support woman suffrage",
+        "pankhurst, sylvia",
+        "broadsides",
+        "drawings",
+        "anti-suffragists"
+      ],
+      "timestamp": "2023-07-18T17:09:41.770Z",
+      "title": "Image 1 of Votes for Women Broadside: Saint George and the Dragon ",
+      "type": [
+        "segment"
+      ],
+      "url": "https://www.loc.gov/resource/rbcmil.scrp7005601/?sp=1"
+    }
+  ],
+  "timestamp": 1796498689683,
+  "type": "legacyzoom",
+  "viewer_pagination": {
+    "current": 1,
+    "first": null,
+    "from": 1,
+    "last": "https://www.loc.gov/resource/rbcmil.scrp7005601/?fo=json&sp=2",
+    "next": "https://www.loc.gov/resource/rbcmil.scrp7005601/?fo=json&sp=2",
+    "of": 2,
+    "page_list": [
+      {
+        "number": 1,
+        "url": null
+      },
+      {
+        "number": 2,
+        "url": "https://www.loc.gov/resource/rbcmil.scrp7005601/?fo=json&sp=2"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": null,
+    "results": "1 - 1",
+    "to": 1,
+    "total": 2
+  },
+  "views": {
+    "brief": "https://www.loc.gov/resource/rbcmil.scrp7005601/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/rbcmil.scrp7005601/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/rbcmil.scrp7005601/?fo=json&sp=1&st=gallery",
+    "grid": "https://www.loc.gov/resource/rbcmil.scrp7005601/?fo=json&sp=1&st=grid",
+    "image": "https://www.loc.gov/resource/rbcmil.scrp7005601/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/rbcmil.scrp7005601/?fo=json&sp=1&st=list",
+    "pdf": "https://www.loc.gov/resource/rbcmil.scrp7005601/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/rbcmil.scrp7005601/?fo=json&sp=1",
+    "slideshow": "https://www.loc.gov/resource/rbcmil.scrp7005601/?fo=json&sp=1&st=slideshow",
+    "text": "https://www.loc.gov/resource/rbcmil.scrp7005601/?fo=json&sp=1&st=text"
+  }
+}

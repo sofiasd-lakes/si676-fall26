@@ -1,0 +1,1706 @@
+{
+  "articles_and_essays": [
+    {
+      "score": 13.605972,
+      "title": "Online Exhibition - Los Angeles Mapped",
+      "url": "https://www.loc.gov/exhibits/lamapped/lamapped-exhibit.html"
+    },
+    {
+      "score": 7.0315094,
+      "title": "Imaginary Maps in Literature and Beyond: Children’s Stories",
+      "url": "https://blogs.loc.gov/maps/2016/07/imaginary-maps-in-literature-and-beyond-childrens-stories/"
+    },
+    {
+      "score": 6.5744634,
+      "title": "Memory Gallery A - American Treasures of the Library of Congress",
+      "url": "https://www.loc.gov/exhibits/treasures/tr11a.html"
+    }
+  ],
+  "cite_this": {
+    "apa": "Vinckeboons, J. &amp; Library Of Congress. (1650) <cite>Map of California shown as an island</cite>. [Map] Retrieved from the Library of Congress, https://www.loc.gov/item/99443375/.",
+    "chicago": "Vinckeboons, Joan, and  Library Of Congress. <cite>Map of California shown as an island</cite>. [1650] Map. https://www.loc.gov/item/99443375/.",
+    "mla": "Vinckeboons, Joan, and  Library Of Congress. <cite>Map of California shown as an island</cite>. [1650] Map. Retrieved from the Library of Congress, &lt;www.loc.gov/item/99443375/&gt;."
+  },
+  "item": {
+    "_version_": 1863823279179956224,
+    "access_restricted": false,
+    "aka": [
+      "http://lccn.loc.gov/99443375",
+      "http://www.loc.gov/item/99443375/",
+      "https://search.catalog.loc.gov/instances/733b3d78-eba4-5342-8218-1e8d6d5f41d8",
+      "https://hdl.loc.gov/loc.gmd/g3291s.mf000074",
+      "http://www.loc.gov/resource/g3291s.mf000074/"
+    ],
+    "call_number": [
+      "G3291.S12 coll .H3"
+    ],
+    "campaigns": [],
+    "contributor_names": [
+      "Vinckeboons, Joan",
+      "Library of Congress"
+    ],
+    "contributors": [
+      {
+        "library of congress": "https://www.loc.gov/search/?fa=contributor:library+of+congress&fo=json"
+      },
+      {
+        "vinckeboons, joan": "https://www.loc.gov/search/?fa=contributor:vinckeboons,+joan&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created_published": [
+      "[ca. 1650]"
+    ],
+    "date": "1650",
+    "dates": [
+      {
+        "1650": "https://www.loc.gov/search/?dates=1650/1650&fo=json"
+      }
+    ],
+    "description": [
+      "\"Joan Vinckeboons (1617-70) was a Dutch cartographer and engraver born into a family of artists of Flemish origin. He was in the employ of the Dutch West India Company and produced maps for over 30 years for use by Dutch mercantile and military shipping. He was a business partner of Joan Blaeu, one of the most important map and atlas publishers of the day. Vinckeboons drew a series of 200 manuscript maps that were used in the production of atlases, including Blaeu's Atlas Major. This map from around 1650 shows California as an island. A half-century would pass before Spanish explorers determined with certainty that California was connected to the mainland of North America. Place names are carefully indicated on the map in red and black, and include, for example, Cape San Lucas (at the tip of present-day Baja California), Mexico, and the Tres Maria Islands off the coast of the Mexican mainland. The map is part of the Henry Harrisse Manuscript Collection in the Library of Congress.\" World Digital Library."
+    ],
+    "digital_id": [
+      "http://hdl.loc.gov/loc.gmd/g3291s.mf000074"
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2026-04-29T15:38:52.576Z",
+    "extract_urls": [
+      "http://lccn.loc.gov/99443375#gmd.mar",
+      "http://lccn.loc.gov/99443375#catalog-split-12"
+    ],
+    "format": [
+      {
+        "map": "https://www.loc.gov/search/?fa=original_format:map&fo=json"
+      }
+    ],
+    "group": [
+      "gmd.mar",
+      "catalog-split-12",
+      "catalog",
+      "general-maps",
+      "main-catalog-split-12"
+    ],
+    "hassegments": false,
+    "id": "http://www.loc.gov/item/99443375/",
+    "image_url": [
+      "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3291/g3291s/mf000074.gif",
+      "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3291/g3291s/mf000074.gif#h=150&w=210",
+      "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3291:g3291s:mf000074/full/pct:12.5/0/default.jpg#h=787&w=1103",
+      "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3291:g3291s:mf000074/full/pct:25/0/default.jpg#h=1575&w=2207"
+    ],
+    "index": 1,
+    "item": {
+      "call_number": [
+        "G3291.S12 coll .H3"
+      ],
+      "contributors": [
+        "Vinckeboons, Joan",
+        "Library of Congress"
+      ],
+      "created_published": [
+        "[ca. 1650]"
+      ],
+      "date": "1650",
+      "digital_id": [
+        "http://hdl.loc.gov/loc.gmd/g3291s.mf000074"
+      ],
+      "format": [
+        "cartographic"
+      ],
+      "language": [
+        "spa"
+      ],
+      "location": [
+        "California"
+      ],
+      "medium": [
+        "1 map : ms., col. ; 48 x 69 cm."
+      ],
+      "notes": [
+        "Pen-and-ink and watercolor.",
+        "Relief shown pictorially.",
+        "Available also through the Library of Congress Web site as a raster image.",
+        "Vault"
+      ],
+      "repository": [
+        "Library of Congress Geography and Map Division Washington, D.C. 20540-4650 USA dcu"
+      ],
+      "subjects": [
+        "California--Maps, Manuscript--Early works to 1800",
+        "United States--California"
+      ],
+      "summary": [
+        "\"Joan Vinckeboons (1617-70) was a Dutch cartographer and engraver born into a family of artists of Flemish origin. He was in the employ of the Dutch West India Company and produced maps for over 30 years for use by Dutch mercantile and military shipping. He was a business partner of Joan Blaeu, one of the most important map and atlas publishers of the day. Vinckeboons drew a series of 200 manuscript maps that were used in the production of atlases, including Blaeu's Atlas Major. This map from around 1650 shows California as an island. A half-century would pass before Spanish explorers determined with certainty that California was connected to the mainland of North America. Place names are carefully indicated on the map in red and black, and include, for example, Cape San Lucas (at the tip of present-day Baja California), Mexico, and the Tres Maria Islands off the coast of the Mexican mainland. The map is part of the Henry Harrisse Manuscript Collection in the Library of Congress.\" World Digital Library."
+      ],
+      "title": "[Map of California shown as an island]"
+    },
+    "language": [
+      "spanish"
+    ],
+    "languages": [
+      {
+        "spanish": "https://www.loc.gov/search/?fa=language:spanish&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "99443375",
+    "location": [
+      "california",
+      "united states"
+    ],
+    "location_country": [
+      "united states"
+    ],
+    "location_state": [
+      "california"
+    ],
+    "locations": [
+      {
+        "california": "https://www.loc.gov/search/?fa=location:california&fo=json"
+      },
+      {
+        "united states": "https://www.loc.gov/search/?fa=location:united+states&fo=json"
+      }
+    ],
+    "locations_country": [
+      {
+        "united states": "https://www.loc.gov/search/?fa=location_country:united+states&fo=json"
+      }
+    ],
+    "locations_state": [
+      {
+        "california": "https://www.loc.gov/search/?fa=location_state:california&fo=json"
+      }
+    ],
+    "medium": [
+      "1 map : ms., col. ; 48 x 69 cm."
+    ],
+    "mime_type": [
+      "image/gif",
+      "image/tiff",
+      "image/jpeg",
+      "image/jp2"
+    ],
+    "notes": [
+      "Pen-and-ink and watercolor.",
+      "Relief shown pictorially.",
+      "Vault"
+    ],
+    "number": [
+      "2025-06-07t18:45:40",
+      "2022-07-14t10:47:05",
+      "99443375",
+      "sheet"
+    ],
+    "number_carrier_type": [
+      "sheet"
+    ],
+    "number_lccn": [
+      "99443375"
+    ],
+    "number_source_modified": [
+      "2025-06-07t18:45:40",
+      "2022-07-14t10:47:05"
+    ],
+    "online_format": [
+      "image"
+    ],
+    "original_format": [
+      "map"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/99443375/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/99443375/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/99443375/dc"
+      }
+    ],
+    "partof": [
+      {
+        "count": 82,
+        "title": "the atlantic world: america and the netherlands",
+        "url": "https://www.loc.gov/collections/the-atlantic-world-america-and-the-netherlands/?fo=json"
+      },
+      {
+        "count": 229,
+        "title": "discovery and exploration",
+        "url": "https://www.loc.gov/collections/discovery-and-exploration/?fo=json"
+      },
+      {
+        "count": 389,
+        "title": "parallel histories: spain, the united states, and the american frontier",
+        "url": "https://www.loc.gov/collections/parallel-histories-spain-the-united-states-and-the-american-frontier/?fo=json"
+      },
+      {
+        "count": 19671,
+        "title": "meeting of frontiers",
+        "url": "https://www.loc.gov/collections/meeting-of-frontiers/?fo=json"
+      },
+      {
+        "count": 20945,
+        "title": "world digital library",
+        "url": "https://www.loc.gov/collections/world-digital-library/?fo=json"
+      },
+      {
+        "count": 57439,
+        "title": "geography and map division",
+        "url": "https://www.loc.gov/search/?fa=partof:geography+and+map+division&fo=json"
+      },
+      {
+        "count": 1902686,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "repository": [
+      "Library of Congress Geography and Map Division Washington, D.C. 20540-4650 USA dcu"
+    ],
+    "resources": [
+      {
+        "files": 1,
+        "image": "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3291/g3291s/mf000074.gif",
+        "url": "https://www.loc.gov/resource/g3291s.mf000074/"
+      }
+    ],
+    "rights": [
+      "<p>The materials in The Atlantic World: America and the Netherlands are in the public domain or have no known copyright restrictions and are free to use and reuse.</p>\n<p>Credit Line: Library of Congress, The Atlantic World: America and the Netherlands.</p>\n<p>More about <a href=\"/legal/\">Copyright and other Restrictions</a>.</p>\n<p>For guidance about compiling full citations consult <a href=\"/programs/teachers/getting-started-with-primary-sources/citing/\">Citing Primary Sources</a>.</p>\n"
+    ],
+    "score": 17.123657,
+    "shard": "01",
+    "shelf_id": "G3291.S12 coll .H3",
+    "site": [
+      "catalog"
+    ],
+    "source_modified": "2000-01-01T12:00:00Z",
+    "subject": [
+      "maps, manuscript",
+      "california",
+      "united states",
+      "early works to 1800"
+    ],
+    "subject_headings": [
+      "California--Maps, Manuscript--Early works to 1800",
+      "United States--California"
+    ],
+    "subjects": [
+      {
+        "california": "https://www.loc.gov/search/?fa=subject:california&fo=json"
+      },
+      {
+        "early works to 1800": "https://www.loc.gov/search/?fa=subject:early+works+to+1800&fo=json"
+      },
+      {
+        "maps, manuscript": "https://www.loc.gov/search/?fa=subject:maps,+manuscript&fo=json"
+      },
+      {
+        "united states": "https://www.loc.gov/search/?fa=subject:united+states&fo=json"
+      }
+    ],
+    "summary": [
+      "\"Joan Vinckeboons (1617-70) was a Dutch cartographer and engraver born into a family of artists of Flemish origin. He was in the employ of the Dutch West India Company and produced maps for over 30 years for use by Dutch mercantile and military shipping. He was a business partner of Joan Blaeu, one of the most important map and atlas publishers of the day. Vinckeboons drew a series of 200 manuscript maps that were used in the production of atlases, including Blaeu's Atlas Major. This map from around 1650 shows California as an island. A half-century would pass before Spanish explorers determined with certainty that California was connected to the mainland of North America. Place names are carefully indicated on the map in red and black, and include, for example, Cape San Lucas (at the tip of present-day Baja California), Mexico, and the Tres Maria Islands off the coast of the Mexican mainland. The map is part of the Henry Harrisse Manuscript Collection in the Library of Congress.\" World Digital Library."
+    ],
+    "timestamp": "2026-04-29T16:33:11.574Z",
+    "title": "[Map of California shown as an island]",
+    "type": [
+      "cartographic"
+    ],
+    "url": "https://www.loc.gov/item/99443375/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2003623404",
+        "http://www.loc.gov/item/2003623404/",
+        "https://search.catalog.loc.gov/instances/76c68cd9-29e0-51dd-aad4-6cbc65f884fb",
+        "https://hdl.loc.gov/loc.gmd/g3932c.lh000082",
+        "http://www.loc.gov/resource/g3932c.lh000082/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "vinckeboons, joan"
+      ],
+      "date": "1639",
+      "dates": [
+        "1639"
+      ],
+      "description": [
+        "\"Joan Vinckeboons (1617-70) was a Dutch cartographer and engraver born into a family of artists of Flemish origin. He was employed by the Dutch West India Company and for more than 30 years produced maps for use by Dutch mercantile and military shipping. He was a business partner of Joan Blaeu, one of the most important map and atlas publishers of the day. Vinckeboons drew a series of 200 manuscript maps that were used in the production of atlases, including Blaeu's Atlas Maior. This pen-and-ink and watercolor map from around 1639 depicts the coast of the Gulf of Mexico from western Florida to the area around present-day Tampico, Mexico. Included are the coastline, coastal features, rivers, streams, other bodies of water, and numerous rhumb lines. A body of water, \"Mar Pequeno,\" might possibly designate Mobile Bay or Lake Pontchartrain. Geographic names appear in Spanish. The map was once part of a manuscript atlas belonging to the Dutch firm of Gerard Hulst van Keulen, which published sea atlases and navigational handbooks for over two centuries. With the demise of the firm, the atlas was acquired and broken up by the Amsterdam book dealer Frederik Muller, who in 1887 sold 13 maps from the atlas attributed to Vinckeboons to the collector and bibliographer Henry Harrisse. This map is part of the Henry Harrisse Collection in the Library of Congress.\" World Digital Library."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:39:20.258Z",
+      "group": [
+        "gmd.mar",
+        "catalog-split-08",
+        "catalog",
+        "general-maps",
+        "main-catalog-split-08"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2003623404/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd393/g3932/g3932c/lh000082.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd393/g3932/g3932c/lh000082.gif#h=150&w=210",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd393:g3932:g3932c:lh000082/full/pct:12.5/0/default.jpg#h=636&w=890",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd393:g3932:g3932c:lh000082/full/pct:25/0/default.jpg#h=1272&w=1780"
+      ],
+      "index": 1,
+      "language": [
+        "dutch"
+      ],
+      "location": [
+        "gulf coast",
+        "united states",
+        "mexico",
+        "florida"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2025-06-06t20:05:39.800000",
+        "2025-03-12t15:14:53",
+        "2003623404",
+        "sheet"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "cultural landscapes",
+        "the atlantic world: america and the netherlands",
+        "geography and map division",
+        "catalog",
+        "parallel histories: spain, the united states, and the american frontier",
+        "world digital library"
+      ],
+      "score": 36.264393,
+      "shelf_id": "G3291.S12 coll .H3",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "gulf coast",
+        "maps, manuscript",
+        "gulf coast (fla.)",
+        "united states",
+        "mexico",
+        "early works to 1800",
+        "florida",
+        "gulf coast (mexico)"
+      ],
+      "timestamp": "2026-04-29T15:45:21.732Z",
+      "title": "[Map of the Gulf Coast from Florida to Mexico]",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/2003623404/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2003629547",
+        "http://www.loc.gov/item/2003629547/",
+        "https://search.catalog.loc.gov/instances/f5acc053-bdf3-5b74-9f5e-70c52dc06313",
+        "https://hdl.loc.gov/loc.gmd/g3931s.ct000626",
+        "http://www.loc.gov/resource/g3931s.ct000626/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "vinckeboons, joan"
+      ],
+      "date": "1639",
+      "dates": [
+        "1639"
+      ],
+      "description": [
+        "\"Joan Vinckeboons (1617-70) was a Dutch cartographer and engraver born into a family of artists of Flemish origin. He was employed by the Dutch West India Company and for more than 30 years produced maps for use by Dutch mercantile and military shipping. He was a business partner of Joan Blaeu, one of the most important map and atlas publishers of the day. Vinckeboons drew a series of 200 manuscript maps that were used in the production of atlases, including Blaeu's Atlas Maior. This circa 1639 map of the peninsula of Florida, called \"Cabo De La Florida,\" shows the Atlantic and Gulf of Mexico coastlines, coastal features, navigational hazards, rhumb lines, and a pictorial representation of palm trees along the Atlantic Coast near Saint Augustine. Adjacent islands are shown, and water depths by soundings are given. Almost all geographic names are in Spanish. Three scales show distances in Dutch, Spanish, and English leagues. The map was once part of a manuscript atlas belonging to the Dutch firm of Gerard Hulst van Keulen, which published sea atlases and navigational handbooks for over two centuries. With the demise of the firm, the atlas was acquired and broken up by the Amsterdam book dealer Frederik Muller, who in 1887 sold 13 maps from the atlas attributed to Vinckeboons to the collector and bibliographer Henry Harrisse. This map is part of the Henry Harrisse Collection in the Library of Congress.\" World Digital Library."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:38:47.743Z",
+      "group": [
+        "gmd.mar",
+        "catalog-split-06",
+        "catalog",
+        "general-maps",
+        "main-catalog-split-06"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2003629547/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd393/g3931/g3931s/ct000626.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd393/g3931/g3931s/ct000626.gif#h=150&w=210",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd393:g3931:g3931s:ct000626/full/pct:12.5/0/default.jpg#h=649&w=910",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd393:g3931:g3931s:ct000626/full/pct:25/0/default.jpg#h=1298&w=1821"
+      ],
+      "index": 2,
+      "language": [
+        "spanish",
+        "dutch"
+      ],
+      "location": [
+        "united states",
+        "florida"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2025-03-12t15:13:54",
+        "2025-06-06t20:17:05.300000",
+        "2003629547",
+        "sheet"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "cultural landscapes",
+        "the atlantic world: america and the netherlands",
+        "catalog",
+        "geography and map division",
+        "discovery and exploration",
+        "world digital library"
+      ],
+      "score": 35.80031,
+      "shelf_id": "G3291.S12 coll .H3",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "maps, manuscript",
+        "united states",
+        "early works to 1800",
+        "discovery and exploration",
+        "florida"
+      ],
+      "timestamp": "2026-04-29T15:45:54.519Z",
+      "title": "[Map of the Peninsula of Florida]",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/2003629547/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/00560610",
+        "http://www.loc.gov/item/00560610/",
+        "https://search.catalog.loc.gov/instances/f46e2e6e-6a8e-565e-911a-511b9be86d85",
+        "https://hdl.loc.gov/loc.gmd/g3291s.ct000341",
+        "http://www.loc.gov/resource/g3291s.ct000341/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "vinckeboons, joan"
+      ],
+      "date": "1650",
+      "dates": [
+        "1650"
+      ],
+      "description": [
+        "\"Joan Vinckeboons (1617-70) was a Dutch cartographer and engraver born into a family of artists of Flemish origin. He was in the employ of the Dutch West India Company and produced maps for over 30 years for use by Dutch mercantile and military shipping. This map of a portion of central Cuba and the Bahamas reflects the careful mapping that the Dutch West India Company undertook to facilitate safe and successful navigation in that region. The map identifies the Bahamas Channel (i.e., the Gulf Stream) that served as the main shipping channel along the east coast of North America for return voyages to Europe. It also includes coastline, coastal features, navigational hazards, islands, pictorial representation of relief, settlements, numerous rhumb lines, and an ornate wind rose. Sites along the Florida coast from Cape Canaveral to the Keys are identified. The island of Guanihani is located in the Bahamas. Geographic names appear either in Spanish or Dutch. The map is part of the Henry Harrisse Manuscript Collection in the Library of Congress.\" World Digital Library."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:40:23.755Z",
+      "group": [
+        "gmd.mar",
+        "catalog-split-02",
+        "catalog",
+        "general-maps",
+        "main-catalog-split-02"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/00560610/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3291/g3291s/ct000341.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3291/g3291s/ct000341.gif#h=150&w=211",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3291:g3291s:ct000341/full/pct:12.5/0/default.jpg#h=784&w=1101",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3291:g3291s:ct000341/full/pct:25/0/default.jpg#h=1569&w=2203"
+      ],
+      "index": 3,
+      "language": [
+        "dutch"
+      ],
+      "location": [
+        "bahamas",
+        "cuba"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "00560610",
+        "2022-07-14t10:47:02",
+        "2025-06-06t18:34:23.600000",
+        "sheet"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "general maps",
+        "the atlantic world: america and the netherlands",
+        "geography and map division",
+        "catalog",
+        "parallel histories: spain, the united states, and the american frontier",
+        "world digital library"
+      ],
+      "score": 35.20208,
+      "shelf_id": "G3291.S12 coll .H3",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "maps, manuscript",
+        "cuba",
+        "bahamas",
+        "early works to 1800"
+      ],
+      "timestamp": "2026-04-29T15:42:12.187Z",
+      "title": "[Map of a part of the island of Cuba and of the Bahamas]",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/00560610/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2003623402",
+        "http://www.loc.gov/item/2003623402/",
+        "https://search.catalog.loc.gov/instances/6a5fb4ef-e9ba-5b8c-8e30-f3c7e196d1a8",
+        "https://hdl.loc.gov/loc.gmd/g4930.ct000952",
+        "http://www.loc.gov/resource/g4930.ct000952/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "vinckeboons, joan"
+      ],
+      "date": "1639",
+      "dates": [
+        "1639"
+      ],
+      "description": [
+        "\"Joan Vinckeboons (1617-70) was a Dutch cartographer and engraver born into a family of artists of Flemish origin. He was in the employ of the Dutch West India Company and for more than 30 years produced maps for use by Dutch mercantile and military shipping. He was a business partner of Joan Blaeu, one of the most important map and atlas publishers of the day. Vinckeboons drew a series of 200 manuscript maps that were used in the production of atlases, including Blaeu's Atlas Major. This circa 1639 map shows the Caribbean islands of Hispaniola (present-day Haiti and the Dominican Republic) and Puerto Rico. The map includes coastlines, coastal features, navigational hazards, settlements, administrative districts, streams, pictorial representation of relief, and rhumb lines for navigation. Geographic names appear either in Spanish or Dutch. The map was once part of a manuscript atlas belonging to the Dutch firm of Gerard Hulst van Keulen, which published sea atlases and pilots for over two centuries. With the demise of the firm, the atlas was acquired and broken up by the Amsterdam book dealer Frederik Muller, who in 1887 sold 13 maps from the atlas attributed to Vinckeboons to the collector and bibliographer Henry Harrisse. The map is part of the Henry Harrisse Collection in the Library of Congress.\" World Digital Library."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:38:47.743Z",
+      "group": [
+        "gmd.mar",
+        "catalog-split-06",
+        "catalog",
+        "general-maps",
+        "main-catalog-split-06"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2003623402/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd4/g4930/g4930/ct000952.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd4/g4930/g4930/ct000952.gif#h=150&w=210",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd4:g4930:g4930:ct000952/full/pct:12.5/0/default.jpg#h=765&w=1074",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd4:g4930:g4930:ct000952/full/pct:25/0/default.jpg#h=1531&w=2148"
+      ],
+      "index": 4,
+      "language": [
+        "dutch"
+      ],
+      "location": [
+        "hispaniola",
+        "puerto rico"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2025-03-12t15:14:19",
+        "2003623402",
+        "2025-06-06t20:05:35.600000",
+        "sheet"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "other_title": [
+        "Hispaniola and Puerto Rico"
+      ],
+      "partof": [
+        "cultural landscapes",
+        "the atlantic world: america and the netherlands",
+        "catalog",
+        "geography and map division",
+        "discovery and exploration",
+        "world digital library"
+      ],
+      "score": 34.737995,
+      "shelf_id": "G3291.S12 coll .H3",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "puerto rico",
+        "maps, manuscript",
+        "early works to 1800",
+        "discovery and exploration",
+        "hispaniola"
+      ],
+      "timestamp": "2026-04-29T15:45:21.732Z",
+      "title": "[Map of the islands of Hispaniola and Puerto Rico]",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/2003623402/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/97683586",
+        "http://www.loc.gov/item/97683586/",
+        "https://search.catalog.loc.gov/instances/137f6535-80e1-584b-9374-597017732c35",
+        "https://hdl.loc.gov/loc.gmd/g3804n.ct000050",
+        "http://www.loc.gov/resource/g3804n.ct000050/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "library of congress",
+        "vinckeboons, joan"
+      ],
+      "date": "1670",
+      "dates": [
+        "1670"
+      ],
+      "description": [
+        "\"Joan Vinckeboons (1617-70) was a Dutch cartographer and engraver born into a family of artists of Flemish origin. He was employed by the Dutch West India Company and for more than 30 years produced maps for use by Dutch mercantile and military shipping. He was a business partner of Joan Blaeu, one of the most important map and atlas publishers of the day. Vinckeboons drew a series of 200 manuscript maps that were used in the production of atlases, including Blaeu's Atlas Maior. This 1639 pen-and-ink and watercolor map shows Manhattan Island as it appeared some 25 years after the establishment of the Dutch fur trading settlement known as New Amsterdam (present-day New York City). Also shown are Staten Island, Coney Island, and the North (Hudson) River. The numbered index at the lower right indicates the names of farms and buildings and their owners. The letters in the index indicate the locations of Fort Amsterdam, three mills, and the slave quarter of the settlement. The map was once part of a manuscript atlas belonging to the Dutch firm of Gerard Hulst van Keulen, which published sea atlases and navigational handbooks for over two centuries. With the demise of the firm, the atlas was acquired and broken up by the Amsterdam book dealer Frederik Muller, who in 1887 sold 13 maps from the atlas attributed to Vinckeboons to the collector and bibliographer Henry Harrisse. This map is part of the Henry Harrisse Collection in the Library of Congress.\" World Digital Library."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:38:47.743Z",
+      "group": [
+        "gmd.mar",
+        "catalog-split-04",
+        "catalog",
+        "general-maps",
+        "main-catalog-split-04"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/97683586/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3804/g3804n/ct000050.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3804/g3804n/ct000050.gif#h=150&w=209",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:ct000050/full/pct:12.5/0/default.jpg#h=786&w=1094",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:ct000050/full/pct:25/0/default.jpg#h=1572&w=2188"
+      ],
+      "index": 5,
+      "language": [
+        "dutch"
+      ],
+      "location": [
+        "manhattan",
+        "united states",
+        "new york region",
+        "new york city",
+        "manhattan (new york)",
+        "new york (state)",
+        "new york"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "97683586",
+        "2025-09-25t18:36:16",
+        "sheet"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "the atlantic world: america and the netherlands",
+        "cities and towns",
+        "catalog",
+        "geography and map division",
+        "discovery and exploration",
+        "world digital library"
+      ],
+      "score": 32.128887,
+      "shelf_id": "G3291.S12 coll .H3",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "manhattan (new york, n.y.)",
+        "maps",
+        "new york region",
+        "united states",
+        "manhattan (new york)",
+        "new york (n.y.)",
+        "early works to 1800",
+        "new york (state)",
+        "real property",
+        "new york"
+      ],
+      "timestamp": "2026-04-29T16:30:21.734Z",
+      "title": "Manatvs gelegen op de Noot [sic] Riuier",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/97683586/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2003623403",
+        "http://www.loc.gov/item/2003623403/",
+        "https://search.catalog.loc.gov/instances/b2f67456-83de-5503-b1b4-b2c489c03c00",
+        "https://hdl.loc.gov/loc.gmd/g3320.lh000817",
+        "http://www.loc.gov/resource/g3320.lh000817/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "vinckeboons, joan"
+      ],
+      "date": "1639",
+      "dates": [
+        "1639"
+      ],
+      "description": [
+        "\"Joan Vinckeboons (1617-70) was a Dutch cartographer and engraver born into a family of artists of Flemish origin. He was employed by the Dutch West India Company and for more than 30 years produced maps for use by Dutch mercantile and military shipping. He was a business partner of Joan Blaeu, one of the most important map and atlas publishers of the day. Vinckeboons drew a series of 200 manuscript maps that were used in the production of atlases, including Blaeu's Atlas Maior. This pen-and-ink and watercolor map from around 1639 shows the Atlantic Coast of the present-day United States from the Chesapeake Bay to Florida. Included are the coastline, coastal features, navigational hazards, rhumb lines, Native American nations and settlements, streams, and a decorative wind rose. Relying on a mixture of contemporary and historical sources, the map concentrates on the English settlements in southern Virginia and the Outer Banks area of present-day North Carolina. The map was once part of a manuscript atlas belonging to the Dutch firm of Gerard Hulst van Keulen, which published sea atlases and navigational handbooks for over two centuries. With the demise of the firm, the atlas was acquired and broken up by the Amsterdam book dealer Frederik Muller, who in 1887 sold 13 maps from the atlas attributed to Vinckeboons to the collector and bibliographer Henry Harrisse. This map is part of the Henry Harrisse Collection in the Library of Congress.\" World Digital Library."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:39:11.197Z",
+      "group": [
+        "gmd.mar",
+        "catalog-split-07",
+        "catalog",
+        "general-maps",
+        "main-catalog-split-07"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2003623403/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3320/g3320/lh000817.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3320/g3320/lh000817.gif#h=150&w=209",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3320:g3320:lh000817/full/pct:12.5/0/default.jpg#h=787&w=1099",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3320:g3320:lh000817/full/pct:25/0/default.jpg#h=1575&w=2198"
+      ],
+      "index": 6,
+      "language": [
+        "dutch"
+      ],
+      "location": [
+        "atlantic coast",
+        "virginia",
+        "chesapeake bay",
+        "southern states",
+        "united states",
+        "maryland",
+        "north america"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2025-06-06t20:05:38.900000",
+        "2025-03-12t15:14:08",
+        "2003623403",
+        "sheet"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "cultural landscapes",
+        "the atlantic world: america and the netherlands",
+        "geography and map division",
+        "catalog",
+        "world digital library"
+      ],
+      "score": 30.266949,
+      "shelf_id": "G3291.S12 coll .H3",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "atlantic coast",
+        "virginia",
+        "chesapeake bay",
+        "maps",
+        "southern states",
+        "maps, manuscript",
+        "coasts",
+        "chesapeake bay (md. and va.)",
+        "united states",
+        "maryland",
+        "atlantic coast (north america)",
+        "north america",
+        "early works to 1800",
+        "discovery and exploration"
+      ],
+      "timestamp": "2026-04-29T15:45:21.732Z",
+      "title": "[Map of Atlantic Coast of North America from the Chesapeake Bay to Florida]",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/2003623403/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "gmd.mar",
+      "catalog-split-12",
+      "catalog",
+      "general-maps",
+      "main-catalog-split-12",
+      "catalog-split-08",
+      "main-catalog-split-08",
+      "catalog-split-06",
+      "main-catalog-split-06",
+      "catalog-split-02",
+      "main-catalog-split-02",
+      "catalog-split-04",
+      "main-catalog-split-04",
+      "catalog-split-07",
+      "main-catalog-split-07",
+      "paprika-rbc"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "g3291s.mf000074",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 10.697217464447021,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/g3291s.mf000074/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/g3291s.mf000074/?fo=json",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": null,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1796498672.424285,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": 787,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3291:g3291s:mf000074/full/pct:12.5/0/default.jpg",
+      "width": 1103
+    },
+    {
+      "height": 1575,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3291:g3291s:mf000074/full/pct:25/0/default.jpg",
+      "width": 2207
+    },
+    {
+      "height": 6301,
+      "info": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3291:g3291s:mf000074/info.json",
+      "levels": 6,
+      "mimetype": "image/jp2",
+      "size": 8415037,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3291/g3291s/mf000074.jp2",
+      "width": 8831
+    },
+    {
+      "height": 150,
+      "levels": 1,
+      "mimetype": "image/gif",
+      "size": 11710,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3291/g3291s/mf000074.gif",
+      "width": 210
+    },
+    {
+      "height": null,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 166949836,
+      "url": "https://tile.loc.gov/storage-services/master/gmd/gmd3/g3291/g3291s/mf000074.tif",
+      "width": null
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": null,
+    "previous": null,
+    "total": 1
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/81458648/resource/rbc.2025kislak81458648v01-02",
+        "http://www.loc.gov/resource/rbc.2025kislak81458648v01-02/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "jay i. kislak collection (library of congress)",
+        "herrera y tordesillas, antonio de"
+      ],
+      "date": "1601",
+      "dates": [
+        "1601"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-02T11:54:22.212Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-12",
+        "catalog",
+        "gmd.mar",
+        "main-catalog-split-12",
+        "general-maps"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/81458648/resource/rbc.2025kislak81458648v01-02",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2025kislak81458648v01-02:0006/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2025kislak81458648v01-02:0006/full/pct:6.25/0/default.jpg#h=301&w=220",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2025kislak81458648v01-02:0006/full/pct:12.5/0/default.jpg#h=602&w=440",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2025kislak81458648v01-02:0006/full/pct:25.0/0/default.jpg#h=1204&w=881",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2025kislak81458648v01-02:0006/full/pct:50.0/0/default.jpg#h=2408&w=1762",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2025kislak81458648v01-02:0006/full/pct:100.0/0/default.jpg#h=4817&w=3525"
+      ],
+      "index": 1,
+      "language": [
+        "spanish"
+      ],
+      "location": [
+        "latin america",
+        "western hemisphere",
+        "america"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "text/plain",
+        "application/json",
+        "application/pdf",
+        "image/gif",
+        "image/tiff"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2025kislak81458648v01-02",
+        "81458648",
+        "2026-10-05t18:13:30.500000"
+      ],
+      "numeric_shelf_id": 1,
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "rare book and special collections division",
+        "jay i. kislak collection",
+        "southeast asian digital collection",
+        "rare book selections",
+        "catalog",
+        "geography and map division",
+        "discovery and exploration"
+      ],
+      "score": 13.790962,
+      "shelf_id": "F1411 .H6 1601 F1411 .H6 1601 Copy 2. G1100 .H4 1601 Copy 1..1",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "spanish",
+        "early accounts to 1600",
+        "maps",
+        "latin america",
+        "to 1600",
+        "western hemisphere",
+        "early works to 1800",
+        "discovery and exploration",
+        "history",
+        "america"
+      ],
+      "timestamp": "2026-12-02T12:11:01.631Z",
+      "title": "[Kislak Collection, copy 2; volume 1-2] Historia general de los hechos de los castellanos en las Islas i Tierra Firme del Mar Oceano,",
+      "type": [
+        "resource"
+      ],
+      "url": "https://www.loc.gov/item/81458648/resource/rbc.2025kislak81458648v01-02"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/81458648/resource/rbc.2025kislak81458648v03-04",
+        "http://www.loc.gov/resource/rbc.2025kislak81458648v03-04/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "jay i. kislak collection (library of congress)",
+        "herrera y tordesillas, antonio de"
+      ],
+      "date": "1601",
+      "dates": [
+        "1601"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-02T11:54:22.212Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-12",
+        "catalog",
+        "gmd.mar",
+        "main-catalog-split-12",
+        "general-maps"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/81458648/resource/rbc.2025kislak81458648v03-04",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2025kislak81458648v03-04:0006/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2025kislak81458648v03-04:0006/full/pct:6.25/0/default.jpg#h=301&w=225",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2025kislak81458648v03-04:0006/full/pct:12.5/0/default.jpg#h=602&w=451",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2025kislak81458648v03-04:0006/full/pct:25.0/0/default.jpg#h=1204&w=902",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2025kislak81458648v03-04:0006/full/pct:50.0/0/default.jpg#h=2408&w=1804",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2025kislak81458648v03-04:0006/full/pct:100.0/0/default.jpg#h=4817&w=3609"
+      ],
+      "index": 2,
+      "language": [
+        "spanish"
+      ],
+      "location": [
+        "latin america",
+        "western hemisphere",
+        "america"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "text/plain",
+        "application/json",
+        "application/pdf",
+        "image/gif",
+        "image/tiff"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2025kislak81458648v03-04",
+        "81458648",
+        "2026-10-05t18:13:30.500000"
+      ],
+      "numeric_shelf_id": 2,
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "rare book and special collections division",
+        "jay i. kislak collection",
+        "southeast asian digital collection",
+        "rare book selections",
+        "catalog",
+        "geography and map division",
+        "discovery and exploration"
+      ],
+      "score": 13.790962,
+      "shelf_id": "F1411 .H6 1601 F1411 .H6 1601 Copy 2. G1100 .H4 1601 Copy 1..2",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "spanish",
+        "early accounts to 1600",
+        "maps",
+        "latin america",
+        "to 1600",
+        "western hemisphere",
+        "early works to 1800",
+        "discovery and exploration",
+        "history",
+        "america"
+      ],
+      "timestamp": "2026-12-02T12:11:11.394Z",
+      "title": "[Kislak Collection, copy 2; volume 3-4] Historia general de los hechos de los castellanos en las Islas i Tierra Firme del Mar Oceano,",
+      "type": [
+        "resource"
+      ],
+      "url": "https://www.loc.gov/item/81458648/resource/rbc.2025kislak81458648v03-04"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/81458648/resource/rbc.2026kislak81458648v07-v08",
+        "http://www.loc.gov/resource/rbc.2026kislak81458648v07-v08/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "jay i. kislak collection (library of congress)",
+        "herrera y tordesillas, antonio de"
+      ],
+      "date": "1601",
+      "dates": [
+        "1601"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-02T11:54:22.212Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-12",
+        "catalog",
+        "gmd.mar",
+        "main-catalog-split-12",
+        "general-maps"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/81458648/resource/rbc.2026kislak81458648v07-v08",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2026kislak81458648v07-v08:0006/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2026kislak81458648v07-v08:0006/full/pct:6.25/0/default.jpg#h=294&w=211",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2026kislak81458648v07-v08:0006/full/pct:12.5/0/default.jpg#h=589&w=423",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2026kislak81458648v07-v08:0006/full/pct:25.0/0/default.jpg#h=1178&w=846",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2026kislak81458648v07-v08:0006/full/pct:50.0/0/default.jpg#h=2356&w=1693",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2026kislak81458648v07-v08:0006/full/pct:100.0/0/default.jpg#h=4713&w=3387"
+      ],
+      "index": 3,
+      "language": [
+        "spanish"
+      ],
+      "location": [
+        "latin america",
+        "western hemisphere",
+        "america"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "text/plain",
+        "application/json",
+        "application/pdf",
+        "image/gif",
+        "image/tiff"
+      ],
+      "number": [
+        "81458648",
+        "http://www.loc.gov/resource/rbc0001.2026kislak81458648v07-v08",
+        "2026-10-05t18:13:30.500000"
+      ],
+      "numeric_shelf_id": 4,
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "rare book and special collections division",
+        "jay i. kislak collection",
+        "southeast asian digital collection",
+        "rare book selections",
+        "catalog",
+        "geography and map division",
+        "discovery and exploration"
+      ],
+      "score": 13.790962,
+      "shelf_id": "F1411 .H6 1601 F1411 .H6 1601 Copy 2. G1100 .H4 1601 Copy 1..4",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "spanish",
+        "early accounts to 1600",
+        "maps",
+        "latin america",
+        "to 1600",
+        "western hemisphere",
+        "early works to 1800",
+        "discovery and exploration",
+        "history",
+        "america"
+      ],
+      "timestamp": "2026-12-02T12:11:26.025Z",
+      "title": "[Kislak Collection, copy 2; volume 7-8] Historia general de los hechos de los castellanos en las Islas i Tierra Firme del Mar Oceano,",
+      "type": [
+        "resource"
+      ],
+      "url": "https://www.loc.gov/item/81458648/resource/rbc.2026kislak81458648v07-v08"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/81458648/resource/rbc.2026kislak81458648v05-v06",
+        "http://www.loc.gov/resource/rbc.2026kislak81458648v05-v06/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "jay i. kislak collection (library of congress)",
+        "herrera y tordesillas, antonio de"
+      ],
+      "date": "1601",
+      "dates": [
+        "1601"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-02T11:54:22.212Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-12",
+        "catalog",
+        "gmd.mar",
+        "main-catalog-split-12",
+        "general-maps"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/81458648/resource/rbc.2026kislak81458648v05-v06",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2026kislak81458648v05-v06:0006/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2026kislak81458648v05-v06:0006/full/pct:6.25/0/default.jpg#h=291&w=206",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2026kislak81458648v05-v06:0006/full/pct:12.5/0/default.jpg#h=582&w=413",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2026kislak81458648v05-v06:0006/full/pct:25.0/0/default.jpg#h=1165&w=826",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2026kislak81458648v05-v06:0006/full/pct:50.0/0/default.jpg#h=2330&w=1653",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2026kislak81458648v05-v06:0006/full/pct:100.0/0/default.jpg#h=4660&w=3306"
+      ],
+      "index": 4,
+      "language": [
+        "spanish"
+      ],
+      "location": [
+        "latin america",
+        "western hemisphere",
+        "america"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "text/plain",
+        "application/json",
+        "application/pdf",
+        "image/gif",
+        "image/tiff"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2026kislak81458648v05-v06",
+        "81458648",
+        "2026-10-05t18:13:30.500000"
+      ],
+      "numeric_shelf_id": 3,
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "rare book and special collections division",
+        "jay i. kislak collection",
+        "southeast asian digital collection",
+        "rare book selections",
+        "catalog",
+        "geography and map division",
+        "discovery and exploration"
+      ],
+      "score": 13.790962,
+      "shelf_id": "F1411 .H6 1601 F1411 .H6 1601 Copy 2. G1100 .H4 1601 Copy 1..3",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "spanish",
+        "early accounts to 1600",
+        "maps",
+        "latin america",
+        "to 1600",
+        "western hemisphere",
+        "early works to 1800",
+        "discovery and exploration",
+        "history",
+        "america"
+      ],
+      "timestamp": "2026-12-02T12:11:18.742Z",
+      "title": "[Kislak Collection, copy 2; volume 5-6] Historia general de los hechos de los castellanos en las Islas i Tierra Firme del Mar Oceano,",
+      "type": [
+        "resource"
+      ],
+      "url": "https://www.loc.gov/item/81458648/resource/rbc.2026kislak81458648v05-v06"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/81458648/resource/g3290m.gct00084",
+        "http://www.loc.gov/resource/g3290m.gct00084/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "jay i. kislak collection (library of congress)",
+        "herrera y tordesillas, antonio de"
+      ],
+      "date": "1601",
+      "dates": [
+        "1601"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-02T11:54:22.212Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-12",
+        "catalog",
+        "gmd.mar",
+        "main-catalog-split-12",
+        "general-maps"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/81458648/resource/g3290m.gct00084",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd3m/g3290m/g3290m/gct00084/ca000001.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd3m/g3290m/g3290m/gct00084/ca000001.gif#h=224&w=150",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3m:g3290m:g3290m:gct00084:ca000001/full/pct:12.5/0/default.jpg#h=402&w=269",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3m:g3290m:g3290m:gct00084:ca000001/full/pct:25/0/default.jpg#h=804&w=539"
+      ],
+      "index": 5,
+      "language": [
+        "spanish"
+      ],
+      "location": [
+        "latin america",
+        "western hemisphere",
+        "america"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "text/plain",
+        "application/json",
+        "application/pdf",
+        "image/gif",
+        "image/tiff"
+      ],
+      "number": [
+        "81458648",
+        "2026-10-05t18:13:30.500000",
+        "http://www.loc.gov/resource/rbc0001.2026kislak81458648v05-v06",
+        "http://www.loc.gov/resource/rbc0001.2025kislak81458648v03-04",
+        "http://www.loc.gov/resource/rbc0001.2026kislak81458648v07-v08",
+        "http://www.loc.gov/resource/rbc0001.2025kislak81458648v01-02"
+      ],
+      "numeric_shelf_id": 5,
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "rare book and special collections division",
+        "jay i. kislak collection",
+        "southeast asian digital collection",
+        "rare book selections",
+        "catalog",
+        "geography and map division",
+        "discovery and exploration"
+      ],
+      "score": 13.790962,
+      "shelf_id": "F1411 .H6 1601 F1411 .H6 1601 Copy 2. G1100 .H4 1601 Copy 1..5",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "spanish",
+        "early accounts to 1600",
+        "maps",
+        "latin america",
+        "to 1600",
+        "western hemisphere",
+        "early works to 1800",
+        "discovery and exploration",
+        "history",
+        "america"
+      ],
+      "timestamp": "2026-12-02T12:11:28.142Z",
+      "title": "[Copy 3, atlas only] Historia general de los hechos de los castellanos en las Islas i Tierra Firme del Mar Oceano,",
+      "type": [
+        "resource"
+      ],
+      "url": "https://www.loc.gov/item/81458648/resource/g3290m.gct00084"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/81458648",
+        "http://www.loc.gov/item/81458648/",
+        "https://search.catalog.loc.gov/instances/f00450c7-ee5f-5730-93f0-059b412c5737",
+        "https://hdl.loc.gov/loc.gmd/g3290m.gct00084",
+        "http://www.loc.gov/resource/g3290m.gct00084/",
+        "https://hdl.loc.gov/loc.rbc/Kislak.81458648v01-v02",
+        "https://hdl.loc.gov/loc.rbc/Kislak.81458648v03-v04",
+        "https://hdl.loc.gov/loc.rbc/Kislak.81458648v05-v06",
+        "https://hdl.loc.gov/loc.rbc/Kislak.81458648v07-v08",
+        "http://www.loc.gov/resource/rbc.2025kislak81458648v01-02/",
+        "http://www.loc.gov/resource/rbc.2025kislak81458648v03-04/",
+        "http://www.loc.gov/resource/rbc.2026kislak81458648v07-v08/",
+        "http://www.loc.gov/resource/rbc.2026kislak81458648v05-v06/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "jay i. kislak collection (library of congress)",
+        "herrera y tordesillas, antonio de"
+      ],
+      "date": "1601",
+      "dates": [
+        "1601"
+      ],
+      "description": [
+        "\"En quatro decadas desde el año de 1492 hasta el de 1531. De cada primera al Rey Nu[est]ro Señor.\" Each volume (8 \"decades\" and Descripción de las Indias Ocidentales) has special engraved t.p. Engraved borders on title pages incorporate portraits of Inca leaders and prominent Spaniards, New World landscapes and historical vignettes. LC Copy 1 trimmed to 28 cm. Has handwritten marginalia throughout, mostly English translations of words and phrases in the Spanish text. Has ink stamp: Library of Congress, 1867. Most text is printed in columns. The Descripción is bound in following the 4th decade. The first 4 decades and the Descripción were printed in 1601 by Juan Flamenco. The last 4 decades, continuing the history from 1532 to 1554, were printed in 1615 by Juan de la Cuesta. Woodcut initials, head pieces, tail pieces. List of geographical atlases in the Library of Congress, 1141 Palau y Dulcet (2. ed.) vol. 6, p. 581, # 114286 Sabin vol. 8, p. 245, # 31544 Available also through the Library of Congress Web site as a raster image. Kislak accession no.: 1987.054.01.0001. Kislak accession no.: 1987.054.02.0001. Kislak accession no.: 1987.054.03.0001. Kislak accession no.: 1987.054.04.0001. LAC ael 2019-06-19 no edits (2 cards)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-04T09:39:29.290Z",
+      "group": [
+        "catalog-split-12",
+        "catalog",
+        "gmd.mar",
+        "paprika-rbc",
+        "main-catalog-split-12",
+        "general-maps"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/81458648/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd3m/g3290m/g3290m/gct00084/ca000001.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd3m/g3290m/g3290m/gct00084/ca000001.gif#h=224&w=150",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3m:g3290m:g3290m:gct00084:ca000001/full/pct:12.5/0/default.jpg#h=402&w=269",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3m:g3290m:g3290m:gct00084:ca000001/full/pct:25/0/default.jpg#h=804&w=539"
+      ],
+      "index": 6,
+      "language": [
+        "spanish"
+      ],
+      "location": [
+        "latin america",
+        "western hemisphere",
+        "america"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2",
+        "text/xml",
+        "text/plain",
+        "application/json",
+        "application/pdf"
+      ],
+      "number": [
+        "81458648",
+        "2026-10-05t18:13:30.500000",
+        "http://www.loc.gov/resource/rbc0001.2026kislak81458648v05-v06",
+        "2026-12-02t13:49:21.800000",
+        "http://www.loc.gov/resource/rbc0001.2025kislak81458648v03-04",
+        "http://www.loc.gov/resource/rbc0001.2026kislak81458648v07-v08",
+        "http://www.loc.gov/resource/rbc0001.2025kislak81458648v01-02"
+      ],
+      "online_format": [
+        "image",
+        "online text",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "rare book and special collections division",
+        "jay i. kislak collection",
+        "southeast asian digital collection",
+        "rare book selections",
+        "catalog",
+        "geography and map division",
+        "asian division",
+        "discovery and exploration"
+      ],
+      "score": 13.790962,
+      "shelf_id": "F1411 .H6 1601 F1411 .H6 1601 Copy 2. G1100 .H4 1601 Copy 1.",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "spanish",
+        "early accounts to 1600",
+        "maps",
+        "latin america",
+        "to 1600",
+        "western hemisphere",
+        "early works to 1800",
+        "discovery and exploration",
+        "history",
+        "america"
+      ],
+      "timestamp": "2026-12-04T11:15:39.717Z",
+      "title": "Historia general de los hechos de los castellanos en las Islas i Tierra Firme del Mar Oceano,",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/81458648/"
+    }
+  ],
+  "resource": {
+    "download_restricted": false,
+    "iiif_manifest_url": "https://www.loc.gov/resource/g3291s.mf000074/manifest.json",
+    "image": "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3291/g3291s/mf000074.gif",
+    "resource_items": false,
+    "segment_count": 1,
+    "url": "https://www.loc.gov/resource/g3291s.mf000074/"
+  },
+  "resources": [
+    {
+      "download_restricted": false,
+      "iiif_manifest_url": "https://www.loc.gov/resource/g3291s.mf000074/manifest.json",
+      "image": "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3291/g3291s/mf000074.gif",
+      "resource_items": false,
+      "segment_count": 1,
+      "url": "https://www.loc.gov/resource/g3291s.mf000074/"
+    }
+  ],
+  "timestamp": 1796498683122,
+  "type": "zoom",
+  "views": {
+    "brief": "https://www.loc.gov/resource/g3291s.mf000074/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/g3291s.mf000074/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/g3291s.mf000074/?fo=json&st=gallery",
+    "grid": "https://www.loc.gov/resource/g3291s.mf000074/?fo=json&st=grid",
+    "image": "https://www.loc.gov/resource/g3291s.mf000074/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/g3291s.mf000074/?fo=json&st=list",
+    "pdf": "https://www.loc.gov/resource/g3291s.mf000074/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/g3291s.mf000074/?fo=json",
+    "slideshow": "https://www.loc.gov/resource/g3291s.mf000074/?fo=json&st=slideshow",
+    "text": "https://www.loc.gov/resource/g3291s.mf000074/?fo=json&st=text"
+  }
+}

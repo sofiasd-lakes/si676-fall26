@@ -1,0 +1,1751 @@
+{
+  "articles_and_essays": null,
+  "cite_this": {
+    "apa": "Lee, R., photographer. (1939) <cite>Wife of FSA Farm Security Administration client reading book to her son on swing on her front porch. Notice garden in background and title of book. Sabine Farms, Marshall, Texas</cite>. Harrison County Marshall United States Texas, 1939. Apr. [Photograph] Retrieved from the Library of Congress, https://www.loc.gov/item/2017783144/.",
+    "chicago": "Lee, Russell, photographer. <cite>Wife of FSA Farm Security Administration client reading book to her son on swing on her front porch. Notice garden in background and title of book. Sabine Farms, Marshall, Texas</cite>. Harrison County Marshall United States Texas, 1939. Apr. Photograph. https://www.loc.gov/item/2017783144/.",
+    "mla": "Lee, Russell, photographer. <cite>Wife of FSA Farm Security Administration client reading book to her son on swing on her front porch. Notice garden in background and title of book. Sabine Farms, Marshall, Texas</cite>. Apr. Photograph. Retrieved from the Library of Congress, &lt;www.loc.gov/item/2017783144/&gt;."
+  },
+  "item": {
+    "_version_": 1731111053739163648,
+    "access_restricted": false,
+    "aka": [
+      "http://www.loc.gov/pictures/collection/fsa/item/2017783145/",
+      "http://www.loc.gov/item/2017783145/",
+      "http://www.loc.gov/pictures/item/2017783145/",
+      "https://hdl.loc.gov/loc.pnp/fsa.8b21739",
+      "http://www.loc.gov/resource/fsa.8b21739/",
+      "http://lccn.loc.gov/2017783145",
+      "http://lccn.loc.gov/2017783144",
+      "http://www.loc.gov/item/2017783144/"
+    ],
+    "call_number": "LC-USF34- 033107-D [P&P] LOT 549  (corresponding photographic print)",
+    "campaigns": [],
+    "contributor_names": [
+      "Lee, Russell, 1903-1986, photographer"
+    ],
+    "contributors": [
+      {
+        "lee, russell": "https://www.loc.gov/search/?fa=contributor:lee,+russell&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created": "2017-08-22T04:38:29Z",
+    "created_published": [
+      "1939 Apr."
+    ],
+    "created_published_date": "1939 Apr.",
+    "date": "1939-01-01",
+    "dates": [
+      {
+        "1939": "https://www.loc.gov/search/?dates=1939/1939&fo=json"
+      }
+    ],
+    "description": [
+      "1 negative : safety ; 3 1/4 x 4 1/4 inches or smaller."
+    ],
+    "digital_id": [
+      "fsa 8b21739 //hdl.loc.gov/loc.pnp/fsa.8b21739"
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2021-09-01T20:16:32.238Z",
+    "extract_urls": [
+      "http://www.loc.gov/pictures/collection/fsa/item/2017783145/#fsa",
+      "http://lccn.loc.gov/2017783145#catalog-split-06",
+      "http://lccn.loc.gov/2017783144#catalog-split-05"
+    ],
+    "format": [
+      {
+        "photo, print, drawing": "https://www.loc.gov/search/?fa=original_format:photo,+print,+drawing&fo=json"
+      }
+    ],
+    "format_headings": [
+      "Safety film negatives."
+    ],
+    "genre": [
+      "Safety film negatives"
+    ],
+    "group": [
+      "fsa",
+      "catalog-split-06",
+      "catalog",
+      "catalog-split-05",
+      "fsa-owi-black-and-white-negatives",
+      "main-catalog-split-06",
+      "main-catalog",
+      "main-catalog-split-05"
+    ],
+    "hassegments": false,
+    "id": "http://www.loc.gov/item/2017783144/",
+    "image_url": [
+      "https://tile.loc.gov/storage-services/service/pnp/fsa/8b21000/8b21700/8b21739_150px.jpg#h=115&w=150",
+      "https://tile.loc.gov/storage-services/service/pnp/fsa/8b21000/8b21700/8b21739t.gif#h=113&w=150",
+      "https://tile.loc.gov/storage-services/service/pnp/fsa/8b21000/8b21700/8b21739r.jpg#h=490&w=640",
+      "https://tile.loc.gov/storage-services/service/pnp/fsa/8b21000/8b21700/8b21739v.jpg#h=783&w=1024"
+    ],
+    "index": 1,
+    "item": {
+      "call_number": "LC-USF34- 033107-D [P&P] LOT 549  (corresponding photographic print)",
+      "contributors": [
+        "Lee, Russell, 1903-1986, photographer."
+      ],
+      "control_number": "2017783145",
+      "created": "2017-08-22T04:38:29Z",
+      "created_published": "1939 Apr.",
+      "created_published_date": "1939 Apr.",
+      "creators": [
+        {
+          "link": "//www.loc.gov/pictures/related/?fi=name&q=Lee%2C%20Russell%2C%201903-1986&co=fsa",
+          "role": "photographer",
+          "title": "Lee, Russell, 1903-1986"
+        }
+      ],
+      "date": "1939 Apr.",
+      "digital_id": [
+        "fsa 8b21739 //hdl.loc.gov/loc.pnp/fsa.8b21739"
+      ],
+      "display_offsite": true,
+      "format": [
+        "still image"
+      ],
+      "formats": [
+        {
+          "link": "//www.loc.gov/pictures/related/?fi=format&q=Safety%20film%20negatives.&co=fsa",
+          "title": "Safety film negatives."
+        }
+      ],
+      "genre": [
+        "Safety film negatives"
+      ],
+      "id": "2017783145",
+      "language": [
+        "eng"
+      ],
+      "link": "//www.loc.gov/pictures/item/2017783145/",
+      "marc": "//www.loc.gov/pictures/item/2017783145/marc/",
+      "medium": [
+        "1 negative : safety ; 3 1/4 x 4 1/4 inches or smaller."
+      ],
+      "medium_brief": "1 negative :",
+      "mediums": [
+        "1 negative : safety ; 3 1/4 x 4 1/4 inches or smaller."
+      ],
+      "modified": "2017-08-22T04:38:29Z",
+      "notes": [
+        "Annotation on original negative jacket.",
+        "Title and other information from caption card.",
+        "Transfer; United States. Office of War Information. Overseas Picture Division. Washington Division; 1944.",
+        "More information about the FSA/OWI Collection is available at http://hdl.loc.gov/loc.pnp/pp.fsaowi",
+        "Temp. note: usf34batch4",
+        "Film copy on SIS roll 22, frame 1950."
+      ],
+      "number_former_id": [
+        "https://www.loc.gov/item/2017783145",
+        "https://www.loc.gov/item/fsa2000014317/PP"
+      ],
+      "other_control_numbers": [
+        "19906701",
+        "fsa2000014317/PP"
+      ],
+      "other_number": "H 31",
+      "part_of": "Farm Security Administration - Office of War Information Photograph Collection (Library of Congress)",
+      "place": [
+        {
+          "latitude": "",
+          "link": "//www.loc.gov/pictures/related/?fi=place&q=Texas--Harrison%20County--Marshall&co=fsa",
+          "longitude": "",
+          "title": "Texas--Harrison County--Marshall"
+        }
+      ],
+      "repository": "Library of Congress Prints & Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print",
+      "reproduction_number": "LC-USF34-033107-D (b&w film neg.)",
+      "resource_links": [
+        "//hdl.loc.gov/loc.pnp/fsa.8b21739"
+      ],
+      "rights_advisory": "No known restrictions. For information, see U.S. Farm Security Administration/Office of War Information Black & White Photographs https://www.loc.gov/rr/print/res/071_fsab.html",
+      "rights_information": "No known restrictions. For information, see U.S. Farm Security Administration/Office of War Information Black & White Photographs https://www.loc.gov/rr/print/res/071_fsab.html",
+      "service_low": "https://tile.loc.gov/storage-services/service/pnp/fsa/8b21000/8b21700/8b21739_150px.jpg",
+      "service_medium": "https://tile.loc.gov/storage-services/service/pnp/fsa/8b21000/8b21700/8b21739r.jpg",
+      "sort_date": "1939",
+      "source_collection": [
+        "Farm Security Administration - Office of War Information Photograph Collection (Library of Congress)"
+      ],
+      "source_created": "2000-09-15T00:00:00Z",
+      "source_modified": "2017-08-16T13:30:14Z",
+      "subject_headings": [
+        "United States--Texas--Harrison County--Marshall.",
+        "Sabine Farms--Texas",
+        "Texas--Harrison County--Marshall"
+      ],
+      "subjects": [
+        "United States--Texas--Harrison County--Marshall",
+        "Sabine Farms--Texas"
+      ],
+      "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/fsa/8b21000/8b21700/8b21739_150px.jpg",
+      "title": "Wife of FSA (Farm Security Administration) client reading book to her son on swing on her front porch. Notice garden in background and title of book. Sabine Farms, Marshall, Texas"
+    },
+    "language": [
+      "english"
+    ],
+    "languages": [
+      {
+        "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "2017783144",
+    "link": "//www.loc.gov/pictures/item/2017783145/",
+    "location": [
+      "harrison county",
+      "marshall",
+      "united states",
+      "texas"
+    ],
+    "location_city": [
+      "marshall"
+    ],
+    "location_country": [
+      "united states"
+    ],
+    "location_county": [
+      "harrison county"
+    ],
+    "location_state": [
+      "texas"
+    ],
+    "locations": [
+      {
+        "harrison county": "https://www.loc.gov/search/?fa=location:harrison+county&fo=json"
+      },
+      {
+        "marshall": "https://www.loc.gov/search/?fa=location:marshall&fo=json"
+      },
+      {
+        "texas": "https://www.loc.gov/search/?fa=location:texas&fo=json"
+      },
+      {
+        "united states": "https://www.loc.gov/search/?fa=location:united+states&fo=json"
+      }
+    ],
+    "locations_city": [
+      {
+        "marshall": "https://www.loc.gov/search/?fa=location_city:marshall&fo=json"
+      }
+    ],
+    "locations_country": [
+      {
+        "united states": "https://www.loc.gov/search/?fa=location_country:united+states&fo=json"
+      }
+    ],
+    "locations_county": [
+      {
+        "harrison county": "https://www.loc.gov/search/?fa=location_county:harrison+county&fo=json"
+      }
+    ],
+    "locations_state": [
+      {
+        "texas": "https://www.loc.gov/search/?fa=location_state:texas&fo=json"
+      }
+    ],
+    "marc": "//www.loc.gov/pictures/item/2017783145/marc/",
+    "medium": [
+      "1 negative : safety ; 3 1/4 x 4 1/4 inches or smaller."
+    ],
+    "medium_brief": "1 negative :",
+    "mime_type": [
+      "image/gif",
+      "image/jpg",
+      "image/tif"
+    ],
+    "modified": "2017-08-22T04:38:29Z",
+    "notes": [
+      "Annotation on original negative jacket.",
+      "Title and other information from caption card.",
+      "Transfer; United States. Office of War Information. Overseas Picture Division. Washington Division; 1944.",
+      "More information about the FSA/OWI Collection is available at http://hdl.loc.gov/loc.pnp/pp.fsaowi",
+      "Temp. note: usf34batch4",
+      "Film copy on SIS roll 22, frame 1950."
+    ],
+    "number": [
+      "http://www.loc.gov/item/fsa2000014316/pp",
+      "2017783144",
+      "http://www.loc.gov/item/fsa2000014317/pp",
+      "2017-08-16t13:30:14",
+      "2017783145",
+      "http://www.loc.gov/item/19906701",
+      "http://www.loc.gov/item/2017783144",
+      "2022-04-04t07:40:05",
+      "http://www.loc.gov/item/2017783145"
+    ],
+    "number_former_id": [
+      "http://www.loc.gov/item/19906701",
+      "http://www.loc.gov/item/fsa2000014317/pp",
+      "http://www.loc.gov/item/2017783145",
+      "http://www.loc.gov/item/2017783144",
+      "http://www.loc.gov/item/fsa2000014316/pp"
+    ],
+    "number_lccn": [
+      "2017783145",
+      "2017783144"
+    ],
+    "number_source_modified": [
+      "2017-08-16t13:30:14",
+      "2022-04-04t07:40:05"
+    ],
+    "online_format": [
+      "image"
+    ],
+    "original_format": [
+      "photo, print, drawing"
+    ],
+    "other_control_numbers": [
+      "19906701",
+      "fsa2000014317/PP"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/2017783145/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/2017783145/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/2017783145/dc"
+      },
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/2017783144/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/2017783144/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/2017783144/dc"
+      }
+    ],
+    "other_number": "H 31",
+    "partof": [
+      {
+        "count": 48,
+        "title": "lot 549",
+        "url": "https://www.loc.gov/search/?fa=partof:lot+549&fo=json"
+      },
+      {
+        "count": 171515,
+        "title": "farm security administration/office of war information black-and-white negatives",
+        "url": "https://www.loc.gov/collections/fsa-owi-black-and-white-negatives/?fo=json"
+      },
+      {
+        "count": 419428,
+        "title": "american memory",
+        "url": "https://www.loc.gov/search/?fa=partof:american+memory&fo=json"
+      },
+      {
+        "count": 908303,
+        "title": "prints & photographs online catalog (library of congress)",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+%26+photographs+online+catalog+%28library+of+congress%29&fo=json"
+      },
+      {
+        "count": 1163601,
+        "title": "prints and photographs division",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+and+photographs+division&fo=json"
+      },
+      {
+        "count": 1902686,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "place": [
+      {
+        "latitude": "",
+        "link": "//www.loc.gov/pictures/related/?fi=place&q=Texas--Harrison%20County--Marshall&co=fsa",
+        "longitude": "",
+        "title": "Texas--Harrison County--Marshall"
+      }
+    ],
+    "related": {
+      "group_record": "//www.loc.gov/pictures/search/?q=LOT 549&fi=number&op=PHRASE&va=exact&co=coll&sg=true",
+      "neighbors": "//www.loc.gov/pictures/related/?&co=fsa&pk=2017783145&st=gallery&sb=call_number#focus"
+    },
+    "repository": [
+      "Library of Congress Prints & Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print"
+    ],
+    "reproduction_number": "LC-USF34-033107-D (b&w film neg.)",
+    "reproductions": [
+      "<p> If an image is displaying, you can download it yourself. (Some images display only as thumbnails outside the Library of Congress because of rights considerations, but you have access to larger size images on site.) </p>\n<p> Alternatively, you can purchase copies of various types through Library  of Congress Duplication Services. </p>\n<ol class=\"margin-bottom-single-li\">\n\t<li> <strong>If a digital image is displaying:</strong> The qualities of the digital image partially depend on whether it was made from the original or an intermediate such as a copy negative or transparency. If the Reproduction Number field above includes a reproduction number that starts with LC-DIG..., then there is a digital image that was made directly from the original and is of sufficient resolution for most publication    purposes. </li>\n\t<li> <strong>If there is information listed in the Reproduction Number field above:</strong> You can use the reproduction number to purchase a copy from Duplication Services.  It will be made from the source listed in the parentheses after  the number.\n\t\t If only black-and-white (\"b&amp;w\") sources are listed and you desire a copy showing color or tint (assuming the original has any), you can generally purchase a quality copy of the original in color by citing the Call Number listed above and including the catalog record (\"About This Item\") with your request.\n\t</li>\n\t<li> <strong>If there is no information listed in the Reproduction Number field above:</strong> You can generally purchase a quality copy through Duplication Services. Cite the Call Number listed above and include the catalog record (\"About This Item\") with your request. </li>\n</ol>\n<p> Price lists, contact information, and order forms are available on the <a href=\"https://lcweb.loc.gov/preserv/pds/\">Duplication Services Web site</a>. </p>\n<h4>Expect Delays in Service of Nitrate Negatives </h4>\n<p>Reproductions of all types are available, but Duplication Services anticipates an  8-10 week turnaround in completing orders, as all negatives must be reproduced at  their off-site, cold storage facility. </p>\n<p> Clues that an FSA/OWI/OEM image may be affected are:<br />\n\t<strong>Medium</strong> field says \"1 negative : nitrate\" OR <br />\n\t<strong>Reproduction Number</strong> field begins with: LC-USF33- </p>\n<p> If either is the case, you may wish to consult with Prints and Photographs Division reference staff (202-707-6394). In certain instances, duplicate negatives are available for copying. </p>\n"
+    ],
+    "resource_links": [
+      "//hdl.loc.gov/loc.pnp/fsa.8b21739"
+    ],
+    "resources": [
+      {
+        "caption": "intermediary roll film",
+        "files": 1,
+        "image": "https://tile.loc.gov/storage-services/service/pnp/fsa/8b21000/8b21700/8b21739_150px.jpg",
+        "url": "https://www.loc.gov/resource/fsa.8b21739/"
+      }
+    ],
+    "rights": [
+      "<p>The contents of the Library of Congress Farm Security Administration/Office of War Information Black-and-White Negatives are in the public domain and are free to use and reuse.</p>\r\n<p> Credit Line: Library of Congress, Prints &amp; Photographs Division, Farm Security Administration/Office of War Information Black-and-White Negatives.</p>\r\n<p>For information about reproducing, publishing, and citing material from this collection, as well as access to the original items, see: <a href=\"https://www.loc.gov/rr/print/res/071_fsab.html\">U.S. Farm Security Administration/Office of War Information Black &amp; White Photographs - Rights and Restrictions Information</a>\r\n</p>\r\n<p>More about <a href=\"/legal/\">Copyright and other Restrictions</a> </p>\r\n<p>For guidance about compiling full citations consult <a href=\"https://www.loc.gov/teachers/usingprimarysources/citing.html\">Citing Primary Sources</a>.</p>"
+    ],
+    "rights_advisory": "No known restrictions. For information, see U.S. Farm Security Administration/Office of War Information Black & White Photographs https://www.loc.gov/rr/print/res/071_fsab.html",
+    "rights_information": "No known restrictions. For information, see U.S. Farm Security Administration/Office of War Information Black & White Photographs https://www.loc.gov/rr/print/res/071_fsab.html",
+    "score": 19.47925,
+    "shard": "00",
+    "shelf_id": "LC-USF34- 033107-D [P&P] LOT 549  (corresponding photographic print)",
+    "site": [
+      "pictures",
+      "catalog"
+    ],
+    "sort_date": "1939",
+    "source_collection": "Farm Security Administration - Office of War Information Photograph Collection (Library of Congress)",
+    "source_created": "2000-09-15T00:00:00Z",
+    "source_modified": "2017-08-16T13:30:14Z",
+    "subject": [
+      "safety film negatives",
+      "marshall",
+      "united states",
+      "texas",
+      "sabine farms",
+      "film transparencies",
+      "harrison county"
+    ],
+    "subject_headings": [
+      "United States--Texas--Harrison County--Marshall",
+      "Sabine Farms--Texas"
+    ],
+    "subjects": [
+      {
+        "film transparencies": "https://www.loc.gov/search/?fa=subject:film+transparencies&fo=json"
+      },
+      {
+        "harrison county": "https://www.loc.gov/search/?fa=subject:harrison+county&fo=json"
+      },
+      {
+        "marshall": "https://www.loc.gov/search/?fa=subject:marshall&fo=json"
+      },
+      {
+        "sabine farms": "https://www.loc.gov/search/?fa=subject:sabine+farms&fo=json"
+      },
+      {
+        "safety film negatives": "https://www.loc.gov/search/?fa=subject:safety+film+negatives&fo=json"
+      },
+      {
+        "texas": "https://www.loc.gov/search/?fa=subject:texas&fo=json"
+      },
+      {
+        "united states": "https://www.loc.gov/search/?fa=subject:united+states&fo=json"
+      }
+    ],
+    "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/fsa/8b21000/8b21700/8b21739_150px.jpg",
+    "timestamp": "2022-04-25T19:49:10.738Z",
+    "title": "Wife of FSA (Farm Security Administration) client reading book to her son on swing on her front porch. Notice garden in background and title of book. Sabine Farms, Marshall, Texas",
+    "unrestricted": true,
+    "url": "https://www.loc.gov/item/2017783144/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/fsa/item/2017783165/",
+        "http://www.loc.gov/item/2017783165/",
+        "http://www.loc.gov/pictures/item/2017783165/",
+        "https://hdl.loc.gov/loc.pnp/fsa.8b21757",
+        "http://www.loc.gov/resource/fsa.8b21757/",
+        "http://lccn.loc.gov/2017783165",
+        "http://www.loc.gov/item/2017783164/",
+        "http://lccn.loc.gov/2017783164"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lee, russell"
+      ],
+      "date": "1939-01-01",
+      "dates": [
+        "1939"
+      ],
+      "description": [
+        "1 negative : safety ; 3 1/4 x 4 1/4 inches or smaller."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T20:16:32.238Z",
+      "group": [
+        "fsa",
+        "catalog-split-08",
+        "catalog",
+        "catalog-split-07",
+        "fsa-owi-black-and-white-negatives",
+        "main-catalog-split-08",
+        "main-catalog",
+        "main-catalog-split-07"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2017783164/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8b21000/8b21700/8b21757t.gif#h=150&w=115",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8b21000/8b21700/8b21757_150px.jpg#h=150&w=117",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8b21000/8b21700/8b21757r.jpg#h=640&w=499",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8b21000/8b21700/8b21757v.jpg#h=1024&w=799"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "harrison county",
+        "marshall",
+        "united states",
+        "texas"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2017783164",
+        "http://www.loc.gov/item/2017783165",
+        "http://www.loc.gov/item/19906722",
+        "http://www.loc.gov/item/2017783164",
+        "2017-08-16t13:30:51",
+        "2017-08-16t13:30:53",
+        "2017783165",
+        "http://www.loc.gov/item/fsa2000014337/pp",
+        "http://www.loc.gov/item/fsa2000014336/pp"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "american memory",
+        "farm security administration/office of war information black-and-white negatives",
+        "prints & photographs online catalog (library of congress)",
+        "lot 549",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 74.934006,
+      "shelf_id": "LC-USF34- 033125-D [P&P] LOT 549  (corresponding photographic print)",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "safety film negatives",
+        "marshall",
+        "united states",
+        "texas",
+        "sabine farms",
+        "film transparencies",
+        "harrison county"
+      ],
+      "timestamp": "2022-04-25T19:49:10.738Z",
+      "title": "Wife of FSA (Farm Security Administration) client with home-canned vegetables. Sabine Farms, Marshall, Texas",
+      "url": "https://www.loc.gov/item/2017783164/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/fsa/item/2017783131/",
+        "http://www.loc.gov/item/2017783131/",
+        "http://www.loc.gov/pictures/item/2017783131/",
+        "https://hdl.loc.gov/loc.pnp/fsa.8b21726",
+        "http://www.loc.gov/resource/fsa.8b21726/",
+        "http://lccn.loc.gov/2017783131"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lee, russell"
+      ],
+      "date": "1939-01-01",
+      "dates": [
+        "1939"
+      ],
+      "description": [
+        "1 negative : safety ; 3 1/4 x 4 1/4 inches or smaller."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T20:16:32.238Z",
+      "group": [
+        "fsa",
+        "catalog-split-01",
+        "catalog",
+        "fsa-owi-black-and-white-negatives",
+        "main-catalog-split-01",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2017783131/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8b21000/8b21700/8b21726_150px.jpg#h=115&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8b21000/8b21700/8b21726t.gif#h=111&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8b21000/8b21700/8b21726r.jpg#h=489&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8b21000/8b21700/8b21726v.jpg#h=783&w=1024"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "harrison county",
+        "marshall",
+        "united states",
+        "texas"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/fsa2000014303/pp",
+        "2017-08-16t13:29:46",
+        "http://www.loc.gov/item/2017783131",
+        "2017783131",
+        "http://www.loc.gov/item/19906687"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "american memory",
+        "farm security administration/office of war information black-and-white negatives",
+        "prints & photographs online catalog (library of congress)",
+        "lot 549",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 68.425476,
+      "shelf_id": "LC-USF34- 033094-D [P&P] LOT 549  (corresponding photographic print)",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "safety film negatives",
+        "marshall",
+        "united states",
+        "texas",
+        "sabine farms",
+        "harrison county"
+      ],
+      "timestamp": "2022-04-25T19:49:10.738Z",
+      "title": "Farmhouse at Sabine Farms Negro project. Texas",
+      "url": "https://www.loc.gov/item/2017783131/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/fsa/item/2017783132/",
+        "http://www.loc.gov/item/2017783132/",
+        "http://www.loc.gov/pictures/item/2017783132/",
+        "https://hdl.loc.gov/loc.pnp/fsa.8b21727",
+        "http://www.loc.gov/resource/fsa.8b21727/",
+        "http://lccn.loc.gov/2017783132"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lee, russell"
+      ],
+      "date": "1939-01-01",
+      "dates": [
+        "1939"
+      ],
+      "description": [
+        "1 negative : safety ; 3 1/4 x 4 1/4 inches or smaller."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T20:16:32.238Z",
+      "group": [
+        "fsa",
+        "catalog-split-02",
+        "catalog",
+        "fsa-owi-black-and-white-negatives",
+        "main-catalog-split-02",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2017783132/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8b21000/8b21700/8b21727_150px.jpg#h=114&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8b21000/8b21700/8b21727t.gif#h=112&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8b21000/8b21700/8b21727r.jpg#h=487&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8b21000/8b21700/8b21727v.jpg#h=778&w=1024"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "harrison county",
+        "marshall",
+        "united states",
+        "texas"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2017783132",
+        "http://www.loc.gov/item/fsa2000014304/pp",
+        "http://www.loc.gov/item/19906688",
+        "2017-08-16t13:29:48",
+        "http://www.loc.gov/item/2017783132"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "american memory",
+        "farm security administration/office of war information black-and-white negatives",
+        "prints & photographs online catalog (library of congress)",
+        "lot 549",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 68.425476,
+      "shelf_id": "LC-USF34- 033095-D [P&P] LOT 549  (corresponding photographic print)",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "safety film negatives",
+        "marshall",
+        "united states",
+        "texas",
+        "sabine farms",
+        "harrison county"
+      ],
+      "timestamp": "2022-04-25T19:49:10.738Z",
+      "title": "Typical farmstead. Sabine Farms, Marshall, Texas",
+      "url": "https://www.loc.gov/item/2017783132/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2017783133/",
+        "http://www.loc.gov/item/2017783133/",
+        "http://www.loc.gov/pictures/item/2017783133/",
+        "https://www.loc.gov/pictures/collection/fsa/item/2017783133/",
+        "http://www.loc.gov/pictures/collection/fsa/item/2017783133/",
+        "http://www.loc.gov/resource/fsa.8b21728/",
+        "http://lccn.loc.gov/2017783133",
+        "https://hdl.loc.gov/loc.pnp/fsa.8b21728"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lee, russell"
+      ],
+      "date": "1939-01-01",
+      "dates": [
+        "1939"
+      ],
+      "description": [
+        "1 negative : safety ; 3 1/4 x 4 1/4 inches or smaller."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-12-25T13:22:37.325Z",
+      "group": [
+        "fsa",
+        "catalog-split-03",
+        "catalog",
+        "fsa-owi-black-and-white-negatives",
+        "main-catalog-split-03",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2017783133/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8b21000/8b21700/8b21728_150px.jpg#h=150&w=116",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8b21000/8b21700/8b21728t.gif#h=150&w=116",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8b21000/8b21700/8b21728r.jpg#h=640&w=496",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8b21000/8b21700/8b21728v.jpg#h=1024&w=794"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "harrison county",
+        "marshall",
+        "united states",
+        "texas"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2021-12-17t11:01:00",
+        "http://www.loc.gov/item/2017783133",
+        "2017783133",
+        "http://www.loc.gov/item/fsa2000014305/pp",
+        "http://www.loc.gov/item/19906689"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "american memory",
+        "farm security administration/office of war information black-and-white negatives",
+        "prints & photographs online catalog (library of congress)",
+        "lot 549",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 68.425476,
+      "shelf_id": "LC-USF34- 033096-D [P&P] LOT 549 (corresponding photographic print)",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "safety film negatives",
+        "marshall",
+        "united states",
+        "texas",
+        "sabine farms",
+        "harrison county"
+      ],
+      "timestamp": "2022-04-25T19:49:10.738Z",
+      "title": "Kitchen, typical farm home. Sabine Farms, Marshall, Texas",
+      "url": "https://www.loc.gov/item/2017783133/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/fsa/item/2017783135/",
+        "http://www.loc.gov/item/2017783135/",
+        "http://www.loc.gov/pictures/item/2017783135/",
+        "https://hdl.loc.gov/loc.pnp/fsa.8b21730",
+        "http://www.loc.gov/resource/fsa.8b21730/",
+        "http://lccn.loc.gov/2017783135"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lee, russell"
+      ],
+      "date": "1939-01-01",
+      "dates": [
+        "1939"
+      ],
+      "description": [
+        "1 negative : safety ; 3 1/4 x 4 1/4 inches or smaller."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T20:16:32.238Z",
+      "group": [
+        "fsa",
+        "catalog-split-05",
+        "catalog",
+        "fsa-owi-black-and-white-negatives",
+        "main-catalog-split-05",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2017783135/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8b21000/8b21700/8b21730_150px.jpg#h=115&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8b21000/8b21700/8b21730t.gif#h=110&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8b21000/8b21700/8b21730r.jpg#h=492&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8b21000/8b21700/8b21730v.jpg#h=786&w=1024"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "harrison county",
+        "marshall",
+        "united states",
+        "texas"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/19906691",
+        "http://www.loc.gov/item/fsa2000014307/pp",
+        "2017783135",
+        "2017-08-16t13:29:54",
+        "http://www.loc.gov/item/2017783135"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "american memory",
+        "farm security administration/office of war information black-and-white negatives",
+        "prints & photographs online catalog (library of congress)",
+        "lot 549",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 68.425476,
+      "shelf_id": "LC-USF34- 033098-D [P&P] LOT 549  (corresponding photographic print)",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "safety film negatives",
+        "marshall",
+        "united states",
+        "texas",
+        "sabine farms",
+        "harrison county"
+      ],
+      "timestamp": "2022-04-25T19:49:10.738Z",
+      "title": "FSA (Farm Security Administration) family in living room of home. Sabine Farms, Marshall, Texas",
+      "url": "https://www.loc.gov/item/2017783135/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/fsa/item/2017783136/",
+        "http://www.loc.gov/item/2017783136/",
+        "http://www.loc.gov/pictures/item/2017783136/",
+        "https://hdl.loc.gov/loc.pnp/fsa.8b21731",
+        "http://www.loc.gov/resource/fsa.8b21731/",
+        "http://lccn.loc.gov/2017783136"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lee, russell"
+      ],
+      "date": "1939-01-01",
+      "dates": [
+        "1939"
+      ],
+      "description": [
+        "1 negative : safety ; 3 1/4 x 4 1/4 inches or smaller."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T20:16:32.238Z",
+      "group": [
+        "fsa",
+        "catalog-split-06",
+        "catalog",
+        "fsa-owi-black-and-white-negatives",
+        "main-catalog-split-06",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2017783136/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8b21000/8b21700/8b21731_150px.jpg#h=114&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8b21000/8b21700/8b21731t.gif#h=111&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8b21000/8b21700/8b21731r.jpg#h=488&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/fsa/8b21000/8b21700/8b21731v.jpg#h=781&w=1024"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "harrison county",
+        "marshall",
+        "united states",
+        "texas"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/fsa2000014308/pp",
+        "http://www.loc.gov/item/2017783136",
+        "http://www.loc.gov/item/19906692",
+        "2017-08-16t13:29:56",
+        "2017783136"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "american memory",
+        "farm security administration/office of war information black-and-white negatives",
+        "prints & photographs online catalog (library of congress)",
+        "lot 549",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 68.425476,
+      "shelf_id": "LC-USF34- 033099-D [P&P] LOT 549  (corresponding photographic print)",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "safety film negatives",
+        "marshall",
+        "united states",
+        "texas",
+        "sabine farms",
+        "harrison county"
+      ],
+      "timestamp": "2022-04-25T19:49:10.738Z",
+      "title": "Wife of FSA (Farm Security Administration) client sewing in front of fireplace in her home on Sabine Farms. Marshall, Texas",
+      "url": "https://www.loc.gov/item/2017783136/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "fsa",
+      "catalog-split-06",
+      "catalog",
+      "catalog-split-05",
+      "fsa-owi-black-and-white-negatives",
+      "main-catalog-split-06",
+      "main-catalog",
+      "main-catalog-split-05",
+      "catalog-split-08",
+      "catalog-split-07",
+      "main-catalog-split-08",
+      "main-catalog-split-07",
+      "catalog-split-01",
+      "main-catalog-split-01",
+      "catalog-split-02",
+      "main-catalog-split-02",
+      "catalog-split-03",
+      "main-catalog-split-03",
+      "ndnp/newspapers",
+      "united-states-newspaper-directory",
+      "newspaper-titles",
+      "catalog-split-13",
+      "main-catalog-split-13",
+      "gmd.mar",
+      "general-maps",
+      "catalog-split-00",
+      "main-catalog-split-00",
+      "sanborn"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "fsa.8b21739",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 2.2122366428375244,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/fsa.8b21739/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/fsa.8b21739/?fo=json",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": null,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1796498638.4538567,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": 0,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 145156256,
+      "url": "https://tile.loc.gov/storage-services/master/pnp/fsa/8b21000/8b21700/8b21739u.tif",
+      "width": 0
+    },
+    {
+      "height": 0,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 290246032,
+      "url": "https://tile.loc.gov/storage-services/master/pnp/fsa/8b21000/8b21700/8b21739a.tif",
+      "width": 0
+    },
+    {
+      "height": 115,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 21339,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/fsa/8b21000/8b21700/8b21739_150px.jpg",
+      "width": 150
+    },
+    {
+      "height": 113,
+      "levels": 1,
+      "mimetype": "image/gif",
+      "size": 15917,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/fsa/8b21000/8b21700/8b21739t.gif",
+      "width": 150
+    },
+    {
+      "height": 490,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 150541,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/fsa/8b21000/8b21700/8b21739r.jpg",
+      "width": 640
+    },
+    {
+      "height": 783,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 337727,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/fsa/8b21000/8b21700/8b21739v.jpg",
+      "width": 1024
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": null,
+    "previous": null,
+    "total": 1
+  },
+  "related": {
+    "group_record": "//www.loc.gov/pictures/search/?q=LOT 549&fi=number&op=PHRASE&va=exact&co=coll&sg=true",
+    "lot_link": null,
+    "neighbors": "//www.loc.gov/pictures/related/?&co=fsa&pk=2017783145&st=gallery&sb=call_number#focus",
+    "survey_link": null
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/2019271425/"
+      ],
+      "campaigns": [],
+      "date": "1849",
+      "dates": [
+        "[1849 TO 1869]"
+      ],
+      "description": [
+        "Weekly Began with vol. I, no. 1 (May 26, 1849); ceased with vol. XX, no. 43 (June 4, 1869). Also issued on microfilm from Microfilm Center, Inc. Description based on: Vol. I, No. 1 (May 26, 1849); title from masthead (Chroniclingamerica.loc.gov, viewed January 3, 2020). Latest issue consulted: Vol. XX, no. 43 (June 4, 1869) (Chroniclingamerica.loc.gov, viewed January 3, 2020). Jefferson times Times and Republican"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-05-19T21:37:50.382Z",
+      "group": [
+        "ndnp/newspapers",
+        "united-states-newspaper-directory"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2019271425/",
+      "image_url": [],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "marshall",
+        "united states",
+        "texas",
+        "harrison county",
+        "harrison"
+      ],
+      "number": [
+        "2019271425",
+        "2689-646x",
+        "1134765377",
+        "2026-04-13t21:30:13",
+        "online resource"
+      ],
+      "original_format": [
+        "newspaper"
+      ],
+      "partof": [
+        "the texas republican (marshall, texas) 1849-1869 [online resource]",
+        "directory of u.s. newspapers in american libraries",
+        "serial and government publications division"
+      ],
+      "publication_frequency": [
+        "weekly"
+      ],
+      "score": 35.26027,
+      "shelf_id": "ISSN RECORD",
+      "site": [
+        "usnd"
+      ],
+      "subject": [
+        "harrison county (tex.)",
+        "marshall",
+        "united states",
+        "texas",
+        "harrison county",
+        "newspapers",
+        "marshall (tex.)",
+        "harrison"
+      ],
+      "timestamp": "2026-05-26T20:59:11.488Z",
+      "title": "The Texas Republican",
+      "type": [
+        "title"
+      ],
+      "url": "https://www.loc.gov/item/2019271425/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/sn83025730/",
+        "http://lccn.loc.gov/sn83025730",
+        "https://search.catalog.loc.gov/instances/16f195b4-7422-5cd7-a981-d629c00989e1"
+      ],
+      "batch": [
+        "txdn_eastland_ver01"
+      ],
+      "campaigns": [],
+      "date": "1849",
+      "description": [
+        "Weekly Vol. 1, no. 1 (May 26, 1849)-v. 20, no. 43 (June 4, 1869). Also issued on microfilm from Microfilm Center, Inc. Archived issues are available in digital format from the Library of Congress Chronicling America online collection. Description based on: Vol. 1, no. 1 (May 26, 1849). Latest issue consulted: Vol. 20, no. 43 (June 4, 1869). Jefferson times Times and Republican (OCoLC)14088894"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-11-30T21:36:33.557Z",
+      "group": [
+        "newspaper-titles",
+        "ndnp/newspapers",
+        "catalog-split-13",
+        "catalog",
+        "united-states-newspaper-directory",
+        "main-catalog-split-13"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/sn83025730/",
+      "image_url": [],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "latlong": [
+        32.545002,
+        -94.363315
+      ],
+      "location": [
+        "marshall",
+        "united states",
+        "texas",
+        "harrison county",
+        "harrison"
+      ],
+      "location_str": "",
+      "lonlat": [
+        -94.363315,
+        32.545002
+      ],
+      "number": [
+        "original",
+        "2026-04-13t21:30:13",
+        "1",
+        "oklahoma hist soc res libr",
+        "univ of texas at austin",
+        "microfilm master",
+        "2026-06-18t10:47:15.900000",
+        "dallas pub libr",
+        "wisconsin hist soc, newsp proj",
+        "rice univ, fondren libr",
+        "sn83025730",
+        "http://www.loc.gov/item/sn83025730/1869-06-04/ed-1/",
+        "http://www.loc.gov/item/sn83025730/1849-05-26/ed-1/",
+        "univ of texas at el paso",
+        "baylor univ",
+        "stephen f austin state univ",
+        "online resource",
+        "939",
+        "center for research libraries",
+        "2689-6451",
+        "trinity univ, coates libr",
+        "new york hist soc, newsp proj",
+        "microfilm service copy",
+        "2025-05-09t12:48:08.015499",
+        "univ of texas at arlington",
+        "9788480",
+        "abraham lincoln presidential libr",
+        "texas tech univ"
+      ],
+      "original_format": [
+        "newspaper"
+      ],
+      "partof": [
+        "the texas republican (marshall, tex.) 1849-1869",
+        "serial and government publications division",
+        "directory of u.s. newspapers in american libraries",
+        "catalog",
+        "chronicling america"
+      ],
+      "publication_frequency": [
+        "weekly"
+      ],
+      "score": 35.26027,
+      "shelf_id": "Newspaper",
+      "site": [
+        "chroniclingamerica",
+        "usnd",
+        "catalog"
+      ],
+      "subject": [
+        "harrison county (tex.)",
+        "marshall",
+        "united states",
+        "texas",
+        "harrison county",
+        "newspapers",
+        "marshall (tex.)",
+        "harrison"
+      ],
+      "timestamp": "2026-12-05T12:38:23.936Z",
+      "title": "The Texas Republican",
+      "type": [
+        "title"
+      ],
+      "url": "https://www.loc.gov/item/sn83025730/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2012586906",
+        "http://www.loc.gov/item/2012586906/",
+        "https://search.catalog.loc.gov/instances/07c59ccd-00e8-529c-9fcf-347a1d0e6f91",
+        "https://hdl.loc.gov/loc.gmd/g4033h.la000999",
+        "http://www.loc.gov/resource/g4033h.la000999/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "august gast & co",
+        "texas. general land office",
+        "walsh, w. c. (william c.)"
+      ],
+      "date": "1879",
+      "dates": [
+        "1879"
+      ],
+      "description": [
+        "Shows land ownership. \"Copyright 1879 W.C. Walsh, Commissioner of the Genl. Land Office of the State of Texas.\" \"Lithographed by A.Gast & Co.s New Process St. Louis.\" Copies mounted on paper. LC Land ownership maps, 999 Available also through the Library of Congress Web site as a raster image."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:39:21.800Z",
+      "group": [
+        "gmd.mar",
+        "catalog-split-07",
+        "catalog",
+        "general-maps",
+        "main-catalog-split-07"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2012586906/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd403/g4033/g4033h/la000999.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd403/g4033/g4033h/la000999.gif#h=150&w=162",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd403:g4033:g4033h:la000999/full/pct:12.5/0/default.jpg#h=784&w=849",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd403:g4033:g4033h:la000999/full/pct:25/0/default.jpg#h=1569&w=1699"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "harrison county",
+        "united states",
+        "texas"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2012586906",
+        "sheet",
+        "2025-06-07t05:06:09.800000",
+        "2015-07-15t08:53:04"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "county landownership maps",
+        "cultural landscapes",
+        "geography and map division",
+        "catalog"
+      ],
+      "score": 22.183924,
+      "shelf_id": "G4033.H36 1879 .T4",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "harrison county (tex.)",
+        "united states",
+        "texas",
+        "real property",
+        "landowners",
+        "cadastral maps",
+        "harrison county",
+        "maps"
+      ],
+      "timestamp": "2026-04-29T16:04:18.784Z",
+      "title": "Map of Harrison County, Texas",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/2012586906/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/89697207",
+        "http://www.loc.gov/item/89697207/",
+        "https://search.catalog.loc.gov/instances/ff1137af-2ba5-54f8-8707-c8f1f59d8f51",
+        "https://hdl.loc.gov/loc.gmd/g4033h.ct011491",
+        "http://www.loc.gov/resource/g4033h.ct011491/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "united states. soil conservation service",
+        "texas agricultural experiment station",
+        "national cartographic center (u.s.)"
+      ],
+      "date": "1989",
+      "dates": [
+        "1989"
+      ],
+      "description": [
+        "Depths shown by form lines. \"This general soil map is suitable for planning purposes only.\" In lower right margin: August 1974 4-R-33975 -- June 1974 4-R-33976. \"Base compiled from general highway map, 1973 revision ...\" Includes table \"Proportion of association in the county,\" location map, and descriptive legend. Text and table \"Soil interpretations for selected uses\" on verso. Available also through the Library of Congress Web site as a raster image."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:39:06.850Z",
+      "group": [
+        "gmd.mar",
+        "catalog-split-00",
+        "catalog",
+        "general-maps",
+        "main-catalog-split-00"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/89697207/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd403/g4033/g4033h/ct011491.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd403/g4033/g4033h/ct011491.gif#h=150&w=119",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd403:g4033:g4033h:ct011491/full/pct:12.5/0/default.jpg#h=1104&w=873",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd403:g4033:g4033h:ct011491/full/pct:25/0/default.jpg#h=2208&w=1746"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "harrison county",
+        "united states",
+        "texas"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2025-06-07t18:39:21.500000",
+        "2019-10-18t07:53:52",
+        "sheet",
+        "89697207"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "additional conservation and environment cartographic items",
+        "geography and map division",
+        "catalog"
+      ],
+      "score": 22.183924,
+      "shelf_id": "G4033.H36J3 1989 .U5",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "united states",
+        "texas",
+        "harrison county",
+        "maps",
+        "soils"
+      ],
+      "timestamp": "2026-04-29T16:26:00.109Z",
+      "title": "General soil map, Harrison County, Texas",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/89697207/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/sanborn08643_001/",
+        "https://hdl.loc.gov/loc.gmd/g4034mm.g4034mm_g086431885",
+        "http://www.loc.gov/resource/g4034mm.g4034mm_g086431885/"
+      ],
+      "campaigns": [],
+      "date": "1885-05",
+      "dates": [
+        "1885-05"
+      ],
+      "description": [
+        "May 1885. 6 sheet(s)."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2024-10-08T18:06:36.916Z",
+      "group": [
+        "sanborn"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/sanborn08643_001/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd403m/g4034m/g4034mm/g4034mm_g086431885/08643_1885-0001.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd403m/g4034m/g4034mm/g4034mm_g086431885/08643_1885-0001.gif#h=150&w=126",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd403m:g4034m:g4034mm:g4034mm_g086431885:08643_1885-0001/full/pct:12.5/0/default.jpg#h=956&w=806",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd403m:g4034m:g4034mm:g4034mm_g086431885:08643_1885-0001/full/pct:25/0/default.jpg#h=1912&w=1612"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "harrison county",
+        "marshall",
+        "united states",
+        "texas"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/jp2"
+      ],
+      "number": [
+        "2018-04-24t09:31:43"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "american memory",
+        "geography and map division",
+        "sanborn maps"
+      ],
+      "score": 17.3628,
+      "shelf_id": "http://www.loc.gov/item/sanborn08643_001/",
+      "site": [
+        "ammem"
+      ],
+      "timestamp": "2024-10-08T20:18:44.483Z",
+      "title": "Sanborn Fire Insurance Map from Marshall, Harrison County, Texas.",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/sanborn08643_001/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/sanborn08643_002/",
+        "https://hdl.loc.gov/loc.gmd/g4034mm.g4034mm_g086431889",
+        "http://www.loc.gov/resource/g4034mm.g4034mm_g086431889/"
+      ],
+      "campaigns": [],
+      "date": "1889-12",
+      "dates": [
+        "1889-12"
+      ],
+      "description": [
+        "Dec 1889. 8 sheet(s)."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2024-10-08T18:06:36.916Z",
+      "group": [
+        "sanborn"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/sanborn08643_002/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd403m/g4034m/g4034mm/g4034mm_g086431889/08643_1889-0001.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd403m/g4034m/g4034mm/g4034mm_g086431889/08643_1889-0001.gif#h=150&w=126",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd403m:g4034m:g4034mm:g4034mm_g086431889:08643_1889-0001/full/pct:12.5/0/default.jpg#h=956&w=806",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd403m:g4034m:g4034mm:g4034mm_g086431889:08643_1889-0001/full/pct:25/0/default.jpg#h=1912&w=1612"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "harrison county",
+        "marshall",
+        "united states",
+        "texas"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/jp2"
+      ],
+      "number": [
+        "2018-04-24t09:31:43"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "american memory",
+        "geography and map division",
+        "sanborn maps"
+      ],
+      "score": 17.3628,
+      "shelf_id": "http://www.loc.gov/item/sanborn08643_002/",
+      "site": [
+        "ammem"
+      ],
+      "timestamp": "2024-10-08T20:18:44.483Z",
+      "title": "Sanborn Fire Insurance Map from Marshall, Harrison County, Texas.",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/sanborn08643_002/"
+    }
+  ],
+  "reproductions": "<p>\n    If an image is displaying, you can download it yourself. (Some images \n    display only as thumbnails outside the Library of Congress because of rights \n    considerations, but you have access to larger size images on site.)\n</p>\n<p>\nAlternatively, you can purchase copies of various types through Library \nof Congress Duplication Services</a>.\n</p>\n<p>\n    <ol>\n        <p>\n            <li>\n                <strong>If a digital image is displaying:</strong>\n                The qualities of the digital image \n                partially depend on whether it was made from the original or an  \n                intermediate such as a copy negative or transparency. If the Reproduction \n                Number field above includes a reproduction number that starts with  \n                LC-DIG..., then there is a digital image that was made directly \n                from the original and is of sufficient resolution for most publication\n                purposes.\n            </li>\n        </p>\n        <li>\n            <strong>If there is information listed in the Reproduction Number field above:</strong>\n            You can use the reproduction number to purchase a copy from Duplication \n            Services.  It will be made from the source listed in the parentheses after  \n            the number. \n            <table width=\"75%\" border=\"1\" align=\"center\" cellpadding=\"1\" bordercolor=\"#993333\">\n                <tr>\n                    <td>\n                        <p>\n                            <strong>\n                                <center>\n                                    Expect\n                                    Delays in Service of Nitrate Negatives\n                                </center>\n                            </strong>\n                        </p>\n\t\t\t\t\t\t\n<p>\t\t\t\t\t\t\nReproductions of all types are available, but Duplication Services anticipates an \n8-10 week turnaround in completing orders, as all negatives must be reproduced at \ntheir off-site, cold storage facility.\n</p>\n<p>\nClues that an FSA/OWI/OEM image may be affected are:<br />\n<strong>Medium</strong> field says \"1 negative : nitrate\" OR <br />\n<strong>Reproduction Number</strong> field begins with: LC-USF33- \n</p>\n              \n                        <p>\n                            If either is the case, you may wish to consult\n                            with Prints and Photographs Division reference staff\n                            (202-707-6394). In certain instances, duplicate\n                            negatives are available for copying.\n                        </p>\n                    </td>\n                </tr>\n            </table>\n            <p>\n                If only black-and-white (&quot;b&w&quot;) sources are listed and you \n                desire a copy showing color or tint (assuming the original has any),  \n                you can generally purchase a quality copy of the original in color by \n                citing the Call Number listed above and including the catalog record \n                (&quot;About This Item&quot;) with your request.\n            </p>\n        </li>\n        <li>\n            <strong>If there is no information listed in the Reproduction Number field \n                above:</strong>\n            You can generally purchase a quality copy through \n            Duplication Services. Cite the Call Number listed above and include the catalog record (&quot;About This Item&quot;) with \n            your request.\n        </li>\n    </ol>\n</p>\n<p>\n    Price lists, contact information, and order forms are available on the<a href=\"//lcweb.loc.gov/preserv/pds/\">Duplication Services Web site</a>. \n</p>\n",
+  "resource": {
+    "caption": "intermediary roll film",
+    "image": "https://tile.loc.gov/storage-services/service/pnp/fsa/8b21000/8b21700/8b21739_150px.jpg",
+    "segment_count": 1,
+    "url": "https://www.loc.gov/resource/fsa.8b21739/"
+  },
+  "resources": [
+    {
+      "caption": "intermediary roll film",
+      "image": "https://tile.loc.gov/storage-services/service/pnp/fsa/8b21000/8b21700/8b21739_150px.jpg",
+      "segment_count": 1,
+      "url": "https://www.loc.gov/resource/fsa.8b21739/"
+    }
+  ],
+  "thesaurus_entry": null,
+  "timestamp": 1796498640666,
+  "type": "legacyzoom",
+  "unrestricted": true,
+  "views": {
+    "brief": "https://www.loc.gov/resource/fsa.8b21739/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/fsa.8b21739/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/fsa.8b21739/?fo=json&st=gallery",
+    "grid": "https://www.loc.gov/resource/fsa.8b21739/?fo=json&st=grid",
+    "image": "https://www.loc.gov/resource/fsa.8b21739/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/fsa.8b21739/?fo=json&st=list",
+    "pdf": "https://www.loc.gov/resource/fsa.8b21739/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/fsa.8b21739/?fo=json",
+    "slideshow": "https://www.loc.gov/resource/fsa.8b21739/?fo=json&st=slideshow",
+    "text": "https://www.loc.gov/resource/fsa.8b21739/?fo=json&st=text"
+  }
+}

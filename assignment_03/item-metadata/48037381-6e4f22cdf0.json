@@ -1,0 +1,1838 @@
+{
+  "articles_and_essays": null,
+  "cite_this": {
+    "apa": "Tempesta, A., Raimondi, G. B., Perrins, C. W. D., Lessing J. Rosenwald Collection &amp; Tipografia Medicea Orientale, P. (1591) <cite>al-Injīl al-muqaddas li-rabbinā Yasūʻal-Masīḥ al-maktūb min arbaʻ al-injīlīyīn al-muqaddasīn aʻnī: Mattá wa-Murqus wa-Lūqā wa-Yūḥannā = Evangelivm sanctvm Domini Nostri Iesu Christi conscriptvm a qvatvor Evangelistis sanctis idest: Matthaeo, Marco, Lvca, et Iohanne</cite>. [Romae, Typographia Medicea, i. e. 1591] [Pdf] Retrieved from the Library of Congress, https://www.loc.gov/item/48037381/.",
+    "chicago": "Tempesta, Antonio, Giovanni Battista Raimondi, Charles William Dyson Perrins,  Lessing J. Rosenwald Collection, and Printer Tipografia Medicea Orientale. <cite>al-Injīl al-muqaddas li-rabbinā Yasūʻal-Masīḥ al-maktūb min arbaʻ al-injīlīyīn al-muqaddasīn aʻnī: Mattá wa-Murqus wa-Lūqā wa-Yūḥannā = Evangelivm sanctvm Domini Nostri Iesu Christi conscriptvm a qvatvor Evangelistis sanctis idest: Matthaeo, Marco, Lvca, et Iohanne</cite>. [Romae, Typographia Medicea, i. e. 1591, 1591] Pdf. https://www.loc.gov/item/48037381/.",
+    "mla": "Tempesta, Antonio, et al. <cite>al-Injīl al-muqaddas li-rabbinā Yasūʻal-Masīḥ al-maktūb min arbaʻ al-injīlīyīn al-muqaddasīn aʻnī: Mattá wa-Murqus wa-Lūqā wa-Yūḥannā = Evangelivm sanctvm Domini Nostri Iesu Christi conscriptvm a qvatvor Evangelistis sanctis idest: Matthaeo, Marco, Lvca, et Iohanne</cite>. [Romae, Typographia Medicea, i. e. 1591, 1591] Pdf. Retrieved from the Library of Congress, &lt;www.loc.gov/item/48037381/&gt;."
+  },
+  "item": {
+    "_version_": 1874599952450060288,
+    "access_restricted": false,
+    "aka": [
+      "http://lccn.loc.gov/48037381",
+      "http://www.loc.gov/item/48037381/",
+      "https://search.catalog.loc.gov/instances/e95c0fbd-0549-5bbf-80f7-cc1cf3c39179",
+      "http://www.loc.gov/resource/rbc.2009rosen0881/",
+      "https://hdl.loc.gov/loc.rbc/rosenwald.0881.1"
+    ],
+    "call_number": [
+      "BS315 .A67 1591"
+    ],
+    "campaigns": [],
+    "contributor_names": [
+      "Tempesta, Antonio, 1555-1630",
+      "Raimondi, Giovanni Battista, 1540-1610",
+      "Perrins, Charles William Dyson, 1864-1958, former owner",
+      "Lessing J. Rosenwald Collection (Library of Congress)",
+      "Tipografia medicea orientale, printer"
+    ],
+    "contributors": [
+      {
+        "lessing j. rosenwald collection (library of congress)": "https://www.loc.gov/search/?fa=contributor:lessing+j.+rosenwald+collection+%28library+of+congress%29&fo=json"
+      },
+      {
+        "perrins, charles william dyson": "https://www.loc.gov/search/?fa=contributor:perrins,+charles+william+dyson&fo=json"
+      },
+      {
+        "raimondi, giovanni battista": "https://www.loc.gov/search/?fa=contributor:raimondi,+giovanni+battista&fo=json"
+      },
+      {
+        "tempesta, antonio": "https://www.loc.gov/search/?fa=contributor:tempesta,+antonio&fo=json"
+      },
+      {
+        "tipografia medicea orientale": "https://www.loc.gov/search/?fa=contributor:tipografia+medicea+orientale&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created_published": [
+      "Romae, Typographia Medicea, 1590 [i. e. 1591]"
+    ],
+    "date": "1591",
+    "dates": [
+      {
+        "1591": "https://www.loc.gov/search/?dates=1591/1591&fo=json"
+      }
+    ],
+    "description": [
+      "This is the first edition of the Gospels printed in Arabic. It was printed at the Typographia Medicea, a printing house established in Rome by Ferdinando de Medici at the request of Pope Gregory XIII for the purpose of spreading Christianity by printing biblical texts and liturgical books in oriental languages. The Typographia Medicea commissioned fonts of oriental type from some of the most important designers of the period, including noted French printer Robert Granjon, who designed this type face for this Arabic edition. The book is illustrated with 149 woodcuts, using 67 repeated blocks. Fourteen of these blocks are signed with monograms of the Florence artist Antonio Tempesta and the block cutter Leonardo Parasole."
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2026-08-26T15:11:31.845Z",
+    "extract_urls": [
+      "https://repo.loc.gov/access/public/rbc/2009rosen0881/.resource.json#paprika-rbc",
+      "http://lccn.loc.gov/48037381#catalog-split-02"
+    ],
+    "format": [
+      {
+        "book": "https://www.loc.gov/search/?fa=original_format:book&fo=json"
+      }
+    ],
+    "group": [
+      "paprika-rbc",
+      "catalog-split-02",
+      "catalog",
+      "main-catalog-split-02"
+    ],
+    "hassegments": true,
+    "id": "http://www.loc.gov/item/48037381/",
+    "image_url": [
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0881:0010/full/pct:6.25/0/default.jpg",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0881:0010/full/pct:6.25/0/default.jpg#h=263&w=191",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0881:0010/full/pct:12.5/0/default.jpg#h=527&w=382",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0881:0010/full/pct:25.0/0/default.jpg#h=1054&w=765",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0881:0010/full/pct:50.0/0/default.jpg#h=2109&w=1530",
+      "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0881:0010/full/pct:100.0/0/default.jpg#h=4218&w=3060"
+    ],
+    "index": 37,
+    "item": {
+      "call_number": [
+        "BS315 .A67 1591"
+      ],
+      "contributors": [
+        "Tempesta, Antonio, 1555-1630",
+        "Raimondi, Giovanni Battista, 1540-1610",
+        "Perrins, Charles William Dyson, 1864-1958, former owner",
+        "Lessing J. Rosenwald Collection (Library of Congress)",
+        "Tipografia medicea orientale, printer"
+      ],
+      "created_published": [
+        "Romae, Typographia Medicea, 1590 [i. e. 1591]"
+      ],
+      "date": "1591",
+      "format": [
+        "text"
+      ],
+      "language": [
+        "ara"
+      ],
+      "medium": [
+        "368 p. illus. 35 cm."
+      ],
+      "notes": [
+        "Woodcuts after designs by Antonio Tempesta.",
+        "Arabic title at head of title page. First printing of the Gospels in Arabic, edited by G.B. Raimondi.",
+        "Library of Congress. Lessing J. Rosenwald collection, 881",
+        "Also available in digital form on the Library of Congress Web site.",
+        "LC copy has bookplate of C. W. Dyson Perrins.",
+        "LAC ecr 2019-01-23 update (1 card)"
+      ],
+      "other_title": [
+        "الانجيل المقدس لربنا يسوع المسيح المکتوب من اربع الانجيليين المقدسين اعني : متى ومرقس ولوقا ويوحنا = Evangelivm sanctvm Domini Nostri Iesu Christi conscriptvm a qvatvor Evangelistis sanctis idest : Matthaeo, Marco, Lvca, et Iohanne",
+        "Evangelivm sanctvm Domini Nostri Iesu Christi conscriptvm a qvatvor Evangelistis sanctis idest : Matthaeo, Marco, Lvca, et Iohanne",
+        "Evangelium sanctum Domini Nostri Jesu Christi conscriptum a quatuor Evangelistis sanctis idest : Matthaeo, Marco, Luca, et Johanne"
+      ],
+      "subjects": [
+        "Italy--Rome"
+      ],
+      "summary": [
+        "This is the first edition of the Gospels printed in Arabic. It was printed at the Typographia Medicea, a printing house established in Rome by Ferdinando de Medici at the request of Pope Gregory XIII for the purpose of spreading Christianity by printing biblical texts and liturgical books in oriental languages. The Typographia Medicea commissioned fonts of oriental type from some of the most important designers of the period, including noted French printer Robert Granjon, who designed this type face for this Arabic edition. The book is illustrated with 149 woodcuts, using 67 repeated blocks. Fourteen of these blocks are signed with monograms of the Florence artist Antonio Tempesta and the block cutter Leonardo Parasole."
+      ],
+      "title": "al-Injīl al-muqaddas li-rabbinā Yasūʻal-Masīḥ al-maktūb min arbaʻ al-injīlīyīn al-muqaddasīn aʻnī : Mattá wa-Murqus wa-Lūqā wa-Yūḥannā = Evangelivm sanctvm Domini Nostri Iesu Christi conscriptvm a qvatvor Evangelistis sanctis idest : Matthaeo, Marco, Lvca, et Iohanne"
+    },
+    "language": [
+      "arabic"
+    ],
+    "languages": [
+      {
+        "arabic": "https://www.loc.gov/search/?fa=language:arabic&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "48037381",
+    "location": [
+      "rome",
+      "italy"
+    ],
+    "location_city": [
+      "rome"
+    ],
+    "location_country": [
+      "italy"
+    ],
+    "locations": [
+      {
+        "italy": "https://www.loc.gov/search/?fa=location:italy&fo=json"
+      },
+      {
+        "rome": "https://www.loc.gov/search/?fa=location:rome&fo=json"
+      }
+    ],
+    "locations_city": [
+      {
+        "rome": "https://www.loc.gov/search/?fa=location_city:rome&fo=json"
+      }
+    ],
+    "locations_country": [
+      {
+        "italy": "https://www.loc.gov/search/?fa=location_country:italy&fo=json"
+      }
+    ],
+    "medium": [
+      "368 p. illus. 35 cm."
+    ],
+    "mime_type": [
+      "image/jpeg",
+      "application/pdf",
+      "image/jp2"
+    ],
+    "notes": [
+      "Woodcuts after designs by Antonio Tempesta.",
+      "Arabic title at head of title page. First printing of the Gospels in Arabic, edited by G.B. Raimondi.",
+      "Library of Congress. Lessing J. Rosenwald collection, 881",
+      "LC copy has bookplate of C. W. Dyson Perrins.",
+      "LAC ecr 2019-01-23 update (1 card)"
+    ],
+    "number": [
+      "2026-08-24t17:27:05.400000",
+      "http://www.loc.gov/resource/rbc0001.2009rosen0881",
+      "48037381"
+    ],
+    "number_former_id": [
+      "http://www.loc.gov/resource/rbc0001.2009rosen0881"
+    ],
+    "number_lccn": [
+      "48037381"
+    ],
+    "number_source_modified": [
+      "2026-08-24t17:27:05.400000"
+    ],
+    "online_format": [
+      "image",
+      "pdf"
+    ],
+    "original_format": [
+      "book"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/48037381/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/48037381/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/48037381/dc"
+      }
+    ],
+    "other_title": [
+      "الانجيل المقدس لربنا يسوع المسيح المکتوب من اربع الانجيليين المقدسين اعني : متى ومرقس ولوقا ويوحنا = Evangelivm sanctvm Domini Nostri Iesu Christi conscriptvm a qvatvor Evangelistis sanctis idest : Matthaeo, Marco, Lvca, et Iohanne",
+      "Evangelivm sanctvm Domini Nostri Iesu Christi conscriptvm a qvatvor Evangelistis sanctis idest : Matthaeo, Marco, Lvca, et Iohanne",
+      "Evangelium sanctum Domini Nostri Jesu Christi conscriptum a quatuor Evangelistis sanctis idest : Matthaeo, Marco, Luca, et Johanne"
+    ],
+    "partof": [
+      {
+        "count": 2838,
+        "title": "lessing j. rosenwald collection",
+        "url": "https://www.loc.gov/collections/lessing-j-rosenwald/?fo=json"
+      },
+      {
+        "count": 6513,
+        "title": "rare book selections",
+        "url": "https://www.loc.gov/collections/rare-book-selections/?fo=json"
+      },
+      {
+        "count": 29927,
+        "title": "rare book and special collections division",
+        "url": "https://www.loc.gov/search/?fa=partof:rare+book+and+special+collections+division&fo=json"
+      },
+      {
+        "count": 1902686,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "resources": [
+      {
+        "caption": "Rosenwald Collection copy",
+        "files": 384,
+        "former_urls": 1,
+        "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0881:0010/full/pct:6.25/0/default.jpg",
+        "paprika": [
+          "path",
+          "version",
+          "type",
+          "schema_version"
+        ],
+        "pdf": "https://tile.loc.gov/storage-services/public/rbc/2009rosen0881/2009rosen0881.pdf",
+        "representative_index": 9,
+        "url": "https://www.loc.gov/resource/rbc.2009rosen0881/"
+      }
+    ],
+    "rights": [
+      "<p>The Library of Congress is not aware of any U.S. copyright or any other restrictions in the documents in this collection. However, some of the content may be protected by the U.S. Copyright Law (Title 17, U.S.C.) and/or by the copyright or neighboring-rights laws of other nations. Additionally, the reproduction of some materials may be restricted by privacy and/or publicity rights. The determination of the status of an item ultimately rests with the person desiring to reproduce or use the item.</p>\r\n<p>Transmission or reproduction of protected items beyond that allowed by fair use requires the written permission of the copyright owners.</p>\r\n<p>Credit Line: Library of Congress, Rare Book and Special Collections Division</p>\r\n<h2>Availability of Reproductions</h2>\r\n<p>To inquire about copies of Rare Book and Special Collections Division items, contact the <a href=\"https://www.loc.gov/duplicationservices/\">Photoduplication Service</a> (telephone: 202-707-5640). Orders are accepted by mail and by fax.</p>\r\n<p>The Photoduplication Service estimates that it takes 3-6 weeks to complete an order.</p>\r\n<h2>For Further Information</h2>\r\n<p>If you have comments or additional questions, please <a href=\"https://www.loc.gov/rr/rarebook/contact.html\">contact us</a>.</p>\r\n"
+    ],
+    "score": 15.978855,
+    "shard": "08",
+    "shelf_id": "BS315 .A67 1591",
+    "site": [
+      "catalog"
+    ],
+    "source_modified": "2000-01-01T12:00:00Z",
+    "subject": [
+      "rome",
+      "italy"
+    ],
+    "subject_headings": [
+      "Italy--Rome"
+    ],
+    "subjects": [
+      {
+        "italy": "https://www.loc.gov/search/?fa=subject:italy&fo=json"
+      },
+      {
+        "rome": "https://www.loc.gov/search/?fa=subject:rome&fo=json"
+      }
+    ],
+    "summary": [
+      "This is the first edition of the Gospels printed in Arabic. It was printed at the Typographia Medicea, a printing house established in Rome by Ferdinando de Medici at the request of Pope Gregory XIII for the purpose of spreading Christianity by printing biblical texts and liturgical books in oriental languages. The Typographia Medicea commissioned fonts of oriental type from some of the most important designers of the period, including noted French printer Robert Granjon, who designed this type face for this Arabic edition. The book is illustrated with 149 woodcuts, using 67 repeated blocks. Fourteen of these blocks are signed with monograms of the Florence artist Antonio Tempesta and the block cutter Leonardo Parasole."
+    ],
+    "timestamp": "2026-08-26T15:23:47.015Z",
+    "title": "al-Injīl al-muqaddas li-rabbinā Yasūʻal-Masīḥ al-maktūb min arbaʻ al-injīlīyīn al-muqaddasīn aʻnī : Mattá wa-Murqus wa-Lūqā wa-Yūḥannā = Evangelivm sanctvm Domini Nostri Iesu Christi conscriptvm a qvatvor Evangelistis sanctis idest : Matthaeo, Marco, Lvca, et Iohanne",
+    "type": [
+      "text"
+    ],
+    "url": "https://www.loc.gov/item/48037381/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/47043532",
+        "http://www.loc.gov/item/47043532/",
+        "https://search.catalog.loc.gov/instances/0919c62c-7717-5a3d-a987-5028cbc5bcce",
+        "http://www.loc.gov/resource/rbc.2004rosen0239/",
+        "https://hdl.loc.gov/loc.rbc/rosenwald.0239"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "plannck, stephan",
+        "torquemada, juan de",
+        "perrins, charles william dyson",
+        "lessing j. rosenwald collection (library of congress)"
+      ],
+      "date": "1484",
+      "dates": [
+        "1484"
+      ],
+      "description": [
+        "Library of Congress. Lessing J. Rosenwald collection, 239 Goff, F.R. Incunabula in American libraries, T-540 Reichling, D. Appendices ad Hainii-Copingeri Repertorium bibliographicum, 1100 Perrins, C.W.D. Italian book-illustrations and early printing, 34 Also available in digital form on the Library of Congress Web site. LC copy has bookplate of C.W. Dyson Perrins."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:06:44.580Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-12",
+        "catalog",
+        "main-catalog-split-12"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/47043532/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2004rosen0239:0007/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2004rosen0239:0007/full/pct:12.5/0/default.jpg#h=456&w=333",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2004rosen0239:0007/full/pct:25.0/0/default.jpg#h=913&w=667",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2004rosen0239:0007/full/pct:50.0/0/default.jpg#h=1827&w=1334",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2004rosen0239:0007/full/pct:100.0/0/default.jpg#h=3654&w=2668"
+      ],
+      "index": 37,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "rome",
+        "italy"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2026-08-24t17:27:04.600000",
+        "47043532",
+        "http://www.loc.gov/resource/rbc0001.2004rosen0239"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "catalog",
+        "lessing j. rosenwald collection",
+        "rare book and special collections division",
+        "rare book selections"
+      ],
+      "score": 24.519548,
+      "shelf_id": "Incun. 1484 .T6",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "rome",
+        "italy",
+        "early works to 1800",
+        "meditations",
+        "incunabula"
+      ],
+      "timestamp": "2026-08-26T15:21:08.038Z",
+      "title": "Meditationes, seu Contemplationes devotissimae",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/47043532/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/47043544",
+        "http://www.loc.gov/item/47043544/",
+        "https://search.catalog.loc.gov/instances/9a549984-da48-59b5-a0ae-1ac84b1624d8",
+        "http://www.loc.gov/resource/rbc.2020rosen0272/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.0272"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lessing j. rosenwald collection (library of congress)",
+        "bonet",
+        "fritag, andreas",
+        "perrins, charles william dyson"
+      ],
+      "date": "1492",
+      "dates": [
+        "1492"
+      ],
+      "description": [
+        "Library of Congress. Lessing J. Rosenwald collection, 272 Goff, F.R. Incunabula in American libraries, L-71 Reichling, D. Appendices ad Hainii-Copingeri Repertorium bibliographicum, 9926 (variation) Catalogue of books printed in the XVth century now in the British Museum, IV, p. 136 (IA.19342) Gesamtkatalog der Wiegendrucke, 4841 Also available in digital form on the Library of Congress Web site. LC copy: provenance: C.W. Dyson Perrins (bookplate)."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-29T11:33:15.582Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-15",
+        "catalog",
+        "main-catalog-split-15"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/47043544/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0272:0002/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0272:0002/full/pct:12.5/0/default.jpg#h=443&w=308",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0272:0002/full/pct:25.0/0/default.jpg#h=887&w=617",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0272:0002/full/pct:50.0/0/default.jpg#h=1775&w=1235",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2020rosen0272:0002/full/pct:100.0/0/default.jpg#h=3551&w=2471"
+      ],
+      "index": 38,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "rome",
+        "italy"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "2026-08-26t13:27:26.100000",
+        "47043544",
+        "http://www.loc.gov/resource/rbc0001.2020rosen0272"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "catalog",
+        "lessing j. rosenwald collection",
+        "rare book and special collections division",
+        "rare book selections"
+      ],
+      "score": 24.519548,
+      "shelf_id": "Incun. X .B77",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "astrology",
+        "rome",
+        "italy",
+        "early works to 1800",
+        "incunabula"
+      ],
+      "timestamp": "2026-08-29T11:53:25.284Z",
+      "title": "Anulus astronomicus",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/47043544/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/65058953",
+        "http://www.loc.gov/item/65058953/",
+        "https://search.catalog.loc.gov/instances/b965b395-22d5-5da6-a06d-7ab6b401682d",
+        "http://www.loc.gov/resource/rbc.2023rosen0334/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.0334"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "plannck, stephan",
+        "torquemada, juan de",
+        "perrins, charles william dyson",
+        "lessing j. rosenwald collection (library of congress)"
+      ],
+      "date": "1498",
+      "dates": [
+        "1498"
+      ],
+      "description": [
+        "LC copy: provenance: C.W. Dyson Perrins (bookplate). Library of Congress. Lessing J. Rosenwald collection, 334 Goff, F.R. Incunabula in American libraries, T-541 Copinger, W.A. Supplement to Hain's Repertorium bibliographicum, 15728 Catalogue of books printed in the XVth century now in the British Museum, IV, p. 100 (IA.18592)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-10-07T12:43:30.531Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-09",
+        "catalog",
+        "rbc/scd",
+        "main-catalog-split-09",
+        "rare-book-scan-on-demand-new"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/65058953/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0334:0010/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0334:0010/full/pct:12.5/0/default.jpg#h=428&w=295",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0334:0010/full/pct:25.0/0/default.jpg#h=856&w=590",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0334:0010/full/pct:50.0/0/default.jpg#h=1713&w=1180",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0334:0010/full/pct:100.0/0/default.jpg#h=3426&w=2360"
+      ],
+      "index": 39,
+      "language": [
+        "latin"
+      ],
+      "location": [
+        "rome",
+        "italy"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/rbc0001.2023rosen0334",
+        "2026-09-18t11:22:39.900000",
+        "65058953"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "catalog",
+        "lessing j. rosenwald collection",
+        "rare book and special collections division",
+        "rare book selections"
+      ],
+      "score": 24.519548,
+      "shelf_id": "Incun. 1498 .T65",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "rome",
+        "italy",
+        "early works to 1800",
+        "meditations",
+        "incunabula"
+      ],
+      "timestamp": "2026-10-07T13:26:01.948Z",
+      "title": "Meditationes, seu Contemplationes devotissimae",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/65058953/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://hdl.loc.gov/loc.wdl/wdl.9918",
+        "http://www.loc.gov/resource/gdcwdl.wdl_09918/",
+        "http://www.loc.gov/item/2021666214/",
+        "http://lccn.loc.gov/2021666214",
+        "http://www.loc.gov/resource/wdl.9918/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "granjon, robert",
+        "tempesta, antonio",
+        "parasole, leonardo, 1570 1630"
+      ],
+      "date": "1590-01-01",
+      "dates": [
+        "1590"
+      ],
+      "description": [
+        "The Typographia Medicea (Medici Oriental Press) was founded in 1584 by Cardinal Ferdinando de' Medici for the purpose of printing Christian texts in Middle Eastern languages, including Arabic, Turkish, and Syriac. This Arabic gospel was produced by the press in 1590--91. The beautiful cursive Arabic type, designed by Robert Granjon (1513--90), represented an advance on all previous European attempts at creating an Arabic typeface. The fine engravings by Leonardo (Norsino) Parasole (circa 1570--1630) are after designs by Antonio Tempesta (1555--1630), who was in turn inspired by Albrecht Dürer (1471--1528). The work was issued in two versions, this one in Arabic only, and another with an interlinear Latin translation. This copy came to Saint John's Abbey, Minnesota, in the late 19th or early 20th century, probably through Father Placidus Wingerter OSB, who was a professor at the Greek College in Rome."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-07-23T19:36:09.893Z",
+      "group": [
+        "wdlpartner",
+        "catalog-split-14",
+        "catalog",
+        "world-digital-library-partners",
+        "main-catalog-split-14",
+        "main-catalog"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2021666214/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:09:91:8:wdl_09918:0006/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:09:91:8:wdl_09918:0006/full/pct:12.5/0/default.jpg#h=333&w=242",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:09:91:8:wdl_09918:0006/full/pct:25/0/default.jpg#h=667&w=485",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:09:91:8:wdl_09918:0006/full/pct:50/0/default.jpg#h=1334&w=970",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:09:91:8:wdl_09918:0006/full/pct:100/0/default.jpg#h=2668&w=1940"
+      ],
+      "index": 40,
+      "language": [
+        "arabic"
+      ],
+      "location": [
+        "lazio",
+        "rome",
+        "italy"
+      ],
+      "mime_type": [
+        "application/zip",
+        "application/pdf",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2021666214",
+        "2021-05-25t17:17:58"
+      ],
+      "online_format": [
+        "compressed data",
+        "pdf",
+        "image"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "world digital library - partner items",
+        "hill museum & manuscript library",
+        "catalog",
+        "world digital library"
+      ],
+      "score": 22.66206,
+      "shelf_id": "http://lccn.loc.gov/2021666214",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "lazio",
+        "rome",
+        "bible. new testament",
+        "bible",
+        "italy",
+        "1590 to 1591"
+      ],
+      "timestamp": "2022-09-11T21:02:44.811Z",
+      "title": "The Holy Gospel of the Lord Jesus Christ.",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2021666214/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/48032382",
+        "http://www.loc.gov/item/48032382/",
+        "https://search.catalog.loc.gov/instances/8556d643-b66d-54d9-a1e3-6a4b218eed81",
+        "http://www.loc.gov/resource/rbc.2021rosen0290/",
+        "http://www.loc.gov/resource/rbc0001.2021rosen0290/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lessing j. rosenwald collection (library of congress)",
+        "mayr, sigismund",
+        "besicken, johann",
+        "dati, giuliano"
+      ],
+      "date": "1494",
+      "dates": [
+        "1494"
+      ],
+      "description": [
+        "Continuation of the author's La gran magnificenza del prete Gianni. Library of Congress. Lessing J. Rosenwald collection, 290 Goff, F.R. Incunabula in American libraries, D-48 Reichling, D. Appendices ad Hainii-Copingeri Repertorium bibliographicum, 5964 (variations) Gesamtkatalog der Wiegendrucke, 7994 (variations) IGI 3313 Sander, M. Livre à figures italien depuis 1467 jusqu'à 1530, 2360 Also available in digital form on the Library of Congress Web site."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:15:45.627Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-14",
+        "catalog",
+        "main-catalog-split-14"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/48032382/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0290:0012/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0290:0012/full/pct:12.5/0/default.jpg#h=422&w=323",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0290:0012/full/pct:25.0/0/default.jpg#h=845&w=646",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0290:0012/full/pct:50.0/0/default.jpg#h=1691&w=1293",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen0290:0012/full/pct:100.0/0/default.jpg#h=3382&w=2586"
+      ],
+      "index": 41,
+      "language": [
+        "italian"
+      ],
+      "location": [
+        "rome",
+        "italy",
+        "america"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "application/pdf",
+        "application/json",
+        "text/plain"
+      ],
+      "number": [
+        "2026-08-24t13:45:53.200000",
+        "48032382",
+        "http://www.loc.gov/resource/rbc0001.2021rosen0290"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "catalog",
+        "lessing j. rosenwald collection",
+        "rare book and special collections division",
+        "rare book selections"
+      ],
+      "score": 20.271248,
+      "shelf_id": "Incun. X .D22",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "spanish",
+        "rome",
+        "italy",
+        "early works to 1800",
+        "discovery and exploration",
+        "incunabula",
+        "america"
+      ],
+      "timestamp": "2026-08-26T15:48:25.654Z",
+      "title": "Il secondo cantare dell'India",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/48032382/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/14015849",
+        "http://www.loc.gov/item/14015849/",
+        "https://search.catalog.loc.gov/instances/f7018884-5d4a-5273-9130-4b4dcb803157",
+        "http://www.loc.gov/resource/rbc.2021rosen1083/",
+        "https://hdl.loc.gov/loc.rbc/Rosenwald.1083"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lessing j. rosenwald collection (library of congress)",
+        "androuet du cerceau, jacques"
+      ],
+      "date": "1584",
+      "dates": [
+        "1584"
+      ],
+      "description": [
+        "Library of Congress. Lessing J. Rosenwald collection, 1083 LAC ecr 2019-09-20 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:14:19.354Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-00",
+        "catalog",
+        "main-catalog-split-00"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/14015849/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1083:0018/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1083:0018/full/pct:6.25/0/default.jpg#h=361&w=260",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1083:0018/full/pct:12.5/0/default.jpg#h=723&w=521",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1083:0018/full/pct:25.0/0/default.jpg#h=1447&w=1043",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1083:0018/full/pct:50.0/0/default.jpg#h=2895&w=2086",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1083:0018/full/pct:100.0/0/default.jpg#h=5790&w=4172"
+      ],
+      "index": 42,
+      "language": [
+        "french"
+      ],
+      "location": [
+        "rome",
+        "italy"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "application/pdf",
+        "application/json",
+        "text/plain"
+      ],
+      "number": [
+        "14015849",
+        "http://www.loc.gov/resource/rbc0001.2021rosen1083",
+        "2026-08-24t13:45:53"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "catalog",
+        "lessing j. rosenwald collection",
+        "rare book and special collections division",
+        "rare book selections"
+      ],
+      "score": 20.271248,
+      "shelf_id": "NA311 .A5 NA311 .A5 Copy 2",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "rome",
+        "architecture",
+        "italy"
+      ],
+      "timestamp": "2026-08-26T15:58:01.574Z",
+      "title": "Livre des edifices antiques romains : contenant les ordonances et dresseings des plvs signalez & principaux bastiments qui se trouuoient à Rome du temps qu'elle estoit en sa plus grande fleur: partie desquels bastiments se void encor à present, le reste aiant esté ou du tout ou en partie ruiné",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/14015849/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "paprika-rbc",
+      "catalog-split-02",
+      "catalog",
+      "main-catalog-split-02",
+      "catalog-split-12",
+      "main-catalog-split-12",
+      "catalog-split-15",
+      "main-catalog-split-15",
+      "catalog-split-09",
+      "rbc/scd",
+      "main-catalog-split-09",
+      "rare-book-scan-on-demand-new",
+      "wdlpartner",
+      "catalog-split-14",
+      "world-digital-library-partners",
+      "main-catalog-split-14",
+      "main-catalog",
+      "catalog-split-00",
+      "main-catalog-split-00",
+      "gmd.mar",
+      "catalog-split-05",
+      "general-maps",
+      "main-catalog-split-05",
+      "catalog-split-08",
+      "main-catalog-split-08",
+      "cph",
+      "catalog-split-01",
+      "miscellaneous-items-high-demand",
+      "main-catalog-split-01"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "rbc.2009rosen0881",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 3.45664381980896,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/rbc.2009rosen0881/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json&sp=37",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ],
+      "sp": [
+        "37"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/rbc.2009rosen0881/?fo=json&sp=37",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": 37,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1796498471.7766075,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": "4170",
+      "info": "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0881:0037/info.json",
+      "levels": "6",
+      "mimetype": "image/jp2",
+      "other_name": "0037.jp2",
+      "segment_title": "",
+      "size": 1994998,
+      "url": "https://tile.loc.gov/storage-services/public/rbc/2009rosen0881/0037.jp2",
+      "width": "3192"
+    },
+    {
+      "height": 4170,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0881:0037/full/pct:100.0/0/default.jpg",
+      "width": 3192
+    },
+    {
+      "height": 2085,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0881:0037/full/pct:50.0/0/default.jpg",
+      "width": 1596
+    },
+    {
+      "height": 1042,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0881:0037/full/pct:25.0/0/default.jpg",
+      "width": 798
+    },
+    {
+      "height": 521,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0881:0037/full/pct:12.5/0/default.jpg",
+      "width": 399
+    },
+    {
+      "height": 260,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0881:0037/full/pct:6.25/0/default.jpg",
+      "width": 199
+    }
+  ],
+  "pagination": {
+    "current": 37,
+    "first": "https://www.loc.gov/resource/rbc.2009rosen0881/?fo=json&sp=1",
+    "from": 37,
+    "last": "https://www.loc.gov/resource/rbc.2009rosen0881/?fo=json&sp=39",
+    "next": "https://www.loc.gov/resource/rbc.2009rosen0881/?fo=json&sp=38",
+    "of": 384,
+    "page_list": [
+      {
+        "number": 1,
+        "url": "https://www.loc.gov/resource/rbc.2009rosen0881/?fo=json&sp=1"
+      },
+      {
+        "number": "...",
+        "url": "https://www.loc.gov/resource/rbc.2009rosen0881/?fo=json&sp=34"
+      },
+      {
+        "number": 35,
+        "url": "https://www.loc.gov/resource/rbc.2009rosen0881/?fo=json&sp=35"
+      },
+      {
+        "number": 36,
+        "url": "https://www.loc.gov/resource/rbc.2009rosen0881/?fo=json&sp=36"
+      },
+      {
+        "number": 37,
+        "url": null
+      },
+      {
+        "number": 38,
+        "url": "https://www.loc.gov/resource/rbc.2009rosen0881/?fo=json&sp=38"
+      },
+      {
+        "number": 39,
+        "url": "https://www.loc.gov/resource/rbc.2009rosen0881/?fo=json&sp=39"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": "https://www.loc.gov/resource/rbc.2009rosen0881/?fo=json&sp=36",
+    "results": "37 - 37",
+    "to": 37,
+    "total": 384
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/2021671074/",
+        "http://lccn.loc.gov/2021671074",
+        "https://hdl.loc.gov/loc.wdl/wdl.21661",
+        "http://www.loc.gov/resource/wdl.21661/",
+        "http://www.loc.gov/resource/gdcwdl.wdl_21661/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "romagnoli, u."
+      ],
+      "date": "1910-01-01",
+      "dates": [
+        "1910"
+      ],
+      "description": [
+        "The photograph presented here, taken in 1910, shows the composer Giacomo Puccini (1858--1924) seated at the piano. The handwritten note on the back reads \"Photograph: U. Romagnoli, Rome, Via di Pietro 87.\" The photograph is from the Fondo Bonturi-Razzi in the State Library of Lucca, which consists of more than 500 letters, postcards, photographs and other items relating to the life and work of Puccini. The collection was acquired by the State Library of Lucca in 2006 from the heirs of Giuseppe Razzi and his wife Adelaide (Ida) Bonturi, the sister of Puccini's wife Elvira Bonturi Puccini (1860--1930). Puccini was born in Lucca into a family of musicians that for two centuries had provided the musical directors of the Cathedral of San Martino in Lucca. He served for a time as organist for the cathedral before studying composition in Milan. In 1891 he moved to the small town Torre del Lago near the Tyrrhenian Sea. There he wrote his most famous operas, including La Bohème (1896), Tosca (1900), and Madama Butterfly (1904). Later bursts of creativity produced the three operas of Il Trittico (Il Tabarro, Suor Angelica, and Gianni Schicchi), which premiered in 1918, and Turandot, which premiered in 1926, after the composer's death."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-07-24T06:27:45.473Z",
+      "group": [
+        "wdlpartner",
+        "catalog-split-14",
+        "catalog",
+        "world-digital-library-partners",
+        "main-catalog-split-14",
+        "main-catalog"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2021671074/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:21:66:1:wdl_21661:368511ab/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:21:66:1:wdl_21661:368511ab/full/pct:12.5/0/default.jpg#h=349&w=266",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:21:66:1:wdl_21661:368511ab/full/pct:25/0/default.jpg#h=699&w=532",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:21:66:1:wdl_21661:368511ab/full/pct:50/0/default.jpg#h=1399&w=1065",
+        "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:21:66:1:wdl_21661:368511ab/full/pct:100/0/default.jpg#h=2799&w=2130"
+      ],
+      "index": 37,
+      "language": [
+        "not applicable",
+        "no linguistic content"
+      ],
+      "location": [
+        "lazio",
+        "rome",
+        "italy"
+      ],
+      "mime_type": [
+        "application/zip",
+        "application/pdf",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2021671074",
+        "2021-07-16t09:22:09"
+      ],
+      "online_format": [
+        "compressed data",
+        "pdf",
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "other_title": [
+        "Fotografie Originali del Fondo Pucciniano Bonturi-Razzi"
+      ],
+      "partof": [
+        "world digital library - partner items",
+        "catalog",
+        "state library of lucca",
+        "world digital library"
+      ],
+      "score": 15.840574,
+      "shelf_id": "http://lccn.loc.gov/2021671074",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "composers",
+        "lazio",
+        "rome",
+        "musicians",
+        "puccini, giacomo",
+        "italy"
+      ],
+      "timestamp": "2022-09-11T21:49:22.192Z",
+      "title": "Photograph of Giacomo Puccini.",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2021671074/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2018588032",
+        "http://www.loc.gov/item/2018588032/",
+        "https://search.catalog.loc.gov/instances/5de7c518-e63c-5d79-83bb-8d99256d3d5d",
+        "https://hdl.loc.gov/loc.gmd/g6714r.fi000165",
+        "http://www.loc.gov/resource/g6714r.fi000165/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "murray, john",
+        "j. & c. walker (firm)",
+        "fillmore, millard"
+      ],
+      "date": "1850",
+      "dates": [
+        "1850"
+      ],
+      "description": [
+        "Relief shown by hachures. Includes index. LC copy sectioned into 28 and mounted on cloth, folding to 14 x 10 cm. Signed on verso: M. Fillmore. Jany. 8, 1856. Available also through the Library of Congress Web site as a raster image."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:38:51.697Z",
+      "group": [
+        "gmd.mar",
+        "catalog-split-05",
+        "catalog",
+        "general-maps",
+        "main-catalog-split-05"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2018588032/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd6/g6714/g6714r/fi000165.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd6/g6714/g6714r/fi000165.gif#h=150&w=181",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd6:g6714:g6714r:fi000165/full/pct:12.5/0/default.jpg#h=829&w=998",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd6:g6714:g6714r:fi000165/full/pct:25/0/default.jpg#h=1658&w=1997"
+      ],
+      "index": 38,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "rome",
+        "italy"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2018-04-24t12:18:25",
+        "2025-06-07t08:57:45",
+        "2018588032",
+        "sheet"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "general maps",
+        "catalog",
+        "cities and towns",
+        "geography and map division"
+      ],
+      "score": 15.840574,
+      "shelf_id": "G6714.R7 1850 .M8",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "rome (italy)",
+        "maps",
+        "rome",
+        "italy"
+      ],
+      "timestamp": "2026-04-29T16:10:30.551Z",
+      "title": "Plan of Rome",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/2018588032/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/map47000177",
+        "http://www.loc.gov/item/map47000177/",
+        "https://search.catalog.loc.gov/instances/a718dd80-76ff-5d09-a832-14d4e6af26d3",
+        "https://hdl.loc.gov/loc.gmd/g6714r.ct003650n",
+        "http://www.loc.gov/resource/g6714r.ct003650n/",
+        "https://hdl.loc.gov/loc.gmd/g6714r.ct003650s",
+        "http://www.loc.gov/resource/g6714r.ct003650s/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "great britain. royal air force. central interpretation unit"
+      ],
+      "date": "1944",
+      "dates": [
+        "1944"
+      ],
+      "description": [
+        "Relief shown by contours. \"2-44.\" Includes index. Available also through the Library of Congress Web site as a raster image."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-04-29T15:39:47.547Z",
+      "group": [
+        "gmd.mar",
+        "catalog-split-08",
+        "catalog",
+        "general-maps",
+        "main-catalog-split-08"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/map47000177/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd6/g6714/g6714r/ct003650n.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd6/g6714/g6714r/ct003650n.gif#h=118&w=150",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd6:g6714:g6714r:ct003650n/full/pct:12.5/0/default.jpg#h=1485&w=1887",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd6:g6714:g6714r:ct003650n/full/pct:25/0/default.jpg#h=2970&w=3775"
+      ],
+      "index": 39,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "rome",
+        "italy"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/tiff",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "sheet",
+        "2025-06-26t15:33:15",
+        "2025-06-30t04:13:48.700000",
+        "map47000177"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "catalog",
+        "cities and towns",
+        "geography and map division"
+      ],
+      "score": 15.840574,
+      "shelf_id": "G6714.R7 1944 .G7a",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "rome (italy)",
+        "maps",
+        "rome",
+        "italy"
+      ],
+      "timestamp": "2026-04-29T16:38:03.311Z",
+      "title": "Town plan of Roma (Rome)",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/map47000177/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/50032645",
+        "http://www.loc.gov/item/50032645/",
+        "https://search.catalog.loc.gov/instances/5743e257-d500-55b4-ae4f-f7f8d155d9b0",
+        "http://www.loc.gov/resource/rbc.2003rosen1363/",
+        "https://hdl.loc.gov/loc.rbc/rosenwald.1363"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "lessing j. rosenwald collection (library of congress)"
+      ],
+      "date": "1600",
+      "dates": [
+        "1600"
+      ],
+      "description": [
+        "Manuscript on paper. Leaves 4-81 so numbered. Title devised by Library staff. Mainly pen and ink diagrsams and drawings, some painted with water colors. Francesco Tensini, whose work La fortificatione was first published in 1624, is quoted on leaves 29 and [102]. Library of Congress. Lessing J. Rosenwald collection, 1363 Also available in digital form on the Library of Congress Web site. The text accompanying part of the illustration is in Italian, a few pages are in Spanish. LAC ddw 2022-02-09 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:14:19.354Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-09",
+        "catalog",
+        "main-catalog-split-09"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/50032645/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2003rosen1363:0006/full/pct:25.0/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2003rosen1363:0006/full/pct:25.0/0/default.jpg#h=332&w=470",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2003rosen1363:0006/full/pct:50.0/0/default.jpg#h=664&w=941",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2003rosen1363:0006/full/pct:100.0/0/default.jpg#h=1329&w=1882"
+      ],
+      "index": 40,
+      "language": [
+        "italian"
+      ],
+      "location": [
+        "italy"
+      ],
+      "mime_type": [
+        "image/jpeg",
+        "application/pdf",
+        "image/jp2"
+      ],
+      "number": [
+        "50032645",
+        "2026-08-24t17:27:01.700000",
+        "http://www.loc.gov/resource/rbc0001.2003rosen1363"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "manuscript/mixed material"
+      ],
+      "partof": [
+        "catalog",
+        "lessing j. rosenwald collection",
+        "rare book and special collections division",
+        "rare book selections"
+      ],
+      "score": 14.077104,
+      "shelf_id": "Rosenwald Coll. ms. no. 27",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "military topography",
+        "italy",
+        "military engineering"
+      ],
+      "timestamp": "2026-08-26T15:20:20.301Z",
+      "title": "[Sketchbook on military art, including geometry, fortifications, artillery, mechanics, and pyrotechnics]",
+      "type": [
+        "manuscript"
+      ],
+      "url": "https://www.loc.gov/item/50032645/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2006690460/",
+        "http://www.loc.gov/item/2006690460/",
+        "http://www.loc.gov/pictures/item/2006690460/",
+        "https://www.loc.gov/pictures/collection/cph/item/2006690460/",
+        "http://www.loc.gov/pictures/collection/cph/item/2006690460/",
+        "http://www.loc.gov/resource/cph.3c10358/",
+        "https://hdl.loc.gov/loc.pnp/cph.3c10358",
+        "http://lccn.loc.gov/2006690460"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "fontana, domenico"
+      ],
+      "date": "1590-01-01",
+      "dates": [
+        "1590"
+      ],
+      "description": [
+        "1 print : engraving."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-08-26T06:28:59.708Z",
+      "group": [
+        "cph",
+        "catalog-split-01",
+        "catalog",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-01",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2006690460/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3c10000/3c10000/3c10300/3c10358_150px.jpg#h=150&w=120",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3c10000/3c10000/3c10300/3c10358t.gif#h=150&w=120",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3c10000/3c10000/3c10300/3c10358r.jpg#h=640&w=514",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3c10000/3c10000/3c10300/3c10358v.jpg#h=1024&w=822"
+      ],
+      "index": 41,
+      "language": [
+        "english",
+        "italian"
+      ],
+      "location": [
+        "rome",
+        "italy"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2006-10-23t13:41:11",
+        "2006690460",
+        "http://www.loc.gov/item/14594176"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "rare book and special collections division",
+        "prints & photographs online catalog (library of congress)",
+        "miscellaneous items in high demand",
+        "prints and photographs division",
+        "catalog"
+      ],
+      "score": 13.673009,
+      "shelf_id": "Illus. in DT62.O2 F6 1590 [Rare Book RR]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "obelisks",
+        "engineering",
+        "engravings",
+        "rome",
+        "italy",
+        "book illustrations"
+      ],
+      "timestamp": "2022-05-02T03:32:21.484Z",
+      "title": "[Obelisk at the Circus Nero prior to its relocation to the Piazza of Saint Peter in Rome]",
+      "url": "https://www.loc.gov/item/2006690460/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2006690461/",
+        "http://www.loc.gov/item/2006690461/",
+        "http://www.loc.gov/pictures/item/2006690461/",
+        "https://www.loc.gov/pictures/collection/cph/item/2006690461/",
+        "http://www.loc.gov/pictures/collection/cph/item/2006690461/",
+        "http://www.loc.gov/resource/cph.3c10359/",
+        "https://hdl.loc.gov/loc.pnp/cph.3c10359",
+        "http://lccn.loc.gov/2006690461"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "fontana, domenico"
+      ],
+      "date": "1590-01-01",
+      "dates": [
+        "1590"
+      ],
+      "description": [
+        "1 print : engraving."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-08-25T10:40:58.217Z",
+      "group": [
+        "cph",
+        "catalog-split-02",
+        "catalog",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-02",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2006690461/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3c10000/3c10000/3c10300/3c10359_150px.jpg#h=150&w=121",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3c10000/3c10000/3c10300/3c10359t.gif#h=150&w=121",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3c10000/3c10000/3c10300/3c10359r.jpg#h=640&w=517",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3c10000/3c10000/3c10300/3c10359v.jpg#h=1024&w=828"
+      ],
+      "index": 42,
+      "language": [
+        "english",
+        "italian"
+      ],
+      "location": [
+        "rome",
+        "italy"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2006690461",
+        "http://www.loc.gov/item/14605620",
+        "2006-10-23t13:40:58"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "rare book and special collections division",
+        "prints & photographs online catalog (library of congress)",
+        "miscellaneous items in high demand",
+        "prints and photographs division",
+        "catalog"
+      ],
+      "score": 13.673009,
+      "shelf_id": "Illus. in DT62.O2 F6 1590 [Rare Book RR]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "obelisks",
+        "engineering",
+        "engravings",
+        "rome",
+        "italy",
+        "book illustrations",
+        "scaffolding"
+      ],
+      "timestamp": "2022-05-02T03:32:21.484Z",
+      "title": "[Scaffolding used for support when lowering obelisk at the Circus Nero prior to its relocation to the Piazza of Saint Peter in Rome]",
+      "url": "https://www.loc.gov/item/2006690461/"
+    }
+  ],
+  "resource": {
+    "caption": "Rosenwald Collection copy",
+    "former_urls": [
+      "https://www.loc.gov/resource/rbc0001.2009rosen0881"
+    ],
+    "iiif_manifest_url": "https://www.loc.gov/resource/rbc.2009rosen0881/manifest.json",
+    "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0881:0010/full/pct:6.25/0/default.jpg",
+    "paprika": {
+      "path": "/sets/rbc/2009rosen0881",
+      "schema_version": "v1",
+      "type": "image",
+      "version": 2
+    },
+    "pdf": "https://tile.loc.gov/storage-services/public/rbc/2009rosen0881/2009rosen0881.pdf",
+    "representative_index": 9,
+    "segment_count": 384,
+    "url": "https://www.loc.gov/resource/rbc.2009rosen0881/"
+  },
+  "resources": [
+    {
+      "caption": "Rosenwald Collection copy",
+      "former_urls": [
+        "https://www.loc.gov/resource/rbc0001.2009rosen0881"
+      ],
+      "iiif_manifest_url": "https://www.loc.gov/resource/rbc.2009rosen0881/manifest.json",
+      "image": "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0881:0010/full/pct:6.25/0/default.jpg",
+      "paprika": {
+        "path": "/sets/rbc/2009rosen0881",
+        "schema_version": "v1",
+        "type": "image",
+        "version": 2
+      },
+      "pdf": "https://tile.loc.gov/storage-services/public/rbc/2009rosen0881/2009rosen0881.pdf",
+      "representative_index": 9,
+      "segment_count": 384,
+      "url": "https://www.loc.gov/resource/rbc.2009rosen0881/"
+    }
+  ],
+  "segments": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/resource/rbc.2009rosen0881/?sp=37"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "tempesta, antonio",
+        "perrins, charles william dyson",
+        "lessing j. rosenwald collection (library of congress)",
+        "raimondi, giovanni battista",
+        "tipografia medicea orientale"
+      ],
+      "date": "1591",
+      "dates": [
+        "1591"
+      ],
+      "description": [
+        ""
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-26T15:11:31.845Z",
+      "group": [
+        "paprika-rbc",
+        "catalog-split-02",
+        "catalog",
+        "main-catalog-split-02"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/resource/rbc.2009rosen0881/?sp=37",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0881:0037/full/pct:6.25/0/default.jpg#h=260&w=199",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0881:0037/full/pct:12.5/0/default.jpg#h=521&w=399",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0881:0037/full/pct:25.0/0/default.jpg#h=1042&w=798",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0881:0037/full/pct:50.0/0/default.jpg#h=2085&w=1596",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2009rosen0881:0037/full/pct:100.0/0/default.jpg#h=4170&w=3192"
+      ],
+      "index": 37,
+      "language": [
+        "arabic"
+      ],
+      "location": [
+        "rome",
+        "italy"
+      ],
+      "location_city": [
+        "rome"
+      ],
+      "location_country": [
+        "italy"
+      ],
+      "mime_type": [
+        "image/jp2",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg"
+      ],
+      "number": [
+        "2026-08-24t17:27:05.400000",
+        "0000000037",
+        "48037381"
+      ],
+      "number_lccn": [
+        "48037381"
+      ],
+      "number_page": [
+        "0000000037"
+      ],
+      "number_source_modified": [
+        "2026-08-24t17:27:05.400000"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "الانجيل المقدس لربنا يسوع المسيح المکتوب من اربع الانجيليين المقدسين اعني : متى ومرقس ولوقا ويوحنا = Evangelivm sanctvm Domini Nostri Iesu Christi conscriptvm a qvatvor Evangelistis sanctis idest : Matthaeo, Marco, Lvca, et Iohanne",
+        "Evangelivm sanctvm Domini Nostri Iesu Christi conscriptvm a qvatvor Evangelistis sanctis idest : Matthaeo, Marco, Lvca, et Iohanne",
+        "Evangelium sanctum Domini Nostri Jesu Christi conscriptum a quatuor Evangelistis sanctis idest : Matthaeo, Marco, Luca, et Johanne"
+      ],
+      "partof": [
+        "catalog",
+        "lessing j. rosenwald collection",
+        "rare book and special collections division",
+        "rare book selections"
+      ],
+      "resources": [
+        {
+          "files": 1,
+          "url": "https://www.loc.gov/resource/rbc.2009rosen0881/?sp=37"
+        }
+      ],
+      "segmentof": [
+        "http://www.loc.gov/resource/rbc.2009rosen0881/"
+      ],
+      "shelf_id": "037",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "rome",
+        "italy"
+      ],
+      "timestamp": "2026-08-26T15:23:44.584Z",
+      "title": "Image 37 of Rosenwald Collection copy ",
+      "type": [
+        "segment"
+      ],
+      "url": "https://www.loc.gov/resource/rbc.2009rosen0881/?sp=37"
+    }
+  ],
+  "timestamp": 1796498475233,
+  "type": "zoom",
+  "viewer_pagination": {
+    "current": 37,
+    "first": "https://www.loc.gov/resource/rbc.2009rosen0881/?fo=json&sp=1",
+    "from": 37,
+    "last": "https://www.loc.gov/resource/rbc.2009rosen0881/?fo=json&sp=39",
+    "next": "https://www.loc.gov/resource/rbc.2009rosen0881/?fo=json&sp=38",
+    "of": 384,
+    "page_list": [
+      {
+        "number": 1,
+        "url": "https://www.loc.gov/resource/rbc.2009rosen0881/?fo=json&sp=1"
+      },
+      {
+        "number": "...",
+        "url": "https://www.loc.gov/resource/rbc.2009rosen0881/?fo=json&sp=34"
+      },
+      {
+        "number": 35,
+        "url": "https://www.loc.gov/resource/rbc.2009rosen0881/?fo=json&sp=35"
+      },
+      {
+        "number": 36,
+        "url": "https://www.loc.gov/resource/rbc.2009rosen0881/?fo=json&sp=36"
+      },
+      {
+        "number": 37,
+        "url": null
+      },
+      {
+        "number": 38,
+        "url": "https://www.loc.gov/resource/rbc.2009rosen0881/?fo=json&sp=38"
+      },
+      {
+        "number": 39,
+        "url": "https://www.loc.gov/resource/rbc.2009rosen0881/?fo=json&sp=39"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": "https://www.loc.gov/resource/rbc.2009rosen0881/?fo=json&sp=36",
+    "results": "37 - 37",
+    "to": 37,
+    "total": 384
+  },
+  "views": {
+    "brief": "https://www.loc.gov/resource/rbc.2009rosen0881/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/rbc.2009rosen0881/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/rbc.2009rosen0881/?fo=json&sp=1&st=gallery",
+    "grid": "https://www.loc.gov/resource/rbc.2009rosen0881/?fo=json&sp=1&st=grid",
+    "image": "https://www.loc.gov/resource/rbc.2009rosen0881/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/rbc.2009rosen0881/?fo=json&sp=2&st=list",
+    "pdf": "https://www.loc.gov/resource/rbc.2009rosen0881/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/rbc.2009rosen0881/?fo=json&sp=37",
+    "slideshow": "https://www.loc.gov/resource/rbc.2009rosen0881/?fo=json&sp=1&st=slideshow",
+    "text": "https://www.loc.gov/resource/rbc.2009rosen0881/?fo=json&sp=37&st=text"
+  }
+}

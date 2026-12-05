@@ -1,0 +1,1740 @@
+{
+  "articles_and_essays": null,
+  "cite_this": {
+    "apa": "Fancher, L. D. (1917) <cite>U.S. official war pictures / Louis Fancher '17' ; The Hegeman Print N.Y</cite>. United States, 1917. [Photograph] Retrieved from the Library of Congress, https://www.loc.gov/item/2002709067/.",
+    "chicago": "Fancher, Louis D., Artist. <cite>U.S. official war pictures / Louis Fancher '17' ; The Hegeman Print N.Y</cite>. United States, 1917. Photograph. https://www.loc.gov/item/2002709067/.",
+    "mla": "Fancher, Louis D., Artist. <cite>U.S. official war pictures / Louis Fancher '17' ; The Hegeman Print N.Y</cite>. Photograph. Retrieved from the Library of Congress, &lt;www.loc.gov/item/2002709067/&gt;."
+  },
+  "item": {
+    "_version_": 1730884063293603840,
+    "access_restricted": false,
+    "aka": [
+      "https://www.loc.gov/pictures/item/2002709067/",
+      "http://www.loc.gov/item/2002709067/",
+      "http://www.loc.gov/pictures/item/2002709067/",
+      "https://www.loc.gov/pictures/collection/pos/item/2002709067/",
+      "http://www.loc.gov/pictures/collection/pos/item/2002709067/",
+      "https://hdl.loc.gov/loc.pnp/cph.3a51152",
+      "https://hdl.loc.gov/loc.pnp/cph.3g10042",
+      "http://www.loc.gov/resource/cph.3g10042/",
+      "http://www.loc.gov/resource/cph.3a51152/",
+      "http://www.loc.gov/pictures/collection/wwipos/item/2002709067/",
+      "http://lccn.loc.gov/2002709067"
+    ],
+    "call_number": "POS - US .F37, no. 1 (C size) [P&P]",
+    "campaigns": [],
+    "contributor_names": [
+      "Fancher, Louis D., 1884-1944, artist"
+    ],
+    "contributors": [
+      {
+        "fancher, louis d.": "https://www.loc.gov/search/?fa=contributor:fancher,+louis+d.&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created": "2016-04-21T06:23:10Z",
+    "created_published": [
+      "1917."
+    ],
+    "created_published_date": "1917.",
+    "date": "1917-01-01",
+    "dates": [
+      {
+        "1917": "https://www.loc.gov/search/?dates=1917/1917&fo=json"
+      }
+    ],
+    "description": [
+      "1 print (poster) : lithograph, color ; 100 x 71 cm. | Poster showing silhouette of a soldier operating a motion picture camera."
+    ],
+    "digital_id": [
+      "cph 3g10042 //hdl.loc.gov/loc.pnp/cph.3g10042",
+      "cph 3a51152 //hdl.loc.gov/loc.pnp/cph.3a51152"
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2021-09-01T22:02:46.365Z",
+    "extract_urls": [
+      "http://www.loc.gov/pictures/collection/pos/item/2002709067/#pos",
+      "http://www.loc.gov/pictures/collection/wwipos/item/2002709067/#wwipos",
+      "http://lccn.loc.gov/2002709067#catalog-split-01"
+    ],
+    "format": [
+      {
+        "photo, print, drawing": "https://www.loc.gov/search/?fa=original_format:photo,+print,+drawing&fo=json"
+      }
+    ],
+    "format_headings": [
+      "Lithographs--Color--1910-1920.",
+      "Motion picture posters--American--1910-1920.",
+      "War posters--American--1910-1920."
+    ],
+    "genre": [
+      "Motion picture posters--American--1910-1920",
+      "War posters--American--1910-1920",
+      "Lithographs--Color--1910-1920"
+    ],
+    "group": [
+      "pos",
+      "wwipos",
+      "catalog-split-01",
+      "catalog",
+      "artist-posters",
+      "world-war-i-posters",
+      "main-catalog-split-01",
+      "main-catalog"
+    ],
+    "hassegments": false,
+    "id": "http://www.loc.gov/item/2002709067/",
+    "image_url": [
+      "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10042_150px.jpg#h=150&w=119",
+      "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10042t.gif#h=150&w=119",
+      "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10042r.jpg#h=640&w=506",
+      "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10042v.jpg#h=1024&w=809"
+    ],
+    "index": 1,
+    "item": {
+      "call_number": "POS - US .F37, no. 1 (C size) [P&P]",
+      "contributors": [
+        "Fancher, Louis D., 1884-1944, artist."
+      ],
+      "control_number": "2002709067",
+      "created": "2016-04-21T06:23:10Z",
+      "created_published": "1917.",
+      "created_published_date": "1917.",
+      "creators": [
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=name&q=Fancher%2C%20Louis%20D.%2C%201884-1944&co=pos",
+          "role": "artist",
+          "title": "Fancher, Louis D., 1884-1944"
+        }
+      ],
+      "date": "1917.",
+      "digital_id": [
+        "cph 3g10042 //hdl.loc.gov/loc.pnp/cph.3g10042",
+        "cph 3a51152 //hdl.loc.gov/loc.pnp/cph.3a51152"
+      ],
+      "display_offsite": true,
+      "format": [
+        "still image"
+      ],
+      "formats": [
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=format&q=Lithographs--Color--1910-1920.&co=pos",
+          "title": "Lithographs--Color--1910-1920."
+        },
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=format&q=Motion%20picture%20posters--American--1910-1920.&co=pos",
+          "title": "Motion picture posters--American--1910-1920."
+        },
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=format&q=War%20posters--American--1910-1920.&co=pos",
+          "title": "War posters--American--1910-1920."
+        }
+      ],
+      "genre": [
+        "Motion picture posters--American--1910-1920",
+        "War posters--American--1910-1920",
+        "Lithographs--Color--1910-1920"
+      ],
+      "id": "2002709067",
+      "language": [
+        "eng"
+      ],
+      "link": "https://www.loc.gov/pictures/item/2002709067/",
+      "location": [
+        "United States"
+      ],
+      "marc": "https://www.loc.gov/pictures/item/2002709067/marc/",
+      "medium": [
+        "1 print (poster) : lithograph, color ; 100 x 71 cm."
+      ],
+      "medium_brief": "1 print (poster) :",
+      "mediums": [
+        "1 print (poster) : lithograph, color ; 100 x 71 cm."
+      ],
+      "modified": "2016-04-21T06:23:10Z",
+      "notes": [
+        "Pro-Patria."
+      ],
+      "number_former_id": [
+        "https://www.loc.gov/item/2002709067",
+        "https://www.loc.gov/item/12761377"
+      ],
+      "other_control_numbers": [
+        "12761377"
+      ],
+      "place": [
+        {
+          "latitude": "",
+          "link": "https://www.loc.gov/pictures/related/?fi=place&q=United%20States&co=pos",
+          "longitude": "",
+          "title": "United States"
+        }
+      ],
+      "repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA",
+      "reproduction_number": "LC-USZC4-10042 (color film copy transparency)\nLC-USZ62-51106 (b&w film copy neg.)",
+      "resource_links": [
+        "//hdl.loc.gov/loc.pnp/cph.3g10042",
+        "//hdl.loc.gov/loc.pnp/cph.3a51152"
+      ],
+      "rights_advisory": "No known restrictions on publication. For information see \"World War I Posters\" (http://lcweb.loc.gov/rr/print/res/243_wwipos.html)",
+      "rights_information": "No known restrictions on publication. For information see \"World War I Posters\" (http://lcweb.loc.gov/rr/print/res/243_wwipos.html)",
+      "service_low": "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10042_150px.jpg",
+      "service_medium": "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10042r.jpg",
+      "sort_date": "1917",
+      "source_created": "2002-05-01T00:00:00Z",
+      "source_modified": "2012-03-05T11:55:22Z",
+      "stmt_of_responsibility": "Louis Fancher '17' ; The Hegeman Print N.Y.",
+      "subject_headings": [
+        "World War, 1914-1918--Communications--United States.",
+        "Cinematography--1910-1920.",
+        "Soldiers--1910-1920.",
+        "Motion picture cameras--1910-1920.",
+        "United States"
+      ],
+      "subjects": [
+        "World War, 1914-1918--Communications--United States",
+        "Cinematography--1910-1920",
+        "Soldiers--1910-1920",
+        "Motion picture cameras--1910-1920"
+      ],
+      "summary": "Poster showing silhouette of a soldier operating a motion picture camera.",
+      "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10042_150px.jpg",
+      "title": "U.S. official war pictures"
+    },
+    "language": [
+      "english"
+    ],
+    "languages": [
+      {
+        "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "2002709067",
+    "link": "https://www.loc.gov/pictures/item/2002709067/",
+    "location": [
+      "united states"
+    ],
+    "locations": [
+      {
+        "united states": "https://www.loc.gov/search/?fa=location:united+states&fo=json"
+      }
+    ],
+    "marc": "https://www.loc.gov/pictures/item/2002709067/marc/",
+    "medium": [
+      "1 print (poster) : lithograph, color ; 100 x 71 cm."
+    ],
+    "medium_brief": "1 print (poster) :",
+    "mime_type": [
+      "image/gif",
+      "image/jpg",
+      "image/tif"
+    ],
+    "modified": "2016-04-21T06:23:10Z",
+    "notes": [
+      "Pro-Patria."
+    ],
+    "number": [
+      "http://www.loc.gov/item/12761377",
+      "http://www.loc.gov/item/2002709067",
+      "2012-03-05t11:55:22",
+      "2002709067"
+    ],
+    "number_former_id": [
+      "http://www.loc.gov/item/12761377",
+      "http://www.loc.gov/item/2002709067"
+    ],
+    "number_lccn": [
+      "2002709067"
+    ],
+    "number_source_modified": [
+      "2012-03-05t11:55:22"
+    ],
+    "online_format": [
+      "image"
+    ],
+    "original_format": [
+      "photo, print, drawing"
+    ],
+    "other_control_numbers": [
+      "12761377"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/2002709067/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/2002709067/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/2002709067/dc"
+      }
+    ],
+    "partof": [
+      {
+        "count": 1869,
+        "title": "posters: world war i posters",
+        "url": "https://www.loc.gov/collections/world-war-i-posters/?fo=json"
+      },
+      {
+        "count": 4410,
+        "title": "posters: artist posters",
+        "url": "https://www.loc.gov/collections/artists-posters/?fo=json"
+      },
+      {
+        "count": 908303,
+        "title": "prints & photographs online catalog (library of congress)",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+%26+photographs+online+catalog+%28library+of+congress%29&fo=json"
+      },
+      {
+        "count": 1163601,
+        "title": "prints and photographs division",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+and+photographs+division&fo=json"
+      },
+      {
+        "count": 1902686,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "place": [
+      {
+        "latitude": "",
+        "link": "https://www.loc.gov/pictures/related/?fi=place&q=United%20States&co=pos",
+        "longitude": "",
+        "title": "United States"
+      }
+    ],
+    "related": {
+      "neighbors": "https://www.loc.gov/pictures/related/?&co=pos&pk=2002709067&st=gallery&sb=call_number#focus"
+    },
+    "repository": [
+      "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA"
+    ],
+    "reproduction_number": "LC-USZC4-10042 (color film copy transparency)\nLC-USZ62-51106 (b&w film copy neg.)",
+    "reproductions": [],
+    "resource_links": [
+      "//hdl.loc.gov/loc.pnp/cph.3g10042",
+      "//hdl.loc.gov/loc.pnp/cph.3a51152"
+    ],
+    "resources": [
+      {
+        "caption": "color film copy transparency",
+        "files": 1,
+        "image": "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10042_150px.jpg",
+        "url": "https://www.loc.gov/resource/cph.3g10042/"
+      },
+      {
+        "caption": "b&w film copy neg.",
+        "files": 1,
+        "image": "https://tile.loc.gov/storage-services/service/pnp/cph/3a50000/3a51000/3a51100/3a51152_150px.jpg",
+        "url": "https://www.loc.gov/resource/cph.3a51152/"
+      }
+    ],
+    "rights": [
+      "<p>The Library of Congress does not&nbsp;own rights to material  in its collections. Therefore, it does not license or charge permission fees  for use of such material and cannot grant or deny permission to publish or  otherwise distribute the material. </p>\n<p>Ultimately, it is the researcher's obligation to assess copyright or other use restrictions and  obtain permission from third parties when necessary before publishing or  otherwise distributing materials found in the Library's collections. </p>\n<p>For information about reproducing,  publishing, and citing material from this collection, as well as access to the  original items, see: <a href=\"https://www.loc.gov/rr/print/res/243_wwipos.html\">World War I Posters - Rights and Restrictions Information</a> </p>\n\n"
+    ],
+    "rights_advisory": "No known restrictions on publication. For information see \"World War I Posters\" (http://lcweb.loc.gov/rr/print/res/243_wwipos.html)",
+    "rights_information": "No known restrictions on publication. For information see \"World War I Posters\" (http://lcweb.loc.gov/rr/print/res/243_wwipos.html)",
+    "score": 19.47925,
+    "shard": "00",
+    "shelf_id": "POS - US .F37, no. 1 (C size) [P&P]",
+    "site": [
+      "pictures",
+      "catalog"
+    ],
+    "sort_date": "1917",
+    "source_created": "2002-05-01T00:00:00Z",
+    "source_modified": "2012-03-05T11:55:22Z",
+    "stmt_of_responsibility": "Louis Fancher '17' ; The Hegeman Print N.Y.",
+    "subject": [
+      "cinematography",
+      "motion picture cameras",
+      "american",
+      "war posters",
+      "united states",
+      "motion picture posters",
+      "world war",
+      "communications",
+      "color",
+      "lithographs",
+      "soldiers"
+    ],
+    "subject_headings": [
+      "World War, 1914-1918--Communications--United States",
+      "Cinematography--1910-1920",
+      "Soldiers--1910-1920",
+      "Motion picture cameras--1910-1920"
+    ],
+    "subjects": [
+      {
+        "american": "https://www.loc.gov/search/?fa=subject:american&fo=json"
+      },
+      {
+        "cinematography": "https://www.loc.gov/search/?fa=subject:cinematography&fo=json"
+      },
+      {
+        "color": "https://www.loc.gov/search/?fa=subject:color&fo=json"
+      },
+      {
+        "communications": "https://www.loc.gov/search/?fa=subject:communications&fo=json"
+      },
+      {
+        "lithographs": "https://www.loc.gov/search/?fa=subject:lithographs&fo=json"
+      },
+      {
+        "motion picture cameras": "https://www.loc.gov/search/?fa=subject:motion+picture+cameras&fo=json"
+      },
+      {
+        "motion picture posters": "https://www.loc.gov/search/?fa=subject:motion+picture+posters&fo=json"
+      },
+      {
+        "soldiers": "https://www.loc.gov/search/?fa=subject:soldiers&fo=json"
+      },
+      {
+        "united states": "https://www.loc.gov/search/?fa=subject:united+states&fo=json"
+      },
+      {
+        "war posters": "https://www.loc.gov/search/?fa=subject:war+posters&fo=json"
+      },
+      {
+        "world war": "https://www.loc.gov/search/?fa=subject:world+war&fo=json"
+      }
+    ],
+    "summary": "Poster showing silhouette of a soldier operating a motion picture camera.",
+    "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10042_150px.jpg",
+    "timestamp": "2022-04-23T07:41:15.430Z",
+    "title": "U.S. official war pictures / Louis Fancher '17' ; The Hegeman Print N.Y.",
+    "unrestricted": true,
+    "url": "https://www.loc.gov/item/2002709067/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2002712079/",
+        "http://www.loc.gov/item/2002712079/",
+        "http://www.loc.gov/pictures/item/2002712079/",
+        "https://www.loc.gov/pictures/collection/pos/item/2002712079/",
+        "http://www.loc.gov/pictures/collection/pos/item/2002712079/",
+        "https://hdl.loc.gov/loc.pnp/cph.3b52453",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.55691",
+        "http://www.loc.gov/resource/ppmsca.55691/",
+        "http://www.loc.gov/resource/cph.3b52453/",
+        "http://www.loc.gov/pictures/collection/wwipos/item/2002712079/",
+        "http://lccn.loc.gov/2002712079"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "martiny, philip"
+      ],
+      "date": "1918-01-01",
+      "dates": [
+        "1918"
+      ],
+      "description": [
+        "1 print (poster) : halftone and lithograph, color ; 105 x 71 cm. | Poster showing Allied soldiers storming over the crest of a hill, carrying bayonets."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T22:02:46.365Z",
+      "group": [
+        "pos",
+        "wwipos",
+        "catalog-split-14",
+        "catalog",
+        "artist-posters",
+        "world-war-i-posters",
+        "main-catalog-split-14",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2002712079/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/55600/55691_150px.jpg#h=150&w=102",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/55600/55691r.jpg#h=640&w=435",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/55600/55691v.jpg#h=1024&w=696"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/12825069",
+        "2018-03-20t08:51:32",
+        "2002712079",
+        "http://www.loc.gov/item/2002712079"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "posters: world war i posters",
+        "prints & photographs online catalog (library of congress)",
+        "posters: artist posters",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 55.11436,
+      "shelf_id": "POS - US .P82, no. 5 (C size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "allied",
+        "bayonets",
+        "war posters",
+        "american",
+        "united states",
+        "motion picture posters",
+        "world war",
+        "communications",
+        "color",
+        "lithographs",
+        "soldiers"
+      ],
+      "timestamp": "2022-04-23T07:41:15.430Z",
+      "title": "Under four flags Third United States official war picture.",
+      "url": "https://www.loc.gov/item/2002712079/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2002711980/",
+        "http://www.loc.gov/item/2002711980/",
+        "http://www.loc.gov/pictures/item/2002711980/",
+        "https://www.loc.gov/pictures/collection/pos/item/2002711980/",
+        "http://www.loc.gov/pictures/collection/pos/item/2002711980/",
+        "https://hdl.loc.gov/loc.pnp/cph.3g10125",
+        "http://www.loc.gov/resource/cph.3g10125/",
+        "http://www.loc.gov/pictures/collection/wwipos/item/2002711980/",
+        "http://lccn.loc.gov/2002711980"
+      ],
+      "campaigns": [],
+      "date": "1917-01-01",
+      "dates": [
+        "1917"
+      ],
+      "description": [
+        "1 print (poster) : lithograph, color ; 53 x 35 cm. | Poster showing silhouette of soldiers and firing cannon against a red, white, and blue sky, with United States seal below."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T22:02:46.365Z",
+      "group": [
+        "pos",
+        "wwipos",
+        "catalog-split-14",
+        "catalog",
+        "artist-posters",
+        "world-war-i-posters",
+        "main-catalog-split-14",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2002711980/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10100/3g10125_150px.jpg#h=150&w=119",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10100/3g10125t.gif#h=150&w=119",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10100/3g10125r.jpg#h=640&w=509",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10100/3g10125v.jpg#h=1024&w=815"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/12781908",
+        "2009-10-22t11:13:34",
+        "2002711980",
+        "http://www.loc.gov/item/2002711980"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "posters: world war i posters",
+        "prints & photographs online catalog (library of congress)",
+        "posters: artist posters",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 50.579147,
+      "shelf_id": "POS - US .K469, no. 1 (B size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "american",
+        "war posters",
+        "united states",
+        "motion picture industry",
+        "motion picture posters",
+        "world war",
+        "communications",
+        "cannons",
+        "color",
+        "lithographs"
+      ],
+      "timestamp": "2022-04-23T07:41:15.430Z",
+      "title": "United States official war films",
+      "url": "https://www.loc.gov/item/2002711980/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2002711988/",
+        "http://www.loc.gov/item/2002711988/",
+        "http://www.loc.gov/pictures/item/2002711988/",
+        "https://www.loc.gov/pictures/collection/pos/item/2002711988/",
+        "http://www.loc.gov/pictures/collection/pos/item/2002711988/",
+        "https://hdl.loc.gov/loc.pnp/cph.3g10135",
+        "http://www.loc.gov/resource/cph.3g10135/",
+        "https://www.loc.gov/pictures/collection/wwipos/item/2002711988/",
+        "http://www.loc.gov/pictures/collection/wwipos/item/2002711988/",
+        "http://lccn.loc.gov/2002711988"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "harrison, lloyd"
+      ],
+      "date": "1918-01-01",
+      "dates": [
+        "1918"
+      ],
+      "description": [
+        "1 print (poster) : lithograph, color ; 76 x 53 cm. | Poster showing a tank climbing across a trench."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T22:02:46.365Z",
+      "group": [
+        "pos",
+        "wwipos",
+        "catalog-split-06",
+        "catalog",
+        "artist-posters",
+        "world-war-i-posters",
+        "main-catalog-split-06",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2002711988/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10100/3g10135t.gif#h=150&w=120",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10100/3g10135_150px.jpg#h=150&w=121",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10100/3g10135r.jpg#h=640&w=514",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10100/3g10135v.jpg#h=1024&w=823"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/12782922",
+        "2019-10-02t10:45:52",
+        "2002711988",
+        "http://www.loc.gov/item/2002711988"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "posters: world war i posters",
+        "prints & photographs online catalog (library of congress)",
+        "posters: artist posters",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 50.579147,
+      "shelf_id": "POS - US .H377, no. 3 (C size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "american",
+        "war posters",
+        "united states",
+        "motion picture posters",
+        "trench warfare",
+        "world war",
+        "tanks (military science)",
+        "communications",
+        "color",
+        "lithographs"
+      ],
+      "timestamp": "2022-04-23T07:41:15.430Z",
+      "title": "See real warfare - \"over there\" cantonment - made possible by blood-not money 5th Regiment Armory, Baltimore - tickets for sale here /",
+      "url": "https://www.loc.gov/item/2002711988/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2002712072/",
+        "http://www.loc.gov/item/2002712072/",
+        "http://www.loc.gov/pictures/item/2002712072/",
+        "https://www.loc.gov/pictures/collection/pos/item/2002712072/",
+        "http://www.loc.gov/pictures/collection/pos/item/2002712072/",
+        "https://hdl.loc.gov/loc.pnp/cph.3b18656",
+        "https://hdl.loc.gov/loc.pnp/cph.3b53043",
+        "http://www.loc.gov/resource/cph.3b53043/",
+        "http://www.loc.gov/resource/cph.3b18656/",
+        "https://www.loc.gov/pictures/collection/wwipos/item/2002712072/",
+        "http://www.loc.gov/pictures/collection/wwipos/item/2002712072/",
+        "http://lccn.loc.gov/2002712072"
+      ],
+      "campaigns": [],
+      "date": "1918-01-01",
+      "dates": [
+        "1918"
+      ],
+      "description": [
+        "1 print (poster) : lithograph, color ; 55 x 35 cm. | Poster showing Pershing leading troops, with spirits of crusaders floating above."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T22:02:46.365Z",
+      "group": [
+        "pos",
+        "wwipos",
+        "catalog-split-07",
+        "catalog",
+        "artist-posters",
+        "world-war-i-posters",
+        "main-catalog-split-07",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2002712072/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b50000/3b53000/3b53000/3b53043_150px.jpg#h=150&w=107",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b50000/3b53000/3b53000/3b53043t.gif#h=150&w=107",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b50000/3b53000/3b53000/3b53043r.jpg#h=640&w=456"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2002712072",
+        "http://www.loc.gov/item/12821450",
+        "2019-10-02t10:48:40",
+        "http://www.loc.gov/item/2002712072"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "posters: world war i posters",
+        "prints & photographs online catalog (library of congress)",
+        "posters: artist posters",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 50.579147,
+      "shelf_id": "POS - US .P82, no. 3 (B size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "american",
+        "war posters",
+        "united states",
+        "motion picture posters",
+        "world war",
+        "communications",
+        "color",
+        "lithographs"
+      ],
+      "timestamp": "2022-04-23T07:41:15.430Z",
+      "title": "Pershing's crusaders--Auspices of the United States government",
+      "url": "https://www.loc.gov/item/2002712072/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/wwipos/item/00652358/",
+        "https://hdl.loc.gov/loc.pnp/cph.3g08053",
+        "http://www.loc.gov/item/00652358/",
+        "http://www.loc.gov/pictures/item/00652358/",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.54498",
+        "http://www.loc.gov/resource/ppmsca.54498/",
+        "http://www.loc.gov/resource/cph.3g08053/",
+        "http://lccn.loc.gov/00652358"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "martiny, philip"
+      ],
+      "date": "1917-01-01",
+      "dates": [
+        "1917"
+      ],
+      "description": [
+        "1 print (poster) : lithograph, color ; 52 x 34 cm. | Movie poster showing four soldiers, one from each allied country."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T22:49:16.245Z",
+      "group": [
+        "wwipos",
+        "catalog-split-13",
+        "catalog",
+        "world-war-i-posters",
+        "main-catalog-split-13",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/00652358/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/54400/54498_150px.jpg#h=150&w=100",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/54400/54498r.jpg#h=640&w=428",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/54400/54498v.jpg#h=1024&w=685"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/12171287",
+        "http://www.loc.gov/item/00652358",
+        "2018-01-24t07:45:32",
+        "00652358"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "posters: world war i posters",
+        "catalog",
+        "prints and photographs division",
+        "prints & photographs online catalog (library of congress)"
+      ],
+      "score": 50.08407,
+      "shelf_id": "POS - WWI - US, no. 284 (C size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "american",
+        "war posters",
+        "united states",
+        "motion picture posters",
+        "world war",
+        "communications",
+        "color",
+        "lithographs",
+        "military personnel",
+        "soldiers"
+      ],
+      "timestamp": "2022-03-30T13:53:14.834Z",
+      "title": "Under four flags",
+      "url": "https://www.loc.gov/item/00652358/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2002719417/",
+        "http://www.loc.gov/item/2002719417/",
+        "http://www.loc.gov/pictures/item/2002719417/",
+        "https://www.loc.gov/pictures/collection/wwipos/item/2002719417/",
+        "http://www.loc.gov/pictures/collection/wwipos/item/2002719417/",
+        "https://hdl.loc.gov/loc.pnp/cph.3g10478",
+        "https://hdl.loc.gov/loc.pnp/cph.3g10478",
+        "https://hdl.loc.gov/loc.pnp/cph.3g10719",
+        "https://hdl.loc.gov/loc.pnp/cph.3g10719",
+        "https://hdl.loc.gov/loc.pnp/cph.3g10340",
+        "https://hdl.loc.gov/loc.pnp/cph.3g10340",
+        "http://www.loc.gov/resource/cph.3g10478/",
+        "http://www.loc.gov/resource/cph.3g10719/",
+        "http://www.loc.gov/resource/cph.3g10340/",
+        "https://www.loc.gov/pictures/collection/pos/item/2002719417/",
+        "http://www.loc.gov/pictures/collection/pos/item/2002719417/",
+        "http://lccn.loc.gov/2002719417",
+        "https://search.catalog.loc.gov/instances/49f08f9d-9f12-5210-be75-7ea83d6cc929"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "united states. army. signal corps",
+        "pennell, joseph"
+      ],
+      "date": "1918",
+      "dates": [
+        "1918"
+      ],
+      "description": [
+        "1 print (poster) : lithograph, color ; 201 x 103 cm. | Poster showing cranes in a shipyard."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-02-21T13:37:06.047Z",
+      "group": [
+        "wwipos",
+        "pos",
+        "catalog-split-01",
+        "catalog",
+        "world-war-i-posters",
+        "artist-posters",
+        "main-catalog-split-01"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2002719417/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10400/3g10478_150px.jpg#h=118&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10400/3g10478t.gif#h=118&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10400/3g10478r.jpg#h=503&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10400/3g10478v.jpg#h=805&w=1024"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2026-02-09t16:53:25.700000",
+        "sheet",
+        "2002719417",
+        "http://www.loc.gov/item/12924679",
+        "http://www.loc.gov/item/2002719417"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "posters: artist posters",
+        "posters: world war i posters",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 48.7251,
+      "shelf_id": "POS - US .P455, no. 5 (F size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "american",
+        "war posters",
+        "united states",
+        "motion picture posters",
+        "hoisting machinery",
+        "world war",
+        "communications",
+        "color",
+        "lithographs",
+        "boat & ship industry",
+        "economic & industrial aspects",
+        "industrial facilities"
+      ],
+      "timestamp": "2026-02-21T13:37:42.860Z",
+      "title": "Forging the weapons of war, official United States war film",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2002719417/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "pos",
+      "wwipos",
+      "catalog-split-01",
+      "catalog",
+      "artist-posters",
+      "world-war-i-posters",
+      "main-catalog-split-01",
+      "main-catalog",
+      "catalog-split-14",
+      "main-catalog-split-14",
+      "catalog-split-06",
+      "main-catalog-split-06",
+      "catalog-split-07",
+      "main-catalog-split-07",
+      "catalog-split-13",
+      "main-catalog-split-13",
+      "paprika-iabooks",
+      "catalog-split-12",
+      "main-catalog-split-12",
+      "catalog-split-03",
+      "main-catalog-split-03",
+      "catalog-split-04",
+      "gdc/scd",
+      "main-catalog-split-04",
+      "general-collections-scan-on-demand-new",
+      "ndnp/ct",
+      "connecticut-state-library-hartford-ct-awardee"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "cph.3g10042",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 4.7212278842926025,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/cph.3g10042/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/cph.3g10042/?fo=json",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": null,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1796498487.7386594,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": 0,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 51963948,
+      "url": "https://tile.loc.gov/storage-services/master/pnp/cph/3g10000/3g10000/3g10000/3g10042u.tif",
+      "width": 0
+    },
+    {
+      "height": 150,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 6041,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10042_150px.jpg",
+      "width": 119
+    },
+    {
+      "height": 150,
+      "levels": 1,
+      "mimetype": "image/gif",
+      "size": 14951,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10042t.gif",
+      "width": 119
+    },
+    {
+      "height": 640,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 63671,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10042r.jpg",
+      "width": 506
+    },
+    {
+      "height": 1024,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 125473,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10042v.jpg",
+      "width": 809
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": null,
+    "previous": null,
+    "total": 1
+  },
+  "related": {
+    "group_record": null,
+    "lot_link": null,
+    "neighbors": "https://www.loc.gov/pictures/related/?&co=pos&pk=2002709067&st=gallery&sb=call_number#focus",
+    "survey_link": null
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/43051834",
+        "http://www.loc.gov/item/43051834/",
+        "http://www.loc.gov/resource/gdcmassbookdig.posterhandbookap00unit/",
+        "http://www.loc.gov/resource/scd0001.00078731886/",
+        "https://hdl.loc.gov/loc.gdc/scd0001.00078731886"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "united states. office of civilian defense",
+        "united states. office of war information"
+      ],
+      "date": "1943",
+      "dates": [
+        "1943"
+      ],
+      "description": [
+        "Also available in digital form."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-08-19T07:26:30.038Z",
+      "group": [
+        "paprika-iabooks",
+        "catalog-split-12",
+        "catalog",
+        "main-catalog-split-12"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/43051834/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:posterhandbookap00unit:posterhandbookap00unit_0003/full/pct:6.25/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:posterhandbookap00unit:posterhandbookap00unit_0003/full/pct:6.25/0/default.jpg#h=280&w=169",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:posterhandbookap00unit:posterhandbookap00unit_0003/full/pct:12.5/0/default.jpg#h=561&w=338",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:posterhandbookap00unit:posterhandbookap00unit_0003/full/pct:25.0/0/default.jpg#h=1123&w=677",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:posterhandbookap00unit:posterhandbookap00unit_0003/full/pct:50.0/0/default.jpg#h=2247&w=1355",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:posterhandbookap00unit:posterhandbookap00unit_0003/full/pct:100.0/0/default.jpg#h=4495&w=2711"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "text/plain",
+        "application/json",
+        "application/pdf"
+      ],
+      "number": [
+        "2019-09-10t15:58:00",
+        "43051834"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "selected digitized books",
+        "general collections",
+        "catalog"
+      ],
+      "score": 14.057728,
+      "shelf_id": "https://repo.loc.gov/access/public/gdcmassbookdig/posterhandbookap00unit/.resource.json",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "united states",
+        "war posters",
+        "world war"
+      ],
+      "timestamp": "2025-08-19T10:06:02.884Z",
+      "title": "Poster handbook. A plan for displaying official war posters ...",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/43051834/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2015490941",
+        "http://www.loc.gov/item/2015490941/",
+        "https://search.catalog.loc.gov/instances/0ef4169b-fd82-5e3f-8107-449f4537f71f",
+        "http://www.loc.gov/resource/gdcmassbookdig.communicationres00bush/",
+        "https://hdl.loc.gov/loc.gdc/2015490941",
+        "http://www.loc.gov/resource/2015490941/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "columbia university. division of war research",
+        "bush, vannevar",
+        "pratt, haraden",
+        "united states. office of scientific research and development. national defense research committee",
+        "conant, james bryant"
+      ],
+      "date": "1946",
+      "dates": [
+        "1946"
+      ],
+      "description": [
+        "Title on half-title page: Summary technical report of the National Defense Research Committee. \"Manuscript and illustrations for this volume were prepared for publication by the Summary Reports Group of the Columbia University Division of War Research under contract OEMsr-1131 with the Office of Scientific Research and Development. This volume was printed and bound by the Columbia University Press\"--Unnumbered page ii. LC Science, Business & Technology copy no. 238. In a set of declassified documents held as a collection by the Library of Congress. Includes bibliographical references (pages 203-207) and index. Also available in digital form."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-07-02T07:06:11.064Z",
+      "group": [
+        "paprika-iabooks",
+        "catalog-split-03",
+        "catalog",
+        "main-catalog-split-03"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2015490941/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:communicationres00bush:communicationres00bush_0007/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:communicationres00bush:communicationres00bush_0007/full/pct:12.5/0/default.jpg#h=512&w=368",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:communicationres00bush:communicationres00bush_0007/full/pct:25.0/0/default.jpg#h=1025&w=737",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:communicationres00bush:communicationres00bush_0007/full/pct:50.0/0/default.jpg#h=2050&w=1474",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:communicationres00bush:communicationres00bush_0007/full/pct:100.0/0/default.jpg#h=4100&w=2949"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "application/pdf",
+        "application/json",
+        "text/plain"
+      ],
+      "number": [
+        "2015490941",
+        "2023-02-17t14:58:05"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Summary technical report of the National Defense Research Committee",
+        "Communications research"
+      ],
+      "partof": [
+        "selected digitized books",
+        "general collections",
+        "catalog",
+        "u.s. government digital resources"
+      ],
+      "score": 11.090531,
+      "shelf_id": "U393 .S7 Div. 13, v. 2A UG590",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "military telecommunication",
+        "united states",
+        "world war",
+        "communications",
+        "military research"
+      ],
+      "timestamp": "2026-07-02T07:19:43.010Z",
+      "title": "Communication research",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2015490941/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2024339580",
+        "http://www.loc.gov/item/2024339580/",
+        "https://hdl.loc.gov/loc.gdc/gdcebookspublic.2024339580",
+        "http://www.loc.gov/resource/gdcebookspublic.2024339580/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "sá, ana carolina roure malta de"
+      ],
+      "date": "2023",
+      "dates": [
+        "2023"
+      ],
+      "description": [
+        "\"O terceiro volume do livro Cinematografia, Expressão e Pensamento reúne textos de profissionais dedicados à pesquisa, ao ensino e à prática da direção de fotografia\"--Page 9. Description based on volume 3. Includes bibliographical references. Description based on online resource; title from PDF title page (Fi, viewed January 29, 2025)."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-02-28T06:55:29.853Z",
+      "group": [
+        "catalog-split-04",
+        "catalog",
+        "gdc/scd",
+        "main-catalog-split-04",
+        "general-collections-scan-on-demand-new"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2024339580/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/24/33/95/80/2024339580/2024339580.gif",
+        "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/24/33/95/80/2024339580/2024339580.gif#h=440&w=310"
+      ],
+      "index": 3,
+      "language": [
+        "portuguese"
+      ],
+      "location": [
+        "brazil"
+      ],
+      "mime_type": [
+        "image/gif",
+        "application/pdf"
+      ],
+      "number": [
+        "online resource",
+        "2025-02-26t11:56:53",
+        "2024339580",
+        "2025-02-06t08:25:25"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "lc online resource",
+        "general collections",
+        "catalog",
+        "open access books"
+      ],
+      "score": 10.96553,
+      "shelf_id": "TR848",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "cinematography",
+        "motion pictures",
+        "brazil",
+        "history"
+      ],
+      "timestamp": "2025-02-28T06:59:15.801Z",
+      "title": "Cinematografia, expressão e pensamento",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2024339580/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2005618448",
+        "http://www.loc.gov/item/2005618448/",
+        "https://hdl.loc.gov/loc.gdc/gdcebookspublic.2005618448",
+        "http://www.loc.gov/resource/gdcebookspublic.2005618448/",
+        "http://papers.nber.org/papers/W11486"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "national bureau of economic research",
+        "kotin, joshua",
+        "galenson, david w."
+      ],
+      "date": "2005",
+      "dates": [
+        "2005"
+      ],
+      "description": [
+        "\"Why have some movie directors made classic early films, but subsequently failed to match their initial successes, whereas other directors have begun much more modestly, but have made great movies late in their lives? This study demonstrates that the answer lies in the directors' motivations, and in the nature of their films.  Conceptual directors, who use their films to express their ideas or emotions, mature early; thus such great conceptual innovators as D.  W.  Griffith, Sergei Eisenstein, and Orson Welles made their major contributions early in their careers, and declined thereafter.  In contrast experimental directors, whose films present convincing characters in realistic circumstances, improve their techniques with experience, so that such great experimental innovators as John Ford, Alfred Hitchcock, and Akira Kurosawa made their greatest films late in their lives.  Understanding these contrasting life cycles can be part of a more systematic understanding of the development of film, and can resolve previously elusive questions about the creative life cycles of individual filmmakers\"--National Bureau of Economic Research web site."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2024-10-19T13:51:33.602Z",
+      "group": [
+        "gdc/scd",
+        "general-collections-scan-on-demand-new"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2005618448/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/05/61/84/48/2005618448/2005618448.gif",
+        "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/05/61/84/48/2005618448/2005618448.gif#h=401&w=310"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "application/pdf"
+      ],
+      "number": [
+        "2024-10-04t16:48:19",
+        "2005618448"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "general collections",
+        "catalog"
+      ],
+      "score": 10.96553,
+      "shelf_id": "HB1",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "cinematography",
+        "creative ability",
+        "motion picture producers and directors"
+      ],
+      "timestamp": "2024-10-19T14:21:06.044Z",
+      "title": "Filming images or filming reality the life cycles of movie directors from D.W. Griffith to Federico Fellini",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2005618448/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/sn94053395/1944-03-01/ed-1/",
+        "http://www.loc.gov/resource/sn94053395/1944-03-01/ed-1/"
+      ],
+      "batch": [
+        "ct_aetna_ver02"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "connecticut state library, hartford, ct"
+      ],
+      "date": "1944-03-01",
+      "dates": [
+        "1944-03-01"
+      ],
+      "description": [
+        "Bloomfield, Conn."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-06-01T13:39:26.416Z",
+      "group": [
+        "ndnp/ct",
+        "connecticut-state-library-hartford-ct-awardee"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/sn94053395/1944-03-01/ed-1/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:ndnp:ct:batch_ct_aetna_ver02:data:sn94053395:00393346711:1944030101:0062/full/pct:6.25/0/default.jpg#h=414&w=313",
+        "https://tile.loc.gov/image-services/iiif/service:ndnp:ct:batch_ct_aetna_ver02:data:sn94053395:00393346711:1944030101:0062/full/pct:12.5/0/default.jpg#h=828&w=626"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "connecticut",
+        "hartford",
+        "united states",
+        "bloomfield"
+      ],
+      "mime_type": [
+        "image/jp2",
+        "application/pdf",
+        "text/xml",
+        "image/jpeg"
+      ],
+      "number": [
+        "sn94053395",
+        "00393346711",
+        "1"
+      ],
+      "numeric_shelf_id": 194403011,
+      "online_format": [
+        "image",
+        "pdf",
+        "online text"
+      ],
+      "original_format": [
+        "newspaper"
+      ],
+      "partof": [
+        "the messenger (bloomfield, conn.) 1943-1945",
+        "chronicling america",
+        "serial and government publications division"
+      ],
+      "publication_frequency": [
+        "monthly"
+      ],
+      "score": 10.850573,
+      "shelf_id": "sn94053395, 1944-03-01, Edition 1",
+      "site": [
+        "chroniclingamerica"
+      ],
+      "subject": [
+        "hartford",
+        "united states",
+        "bloomfield (conn.)",
+        "world war",
+        "bloomfield",
+        "newspapers",
+        "connecticut",
+        "soldiers"
+      ],
+      "timestamp": "2023-06-28T01:28:46.550Z",
+      "title": "The messenger (Bloomfield, Conn.), March 1, 1944",
+      "type": [
+        "issue"
+      ],
+      "url": "https://www.loc.gov/item/sn94053395/1944-03-01/ed-1/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/sn94053395/1944-04-01/ed-1/",
+        "http://www.loc.gov/resource/sn94053395/1944-04-01/ed-1/"
+      ],
+      "batch": [
+        "ct_aetna_ver02"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "connecticut state library, hartford, ct"
+      ],
+      "date": "1944-04-01",
+      "dates": [
+        "1944-04-01"
+      ],
+      "description": [
+        "Bloomfield, Conn."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-06-01T13:39:26.416Z",
+      "group": [
+        "ndnp/ct",
+        "connecticut-state-library-hartford-ct-awardee"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/sn94053395/1944-04-01/ed-1/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:ndnp:ct:batch_ct_aetna_ver02:data:sn94053395:00393346711:1944040101:0068/full/pct:6.25/0/default.jpg#h=418&w=315",
+        "https://tile.loc.gov/image-services/iiif/service:ndnp:ct:batch_ct_aetna_ver02:data:sn94053395:00393346711:1944040101:0068/full/pct:12.5/0/default.jpg#h=836&w=630"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "connecticut",
+        "hartford",
+        "united states",
+        "bloomfield"
+      ],
+      "mime_type": [
+        "image/jp2",
+        "application/pdf",
+        "text/xml",
+        "image/jpeg"
+      ],
+      "number": [
+        "sn94053395",
+        "00393346711",
+        "1"
+      ],
+      "numeric_shelf_id": 194404011,
+      "online_format": [
+        "image",
+        "pdf",
+        "online text"
+      ],
+      "original_format": [
+        "newspaper"
+      ],
+      "partof": [
+        "the messenger (bloomfield, conn.) 1943-1945",
+        "chronicling america",
+        "serial and government publications division"
+      ],
+      "publication_frequency": [
+        "monthly"
+      ],
+      "score": 10.850573,
+      "shelf_id": "sn94053395, 1944-04-01, Edition 1",
+      "site": [
+        "chroniclingamerica"
+      ],
+      "subject": [
+        "hartford",
+        "united states",
+        "bloomfield (conn.)",
+        "world war",
+        "bloomfield",
+        "newspapers",
+        "connecticut",
+        "soldiers"
+      ],
+      "timestamp": "2023-06-28T01:28:46.550Z",
+      "title": "The messenger (Bloomfield, Conn.), April 1, 1944",
+      "type": [
+        "issue"
+      ],
+      "url": "https://www.loc.gov/item/sn94053395/1944-04-01/ed-1/"
+    }
+  ],
+  "reproductions": "<p>If an image is displaying, you can download it yourself. (Some images \ndisplay only as thumbnails outside the Library of Congress because of rights \nconsiderations, but you have access to larger size images on site.)\n</p>\n\n<p>  \nAlternatively, you can purchase copies of various types through Library \nof Congress Duplication Services</a>.\n</p>\n\n<p> \n<ol>\n<p>\n<li><strong>If a digital image is displaying:</strong> The qualities of the digital image \npartially depend on whether it was made from the original or an \nintermediate such as a copy negative or transparency. If the Reproduction \nNumber field above includes a reproduction number that starts with \nLC-DIG..., then there is a digital image that was made directly \nfrom the original and is of sufficient resolution for most publication\n purposes.\n</li> \n</p>\n\n<li><strong>If there is information listed in the Reproduction Number field above:</strong> \nYou can use the reproduction number to purchase a copy from Duplication \nServices.  It will be made from the source listed in the parentheses after\n the number.  \n<p> \nIf only black-and-white (&quot;b&w&quot;) sources are listed and you \n desire a copy showing color or tint (assuming the original has any), \n you can generally purchase a quality copy of the original in color by \n citing the Call Number listed above and including the catalog record \n (&quot;About This Item&quot;) with your request.\n </p>\n</li>\n\n<li><strong>If there is no information listed in the Reproduction Number field \nabove:</strong> You can generally purchase a quality copy through \nDuplication Services. Cite the Call Number listed above and include the catalog record (&quot;About This Item&quot;) with \n your request.\n</li>\n</ol>\n</p>\n\n<p> \nPrice lists, contact information, and order forms are available on the\n <a href=\"//lcweb.loc.gov/preserv/pds/\">Duplication Services Web site</a>.  \n</p>\n\n\n\n",
+  "resource": {
+    "caption": "color film copy transparency",
+    "image": "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10042_150px.jpg",
+    "segment_count": 1,
+    "url": "https://www.loc.gov/resource/cph.3g10042/"
+  },
+  "resources": [
+    {
+      "caption": "color film copy transparency",
+      "image": "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10000/3g10042_150px.jpg",
+      "segment_count": 1,
+      "url": "https://www.loc.gov/resource/cph.3g10042/"
+    }
+  ],
+  "thesaurus_entry": null,
+  "timestamp": 1796498492460,
+  "type": "legacyzoom",
+  "unrestricted": true,
+  "views": {
+    "brief": "https://www.loc.gov/resource/cph.3g10042/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/cph.3g10042/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/cph.3g10042/?fo=json&st=gallery",
+    "grid": "https://www.loc.gov/resource/cph.3g10042/?fo=json&st=grid",
+    "image": "https://www.loc.gov/resource/cph.3g10042/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/cph.3g10042/?fo=json&st=list",
+    "pdf": "https://www.loc.gov/resource/cph.3g10042/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/cph.3g10042/?fo=json",
+    "slideshow": "https://www.loc.gov/resource/cph.3g10042/?fo=json&st=slideshow",
+    "text": "https://www.loc.gov/resource/cph.3g10042/?fo=json&st=text"
+  }
+}

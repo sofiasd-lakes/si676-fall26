@@ -1,0 +1,2172 @@
+{
+  "articles_and_essays": null,
+  "cite_this": {
+    "apa": "Historic American Landscapes Survey, C., Kamehameha I, Young, J., Ellis, W., Kaleleonalani, E., Stokes, J. F. [...] Pierce, R., Croteau, T. A. &amp; Lowe, J., photographer. (2000) <cite>Pu'ukohola Heiau, 62- Kawaihae Road, Kawaihae, Hawaii County, HI</cite>. Kawaihae Hawaii Hawaii County, 2000. McPartland, M., trans Documentation Compiled After. [Photograph] Retrieved from the Library of Congress, https://www.loc.gov/item/hi0866/.",
+    "chicago": "Historic American Landscapes Survey, Creator,  Kamehameha I, John Young, William Ellis, Emma Kaleleonalani, John F Stokes, William Kikuchi, et al., Croteau, Todd A, and Jet Lowe, photographer. <cite>Pu'ukohola Heiau, 62- Kawaihae Road, Kawaihae, Hawaii County, HI</cite>. Kawaihae Hawaii Hawaii County, 2000. translateds by Mcpartland, Marymitter Documentation Compiled After. Photograph. https://www.loc.gov/item/hi0866/.",
+    "mla": "Historic American Landscapes Survey, Creator, et al., photographers by Croteau, Todd A, and Jet Lowe. <cite>Pu'ukohola Heiau, 62- Kawaihae Road, Kawaihae, Hawaii County, HI</cite>. trans by Mcpartland, Marymitter Documentation Compiled After. Photograph. Retrieved from the Library of Congress, &lt;www.loc.gov/item/hi0866/&gt;."
+  },
+  "item": {
+    "_version_": 1821167076977410048,
+    "access_restricted": false,
+    "aka": [
+      "https://www.loc.gov/pictures/item/hi0866/",
+      "http://www.loc.gov/item/hi0866/",
+      "http://www.loc.gov/pictures/item/hi0866/",
+      "https://www.loc.gov/pictures/collection/hh/item/hi0866/",
+      "http://www.loc.gov/pictures/collection/hh/item/hi0866/",
+      "https://cdn.loc.gov/master/pnp/habshaer/hi/hi0800/hi0866/data/hi0866data.pdf",
+      "http://cdn.loc.gov/master/pnp/habshaer/hi/hi0800/hi0866/data/hi0866data.pdf",
+      "https://cdn.loc.gov/master/pnp/habshaer/hi/hi0800/hi0866/data/hi0866cap.pdf",
+      "http://cdn.loc.gov/master/pnp/habshaer/hi/hi0800/hi0866/data/hi0866cap.pdf",
+      "https://stage.loc.gov/pictures/search/?q=photograph: hi0866&fi=number&op=phrase&va=exact&co =hh&st=gallery&sg = true",
+      "http://stage.loc.gov/pictures/search/?q=photograph: hi0866&fi=number&op=phrase&va=exact&co =hh&st=gallery&sg = true",
+      "https://stage.loc.gov/pictures/search/?q=drawing: hi0866&fi=number&op=phrase&va=exact&co =hh&st=gallery&sg = true",
+      "http://stage.loc.gov/pictures/search/?q=drawing: hi0866&fi=number&op=phrase&va=exact&co =hh&st=gallery&sg = true",
+      "http://www.loc.gov/resource/hhh.hi0866data/",
+      "http://www.loc.gov/resource/hhh.hi0866cap/",
+      "http://www.loc.gov/resource/hhh.hi0866.sheet/",
+      "http://www.loc.gov/resource/hhh.hi0866.photos/",
+      "http://www.loc.gov/resource/hhh.hi0866.photos",
+      "http://www.loc.gov/resource/hhh.hi0866.color.582962c",
+      "http://www.loc.gov/resource/hhh.hi0866.color.582963c",
+      "http://www.loc.gov/resource/hhh.hi0866.color.582964c",
+      "http://www.loc.gov/resource/hhh.hi0866.color.582965c",
+      "http://www.loc.gov/resource/hhh.hi0866.sheet",
+      "http://www.loc.gov/resource/hhh.hi0866.sheet.00001a",
+      "http://www.loc.gov/resource/hhh.hi0866.sheet.00002a",
+      "http://www.loc.gov/resource/hhh.hi0866.sheet.00003a",
+      "http://www.loc.gov/resource/hhh.hi0866.sheet.00004a"
+    ],
+    "call_number": "HALS HI-4",
+    "campaigns": [],
+    "contributor_names": [
+      "Historic American Landscapes Survey, creator",
+      "Kamehameha I",
+      "Young, John",
+      "Ellis, William",
+      "Kaleleonalani, Emma (Queen)",
+      "Stokes, John F., G.",
+      "Kikuchi, William",
+      "Ladd , Edmund J.",
+      "Keoua Ku'ahu'ula",
+      "Pu'ukohola Heiau National Historic Site, sponsor",
+      "Johnson, Adam, project manager",
+      "Croteau, Todd A., project manager",
+      "Schuster, Laura Carter, project assistant",
+      "Christianson, Justine, historian",
+      "Croteau, Todd A., photographer",
+      "Lowe, Jet, photographer",
+      "Lockett, Dana, delineator",
+      "Pierce, Ryan, delineator",
+      "McPartland, Mary, transmitter"
+    ],
+    "contributors": [
+      {
+        "christianson, justine": "https://www.loc.gov/search/?fa=contributor:christianson,+justine&fo=json"
+      },
+      {
+        "croteau, todd a.": "https://www.loc.gov/search/?fa=contributor:croteau,+todd+a.&fo=json"
+      },
+      {
+        "ellis, william": "https://www.loc.gov/search/?fa=contributor:ellis,+william&fo=json"
+      },
+      {
+        "historic american landscapes survey": "https://www.loc.gov/search/?fa=contributor:historic+american+landscapes+survey&fo=json"
+      },
+      {
+        "johnson, adam": "https://www.loc.gov/search/?fa=contributor:johnson,+adam&fo=json"
+      },
+      {
+        "kaleleonalani, emma (queen)": "https://www.loc.gov/search/?fa=contributor:kaleleonalani,+emma+%28queen%29&fo=json"
+      },
+      {
+        "kamehameha i": "https://www.loc.gov/search/?fa=contributor:kamehameha+i&fo=json"
+      },
+      {
+        "keoua ku'ahu'ula": "https://www.loc.gov/search/?fa=contributor:keoua+ku%27ahu%27ula&fo=json"
+      },
+      {
+        "kikuchi, william": "https://www.loc.gov/search/?fa=contributor:kikuchi,+william&fo=json"
+      },
+      {
+        "ladd , edmund j.": "https://www.loc.gov/search/?fa=contributor:ladd+,+edmund+j.&fo=json"
+      },
+      {
+        "lockett, dana": "https://www.loc.gov/search/?fa=contributor:lockett,+dana&fo=json"
+      },
+      {
+        "lowe, jet": "https://www.loc.gov/search/?fa=contributor:lowe,+jet&fo=json"
+      },
+      {
+        "mcpartland, mary": "https://www.loc.gov/search/?fa=contributor:mcpartland,+mary&fo=json"
+      },
+      {
+        "pierce, ryan": "https://www.loc.gov/search/?fa=contributor:pierce,+ryan&fo=json"
+      },
+      {
+        "pu'ukohola heiau national historic site": "https://www.loc.gov/search/?fa=contributor:pu%27ukohola+heiau+national+historic+site&fo=json"
+      },
+      {
+        "schuster, laura carter": "https://www.loc.gov/search/?fa=contributor:schuster,+laura+carter&fo=json"
+      },
+      {
+        "stokes, john f., g.": "https://www.loc.gov/search/?fa=contributor:stokes,+john+f.,+g.&fo=json"
+      },
+      {
+        "young, john": "https://www.loc.gov/search/?fa=contributor:young,+john&fo=json"
+      }
+    ],
+    "control_number": "hi0866",
+    "created": "2024-12-04T13:39:37Z",
+    "created_published": [
+      "Documentation compiled after 2000"
+    ],
+    "created_published_date": "Documentation compiled after 2000",
+    "description": [
+      "Photo(s): 65 | Color Transparencies: 4 | Measured Drawing(s): 4 | Data Page(s): 15 | Photo Caption Page(s): 6"
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2025-01-13T20:17:45.124Z",
+    "extract_urls": [
+      "http://www.loc.gov/pictures/collection/hh/item/hi0866/#hh-2"
+    ],
+    "format": [
+      {
+        "photo, print, drawing": "https://www.loc.gov/search/?fa=original_format:photo,+print,+drawing&fo=json"
+      }
+    ],
+    "group": [
+      "hh-2",
+      "habshaer-group-2"
+    ],
+    "hassegments": true,
+    "id": "http://www.loc.gov/item/hi0866/",
+    "image_url": [
+      "https://tile.loc.gov/storage-services/service/pnp/habshaer/hi/hi0800/hi0866/color/582962c_150px.jpg#h=108&w=150",
+      "https://tile.loc.gov/storage-services/service/pnp/habshaer/hi/hi0800/hi0866/color/582962cr.jpg#h=460&w=640",
+      "https://tile.loc.gov/storage-services/service/pnp/habshaer/hi/hi0800/hi0866/color/582962cv.jpg#h=736&w=1024"
+    ],
+    "index": 1,
+    "item": {
+      "call_number": "HALS HI-4",
+      "contributor_names": [
+        "Kamehameha I,  ",
+        "Young, John,  ",
+        "Ellis, William,  ",
+        "Kaleleonalani, Emma (Queen),  ",
+        "Stokes, John F., G.,  ",
+        "Kikuchi, William,  ",
+        "Ladd , Edmund J.,  ",
+        "Keoua Ku'ahu'ula,  ",
+        "Pu'ukohola Heiau National Historic Site, sponsor ",
+        "Johnson, Adam, project manager ",
+        "Croteau, Todd A., project manager ",
+        "Schuster, Laura Carter, project assistant ",
+        "Christianson, Justine, historian ",
+        "Croteau, Todd A., photographer ",
+        "Lowe, Jet, photographer ",
+        "Lockett, Dana, delineator ",
+        "Pierce, Ryan, delineator ",
+        "McPartland, Mary, transmitter "
+      ],
+      "control_number": "hi0866",
+      "created": "2024-12-04T13:39:37Z",
+      "created_published": "Documentation compiled after 2000",
+      "created_published_date": "Documentation compiled after 2000",
+      "creators": [
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=name&q=Historic%20American%20Landscapes%20Survey&co=hh",
+          "role": "creator",
+          "title": "Historic American Landscapes Survey"
+        },
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=name&q=Kamehameha%20I&co=hh",
+          "role": "",
+          "title": "Kamehameha I"
+        },
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=name&q=Young%2C%20John&co=hh",
+          "role": "",
+          "title": "Young, John"
+        },
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=name&q=Ellis%2C%20William&co=hh",
+          "role": "",
+          "title": "Ellis, William"
+        },
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=name&q=Kaleleonalani%2C%20Emma%20%28Queen%29&co=hh",
+          "role": "",
+          "title": "Kaleleonalani, Emma (Queen)"
+        },
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=name&q=Stokes%2C%20John%20F.%2C%20G.&co=hh",
+          "role": "",
+          "title": "Stokes, John F., G."
+        },
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=name&q=Kikuchi%2C%20William&co=hh",
+          "role": "",
+          "title": "Kikuchi, William"
+        },
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=name&q=Ladd%20%2C%20Edmund%20J.&co=hh",
+          "role": "",
+          "title": "Ladd , Edmund J."
+        },
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=name&q=Keoua%20Ku%27ahu%27ula&co=hh",
+          "role": "",
+          "title": "Keoua Ku'ahu'ula"
+        },
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=name&q=Pu%27ukohola%20Heiau%20National%20Historic%20Site&co=hh",
+          "role": "sponsor",
+          "title": "Pu'ukohola Heiau National Historic Site"
+        },
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=name&q=Johnson%2C%20Adam&co=hh",
+          "role": "project manager",
+          "title": "Johnson, Adam"
+        },
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=name&q=Croteau%2C%20Todd%20A.&co=hh",
+          "role": "project manager",
+          "title": "Croteau, Todd A."
+        },
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=name&q=Schuster%2C%20Laura%20Carter&co=hh",
+          "role": "project assistant",
+          "title": "Schuster, Laura Carter"
+        },
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=name&q=Christianson%2C%20Justine&co=hh",
+          "role": "historian",
+          "title": "Christianson, Justine"
+        },
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=name&q=Croteau%2C%20Todd%20A.&co=hh",
+          "role": "photographer",
+          "title": "Croteau, Todd A."
+        },
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=name&q=Lowe%2C%20Jet&co=hh",
+          "role": "photographer",
+          "title": "Lowe, Jet"
+        },
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=name&q=Lockett%2C%20Dana&co=hh",
+          "role": "delineator",
+          "title": "Lockett, Dana"
+        },
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=name&q=Pierce%2C%20Ryan&co=hh",
+          "role": "delineator",
+          "title": "Pierce, Ryan"
+        },
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=name&q=McPartland%2C%20Mary&co=hh",
+          "role": "transmitter",
+          "title": "McPartland, Mary"
+        }
+      ],
+      "display_offsite": true,
+      "id": "hi0866",
+      "latitude / longitude": "20.027285,-155.821541",
+      "link": "https://www.loc.gov/pictures/item/hi0866/",
+      "medium_brief": "Photo(s): 65, Color Transparencies: 4, Measured Drawing(s): 4, Data Page(s): 15, Photo Caption Page(s): 6",
+      "mediums": [
+        "Photo(s): 65 ",
+        "Color Transparencies: 4 ",
+        "Measured Drawing(s): 4 ",
+        "Data Page(s): 15 ",
+        "Photo Caption Page(s): 6 "
+      ],
+      "modified": "2024-12-13T20:30:16Z",
+      "notes": [
+        "See Pu'ukohola Heiau National Historic Site (HALS HI-17) for additional documentation.",
+        "Significance: Heiau were important structures on the Hawaiian landscape, because they served as temples for offerings and sacrifices to the gods. Pu'ukohola Heiau is a significant example of a type of heiau known as the \"luakini\" class, which was dedicated to war. It is also significant for its association with Kamehameha I, who built this heiau to help his pursuit of unification of the Hawaiian Islands. ",
+        "Survey number: HALS HI-4 ",
+        "Building/structure dates: ca. 1791 Initial Construction ",
+        "Building/structure dates: 1975-1979 Subsequent Work ",
+        "Building/structure dates: 2010 Subsequent Work ",
+        "National Register of Historic Places NRIS Number: 66000105 "
+      ],
+      "other_title": [
+        "Puukohola Heiau National Historic Site"
+      ],
+      "part_of": "Historic American Landscapes Survey (Library of Congress)",
+      "part_of_group": "Survey Number hi0866",
+      "place": [
+        {
+          "latitude": "20.027285",
+          "link": "https://www.loc.gov/pictures/related/?fi=place&q=Hawaii--Hawaii%20County--Kawaihae&co=hh",
+          "longitude": "-155.821541",
+          "title": "Hawaii--Hawaii County--Kawaihae"
+        }
+      ],
+      "raw_collections": [
+        "diof",
+        "hh",
+        "survey"
+      ],
+      "repository": "Library of Congress Prints and Photographs Division Washington,      D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print",
+      "resource_links": [
+        "https://tile.loc.gov/storage-services/master/pnp/habshaer/hi/hi0800/hi0866/data/hi0866data.pdf",
+        "https://tile.loc.gov/storage-services/master/pnp/habshaer/hi/hi0800/hi0866/data/hi0866cap.pdf",
+        "https://stage.loc.gov/pictures/search/?q=Photograph: hi0866&fi=number&op=PHRASE&va=exact&co =hh&st=gallery&sg = true",
+        "https://stage.loc.gov/pictures/search/?q=Drawing: hi0866&fi=number&op=PHRASE&va=exact&co =hh&st=gallery&sg = true"
+      ],
+      "rights_advisory": "No known restrictions on images made by the U.S. Government; images     copied from other sources may be restricted.    https://www.loc.gov/rr/print/res/114_habs.html",
+      "rights_information": "No known restrictions on images made by the U.S. Government; images     copied from other sources may be restricted.    https://www.loc.gov/rr/print/res/114_habs.html",
+      "service_low": "https://tile.loc.gov/storage-services/service/pnp/habshaer/hi/hi0800/hi0866/color/582962c_150px.jpg?q=hi0866.color.582962c&c=69&st=gallery",
+      "service_medium": "https://tile.loc.gov/storage-services/service/pnp/habshaer/hi/hi0800/hi0866/color/582962cr.jpg?q=hi0866.color.582962c&c=69&st=gallery",
+      "source_created": "1970-01-01T00:00:00Z",
+      "source_modified": "2024-12-04T13:39:00Z",
+      "subject_headings": [
+        "heiau",
+        "temples",
+        "masonry (building materials)",
+        "people",
+        "Native Hawaiians",
+        "Hawaii--Hawaii County--Kawaihae"
+      ],
+      "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/habshaer/hi/hi0800/hi0866/color/582962c_150px.jpg?q=hi0866.color.582962c&c=69&st=gallery",
+      "title": "Pu'ukohola Heiau, 62-3601 Kawaihae Road, Kawaihae, Hawaii County, HI"
+    },
+    "language": [
+      "english"
+    ],
+    "languages": [
+      {
+        "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+      }
+    ],
+    "latitude / longitude": "20.027285,-155.821541",
+    "latlong": [
+      20.027285,
+      -155.821541
+    ],
+    "link": "https://www.loc.gov/pictures/item/hi0866/",
+    "location": [
+      "kawaihae",
+      "hawaii",
+      "hawaii county"
+    ],
+    "location_str": "",
+    "locations": [
+      {
+        "hawaii": "https://www.loc.gov/search/?fa=location:hawaii&fo=json"
+      },
+      {
+        "hawaii county": "https://www.loc.gov/search/?fa=location:hawaii+county&fo=json"
+      },
+      {
+        "kawaihae": "https://www.loc.gov/search/?fa=location:kawaihae&fo=json"
+      }
+    ],
+    "locations_str": [
+      null
+    ],
+    "lonlat": [
+      -155.821541,
+      20.027285
+    ],
+    "medium": [
+      "Photo(s): 65 ",
+      "Color Transparencies: 4 ",
+      "Measured Drawing(s): 4 ",
+      "Data Page(s): 15 ",
+      "Photo Caption Page(s): 6 "
+    ],
+    "medium_brief": "Photo(s): 65, Color Transparencies: 4, Measured Drawing(s): 4, Data Page(s): 15, Photo Caption Page(s): 6",
+    "mime_type": [
+      "image/gif",
+      "application/pdf"
+    ],
+    "modified": "2024-12-13T20:30:16Z",
+    "notes": [
+      "See Pu'ukohola Heiau National Historic Site (HALS HI-17) for additional documentation.",
+      "Significance: Heiau were important structures on the Hawaiian landscape, because they served as temples for offerings and sacrifices to the gods. Pu'ukohola Heiau is a significant example of a type of heiau known as the \"luakini\" class, which was dedicated to war. It is also significant for its association with Kamehameha I, who built this heiau to help his pursuit of unification of the Hawaiian Islands. ",
+      "Survey number: HALS HI-4 ",
+      "Building/structure dates: ca. 1791 Initial Construction ",
+      "Building/structure dates: 1975-1979 Subsequent Work ",
+      "Building/structure dates: 2010 Subsequent Work ",
+      "National Register of Historic Places NRIS Number: 66000105 "
+    ],
+    "online_format": [
+      "image",
+      "pdf"
+    ],
+    "original_format": [
+      "photo, print, drawing"
+    ],
+    "other_formats": [],
+    "other_title": [
+      "Puukohola Heiau National Historic Site"
+    ],
+    "part_of_group": "Survey Number hi0866",
+    "partof": [
+      {
+        "count": 45882,
+        "title": "historic american buildings survey/historic american engineering record/historic american landscapes survey",
+        "url": "https://www.loc.gov/collections/historic-american-buildings-landscapes-and-engineering-records/?fo=json"
+      },
+      {
+        "count": 419428,
+        "title": "american memory",
+        "url": "https://www.loc.gov/search/?fa=partof:american+memory&fo=json"
+      },
+      {
+        "count": 1163604,
+        "title": "prints and photographs division",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+and+photographs+division&fo=json"
+      }
+    ],
+    "place": [
+      {
+        "latitude": "20.027285",
+        "link": "https://www.loc.gov/pictures/related/?fi=place&q=Hawaii--Hawaii%20County--Kawaihae&co=hh",
+        "longitude": "-155.821541",
+        "title": "Hawaii--Hawaii County--Kawaihae"
+      }
+    ],
+    "raw_collections": [
+      "diof",
+      "hh",
+      "survey"
+    ],
+    "related": {
+      "neighbors": "https://www.loc.gov/pictures/related/?&co=hh&pk=hi0866&st=gallery&sb=call_number#focus"
+    },
+    "repository": [
+      "Library of Congress Prints and Photographs Division Washington,      D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print"
+    ],
+    "reproductions": [
+      "<h4>If Digital Images Are Displaying</h4>\r\n<p>You can download online images yourself.  Alternatively, you can  purchase copies of various types through Library of Congress Duplication  Services.</p>\r\n<p>HABS/HAER/HALS materials have generally been scanned at high resolution that is suitable for most publication purposes (see <a href=\"/collections/historic-american-buildings-landscapes-and-engineering-records/about-this-collection/technical-information/\">Digitizing the Collection</a> for further details about the digital images).</p>\r\n<ul class=\"plain margin-bottom-double-li list-plain-extra-margin\">\r\n\t<li><strong>Photographs--</strong>All photographs are printed from digital files to preserve the fragile originals. </li>\r\n\t<ul class=\"plain margin-bottom-single-li\">\r\n\t\t<li>Make note of the Call Number and Item Number that appear under the  photograph in the multiple-image display (e.g., HAER, NY,52-BRIG,4-2). </li>\r\n\t\t<li>If possible, include a printout of the photograph. </li>\r\n\t</ul>\r\n\t<li><strong>Drawings--</strong>All drawings are printed from digital files to preserve the fragile originals. </li>\r\n\t<ul class=\"plain margin-bottom-single-li\">\r\n\t\t<li>Make note of the Survey Number (e.g., HAER NY - 143) and Sheet  Number (e.g., \"Sheet 1 of 4\"), which appear on the edge of the drawing.  (NOTE: These numbers are visible in the Tiff \"Reference Image\" display.) </li>\r\n\t\t<li>If possible, include a printout of the drawing. </li>\r\n\t</ul>\r\n\t<li><strong>Data Pages</strong></li>\r\n\t<ul class=\"plain margin-bottom-single-li\">\r\n\t\t<li>Make note of the Call Number in the catalog record. </li>\r\n\t</ul>\r\n</ul>\r\n<h4>If Digital Images Are Not Displaying</h4>\r\n<p>In the rare case that a digital image for HABS/HAER/HALS  documentation is not displaying online, select images for reproduction  through one of these methods:</p>\r\n<ul class=\"plain margin-bottom-double-li list-plain-extra-margin\">\r\n\t<li>Visit the Prints &amp; Photographs Reading Room and request to  view the group (general information about service in the reading room is  available at: <a href=\"https://www.loc.gov/rr/print/info/001_ref.html\">https://www.loc.gov/rr/print/info/001_ref.html</a>). It is best to contact reference staff in advance (see: <a href=\"https://www.loc.gov/rr/print/address.html\">https://www.loc.gov/rr/print/address.html</a>) to make sure the material is on site.  OR </li>\r\n\t<li>P&amp;P reading room staff can provide up to 15 quick copies of  items per calendar year (many original items in the holdings are too old  or fragile to make such copies, but generally HABS/HAER/HALS materials  are in good enough condition to be placed on photocopy machines). For  assistance, see our <a href=\"https://ask.loc.gov/prints-photographs/\">Ask a Librarian</a> page OR </li>\r\n\t<li>Hire a freelance researcher to do further selection for you (a list of researchers in available at: <a href=\"https://www.loc.gov/rr/print/resource/013_pic.html\">https://www.loc.gov/rr/print/resource/013_pic.html</a>). </li>\r\n\t<li>You can purchase copies of various types, including quick  copies, through Library of Congress Duplication Services (price lists,  contact information, and order forms for Library of Congress Duplication  Services are available on the <a href=\"https://www.loc.gov/preserv/pds/\">Duplication Services Web site</a>): </li>\r\n\t<ul class=\"plain margin-bottom-single-li\">\r\n\t\t<li>Make note of the Call Number listed above. </li>\r\n\t\t<li>Look at the Medium field above. If it lists more than one item: </li>\r\n\t\t<ul class=\"plain margin-bottom-single-li\">\r\n\t\t\t<li>The entire group can be ordered as photocopies or high-quality copies. </li>\r\n\t\t\t<li>All the items in a particular medium (e.g., all drawings, all  photographs) can be ordered as photocopies or high-quality copies. </li>\r\n\t\t</ul>\r\n\t</ul>\r\n</ul>\r\n"
+    ],
+    "resource_links": [
+      "https://tile.loc.gov/storage-services/master/pnp/habshaer/hi/hi0800/hi0866/data/hi0866data.pdf",
+      "https://tile.loc.gov/storage-services/master/pnp/habshaer/hi/hi0800/hi0866/data/hi0866cap.pdf",
+      "https://stage.loc.gov/pictures/search/?q=Photograph: hi0866&fi=number&op=PHRASE&va=exact&co =hh&st=gallery&sg = true",
+      "https://stage.loc.gov/pictures/search/?q=Drawing: hi0866&fi=number&op=PHRASE&va=exact&co =hh&st=gallery&sg = true"
+    ],
+    "resources": [
+      {
+        "caption": "Photos from Survey HALS HI-4 ",
+        "files": 4,
+        "image": "https://tile.loc.gov/storage-services/service/pnp/habshaer/hi/hi0800/hi0866/color/582962c_150px.jpg",
+        "url": "https://www.loc.gov/resource/hhh.hi0866.photos"
+      },
+      {
+        "caption": "Drawings from Survey HALS HI-4 ",
+        "files": 4,
+        "image": "https://tile.loc.gov/storage-services/service/pnp/habshaer/hi/hi0800/hi0866/sheet/00001_150px.jpg",
+        "url": "https://www.loc.gov/resource/hhh.hi0866.sheet"
+      },
+      {
+        "caption": "Data Pages from Survey HALS HI-4 ",
+        "files": 1,
+        "image": "/static/images/original-format/manuscript-mixed-material.svg"
+      },
+      {
+        "caption": "Photo Captions from Survey HALS HI-4 ",
+        "files": 1,
+        "image": "/static/images/original-format/manuscript-mixed-material.svg"
+      }
+    ],
+    "rights": [
+      "<p>The Library of Congress does not&nbsp;own rights to material  in its collections. Therefore, it does not license or charge permission fees  for use of such material and cannot grant or deny permission to publish or  otherwise distribute the material. </p>\n<p>Ultimately, it is the researcher's obligation to assess copyright or other use restrictions and  obtain permission from third parties when necessary before publishing or  otherwise distributing materials found in the Library's collections. </p>\n<p>For information about reproducing,  publishing, and citing material from this collection, as well as access to the  original items, see: <a href=\"https://www.loc.gov/rr/print/res/114_habs.html\">Historic American Buildings Survey/Historic American Engineering Record/Historic American Landscape Survey (HABS/HAER/HALS) Collection - Rights and Restrictions Information</a> </p>\n\n"
+    ],
+    "rights_advisory": "No known restrictions on images made by the U.S. Government; images     copied from other sources may be restricted.    https://www.loc.gov/rr/print/res/114_habs.html",
+    "rights_information": "No known restrictions on images made by the U.S. Government; images     copied from other sources may be restricted.    https://www.loc.gov/rr/print/res/114_habs.html",
+    "score": 37.78837,
+    "shard": "00",
+    "shelf_id": "HALS HI-4",
+    "site": [
+      "pictures"
+    ],
+    "source_collection": "Historic American Landscapes Survey (Library of Congress)",
+    "source_created": "1970-01-01T00:00:00Z",
+    "source_modified": "2000-01-01T12:00:00Z",
+    "subject": [
+      "temples",
+      "masonry (building materials)",
+      "heiau",
+      "people",
+      "native hawaiians"
+    ],
+    "subject_headings": [
+      "heiau",
+      "temples",
+      "masonry (building materials)",
+      "people",
+      "Native Hawaiians",
+      "Hawaii--Hawaii County--Kawaihae"
+    ],
+    "subjects": [
+      {
+        "heiau": "https://www.loc.gov/search/?fa=subject:heiau&fo=json"
+      },
+      {
+        "masonry (building materials)": "https://www.loc.gov/search/?fa=subject:masonry+%28building+materials%29&fo=json"
+      },
+      {
+        "native hawaiians": "https://www.loc.gov/search/?fa=subject:native+hawaiians&fo=json"
+      },
+      {
+        "people": "https://www.loc.gov/search/?fa=subject:people&fo=json"
+      },
+      {
+        "temples": "https://www.loc.gov/search/?fa=subject:temples&fo=json"
+      }
+    ],
+    "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/habshaer/hi/hi0800/hi0866/color/582962c_150px.jpg?q=hi0866.color.582962c&c=69&st=gallery",
+    "timestamp": "2025-01-13T20:31:05.644Z",
+    "title": "Pu'ukohola Heiau, 62-3601 Kawaihae Road, Kawaihae, Hawaii County, HI",
+    "type": [
+      "still image"
+    ],
+    "unrestricted": true,
+    "url": "https://www.loc.gov/item/hi0866/"
+  },
+  "latlong": "20.027285,-155.821541",
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/hi0867/",
+        "http://www.loc.gov/item/hi0867/",
+        "http://www.loc.gov/pictures/item/hi0867/",
+        "https://www.loc.gov/pictures/collection/hh/item/hi0867/",
+        "http://www.loc.gov/pictures/collection/hh/item/hi0867/",
+        "https://cdn.loc.gov/master/pnp/habshaer/hi/hi0800/hi0867/data/hi0867data.pdf",
+        "http://cdn.loc.gov/master/pnp/habshaer/hi/hi0800/hi0867/data/hi0867data.pdf",
+        "https://cdn.loc.gov/master/pnp/habshaer/hi/hi0800/hi0867/data/hi0867cap.pdf",
+        "http://cdn.loc.gov/master/pnp/habshaer/hi/hi0800/hi0867/data/hi0867cap.pdf",
+        "https://stage.loc.gov/pictures/search/?q=photograph: hi0867&fi=number&op=phrase&va=exact&co =hh&st=gallery&sg = true",
+        "http://stage.loc.gov/pictures/search/?q=photograph: hi0867&fi=number&op=phrase&va=exact&co =hh&st=gallery&sg = true",
+        "https://stage.loc.gov/pictures/search/?q=drawing: hi0867&fi=number&op=phrase&va=exact&co =hh&st=gallery&sg = true",
+        "http://stage.loc.gov/pictures/search/?q=drawing: hi0867&fi=number&op=phrase&va=exact&co =hh&st=gallery&sg = true",
+        "http://www.loc.gov/resource/hhh.hi0867data/",
+        "http://www.loc.gov/resource/hhh.hi0867cap/",
+        "http://www.loc.gov/resource/hhh.hi0867.sheet/",
+        "http://www.loc.gov/resource/hhh.hi0867.sheet",
+        "http://www.loc.gov/resource/hhh.hi0867.sheet.00001a",
+        "http://www.loc.gov/resource/hhh.hi0867.sheet.00002a",
+        "http://www.loc.gov/resource/hhh.hi0867.sheet.00003a",
+        "http://www.loc.gov/resource/hhh.hi0867.sheet.00004a"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "mcpartland, mary",
+        "historic american landscapes survey",
+        "christianson, justine",
+        "pierce, ryan",
+        "schuster, laura carter",
+        "croteau, todd a.",
+        "young, john, jr",
+        "kunuiakea, albert (prince)",
+        "pu'ukohola heiau national historic site",
+        "kaleleonalani, emma (queen)",
+        "kamehameha i",
+        "johnson, adam",
+        "lockett, dana",
+        "young, john"
+      ],
+      "description": [
+        "Photo(s): 30 | Measured Drawing(s): 4 | Data Page(s): 8 | Photo Caption Page(s): 2"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-01-13T20:17:45.124Z",
+      "group": [
+        "hh-2",
+        "habshaer-group-2"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/hi0867/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/habshaer/hi/hi0800/hi0867/sheet/00001_150px.jpg#h=100&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/habshaer/hi/hi0800/hi0867/sheet/00001r.jpg#h=427&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/habshaer/hi/hi0800/hi0867/sheet/00001v.jpg#h=683&w=1024"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "latlong": [
+        20.027485,
+        -155.822415
+      ],
+      "location": [
+        "kawaihae",
+        "hawaii",
+        "hawaii county"
+      ],
+      "location_str": "",
+      "lonlat": [
+        -155.822415,
+        20.027485
+      ],
+      "mime_type": [
+        "image/gif",
+        "application/pdf"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "historic american buildings survey/historic american engineering record/historic american landscapes survey",
+        "prints and photographs division",
+        "american memory"
+      ],
+      "score": 111.7255,
+      "shelf_id": "HALS HI-5",
+      "site": [
+        "pictures"
+      ],
+      "subject": [
+        "native hawaiians",
+        "masonry (building materials)",
+        "forts & fortifications",
+        "heiau"
+      ],
+      "timestamp": "2025-01-13T20:31:05.644Z",
+      "title": "Mailekini Heiau, 62-3601 Kawaihae Road, Kawaihae, Hawaii County, HI",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/hi0867/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/hi0868/",
+        "http://www.loc.gov/item/hi0868/",
+        "http://www.loc.gov/pictures/item/hi0868/",
+        "https://www.loc.gov/pictures/collection/hh/item/hi0868/",
+        "http://www.loc.gov/pictures/collection/hh/item/hi0868/",
+        "https://cdn.loc.gov/master/pnp/habshaer/hi/hi0800/hi0868/data/hi0868data.pdf",
+        "http://cdn.loc.gov/master/pnp/habshaer/hi/hi0800/hi0868/data/hi0868data.pdf",
+        "https://cdn.loc.gov/master/pnp/habshaer/hi/hi0800/hi0868/data/hi0868cap.pdf",
+        "http://cdn.loc.gov/master/pnp/habshaer/hi/hi0800/hi0868/data/hi0868cap.pdf",
+        "https://stage.loc.gov/pictures/search/?q=photograph: hi0868&fi=number&op=phrase&va=exact&co =hh&st=gallery&sg = true",
+        "http://stage.loc.gov/pictures/search/?q=photograph: hi0868&fi=number&op=phrase&va=exact&co =hh&st=gallery&sg = true",
+        "https://stage.loc.gov/pictures/search/?q=drawing: hi0868&fi=number&op=phrase&va=exact&co =hh&st=gallery&sg = true",
+        "http://stage.loc.gov/pictures/search/?q=drawing: hi0868&fi=number&op=phrase&va=exact&co =hh&st=gallery&sg = true",
+        "http://www.loc.gov/resource/hhh.hi0868data/",
+        "http://www.loc.gov/resource/hhh.hi0868cap/",
+        "http://www.loc.gov/resource/hhh.hi0868.sheet/",
+        "http://www.loc.gov/resource/hhh.hi0868.sheet",
+        "http://www.loc.gov/resource/hhh.hi0868.sheet.00001a",
+        "http://www.loc.gov/resource/hhh.hi0868.sheet.00002a",
+        "http://www.loc.gov/resource/hhh.hi0868.sheet.00003a"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "cunningham, lora",
+        "christianson, justine",
+        "pierce, ryan",
+        "architectural resources group, conservation services",
+        "schuster, laura carter",
+        "young, john, jr",
+        "kunuiakea, albert (prince)",
+        "pu'ukohola heiau national historic site",
+        "historic american buildings survey",
+        "kaleleonalani, emma (queen)",
+        "croteau, todd",
+        "kamehameha i",
+        "lowe, jet",
+        "ana, keoni",
+        "johnson, adam",
+        "lockett, dana",
+        "ladd, edmund",
+        "young, john"
+      ],
+      "description": [
+        "Photo(s): 23 | Measured Drawing(s): 3 | Data Page(s): 12 | Photo Caption Page(s): 3"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-01-13T20:17:45.124Z",
+      "group": [
+        "hh-2",
+        "habshaer-group-2"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/hi0868/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/habshaer/hi/hi0800/hi0868/sheet/00001_150px.jpg#h=100&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/habshaer/hi/hi0800/hi0868/sheet/00001r.jpg#h=427&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/habshaer/hi/hi0800/hi0868/sheet/00001v.jpg#h=683&w=1024"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "latlong": [
+        20.030186,
+        -155.818784
+      ],
+      "location": [
+        "kawaihae",
+        "hawaii",
+        "hawaii county"
+      ],
+      "location_str": "",
+      "lonlat": [
+        -155.818784,
+        20.030186
+      ],
+      "mime_type": [
+        "image/gif",
+        "application/pdf"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "historic american buildings survey/historic american engineering record/historic american landscapes survey",
+        "prints and photographs division",
+        "american memory"
+      ],
+      "score": 86.75569,
+      "shelf_id": "HABS HI-539",
+      "site": [
+        "pictures"
+      ],
+      "subject": [
+        "masonry (building materials)",
+        "houses",
+        "domestic life",
+        "platforms",
+        "ovens",
+        "ruins",
+        "archaeology"
+      ],
+      "timestamp": "2025-01-13T20:31:05.644Z",
+      "title": "John Young Homestead, 62-3601 Kawaihae Road, Kawaihae, Hawaii County, HI",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/hi0868/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/hi0943/",
+        "http://www.loc.gov/item/hi0943/",
+        "http://www.loc.gov/pictures/item/hi0943/",
+        "https://www.loc.gov/pictures/collection/hh/item/hi0943/",
+        "http://www.loc.gov/pictures/collection/hh/item/hi0943/",
+        "https://cdn.loc.gov/master/pnp/habshaer/hi/hi0900/hi0943/data/hi0943data.pdf",
+        "http://cdn.loc.gov/master/pnp/habshaer/hi/hi0900/hi0943/data/hi0943data.pdf",
+        "https://stage.loc.gov/pictures/search/?q=drawing: hi0943&fi=number&op=phrase&va=exact&co =hh&st=gallery&sg = true",
+        "http://stage.loc.gov/pictures/search/?q=drawing: hi0943&fi=number&op=phrase&va=exact&co =hh&st=gallery&sg = true",
+        "http://www.loc.gov/resource/hhh.hi0943data/",
+        "http://www.loc.gov/resource/hhh.hi0943.sheet/",
+        "http://www.loc.gov/resource/hhh.hi0943.sheet",
+        "http://www.loc.gov/resource/hhh.hi0943.sheet.00001a",
+        "http://www.loc.gov/resource/hhh.hi0943.sheet.00002a",
+        "http://www.loc.gov/resource/hhh.hi0943.sheet.00003a",
+        "http://www.loc.gov/resource/hhh.hi0943.sheet.00004a",
+        "http://www.loc.gov/resource/hhh.hi0943.sheet.00005a",
+        "http://www.loc.gov/resource/hhh.hi0943.sheet.00006a"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "mcpartland, mary",
+        "historic american landscapes survey",
+        "pierce, ryan",
+        "kamehameha i",
+        "lockett, dana",
+        "keoua ku'ahu'ula",
+        "young, john"
+      ],
+      "description": [
+        "Measured Drawing(s): 6"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-01-13T20:17:45.124Z",
+      "group": [
+        "hh-2",
+        "habshaer-group-2"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/hi0943/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/habshaer/hi/hi0900/hi0943/sheet/00001_150px.jpg#h=100&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/habshaer/hi/hi0900/hi0943/sheet/00001r.jpg#h=427&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/habshaer/hi/hi0900/hi0943/sheet/00001v.jpg#h=683&w=1024"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "latlong": [
+        20.025546,
+        -155.821933
+      ],
+      "location": [
+        "kawaihae",
+        "hawaii",
+        "hawaii county"
+      ],
+      "location_str": "",
+      "lonlat": [
+        -155.821933,
+        20.025546
+      ],
+      "mime_type": [
+        "image/gif",
+        "application/pdf"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "historic american buildings survey/historic american engineering record/historic american landscapes survey",
+        "prints and photographs division",
+        "american memory"
+      ],
+      "score": 81.895355,
+      "shelf_id": "HALS HI-17",
+      "site": [
+        "pictures"
+      ],
+      "subject": [
+        "masonry (building materials)",
+        "native hawaiians",
+        "heiau"
+      ],
+      "timestamp": "2025-01-13T20:31:36.645Z",
+      "title": "Pu'ukohola Heiau National Historic Site, 623601 Kawaihae Road, Kawaihae, Hawaii County, HI",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/hi0943/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/hi0940/",
+        "http://www.loc.gov/item/hi0940/",
+        "http://www.loc.gov/pictures/item/hi0940/",
+        "https://www.loc.gov/pictures/collection/hh/item/hi0940/",
+        "http://www.loc.gov/pictures/collection/hh/item/hi0940/",
+        "https://cdn.loc.gov/master/pnp/habshaer/hi/hi0900/hi0940/data/hi0940data.pdf",
+        "http://cdn.loc.gov/master/pnp/habshaer/hi/hi0900/hi0940/data/hi0940data.pdf",
+        "https://cdn.loc.gov/master/pnp/habshaer/hi/hi0900/hi0940/data/hi0940cap.pdf",
+        "http://cdn.loc.gov/master/pnp/habshaer/hi/hi0900/hi0940/data/hi0940cap.pdf",
+        "https://stage.loc.gov/pictures/search/?q=photograph: hi0940&fi=number&op=phrase&va=exact&co =hh&st=gallery&sg = true",
+        "http://stage.loc.gov/pictures/search/?q=photograph: hi0940&fi=number&op=phrase&va=exact&co =hh&st=gallery&sg = true",
+        "https://stage.loc.gov/pictures/search/?q=drawing: hi0940&fi=number&op=phrase&va=exact&co =hh&st=gallery&sg = true",
+        "http://stage.loc.gov/pictures/search/?q=drawing: hi0940&fi=number&op=phrase&va=exact&co =hh&st=gallery&sg = true",
+        "http://www.loc.gov/resource/hhh.hi0940data/",
+        "http://www.loc.gov/resource/hhh.hi0940cap/",
+        "http://www.loc.gov/resource/hhh.hi0940.sheet/",
+        "http://www.loc.gov/resource/hhh.hi0940.photos/",
+        "http://www.loc.gov/resource/hhh.hi0940.photos",
+        "http://www.loc.gov/resource/hhh.hi0940.color.582994c",
+        "http://www.loc.gov/resource/hhh.hi0940.color.582995c",
+        "http://www.loc.gov/resource/hhh.hi0940.color.582996c",
+        "http://www.loc.gov/resource/hhh.hi0940.color.582997c",
+        "http://www.loc.gov/resource/hhh.hi0940.color.582998c",
+        "http://www.loc.gov/resource/hhh.hi0940.color.582999c",
+        "http://www.loc.gov/resource/hhh.hi0940.color.583000c",
+        "http://www.loc.gov/resource/hhh.hi0940.color.583001c",
+        "http://www.loc.gov/resource/hhh.hi0940.color.583002c",
+        "http://www.loc.gov/resource/hhh.hi0940.color.583003c",
+        "http://www.loc.gov/resource/hhh.hi0940.color.583004c",
+        "http://www.loc.gov/resource/hhh.hi0940.color.583005c",
+        "http://www.loc.gov/resource/hhh.hi0940.color.583006c",
+        "http://www.loc.gov/resource/hhh.hi0940.color.583007c",
+        "http://www.loc.gov/resource/hhh.hi0940.color.583008c",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.396227p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.396228p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.396229p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.396230p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.396231p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.396232p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.396995p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.396996p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.396997p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.396998p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.396999p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397000p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397001p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397002p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397003p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397004p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397005p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397006p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397007p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397008p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397009p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397010p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397011p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397012p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397013p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397014p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397015p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397016p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397017p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397018p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397019p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397020p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397021p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397022p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397023p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397024p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397025p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397026p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397027p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397028p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397029p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397030p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397031p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397032p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397033p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397034p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397035p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397036p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397037p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397038p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397039p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397040p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397041p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397042p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397043p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397044p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397045p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397046p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397047p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397048p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397049p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397050p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397051p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397052p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397053p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397054p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397055p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397056p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397057p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397058p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397059p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397060p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397061p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397062p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397063p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397064p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397065p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397066p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397067p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397068p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397069p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397070p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397071p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397072p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397073p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397074p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397075p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397076p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397077p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397078p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397079p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397080p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397081p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397082p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397083p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397084p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397085p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397086p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397087p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397088p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397089p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397090p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397091p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397092p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397093p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397094p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397095p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397096p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397097p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397098p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397099p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397100p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397101p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397102p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397103p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397104p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397105p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397106p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397107p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397108p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397109p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397110p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397111p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397112p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397113p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397114p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397115p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397116p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397117p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397118p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397119p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397120p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397121p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397122p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397123p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397124p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397125p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397126p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397127p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397128p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397129p",
+        "http://www.loc.gov/resource/hhh.hi0940.photos.397130p",
+        "http://www.loc.gov/resource/hhh.hi0940.sheet",
+        "http://www.loc.gov/resource/hhh.hi0940.sheet.00001a",
+        "http://www.loc.gov/resource/hhh.hi0940.sheet.00002a",
+        "http://www.loc.gov/resource/hhh.hi0940.sheet.00003a",
+        "http://www.loc.gov/resource/hhh.hi0940.sheet.00004a",
+        "http://www.loc.gov/resource/hhh.hi0940.sheet.00005a",
+        "http://www.loc.gov/resource/hhh.hi0940.sheet.00006a",
+        "http://www.loc.gov/resource/hhh.hi0940.sheet.00007a",
+        "http://www.loc.gov/resource/hhh.hi0940.sheet.00008a",
+        "http://www.loc.gov/resource/hhh.hi0940.sheet.00009a",
+        "http://www.loc.gov/resource/hhh.hi0940.sheet.00010a",
+        "http://www.loc.gov/resource/hhh.hi0940.sheet.00011a"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "keawe-i-kekahi-ali'i-o-ka-moku",
+        "damon, samuel m.",
+        "ka'ahumanu",
+        "de sousa, daniel",
+        "wright, william e.",
+        "pili-ka'aiea",
+        "maigret, maryanne",
+        "rumsey, shane",
+        "lockett, dana",
+        "bloxam, andrew",
+        "kekau'onohi, miriam",
+        "stokes, john f. g.",
+        "i'i, john papa",
+        "keka, peter",
+        "judd, laura fish",
+        "historic american landscapes survey",
+        "ehu-kai-malino",
+        "christianson, justine",
+        "pierce, ryan",
+        "jones, w. c.",
+        "croteau, todd a.",
+        "accelerated public works",
+        "davidson, paul",
+        "wall, william a.",
+        "keawe-ku-i-ke-ka'ai",
+        "johnson, adam",
+        "mcnatt, jason w.",
+        "apple, russell",
+        "keoua",
+        "mcpartland, mary",
+        "bishop, bernice pauahi",
+        "ha'alelea, levi",
+        "bishop, charles r.",
+        "ellis, william",
+        "pu'uhonua o honaunau national historical park",
+        "kamehameha i",
+        "lowe, jet",
+        "warren, emily r.",
+        "barrere, dorothy",
+        "umi",
+        "ladd, edmund",
+        "lyman, chester"
+      ],
+      "description": [
+        "Photo(s): 142 | Color Transparencies: 15 | Measured Drawing(s): 11 | Data Page(s): 31 | Photo Caption Page(s): 11"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-01-13T20:17:45.124Z",
+      "group": [
+        "hh-2",
+        "habshaer-group-2"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/hi0940/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/habshaer/hi/hi0900/hi0940/color/582994c_150px.jpg#h=120&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/habshaer/hi/hi0900/hi0940/color/582994cr.jpg#h=510&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/habshaer/hi/hi0900/hi0940/color/582994cv.jpg#h=817&w=1024"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "latlong": [
+        19.42174,
+        -155.910603
+      ],
+      "location": [
+        "hawaii",
+        "hawaii county",
+        "honaunau"
+      ],
+      "location_str": "",
+      "lonlat": [
+        -155.910603,
+        19.42174
+      ],
+      "mime_type": [
+        "image/gif",
+        "application/pdf"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "historic american buildings survey/historic american engineering record/historic american landscapes survey",
+        "prints and photographs division",
+        "american memory"
+      ],
+      "score": 78.36391,
+      "shelf_id": "HALS HI-15",
+      "site": [
+        "pictures"
+      ],
+      "subject": [
+        "volcanic rock",
+        "stonework",
+        "stone walls",
+        "heiau",
+        "cultural facilities",
+        "sculpture",
+        "fishponds",
+        "native hawaiians"
+      ],
+      "timestamp": "2025-01-13T20:31:36.645Z",
+      "title": "Pu'uhonua O Honaunau, Honaunau, Hawaii County, HI",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/hi0940/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/hi0871/",
+        "http://www.loc.gov/item/hi0871/",
+        "http://www.loc.gov/pictures/item/hi0871/",
+        "https://www.loc.gov/pictures/collection/hh/item/hi0871/",
+        "http://www.loc.gov/pictures/collection/hh/item/hi0871/",
+        "https://cdn.loc.gov/master/pnp/habshaer/hi/hi0800/hi0871/data/hi0871data.pdf",
+        "http://cdn.loc.gov/master/pnp/habshaer/hi/hi0800/hi0871/data/hi0871data.pdf",
+        "https://cdn.loc.gov/master/pnp/habshaer/hi/hi0800/hi0871/data/hi0871cap.pdf",
+        "http://cdn.loc.gov/master/pnp/habshaer/hi/hi0800/hi0871/data/hi0871cap.pdf",
+        "https://stage.loc.gov/pictures/search/?q=photograph: hi0871&fi=number&op=phrase&va=exact&co =hh&st=gallery&sg = true",
+        "http://stage.loc.gov/pictures/search/?q=photograph: hi0871&fi=number&op=phrase&va=exact&co =hh&st=gallery&sg = true",
+        "http://www.loc.gov/resource/hhh.hi0871data/",
+        "http://www.loc.gov/resource/hhh.hi0871cap/",
+        "http://www.loc.gov/resource/hhh.hi0871.photos/",
+        "http://www.loc.gov/resource/hhh.hi0871.photos",
+        "http://www.loc.gov/resource/hhh.hi0871.photos.397190p",
+        "http://www.loc.gov/resource/hhh.hi0871.photos.397191p",
+        "http://www.loc.gov/resource/hhh.hi0871.photos.397192p",
+        "http://www.loc.gov/resource/hhh.hi0871.photos.397193p",
+        "http://www.loc.gov/resource/hhh.hi0871.photos.397194p",
+        "http://www.loc.gov/resource/hhh.hi0871.photos.397195p",
+        "http://www.loc.gov/resource/hhh.hi0871.photos.397196p",
+        "http://www.loc.gov/resource/hhh.hi0871.photos.397197p",
+        "http://www.loc.gov/resource/hhh.hi0871.photos.397198p",
+        "http://www.loc.gov/resource/hhh.hi0871.photos.397199p",
+        "http://www.loc.gov/resource/hhh.hi0871.photos.397200p",
+        "http://www.loc.gov/resource/hhh.hi0871.photos.397201p"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "kaopua, naluahine",
+        "cooper, henry",
+        "keawe nui a 'umi",
+        "emory, kenneth p.",
+        "kamehameha iii",
+        "kekau'onohi, miriam",
+        "historic american landscapes survey",
+        "christianson, justine",
+        "croteau, todd a.",
+        "kekuanao'a, mataio",
+        "apple, russell",
+        "mcpartland, mary",
+        "bishop, bernice pauahi",
+        "ladd, edmund",
+        "ke'elikolani, ruth",
+        "bishop, charles r.",
+        "ha'alelea, levi",
+        "ellis, william",
+        "lowe, jet",
+        "pu'uhonua o honaunau national historical park"
+      ],
+      "description": [
+        "Photo(s): 12 | Data Page(s): 16 | Photo Caption Page(s): 2"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-01-13T20:17:45.124Z",
+      "group": [
+        "hh-2",
+        "habshaer-group-2"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/hi0871/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/habshaer/hi/hi0800/hi0871/photos/397190p_150px.jpg#h=120&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/habshaer/hi/hi0800/hi0871/photos/397190pr.jpg#h=511&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/habshaer/hi/hi0800/hi0871/photos/397190pv.jpg#h=817&w=1024"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "latlong": [
+        19.420623,
+        -155.910479
+      ],
+      "location": [
+        "hawaii",
+        "hawaii county",
+        "honaunau"
+      ],
+      "location_str": "",
+      "lonlat": [
+        -155.910479,
+        19.420623
+      ],
+      "mime_type": [
+        "image/gif",
+        "application/pdf"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "historic american buildings survey/historic american engineering record/historic american landscapes survey",
+        "prints and photographs division",
+        "american memory"
+      ],
+      "score": 55.493607,
+      "shelf_id": "HALS HI-8",
+      "site": [
+        "pictures"
+      ],
+      "subject": [
+        "volcanic rock",
+        "stone retaining walls",
+        "crushed rock pavements",
+        "masonry (building materials)",
+        "ramps",
+        "stone walls",
+        "natural landscapes",
+        "civil engineering",
+        "curbs",
+        "heiau",
+        "domestic life",
+        "people (culture)",
+        "road fills",
+        "transportation"
+      ],
+      "timestamp": "2025-01-13T20:31:05.644Z",
+      "title": "1871 Trail, Honaunau, Hawaii County, HI",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/hi0871/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/hi0942/",
+        "http://www.loc.gov/item/hi0942/",
+        "http://www.loc.gov/pictures/item/hi0942/",
+        "https://www.loc.gov/pictures/collection/hh/item/hi0942/",
+        "http://www.loc.gov/pictures/collection/hh/item/hi0942/",
+        "https://cdn.loc.gov/master/pnp/habshaer/hi/hi0900/hi0942/data/hi0942data.pdf",
+        "http://cdn.loc.gov/master/pnp/habshaer/hi/hi0900/hi0942/data/hi0942data.pdf",
+        "https://cdn.loc.gov/master/pnp/habshaer/hi/hi0900/hi0942/data/hi0942cap.pdf",
+        "http://cdn.loc.gov/master/pnp/habshaer/hi/hi0900/hi0942/data/hi0942cap.pdf",
+        "https://stage.loc.gov/pictures/search/?q=photograph: hi0942&fi=number&op=phrase&va=exact&co =hh&st=gallery&sg = true",
+        "http://stage.loc.gov/pictures/search/?q=photograph: hi0942&fi=number&op=phrase&va=exact&co =hh&st=gallery&sg = true",
+        "http://www.loc.gov/resource/hhh.hi0942data/",
+        "http://www.loc.gov/resource/hhh.hi0942cap/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "historic american landscapes survey",
+        "christianson, justine",
+        "mano, alapa'i kupalupalu",
+        "pu'ukohola heiau national historic site",
+        "croteau, todd",
+        "johnson, adam"
+      ],
+      "description": [
+        "Photo(s): 1 | Data Page(s): 3 | Photo Caption Page(s): 1"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-01-13T20:17:47.682Z",
+      "group": [
+        "hh-2",
+        "habshaer-group-2"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/hi0942/",
+      "image_url": [],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "latlong": [
+        20.027762,
+        -155.822901
+      ],
+      "location": [
+        "kawaihae",
+        "hawaii",
+        "hawaii county"
+      ],
+      "location_str": "",
+      "lonlat": [
+        -155.822901,
+        20.027762
+      ],
+      "mime_type": [
+        "image/gif",
+        "application/pdf"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "historic american buildings survey/historic american engineering record/historic american landscapes survey",
+        "prints and photographs division",
+        "american memory"
+      ],
+      "score": 50.479527,
+      "shelf_id": "HALS HI-16",
+      "site": [
+        "pictures"
+      ],
+      "subject": [
+        "native hawaiians",
+        "stone"
+      ],
+      "timestamp": "2025-01-13T20:31:36.645Z",
+      "title": "Kikiako'i, 62-3601 Kawaihae Road, Kawaihae, Hawaii County, HI",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/hi0942/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "hh-2",
+      "habshaer-group-2",
+      "sanborn"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "hhh.hi0866.sheet",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 4.387091875076294,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/hhh.hi0866.sheet/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json&sp=1",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ],
+      "sp": [
+        "1"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/hhh.hi0866.sheet/?fo=json&sp=1",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": 1,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1796426459.4267435,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": 0,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 138244305,
+      "type": "drawing",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/hi/hi0800/hi0866/sheet/00001a.tif",
+      "width": 0
+    },
+    {
+      "height": 100,
+      "levels": 1,
+      "mimetype": "image/jpg",
+      "size": 9607,
+      "type": "drawing",
+      "url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/hi/hi0800/hi0866/sheet/00001_150px.jpg",
+      "width": 150
+    },
+    {
+      "height": 427,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 120915,
+      "type": "drawing",
+      "url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/hi/hi0800/hi0866/sheet/00001r.jpg",
+      "width": 640
+    },
+    {
+      "height": 683,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 271253,
+      "type": "drawing",
+      "url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/hi/hi0800/hi0866/sheet/00001v.jpg",
+      "width": 1024
+    },
+    {
+      "aka": "https://www.loc.gov/resource/hhh.hi0866.sheet.00001a",
+      "mimetype": "application/json",
+      "title": "1. Plan (2009) - Pu'ukohola Heiau, 62-3601 Kawaihae Road, Kawaihae, Hawaii County, HI",
+      "use": "caption"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "first": null,
+    "from": 1,
+    "last": "https://www.loc.gov/resource/hhh.hi0866.sheet/?fo=json&sp=3",
+    "next": "https://www.loc.gov/resource/hhh.hi0866.sheet/?fo=json&sp=2",
+    "of": 4,
+    "page_list": [
+      {
+        "number": 1,
+        "url": null
+      },
+      {
+        "number": 2,
+        "url": "https://www.loc.gov/resource/hhh.hi0866.sheet/?fo=json&sp=2"
+      },
+      {
+        "number": 3,
+        "url": "https://www.loc.gov/resource/hhh.hi0866.sheet/?fo=json&sp=3"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": null,
+    "results": "1 - 1",
+    "to": 1,
+    "total": 4
+  },
+  "related": {
+    "group_record": null,
+    "lot_link": null,
+    "neighbors": "https://www.loc.gov/pictures/related/?&co=hh&pk=hi0866&st=gallery&sb=call_number#focus",
+    "survey_link": null
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/sanborn01535_001/",
+        "https://hdl.loc.gov/loc.gmd/g4384hm.g015351914",
+        "http://www.loc.gov/resource/g4384hm.g015351914/"
+      ],
+      "campaigns": [],
+      "date": "1914-10",
+      "dates": [
+        "1914-10"
+      ],
+      "description": [
+        "Oct 1914. 20 sheet(s). Other places as they appear on original: Keaau."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2024-10-08T18:08:33.857Z",
+      "group": [
+        "sanborn"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/sanborn01535_001/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd438m/g4384m/g4384hm/g015351914/01535_1914-0001.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd438m/g4384m/g4384hm/g015351914/01535_1914-0001.gif#h=150&w=127",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd438m:g4384m:g4384hm:g015351914:01535_1914-0001/full/pct:12.5/0/default.jpg#h=963&w=813",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd438m:g4384m:g4384hm:g015351914:01535_1914-0001/full/pct:25/0/default.jpg#h=1926&w=1627"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states",
+        "hawaii county",
+        "keaau",
+        "hilo",
+        "hawaii"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/jp2"
+      ],
+      "number": [
+        "2024-01-04t13:16:08"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "geography and map division",
+        "sanborn maps",
+        "american memory"
+      ],
+      "score": 12.962601,
+      "shelf_id": "http://www.loc.gov/item/sanborn01535_001/",
+      "site": [
+        "ammem"
+      ],
+      "timestamp": "2024-10-08T18:28:16.197Z",
+      "title": "Sanborn Fire Insurance Map from Hilo, Hawaii County, Hawaii.",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/sanborn01535_001/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/sanborn01535_002/",
+        "https://hdl.loc.gov/loc.gmd/g4384hm.g015351921",
+        "http://www.loc.gov/resource/g4384hm.g015351921/"
+      ],
+      "campaigns": [],
+      "date": "1921-07",
+      "dates": [
+        "1921-07"
+      ],
+      "description": [
+        "Jul 1921. 33 sheet(s). Other places as they appear on original: Keaau."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2024-10-08T18:08:33.857Z",
+      "group": [
+        "sanborn"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/sanborn01535_002/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd438m/g4384m/g4384hm/g015351921/01535_1921-0001.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd438m/g4384m/g4384hm/g015351921/01535_1921-0001.gif#h=150&w=127",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd438m:g4384m:g4384hm:g015351921:01535_1921-0001/full/pct:12.5/0/default.jpg#h=963&w=813",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd438m:g4384m:g4384hm:g015351921:01535_1921-0001/full/pct:25/0/default.jpg#h=1926&w=1627"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states",
+        "hawaii county",
+        "keaau",
+        "hilo",
+        "hawaii"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/jp2"
+      ],
+      "number": [
+        "2024-01-04t13:16:08"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "geography and map division",
+        "sanborn maps",
+        "american memory"
+      ],
+      "score": 12.962601,
+      "shelf_id": "http://www.loc.gov/item/sanborn01535_002/",
+      "site": [
+        "ammem"
+      ],
+      "timestamp": "2024-10-08T18:28:16.197Z",
+      "title": "Sanborn Fire Insurance Map from Hilo, Hawaii County, Hawaii.",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/sanborn01535_002/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/sanborn01535_003/",
+        "https://hdl.loc.gov/loc.gmd/g4384hm.g015351957",
+        "http://www.loc.gov/resource/g4384hm.g015351957/"
+      ],
+      "campaigns": [],
+      "date": "1957-07",
+      "dates": [
+        "1957-07"
+      ],
+      "description": [
+        "Jul 1921 - Oct 1957. 36 sheet(s). 501. Other places as they appear on original: Keaau."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2024-10-08T18:08:33.857Z",
+      "group": [
+        "sanborn"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/sanborn01535_003/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd438m/g4384m/g4384hm/g015351957/01535_1957-0001.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd438m/g4384m/g4384hm/g015351957/01535_1957-0001.gif#h=150&w=127",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd438m:g4384m:g4384hm:g015351957:01535_1957-0001/full/pct:12.5/0/default.jpg#h=963&w=813",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd438m:g4384m:g4384hm:g015351957:01535_1957-0001/full/pct:25/0/default.jpg#h=1926&w=1627"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states",
+        "hawaii county",
+        "keaau",
+        "hilo",
+        "hawaii"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/jp2"
+      ],
+      "number": [
+        "2024-01-04t13:15:50"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "geography and map division",
+        "sanborn maps",
+        "american memory"
+      ],
+      "score": 12.962601,
+      "shelf_id": "http://www.loc.gov/item/sanborn01535_003/",
+      "site": [
+        "ammem"
+      ],
+      "timestamp": "2024-10-08T18:28:16.197Z",
+      "title": "Sanborn Fire Insurance Map from Hilo, Hawaii County, Hawaii.",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/sanborn01535_003/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/sanborn01536_001/",
+        "https://hdl.loc.gov/loc.gmd/g4384hm.g015361914",
+        "http://www.loc.gov/resource/g4384hm.g015361914/"
+      ],
+      "campaigns": [],
+      "date": "1914-11",
+      "dates": [
+        "1914-11"
+      ],
+      "description": [
+        "Nov 1914. 2 sheet(s)."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2024-10-08T18:08:33.857Z",
+      "group": [
+        "sanborn"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/sanborn01536_001/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd438m/g4384m/g4384hm/g015361914/01536_1914-0001.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd438m/g4384m/g4384hm/g015361914/01536_1914-0001.gif#h=150&w=127",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd438m:g4384m:g4384hm:g015361914:01536_1914-0001/full/pct:12.5/0/default.jpg#h=963&w=813",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd438m:g4384m:g4384hm:g015361914:01536_1914-0001/full/pct:25/0/default.jpg#h=1926&w=1627"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states",
+        "honokaa",
+        "hawaii",
+        "hawaii county"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/jp2"
+      ],
+      "number": [
+        "2018-04-24t09:37:54"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "geography and map division",
+        "sanborn maps",
+        "american memory"
+      ],
+      "score": 12.962601,
+      "shelf_id": "http://www.loc.gov/item/sanborn01536_001/",
+      "site": [
+        "ammem"
+      ],
+      "timestamp": "2024-10-08T18:28:16.197Z",
+      "title": "Sanborn Fire Insurance Map from Honokaa, Hawaii County, Hawaii.",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/sanborn01536_001/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/sanborn01536_002/",
+        "https://hdl.loc.gov/loc.gmd/g4384hm.g015361956",
+        "http://www.loc.gov/resource/g4384hm.g015361956/"
+      ],
+      "campaigns": [],
+      "date": "1956-11",
+      "dates": [
+        "1956-11"
+      ],
+      "description": [
+        "Nov 1914 - Aug 1956. 2 sheet(s). 501."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2024-10-08T18:08:33.857Z",
+      "group": [
+        "sanborn"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/sanborn01536_002/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd438m/g4384m/g4384hm/g015361956/01536_1956-0001.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd438m/g4384m/g4384hm/g015361956/01536_1956-0001.gif#h=150&w=127",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd438m:g4384m:g4384hm:g015361956:01536_1956-0001/full/pct:12.5/0/default.jpg#h=963&w=813",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd438m:g4384m:g4384hm:g015361956:01536_1956-0001/full/pct:25/0/default.jpg#h=1926&w=1627"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states",
+        "honokaa",
+        "hawaii",
+        "hawaii county"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/jp2"
+      ],
+      "number": [
+        "2018-04-24t09:37:54"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "geography and map division",
+        "sanborn maps",
+        "american memory"
+      ],
+      "score": 12.962601,
+      "shelf_id": "http://www.loc.gov/item/sanborn01536_002/",
+      "site": [
+        "ammem"
+      ],
+      "timestamp": "2024-10-08T18:28:16.197Z",
+      "title": "Sanborn Fire Insurance Map from Honokaa, Hawaii County, Hawaii.",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/sanborn01536_002/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/sanborn01538_001/",
+        "https://hdl.loc.gov/loc.gmd/g4384hm.g015381914",
+        "http://www.loc.gov/resource/g4384hm.g015381914/"
+      ],
+      "campaigns": [],
+      "date": "1914-11",
+      "dates": [
+        "1914-11"
+      ],
+      "description": [
+        "Nov 1914. 2 sheet(s)."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2024-10-08T18:05:50.649Z",
+      "group": [
+        "sanborn"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/sanborn01538_001/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/gmd/gmd438m/g4384m/g4384hm/g015381914/01538_1914-0001.gif",
+        "https://tile.loc.gov/storage-services/service/gmd/gmd438m/g4384m/g4384hm/g015381914/01538_1914-0001.gif#h=150&w=127",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd438m:g4384m:g4384hm:g015381914:01538_1914-0001/full/pct:12.5/0/default.jpg#h=963&w=813",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd438m:g4384m:g4384hm:g015381914:01538_1914-0001/full/pct:25/0/default.jpg#h=1926&w=1627"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states",
+        "honomu",
+        "hawaii",
+        "hawaii county"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/jp2"
+      ],
+      "number": [
+        "2018-04-24t09:37:54"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "map"
+      ],
+      "partof": [
+        "geography and map division",
+        "sanborn maps",
+        "american memory"
+      ],
+      "score": 12.962601,
+      "shelf_id": "http://www.loc.gov/item/sanborn01538_001/",
+      "site": [
+        "ammem"
+      ],
+      "timestamp": "2024-10-08T18:28:16.197Z",
+      "title": "Sanborn Fire Insurance Map from Honomu, Hawaii County, Hawaii.",
+      "type": [
+        "cartographic"
+      ],
+      "url": "https://www.loc.gov/item/sanborn01538_001/"
+    }
+  ],
+  "reproductions": "<h3>If Digital Images Are Displaying</h3>\n\n<p>You can download online images yourself.  Alternatively, you can purchase copies of various types through Library of Congress Duplication Services.</p>\n\n<p>HABS/HAER/HALS materials have generally been scanned at high resolution that is suitable for most publication purposes (see <a href=\"/ppoc/hh/resources/digitizing.html\">Digitizing the Collection</a> for further details about the digital images).</p>\n\n<ul>\n<p>\n<li><strong>Photographs--</strong>All photographs are printed from digital files to preserve the fragile originals.\n</li>\n<ul>\n<li>Make note of the Call Number and Item Number that appear under the photograph in the multiple-image display (e.g., HAER, NY,52-BRIG,4-2).\n</li>\n<li>If possible, include a printout of the photograph.\n</li>\n</ul>\n</p>\n\n<p>\n<li><strong>Drawings--</strong>All drawings are printed from digital files to preserve the fragile originals.\n</li>\n<ul>\n<li>Make note of the Survey Number (e.g., HAER NY - 143) and Sheet Number (e.g., &quot;Sheet 1 of 4&quot;), which appear on the edge of the drawing. (NOTE: These numbers are visible in the Tiff &quot;Reference Image&quot; display.)\n</li>\n<li>If possible, include a printout of the drawing. \n</li>\n</ul>\n</p>\n\n<p>\n<li><strong>Data Pages</strong>\n</li>\n<ul>\n<li>Make note of the Call Number in the catalog record.\n</li>\n</ul>\n</p>\n</ul>\n\n<h3>If Digital Images Are Not Displaying</h3>\n\n<p>In the rare case that a digital image for HABS/HAER/HALS documentation is not displaying online, select images for reproduction through one of these methods:</p>\n<ul>\n<p>\n<li>Visit the Prints & Photographs Reading Room and request to view the group (general information about service in the reading room is available at: <a href=\"https://www.loc.gov/rr/print/info/001_ref.html\">https://www.loc.gov/rr/print/info/001_ref.html</a>). It is best to contact reference staff in advance (see: <a href=\"https://www.loc.gov/rr/print/address.html\">https://www.loc.gov/rr/print/address.html</a>) to make sure the material is on site.  OR\n</li>\n</p>\n\n<p>\n<li>P&amp;P reading room staff can provide up to 15 quick copies of items per calendar year (many original items in the holdings are too old or fragile to make such copies, but generally HABS/HAER/HALS materials are in good enough condition to be placed on photocopy machines). For assistance, see our <a href=\"https://www.loc.gov/rr/askalib/ask-print.html\">Ask a Librarian</a> page OR\n</li>\n</p>\n\n<p>\n<li>Hire a freelance researcher to do further selection for you (a list of researchers in available at: <a href=\"https://www.loc.gov/rr/print/resource/013_pic.html\">https://www.loc.gov/rr/print/resource/013_pic.html</a>).\n</li>\n</p>\n\n<p>\n<li>You can purchase copies of various types, including quick copies, through Library of Congress Duplication Services (price lists, contact information, and order forms for Library of Congress Duplication Services are available on the <a href=\"https://www.loc.gov/duplicationservices/\">Duplication Services Web site</a>):\n</li>\n</p>\n\n<ul>\n<li>Make note of the Call Number listed above. \n</li>\n<li>Look at the Medium field above. If it lists more than one item: \n</li>\n<ul>\n<li>The entire group can be ordered as photocopies or high-quality copies. \n</li>\n<li>All the items in a particular medium (e.g., all drawings, all photographs) can be ordered as photocopies or high-quality copies.   \n</li>\n</ul>\n</ul>\n</ul>",
+  "resource": {
+    "caption": "Drawings from Survey HALS HI-4 ",
+    "image": "https://tile.loc.gov/storage-services/service/pnp/habshaer/hi/hi0800/hi0866/sheet/00001_150px.jpg",
+    "segment_count": 4,
+    "url": "https://www.loc.gov/resource/hhh.hi0866.sheet"
+  },
+  "resources": [
+    {
+      "caption": "Drawings from Survey HALS HI-4 ",
+      "image": "https://tile.loc.gov/storage-services/service/pnp/habshaer/hi/hi0800/hi0866/sheet/00001_150px.jpg",
+      "segment_count": 4,
+      "url": "https://www.loc.gov/resource/hhh.hi0866.sheet"
+    }
+  ],
+  "segments": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/resource/hhh.hi0866.sheet/?sp=1",
+        "http://www.loc.gov/resource/hhh.hi0866.sheet.00001a"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "mcpartland, mary",
+        "historic american landscapes survey",
+        "ladd , edmund j.",
+        "christianson, justine",
+        "kikuchi, william",
+        "schuster, laura carter",
+        "pierce, ryan",
+        "croteau, todd a.",
+        "pu'ukohola heiau national historic site",
+        "ellis, william",
+        "kaleleonalani, emma (queen)",
+        "kamehameha i",
+        "lowe, jet",
+        "stokes, john f., g.",
+        "johnson, adam",
+        "lockett, dana",
+        "keoua ku'ahu'ula",
+        "young, john"
+      ],
+      "description": [
+        ""
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-01-13T20:17:45.124Z",
+      "group": [
+        "hh-2",
+        "habshaer-group-2"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/resource/hhh.hi0866.sheet/?sp=1",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/habshaer/hi/hi0800/hi0866/sheet/00001_150px.jpg#h=100&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/habshaer/hi/hi0800/hi0866/sheet/00001r.jpg#h=427&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/habshaer/hi/hi0800/hi0866/sheet/00001v.jpg#h=683&w=1024"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "latlong": [
+        20.027285,
+        -155.821541
+      ],
+      "location": [
+        "kawaihae",
+        "hawaii",
+        "hawaii county"
+      ],
+      "location_str": "",
+      "lonlat": [
+        -155.821541,
+        20.027285
+      ],
+      "mime_type": [
+        "image/tiff",
+        "image/jpg",
+        "image/jpeg",
+        "image/jpeg",
+        "application/json"
+      ],
+      "number": [
+        "0000000001"
+      ],
+      "number_page": [
+        "0000000001"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "historic american buildings survey/historic american engineering record/historic american landscapes survey",
+        "prints and photographs division",
+        "american memory"
+      ],
+      "resources": [
+        {
+          "files": 1,
+          "url": "https://www.loc.gov/resource/hhh.hi0866.sheet/?sp=1"
+        }
+      ],
+      "segmentof": [
+        "http://www.loc.gov/resource/hhh.hi0866.sheet/"
+      ],
+      "shelf_id": "1",
+      "site": [
+        "pictures"
+      ],
+      "subject": [
+        "temples",
+        "masonry (building materials)",
+        "heiau",
+        "people",
+        "native hawaiians"
+      ],
+      "timestamp": "2025-01-13T20:30:46.517Z",
+      "title": "1. Plan (2009) - Pu'ukohola Heiau, 62-3601 Kawaihae Road, Kawaihae, Hawaii County, HI",
+      "type": [
+        "segment"
+      ],
+      "url": "https://www.loc.gov/resource/hhh.hi0866.sheet/?sp=1"
+    }
+  ],
+  "thesaurus_entry": null,
+  "timestamp": 1796426463814,
+  "type": "legacyzoom",
+  "unrestricted": true,
+  "viewer_pagination": {
+    "current": 1,
+    "first": null,
+    "from": 1,
+    "last": "https://www.loc.gov/resource/hhh.hi0866.sheet/?fo=json&sp=3",
+    "next": "https://www.loc.gov/resource/hhh.hi0866.sheet/?fo=json&sp=2",
+    "of": 4,
+    "page_list": [
+      {
+        "number": 1,
+        "url": null
+      },
+      {
+        "number": 2,
+        "url": "https://www.loc.gov/resource/hhh.hi0866.sheet/?fo=json&sp=2"
+      },
+      {
+        "number": 3,
+        "url": "https://www.loc.gov/resource/hhh.hi0866.sheet/?fo=json&sp=3"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": null,
+    "results": "1 - 1",
+    "to": 1,
+    "total": 4
+  },
+  "views": {
+    "brief": "https://www.loc.gov/resource/hhh.hi0866.sheet/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/hhh.hi0866.sheet/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/hhh.hi0866.sheet/?fo=json&sp=1&st=gallery",
+    "grid": "https://www.loc.gov/resource/hhh.hi0866.sheet/?fo=json&sp=1&st=grid",
+    "image": "https://www.loc.gov/resource/hhh.hi0866.sheet/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/hhh.hi0866.sheet/?fo=json&sp=1&st=list",
+    "pdf": "https://www.loc.gov/resource/hhh.hi0866.sheet/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/hhh.hi0866.sheet/?fo=json&sp=1",
+    "slideshow": "https://www.loc.gov/resource/hhh.hi0866.sheet/?fo=json&sp=1&st=slideshow",
+    "text": "https://www.loc.gov/resource/hhh.hi0866.sheet/?fo=json&sp=1&st=text"
+  }
+}
