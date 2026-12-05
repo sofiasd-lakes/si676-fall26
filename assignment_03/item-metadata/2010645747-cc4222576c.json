@@ -1,0 +1,1494 @@
+{
+  "articles_and_essays": null,
+  "cite_this": {
+    "apa": "Thompson, M. (1896) <cite>Miss Frances Benjamin Johnston, Washington DC, July 19, '96 / Wm. Mills Thompson '96</cite>. , 1896. [Photograph] Retrieved from the Library of Congress, https://www.loc.gov/item/2010645747/.",
+    "chicago": "Thompson, Mills, Artist. <cite>Miss Frances Benjamin Johnston, Washington DC, July 19, '96 / Wm. Mills Thompson '96</cite>. , 1896. Photograph. https://www.loc.gov/item/2010645747/.",
+    "mla": "Thompson, Mills, Artist. <cite>Miss Frances Benjamin Johnston, Washington DC, July 19, '96 / Wm. Mills Thompson '96</cite>. Photograph. Retrieved from the Library of Congress, &lt;www.loc.gov/item/2010645747/&gt;."
+  },
+  "item": {
+    "_version_": 1750564824416256000,
+    "access_restricted": false,
+    "aka": [
+      "https://www.loc.gov/pictures/item/2010645747/",
+      "http://www.loc.gov/item/2010645747/",
+      "http://www.loc.gov/pictures/item/2010645747/",
+      "https://www.loc.gov/pictures/collection/fbj/item/2010645747/",
+      "http://www.loc.gov/pictures/collection/fbj/item/2010645747/",
+      "https://hdl.loc.gov/loc.pnp/ppmsca.23962",
+      "https://hdl.loc.gov/loc.pnp/ppmsca.23962",
+      "http://www.loc.gov/resource/ppmsca.23962/",
+      "http://lccn.loc.gov/2010645747"
+    ],
+    "call_number": "FBJ COLL. (Suppl. Archives) [item] [P&P]",
+    "campaigns": [],
+    "contributor_names": [
+      "Thompson, Mills, 1875-1944, artist"
+    ],
+    "contributors": [
+      {
+        "thompson, mills": "https://www.loc.gov/search/?fa=contributor:thompson,+mills&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created": "2022-11-22T06:27:48Z",
+    "created_published": [
+      "[ 18]96."
+    ],
+    "created_published_date": "[ 18]96.",
+    "date": "1896-01-01",
+    "dates": [
+      {
+        "1896": "https://www.loc.gov/search/?dates=1896/1896&fo=json"
+      }
+    ],
+    "description": [
+      "1 drawing : watercolor ; 3 x 4.5 in. | Place card for a special meal or event shows Frances Johnston holding a paint palette and leaning on a camera and tripod."
+    ],
+    "digital_id": [
+      "ppmsca 23962 https://hdl.loc.gov/loc.pnp/ppmsca.23962"
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2022-11-26T13:14:19.394Z",
+    "extract_urls": [
+      "http://www.loc.gov/pictures/collection/fbj/item/2010645747/#fbj",
+      "http://lccn.loc.gov/2010645747#catalog-split-04"
+    ],
+    "format": [
+      {
+        "photo, print, drawing": "https://www.loc.gov/search/?fa=original_format:photo,+print,+drawing&fo=json"
+      }
+    ],
+    "format_headings": [
+      "Watercolors--Color--1890-1900."
+    ],
+    "genre": [
+      "Watercolors--Color--1890-1900"
+    ],
+    "group": [
+      "fbj",
+      "catalog-split-04",
+      "catalog",
+      "frances-benjamin-johnston",
+      "main-catalog-split-04",
+      "main-catalog"
+    ],
+    "hassegments": false,
+    "id": "http://www.loc.gov/item/2010645747/",
+    "image_url": [
+      "https://tile.loc.gov/storage-services/service/pnp/ppmsca/23900/23962_150px.jpg#h=104&w=150",
+      "https://tile.loc.gov/storage-services/service/pnp/ppmsca/23900/23962t.gif#h=104&w=150",
+      "https://tile.loc.gov/storage-services/service/pnp/ppmsca/23900/23962r.jpg#h=445&w=640",
+      "https://tile.loc.gov/storage-services/service/pnp/ppmsca/23900/23962v.jpg#h=711&w=1024"
+    ],
+    "index": 1,
+    "item": {
+      "call_number": "FBJ COLL. (Suppl. Archives) [item] [P&P]",
+      "contributors": [
+        "Thompson, Mills, 1875-1944, artist"
+      ],
+      "control_number": "2010645747",
+      "created": "2022-11-22T06:27:48Z",
+      "created_published": "[ 18]96.",
+      "created_published_date": "[ 18]96.",
+      "creators": [
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=name&q=Thompson%2C%20Mills%2C%201875-1944&co=fbj",
+          "role": "artist",
+          "title": "Thompson, Mills, 1875-1944"
+        }
+      ],
+      "date": "[ 18]96.",
+      "digital_id": [
+        "ppmsca 23962 https://hdl.loc.gov/loc.pnp/ppmsca.23962"
+      ],
+      "display_offsite": true,
+      "format": [
+        "still image"
+      ],
+      "formats": [
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=format&q=Watercolors--Color--1890-1900.&co=fbj",
+          "title": "Watercolors--Color--1890-1900."
+        }
+      ],
+      "genre": [
+        "Watercolors--Color--1890-1900"
+      ],
+      "id": "2010645747",
+      "language": [
+        "eng"
+      ],
+      "link": "https://www.loc.gov/pictures/item/2010645747/",
+      "marc": "https://www.loc.gov/pictures/item/2010645747/marc/",
+      "medium": [
+        "1 drawing : watercolor ; 3 x 4.5 in."
+      ],
+      "medium_brief": "1 drawing :",
+      "mediums": [
+        "1 drawing : watercolor ; 3 x 4.5 in."
+      ],
+      "modified": "2022-11-22T06:27:48Z",
+      "notes": [
+        "For photograph showing cards for this same date showing 15 other people, see LOT 11738.",
+        "Title devised by Library staff.",
+        "Forms part of: Frances Benjamin Johnston Collection (Library of Congress)."
+      ],
+      "other_control_numbers": [
+        "16112119"
+      ],
+      "raw_collections": [
+        "16",
+        "diof",
+        "fbj",
+        "flickrinsta",
+        "pp"
+      ],
+      "repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print",
+      "reproduction_number": "LC-DIG-ppmsca-23962 (digital file from original item)",
+      "resource_links": [
+        "https://hdl.loc.gov/loc.pnp/ppmsca.23962"
+      ],
+      "rights_advisory": "No known restrictions on publication.",
+      "rights_information": "No known restrictions on publication.",
+      "service_low": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/23900/23962_150px.jpg",
+      "service_medium": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/23900/23962r.jpg",
+      "sort_date": "1896",
+      "source_created": "2010-03-01T00:00:00Z",
+      "source_modified": "2022-11-21T13:09:20Z",
+      "stmt_of_responsibility": "Wm. Mills Thompson '96.",
+      "subject_headings": [
+        "Johnston, Frances Benjamin,--1864-1952.",
+        "Women photographers.",
+        "Cards--1890-1900."
+      ],
+      "subjects": [
+        "Johnston, Frances Benjamin,--1864-1952",
+        "Women photographers",
+        "Cards--1890-1900"
+      ],
+      "summary": "Place card for a special meal or event shows Frances Johnston holding a paint palette and leaning on a camera and tripod.",
+      "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/23900/23962_150px.jpg",
+      "title": "Miss Frances Benjamin Johnston, Washington DC, July 19, '96"
+    },
+    "language": [
+      "english"
+    ],
+    "languages": [
+      {
+        "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "2010645747",
+    "link": "https://www.loc.gov/pictures/item/2010645747/",
+    "marc": "https://www.loc.gov/pictures/item/2010645747/marc/",
+    "medium": [
+      "1 drawing : watercolor ; 3 x 4.5 in."
+    ],
+    "medium_brief": "1 drawing :",
+    "mime_type": [
+      "image/gif",
+      "image/jpg",
+      "image/tif"
+    ],
+    "modified": "2022-11-22T06:27:48Z",
+    "notes": [
+      "For photograph showing cards for this same date showing 15 other people, see LOT 11738.",
+      "Title devised by Library staff.",
+      "Forms part of: Frances Benjamin Johnston Collection (Library of Congress)."
+    ],
+    "number": [
+      "http://www.loc.gov/item/16112119",
+      "2022-11-21t13:09:20",
+      "2010645747"
+    ],
+    "number_former_id": [
+      "http://www.loc.gov/item/16112119"
+    ],
+    "number_lccn": [
+      "2010645747"
+    ],
+    "number_source_modified": [
+      "2022-11-21t13:09:20"
+    ],
+    "online_format": [
+      "image"
+    ],
+    "original_format": [
+      "photo, print, drawing"
+    ],
+    "other_control_numbers": [
+      "16112119"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/2010645747/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/2010645747/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/2010645747/dc"
+      }
+    ],
+    "partof": [
+      {
+        "count": 3152,
+        "title": "johnston (frances benjamin) collection",
+        "url": "https://www.loc.gov/collections/frances-benjamin-johnston/?fo=json"
+      },
+      {
+        "count": 908303,
+        "title": "prints & photographs online catalog (library of congress)",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+%26+photographs+online+catalog+%28library+of+congress%29&fo=json"
+      },
+      {
+        "count": 1163601,
+        "title": "prints and photographs division",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+and+photographs+division&fo=json"
+      },
+      {
+        "count": 1902686,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "raw_collections": [
+      "16",
+      "diof",
+      "fbj",
+      "flickrinsta",
+      "pp"
+    ],
+    "related": {
+      "neighbors": "https://www.loc.gov/pictures/related/?&co=fbj&pk=2010645747&st=gallery&sb=call_number#focus"
+    },
+    "repository": [
+      "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print"
+    ],
+    "reproduction_number": "LC-DIG-ppmsca-23962 (digital file from original item)",
+    "reproductions": [],
+    "resource_links": [
+      "https://hdl.loc.gov/loc.pnp/ppmsca.23962"
+    ],
+    "resources": [
+      {
+        "caption": "digital file from original item",
+        "files": 1,
+        "image": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/23900/23962_150px.jpg",
+        "url": "https://www.loc.gov/resource/ppmsca.23962/"
+      }
+    ],
+    "rights": [
+      "<p>The Library of Congress does not&nbsp;own rights to material  in its collections. Therefore, it does not license or charge permission fees  for use of such material and cannot grant or deny permission to publish or  otherwise distribute the material. </p>\n<p>Ultimately, it is the researcher's obligation to assess copyright or other use restrictions and  obtain permission from third parties when necessary before publishing or  otherwise distributing materials found in the Library's collections. </p>\n<p>For information about reproducing,  publishing, and citing material from this collection, as well as access to the  original items, see: <a href=\"https://www.loc.gov/rr/print/res/279_john.html\">Frances Benjamin Johnston - Rights and Restrictions Information</a> </p>\n\n"
+    ],
+    "rights_advisory": "No known restrictions on publication.",
+    "rights_information": "No known restrictions on publication.",
+    "score": 19.47925,
+    "shard": "00",
+    "shelf_id": "FBJ COLL. (Suppl. Archives) [item] [P&P]",
+    "site": [
+      "pictures",
+      "catalog"
+    ],
+    "sort_date": "1896",
+    "source_created": "2010-03-01T00:00:00Z",
+    "source_modified": "2022-11-21T13:09:20Z",
+    "stmt_of_responsibility": "Wm. Mills Thompson '96.",
+    "subject": [
+      "johnston, frances benjamin",
+      "watercolors",
+      "cards",
+      "women photographers",
+      "color"
+    ],
+    "subject_headings": [
+      "Johnston, Frances Benjamin,--1864-1952",
+      "Women photographers",
+      "Cards--1890-1900"
+    ],
+    "subjects": [
+      {
+        "cards": "https://www.loc.gov/search/?fa=subject:cards&fo=json"
+      },
+      {
+        "color": "https://www.loc.gov/search/?fa=subject:color&fo=json"
+      },
+      {
+        "johnston, frances benjamin": "https://www.loc.gov/search/?fa=subject:johnston,+frances+benjamin&fo=json"
+      },
+      {
+        "watercolors": "https://www.loc.gov/search/?fa=subject:watercolors&fo=json"
+      },
+      {
+        "women photographers": "https://www.loc.gov/search/?fa=subject:women+photographers&fo=json"
+      }
+    ],
+    "summary": "Place card for a special meal or event shows Frances Johnston holding a paint palette and leaning on a camera and tripod.",
+    "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/23900/23962_150px.jpg",
+    "timestamp": "2022-11-26T13:16:36.943Z",
+    "title": "Miss Frances Benjamin Johnston, Washington DC, July 19, '96 / Wm. Mills Thompson '96.",
+    "type": [
+      "still image"
+    ],
+    "unrestricted": true,
+    "url": "https://www.loc.gov/item/2010645747/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/fbj/item/2012645950/",
+        "http://www.loc.gov/item/2012645950/",
+        "http://www.loc.gov/pictures/item/2012645950/",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.32400",
+        "http://www.loc.gov/resource/ppmsca.32400/",
+        "http://lccn.loc.gov/2012645950"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "johnston, frances benjamin",
+        "thompson, mills"
+      ],
+      "date": "1896-01-01",
+      "dates": [
+        "1896"
+      ],
+      "description": [
+        "1 photographic print : cyanotype ; 11.25 x 8.25 in. | Photograph shows cards with hand-drawn humorous sketches that suggest each person's interest. Row 1: Mrs. Annes Findlay (acting \"Comedy\"); Mr. Frederic Bond (\"Mr. Awful Dad\" with wine bottles); Miss Edythe Chapman (with a large rose). Row 2: Mr. Bert Riddle (in baseball uniform); Miss Mary Sanders  (acting \"Her last rehearsal\"); and Mr. Mills Thompson (with artist palette and buckets of paint).  Row 3: Mr. Wm. Boag (tennis rackets); Miss Corinne Parker; Mr. Paul E. Wilstach (with paper and ink well, author?). Row 4:  Mr. Wm. Mackay (with artist palette and buckets of paint); Miss Britta Marti; and Mr. Harris (with artist palette). Row 5: Mr. John Findlay (with mustaches, acting?); Miss Frances Benjamin Johnston (photographer with camera on tripod and artist palette); Mr. Charles Mackay (with sketches of heads).  Row 6: Mr. Phister (with \"Bier\" stein and stocking)."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T23:28:20.495Z",
+      "group": [
+        "fbj",
+        "catalog-split-02",
+        "catalog",
+        "frances-benjamin-johnston",
+        "main-catalog-split-02",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2012645950/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/32400/32400_150px.jpg#h=150&w=113",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/32400/32400t.gif#h=150&w=113",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/32400/32400r.jpg#h=640&w=480",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/32400/32400v.jpg#h=1024&w=768"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2012-01-03t18:00:57",
+        "http://www.loc.gov/item/17103576",
+        "2012645950"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "prints & photographs online catalog (library of congress)",
+        "johnston (frances benjamin) collection",
+        "lot 11738",
+        "prints and photographs division",
+        "catalog"
+      ],
+      "score": 33.689632,
+      "shelf_id": "LOT 11738 [item] [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "johnston, frances benjamin",
+        "cards",
+        "cyanotypes",
+        "thompson, mills"
+      ],
+      "timestamp": "2022-04-27T04:15:52.180Z",
+      "title": "[Photograph of 16 place cards drawn by Mills Thompson for artists, musicians, and actors who gathered for an unidentified event in Washington, DC, on July 19, 1896]",
+      "url": "https://www.loc.gov/item/2012645950/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://www.loc.gov/pictures/item/2010645748/",
+        "http://www.loc.gov/item/2010645748/",
+        "http://www.loc.gov/pictures/item/2010645748/",
+        "https://www.loc.gov/pictures/collection/fbj/item/2010645748/",
+        "http://www.loc.gov/pictures/collection/fbj/item/2010645748/",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.23959",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.23959",
+        "http://www.loc.gov/resource/ppmsca.23959/",
+        "http://lccn.loc.gov/2010645748",
+        "https://search.catalog.loc.gov/instances/2d1e1b3b-a533-561d-b420-827a2e603b43"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "thompson, mills"
+      ],
+      "date": "1904",
+      "dates": [
+        "1904"
+      ],
+      "description": [
+        "1 photographic print : on card stock ; (image) 12 x 14 cm on card stock 22 x 32 cm. | Photograph shows a woman Frances B. Johnston sitting on a large rock with mountains in the background."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-01-03T13:29:50.732Z",
+      "group": [
+        "fbj",
+        "catalog-split-05",
+        "catalog",
+        "frances-benjamin-johnston",
+        "main-catalog-split-05"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2010645748/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/23900/23959_150px.jpg#h=102&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/23900/23959t.gif#h=102&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/23900/23959r.jpg#h=434&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/23900/23959v.jpg#h=695&w=1024"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "online resource",
+        "2025-12-18t18:53:20.200000",
+        "2010645748",
+        "sheet"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "johnston (frances benjamin) collection",
+        "catalog",
+        "prints and photographs division"
+      ],
+      "score": 30.565874,
+      "shelf_id": "FBJ COLL. (Suppl. Archives) [item] [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "johnston, frances benjamin",
+        "greeting cards",
+        "employment",
+        "women",
+        "women photographers",
+        "photographic prints"
+      ],
+      "timestamp": "2026-01-03T13:30:27.137Z",
+      "title": "[FBJ business greeting and calendar for 1904, with photo]",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2010645748/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/fbj/item/2001697177/",
+        "http://www.loc.gov/item/2001697177/",
+        "http://www.loc.gov/pictures/item/2001697177/",
+        "https://hdl.loc.gov/loc.pnp/ppmsc.04898",
+        "http://www.loc.gov/resource/ppmsc.04898/",
+        "http://lccn.loc.gov/2001697177"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "johnston, frances benjamin",
+        "thompson, mills"
+      ],
+      "date": "1896-01-01",
+      "dates": [
+        "1896"
+      ],
+      "description": [
+        "1 photographic print : cyanotype. | Photograph of placecards illustrated with original portraits signed Wm. Mills Thompson, dated July 19, '96; Frances Benjamin Johnston, center, second from bottom, is portrayed with a camera and an artist's palette."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T23:28:08.257Z",
+      "group": [
+        "fbj",
+        "catalog-split-08",
+        "catalog",
+        "frances-benjamin-johnston",
+        "main-catalog-split-08",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2001697177/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsc/04800/04898_150px.jpg#h=106&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsc/04800/04898t.gif#h=106&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsc/04800/04898r.jpg#h=452&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsc/04800/04898v.jpg#h=722&w=1024"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/12451506",
+        "http://www.loc.gov/item/2001697177",
+        "2001697177",
+        "2009-09-28t09:36:56"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "prints & photographs online catalog (library of congress)",
+        "johnston (frances benjamin) collection",
+        "lot 11738",
+        "prints and photographs division",
+        "catalog"
+      ],
+      "score": 24.934834,
+      "shelf_id": "LOT 11738 [item] [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "ephemera",
+        "johnston, frances benjamin",
+        "cyanotypes",
+        "portraits"
+      ],
+      "timestamp": "2022-04-27T03:44:36.620Z",
+      "title": "[Portrait placecard for Frances Benjamin Johnston, one of 16 unique miniatures by Mills Thompson]",
+      "url": "https://www.loc.gov/item/2001697177/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/pictures/collection/fbj/item/2004675057/",
+        "https://hdl.loc.gov/loc.pnp/cph.3a01348",
+        "http://www.loc.gov/item/2004675057/",
+        "http://www.loc.gov/pictures/item/2004675057/",
+        "https://hdl.loc.gov/loc.pnp/cph.3b52948",
+        "http://www.loc.gov/resource/cph.3b52948/",
+        "http://www.loc.gov/resource/cph.3a01348/",
+        "https://www.loc.gov/pictures/item/2004675057/",
+        "https://www.loc.gov/pictures/collection/pos/item/2004675057/",
+        "http://www.loc.gov/pictures/collection/pos/item/2004675057/",
+        "https://hdl.loc.gov/loc.pnp/ds.12639",
+        "http://www.loc.gov/resource/ds.12639/",
+        "http://lccn.loc.gov/2004675057"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "thompson, mills"
+      ],
+      "date": "1895-01-01",
+      "dates": [
+        "1895"
+      ],
+      "description": [
+        "1 print (poster) : lithograph ; 32 x 23 cm. | Poster shows a rear view of a woman holding a camera and tripod while facing a pond with the sun rising or setting. Poster is an advertisement for Johnston's business as a photographer and author."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2021-09-01T23:28:12.122Z",
+      "group": [
+        "fbj",
+        "pos",
+        "catalog-split-04",
+        "catalog",
+        "frances-benjamin-johnston",
+        "artist-posters",
+        "main-catalog-split-04",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2004675057/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b50000/3b52000/3b52900/3b52948_150px.jpg#h=150&w=108",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b50000/3b52000/3b52900/3b52948t.gif#h=150&w=108",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b50000/3b52000/3b52900/3b52948r.jpg#h=640&w=460"
+      ],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2004675057",
+        "http://www.loc.gov/item/13574958",
+        "2019-02-04t13:48:27"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "posters: artist posters",
+        "prints & photographs online catalog (library of congress)",
+        "johnston (frances benjamin) collection",
+        "prints and photographs division",
+        "catalog"
+      ],
+      "score": 24.934834,
+      "shelf_id": "POS - US .T566, no. 3 (B size) [P&P]",
+      "site": [
+        "pictures",
+        "catalog"
+      ],
+      "subject": [
+        "johnston, frances benjamin",
+        "employment",
+        "women",
+        "posters",
+        "photography",
+        "associated objects",
+        "lithographs",
+        "advertisements"
+      ],
+      "timestamp": "2022-04-27T03:56:20.913Z",
+      "title": "Miss Frances Benjamin Johnston, 1332 V St., Washington, D.C., makes a business of photographic illustration and the writing of descriptive articles ...",
+      "url": "https://www.loc.gov/item/2004675057/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/collections/frances-benjamin-johnston/about-this-collection/",
+        "http://www.loc.gov/collections/fbj/",
+        "https://lccn.loc.gov/88707696",
+        "https://www.loc.gov/item/88707696",
+        "http://lccn.loc.gov/88707696",
+        "http://www.loc.gov/item/88707696/",
+        "https://search.catalog.loc.gov/instances/e854ead6-afb4-5fd1-939f-8147750c3922",
+        "https://hdl.loc.gov/loc.pnp/pp.fbj"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "johnston, frances benjamin"
+      ],
+      "count": 3152,
+      "date": "1864",
+      "dates": [
+        "[1850 TO 1949]",
+        "1864"
+      ],
+      "description": [
+        "NEW! See Gardens and Historic Houses in more than 1,000 hand-colored photos Collection Overview: Lantern Slides for Garden &amp; Historic House Lectures Frances Benjamin Johnston (1864-1952) was one of the first American women to achieve prominence as a photographer. Trained at the Académie Julian in Paris, she studied photography upon her return to Washington, D.C., in the mid-1880s and opened a professional studio circa 1890. Her family's social position gave Johnston access to the First Family and leading Washington political figures and launched her career as a photojournalist and portrait photographer. Johnston turned to garden and estate photography in 1910s. [To learn more about Johnston, see the Biographical Overview and Chronology.]"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-05T06:16:38.131Z",
+      "group": [
+        "collections-portal"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/collections/frances-benjamin-johnston/about-this-collection/",
+      "image_url": [
+        "https://www.loc.gov/static/collections/frances-benjamin-johnston/500_500.jpg"
+      ],
+      "index": 5,
+      "items": "https://www.loc.gov/collections/frances-benjamin-johnston/",
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "number": [
+        "http://www.loc.gov/item/88707696",
+        "88707696",
+        "http://www.loc.gov/item/11515246",
+        "sheet",
+        "2026-07-15t00:39:39.200000"
+      ],
+      "original_format": [
+        "collection",
+        "photo, print, drawing"
+      ],
+      "other_title": [
+        "Johnston photograph collection",
+        "FBJ collection"
+      ],
+      "partof": [
+        "johnston (frances benjamin) collection",
+        "digital collections",
+        "prints and photographs division"
+      ],
+      "score": 21.49908,
+      "shelf_id": "~/collections/frances-benjamin-johnston/about-this-collection/",
+      "subject": [
+        "women's history",
+        "johnston, frances benjamin",
+        "portrait photographs",
+        "cyanotypes",
+        "photographs",
+        "lantern slides",
+        "photographs, prints & posters",
+        "art & architecture",
+        "american history",
+        "arts and culture",
+        "portrait pictures",
+        "rise of industrial america",
+        "photographic prints",
+        "photojournalism",
+        "american history and civilization",
+        "gardens"
+      ],
+      "timestamp": "2026-12-05T08:57:38.049Z",
+      "title": "Johnston (Frances Benjamin) Collection",
+      "type": [
+        "collection"
+      ],
+      "url": "https://www.loc.gov/collections/frances-benjamin-johnston/about-this-collection/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "https://hdl.loc.gov/loc.pnp/ppmsca.02937",
+        "http://www.loc.gov/item/2001695741/",
+        "http://www.loc.gov/resource/cph.3a32408/",
+        "http://lccn.loc.gov/2001695741",
+        "https://hdl.loc.gov/loc.pnp/cph.3a32408",
+        "http://www.loc.gov/resource/ppmsca.02937/",
+        "https://www.loc.gov/pictures/item/2001695741/",
+        "http://www.loc.gov/pictures/item/2001695741/",
+        "https://www.loc.gov/pictures/collection/cph/item/2001695741/",
+        "http://www.loc.gov/pictures/collection/cph/item/2001695741/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "bry, theodor de",
+        "le moyne de morgues, jacques"
+      ],
+      "date": "1591-01-01",
+      "dates": [
+        "1591"
+      ],
+      "description": [
+        "Timucua men cultivating a field and Timucua women planting corn or beans."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2020-09-19T09:37:23.192Z",
+      "group": [
+        "awhbib",
+        "cph",
+        "catalog-split-03",
+        "catalog",
+        "american-womens-history",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-03",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2001695741/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/02900/02937_150px.jpg#h=102&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/02900/02937t.gif#h=102&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/02900/02937r.jpg#h=437&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/02900/02937v.jpg#h=699&w=1024"
+      ],
+      "index": 6,
+      "language": [
+        "latin",
+        "english"
+      ],
+      "location": [
+        "florida"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2001695741",
+        "http://www.loc.gov/item/2001695741",
+        "2015-08-19t17:01:18",
+        "http://www.loc.gov/item/12382653"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "rare book and special collections division",
+        "prints & photographs online catalog (library of congress)",
+        "american women: a gateway to library of congress resources for the study of women's history and culture in the united states",
+        "miscellaneous items in high demand",
+        "prints and photographs division",
+        "catalog"
+      ],
+      "score": 19.602402,
+      "shelf_id": "Illus. in G159 .B7",
+      "site": [
+        "catalog",
+        "pictures"
+      ],
+      "subject": [
+        "beans",
+        "watercolors",
+        "subsistence activities",
+        "engravings",
+        "reproductions",
+        "indians of north america",
+        "timucua indians",
+        "farming",
+        "corn",
+        "florida",
+        "book illustrations"
+      ],
+      "timestamp": "2022-12-10T04:46:15.761Z",
+      "title": "[Florida Indians planting seeds of beans or maize]",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2001695741/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "fbj",
+      "catalog-split-04",
+      "catalog",
+      "frances-benjamin-johnston",
+      "main-catalog-split-04",
+      "main-catalog",
+      "catalog-split-02",
+      "main-catalog-split-02",
+      "catalog-split-05",
+      "main-catalog-split-05",
+      "catalog-split-08",
+      "main-catalog-split-08",
+      "pos",
+      "artist-posters",
+      "collections-portal",
+      "awhbib",
+      "cph",
+      "catalog-split-03",
+      "american-womens-history",
+      "miscellaneous-items-high-demand",
+      "main-catalog-split-03",
+      "cms",
+      "managed-content",
+      "hlas-annotations"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "ppmsca.23962",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 1.5726640224456787,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/ppmsca.23962/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/ppmsca.23962/?fo=json",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": null,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1796499834.835179,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": 104,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 4105,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/23900/23962_150px.jpg",
+      "width": 150
+    },
+    {
+      "height": 104,
+      "levels": 1,
+      "mimetype": "image/gif",
+      "size": 11796,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/23900/23962t.gif",
+      "width": 150
+    },
+    {
+      "height": 445,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 40551,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/23900/23962r.jpg",
+      "width": 640
+    },
+    {
+      "height": 711,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 111280,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/23900/23962v.jpg",
+      "width": 1024
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": null,
+    "previous": null,
+    "total": 1
+  },
+  "related": {
+    "group_record": null,
+    "lot_link": null,
+    "neighbors": "https://www.loc.gov/pictures/related/?&co=fbj&pk=2010645747&st=gallery&sb=call_number#focus",
+    "survey_link": null
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/collections/frances-benjamin-johnston/articles-and-essays/lantern-slides-for-garden-and-historic-house-lectures/"
+      ],
+      "campaigns": [],
+      "date": "1850",
+      "dates": [
+        "[1850 TO 1949]"
+      ],
+      "description": [
+        "The photographer Frances Benjamin Johnston (1864-1952) was a dedicated advocate of the garden beautiful movement in the early 1900s. Guided by her formal training as a fine artist, she had 1,134 of her black-and-white photographs reproduced as lantern slides. These views on glass, most hand-tinted, illustrated Johnston's popular lectures, which she delivered to garden club members, museum audiences, and horticultural societies from 1915 through the 1930s. To make sense of this remarkable collection, house and garden historian Sam Watters researched Johnston's life and times and tracked down information to identify each garden. The book he wrote, Gardens for a Beautiful America, provides the necessary context for understanding these lantern slides. This definitive guide to Johnston's photography also includes extensive footnotes and a full bibliography."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-05T06:55:00.648Z",
+      "group": [
+        "cms",
+        "managed-content"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/collections/frances-benjamin-johnston/articles-and-essays/lantern-slides-for-garden-and-historic-house-lectures/",
+      "image_url": [
+        "https://www.loc.gov/static/collections/frances-benjamin-johnston/500_500.jpg"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "mime_type": [
+        "image/jpg"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "web page"
+      ],
+      "partof": [
+        "johnston (frances benjamin) collection"
+      ],
+      "score": 17.616238,
+      "shelf_id": "~/collections/frances-benjamin-johnston/articles-and-essays/lantern-slides-for-garden-and-historic-house-lectures/",
+      "site": [
+        "cms"
+      ],
+      "subject": [
+        "johnston, frances benjamin",
+        "cyanotypes",
+        "lantern slides",
+        "portrait pictures",
+        "photographic prints",
+        "gardens"
+      ],
+      "timestamp": "2026-12-05T08:58:34.234Z",
+      "title": "Lantern Slides for Garden and Historic House Lectures | Articles and Essays | Johnston (Frances Benjamin) Collection | Digital Collections",
+      "type": [
+        "web page"
+      ],
+      "url": "https://www.loc.gov/collections/frances-benjamin-johnston/articles-and-essays/lantern-slides-for-garden-and-historic-house-lectures/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/hlas-bi2009000461/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "tenenbaum, barbara a.",
+        "desmond, lawrence gustave"
+      ],
+      "date": "2009",
+      "dates": [
+        "2009"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-11T13:08:13.647Z",
+      "group": [
+        "hlas-annotations"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/hlas-bi2009000461/",
+      "image_url": [],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "new mexico"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "history--mexico--independence to revolution (hlh8000)",
+        "hlas volume 66",
+        "latin american, caribbean, and european division",
+        "handbook of latin american studies"
+      ],
+      "score": 9.740904,
+      "shelf_id": "66:hlh8000:hlas-bi2009000461",
+      "site": [
+        "handbook of latin american studies"
+      ],
+      "subject": [
+        "le plongeon, alice dixon",
+        "archaeological expeditions",
+        "antiquities",
+        "diaries",
+        "expeditions",
+        "mayas",
+        "mayas -- photography",
+        "expeditions -- yucatán peninsula",
+        "travel",
+        "yucatán peninsula",
+        "women photographers",
+        "biography",
+        "photography",
+        "alice dixon)",
+        "photography -- mayas",
+        "photographers",
+        "le plongeon, alice d."
+      ],
+      "timestamp": "2026-08-11T14:43:18.445Z",
+      "title": "Yucatán through her eyes: Alice Dixon Le Plongeon: writer and expeditionary photographer",
+      "type": [
+        "annotated"
+      ],
+      "url": "https://www.loc.gov/item/hlas-bi2009000461/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/hlas-bi2022001459/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "calle, ángel de la",
+        "ángel, félix"
+      ],
+      "date": "2019",
+      "dates": [
+        "2019"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-11T13:15:22.043Z",
+      "group": [
+        "hlas-annotations"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/hlas-bi2022001459/",
+      "image_url": [],
+      "index": 3,
+      "language": [
+        "spanish"
+      ],
+      "location": [
+        "spain"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "art--19th and 20th centuries--mexico (hdf8400)",
+        "hlas volume 78",
+        "latin american, caribbean, and european division",
+        "handbook of latin american studies"
+      ],
+      "score": 9.740904,
+      "shelf_id": "78:hdf8400:hlas-bi2022001459",
+      "site": [
+        "handbook of latin american studies"
+      ],
+      "subject": [
+        "women -- photographers",
+        "women",
+        "women photographers",
+        "mexico",
+        "italy",
+        "feminism",
+        "photographers",
+        "modotti, tina",
+        "comic books, strips, etc"
+      ],
+      "timestamp": "2026-08-11T16:28:49.833Z",
+      "title": "Modotti: una mujer del siglo XX. Prólogos de Paco Ignacio Taibo II",
+      "type": [
+        "annotated"
+      ],
+      "url": "https://www.loc.gov/item/hlas-bi2022001459/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/collections/visual-image-web-archive/about-this-collection/",
+        "http://www.loc.gov/collections/visimage/",
+        "http://www.loc.gov/collections/visual-image-website-archives/",
+        "https://lccn.loc.gov/2007700166",
+        "https://www.loc.gov/item/2007700166",
+        "http://lccn.loc.gov/2007700166",
+        "http://www.loc.gov/item/2007700166/",
+        "https://search.catalog.loc.gov/instances/876b6312-0d3c-5fda-8cb1-0677608fb01e",
+        "https://hdl.loc.gov/loc.natlib/collnatlib.00000014"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "library of congress",
+        "library of congress. prints and photographs division"
+      ],
+      "count": 19,
+      "date": "2008",
+      "dates": [
+        "2008"
+      ],
+      "description": [
+        "Like books and magazines in the Library's general collections, this set of websites complements the original and historical visual material held in the Prints &amp; Photographs Division. Included are sites for photographers and cartoonists represented in P&amp;P (e.g., Kuper, Prokudin-Gorskii, Rogovin, and Telnaes). Also, websites for new digital image formats (e.g., Wrist photography, Reicholdarts cell phone photos, and Micah Wright remix posters). Other sites document new ways of displaying the visual arts through virtual galleries (e.g., Alternative Museum) and new ways of representing architectural work and the built environment (e.g., McKissack, Pritzker Prize, Vergara's Invincible Cities, and Vi&#241;oly). Major then-current event themes include views of Kurdistan and the Iraq War."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-05T06:16:38.131Z",
+      "group": [
+        "collections-portal"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/collections/visual-image-web-archive/about-this-collection/",
+      "image_url": [
+        "https://www.loc.gov/static/collections/visual-image-web-archive/500_500.jpg"
+      ],
+      "index": 4,
+      "items": "https://www.loc.gov/collections/visual-image-web-archive/",
+      "language": [
+        "english"
+      ],
+      "location": [
+        "russian federation",
+        "kurdistan",
+        "united states"
+      ],
+      "number": [
+        "online resource",
+        "2007700166",
+        "2025-06-07t02:33:55.400000"
+      ],
+      "original_format": [
+        "collection",
+        "web archive"
+      ],
+      "partof": [
+        "visual image web archive",
+        "digital collections",
+        "prints and photographs division"
+      ],
+      "score": 9.699859,
+      "shelf_id": "~/collections/visual-image-web-archive/about-this-collection/",
+      "subject": [
+        "cartoons (humor)",
+        "caricatures",
+        "photographs",
+        "portraits",
+        "ethnographic photographs",
+        "photographs, prints & posters",
+        "art & architecture",
+        "digital photographs",
+        "illustrated works",
+        "illustrations",
+        "political cartoons",
+        "cartoons (commentary)",
+        "arts and culture",
+        "color"
+      ],
+      "timestamp": "2026-12-05T08:57:49.755Z",
+      "title": "Visual Image Web Archive",
+      "type": [
+        "collection"
+      ],
+      "url": "https://www.loc.gov/collections/visual-image-web-archive/about-this-collection/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/hlas-bi2012003778/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "landseer, charles",
+        "bethell, leslie",
+        "instituto moreira salles",
+        "rodríguez-camilloni, humberto"
+      ],
+      "date": "2010",
+      "dates": [
+        "2010"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-11T13:10:16.913Z",
+      "group": [
+        "hlas-annotations"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/hlas-bi2012003778/",
+      "image_url": [],
+      "index": 5,
+      "language": [
+        "portuguese"
+      ],
+      "location": [
+        "brazil"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "art--brazil--19th century (hdn3000)",
+        "hlas volume 68",
+        "latin american, caribbean, and european division",
+        "handbook of latin american studies"
+      ],
+      "score": 9.222884,
+      "shelf_id": "68:hdn3000:hlas-bi2012003778",
+      "site": [
+        "handbook of latin american studies"
+      ],
+      "subject": [
+        "landseer, charles",
+        "social life and customs",
+        "watercolors -- portugal",
+        "social life and customs -- brazil",
+        "social life and customs -- portugal",
+        "watercolors",
+        "watercolors -- brazil",
+        "description and travel",
+        "lisbon region (portugal)",
+        "catalogs",
+        "portugal",
+        "in art",
+        "description and travel -- brazil",
+        "description and travel -- portugal",
+        "notebooks, sketchbooks, etc",
+        "brazil"
+      ],
+      "timestamp": "2026-08-11T15:06:48.059Z",
+      "title": "Charles Landseer: desenhos e aquarelas de Portugal e do Brasil, 1825-1826. Organização de Leslie Bethell. Tradução de Cláudio Alves Marcondes",
+      "type": [
+        "annotated"
+      ],
+      "url": "https://www.loc.gov/item/hlas-bi2012003778/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/hlas-bi94014947/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "pearce, robert",
+        "neistein, josé m.",
+        "guedes, max justo"
+      ],
+      "date": "1991",
+      "dates": [
+        "1991"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-11T12:56:13.642Z",
+      "group": [
+        "hlas-annotations"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/hlas-bi94014947/",
+      "image_url": [],
+      "index": 6,
+      "language": [
+        "portuguese"
+      ],
+      "location": [
+        "brazil"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "art--brazil--19th century (hdn3000)",
+        "hlas volume 58",
+        "latin american, caribbean, and european division",
+        "handbook of latin american studies"
+      ],
+      "score": 9.222884,
+      "shelf_id": "58:hdn3000:hlas-bi94014947",
+      "site": [
+        "handbook of latin american studies"
+      ],
+      "subject": [
+        "watercolors",
+        "watercolors -- brazil",
+        "description and travel",
+        "description and travel -- brazil",
+        "pearce, robert",
+        "pictorial works",
+        "brazil"
+      ],
+      "timestamp": "2026-08-11T20:52:07.916Z",
+      "title": "Aquarelas: feitas durante a viagem ao Brasil da H.M.S. Favorite em 1819 e 1820. Introdução e análise descritiva das estampas por Max Justo Guedes",
+      "type": [
+        "annotated"
+      ],
+      "url": "https://www.loc.gov/item/hlas-bi94014947/"
+    }
+  ],
+  "reproductions": "<p>If an image is displaying, you can download it yourself. (Some images \ndisplay only as thumbnails outside the Library of Congress because of rights \nconsiderations, but you have access to larger size images on site.)\n</p>\n\n<p>  \nAlternatively, you can purchase copies of various types through Library \nof Congress Duplication Services</a>.\n</p>\n\n<p> \n<ol>\n<p>\n<li><strong>If a digital image is displaying:</strong> The qualities of the digital image \npartially depend on whether it was made from the original or an \nintermediate such as a copy negative or transparency. If the Reproduction \nNumber field above includes a reproduction number that starts with \nLC-DIG..., then there is a digital image that was made directly \nfrom the original and is of sufficient resolution for most publication\n purposes.\n</li> \n</p>\n\n<li><strong>If there is information listed in the Reproduction Number field above:</strong> \nYou can use the reproduction number to purchase a copy from Duplication \nServices.  It will be made from the source listed in the parentheses after\n the number.  \n<p> \nIf only black-and-white (&quot;b&w&quot;) sources are listed and you \n desire a copy showing color or tint (assuming the original has any), \n you can generally purchase a quality copy of the original in color by \n citing the Call Number listed above and including the catalog record \n (&quot;About This Item&quot;) with your request.\n </p>\n</li>\n\n<li><strong>If there is no information listed in the Reproduction Number field \nabove:</strong> You can generally purchase a quality copy through \nDuplication Services. Cite the Call Number listed above and include the catalog record (&quot;About This Item&quot;) with \n your request.\n</li>\n</ol>\n</p>\n\n<p> \nPrice lists, contact information, and order forms are available on the\n <a href=\"https://www.loc.gov/duplicationservices/\">Duplication Services Web site</a>.  \n</p>\n\n\n\n",
+  "resource": {
+    "caption": "digital file from original item",
+    "image": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/23900/23962_150px.jpg",
+    "segment_count": 1,
+    "url": "https://www.loc.gov/resource/ppmsca.23962/"
+  },
+  "resources": [
+    {
+      "caption": "digital file from original item",
+      "image": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/23900/23962_150px.jpg",
+      "segment_count": 1,
+      "url": "https://www.loc.gov/resource/ppmsca.23962/"
+    }
+  ],
+  "thesaurus_entry": null,
+  "timestamp": 1796499836408,
+  "type": "legacyzoom",
+  "unrestricted": true,
+  "views": {
+    "brief": "https://www.loc.gov/resource/ppmsca.23962/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/ppmsca.23962/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/ppmsca.23962/?fo=json&st=gallery",
+    "grid": "https://www.loc.gov/resource/ppmsca.23962/?fo=json&st=grid",
+    "image": "https://www.loc.gov/resource/ppmsca.23962/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/ppmsca.23962/?fo=json&st=list",
+    "pdf": "https://www.loc.gov/resource/ppmsca.23962/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/ppmsca.23962/?fo=json",
+    "slideshow": "https://www.loc.gov/resource/ppmsca.23962/?fo=json&st=slideshow",
+    "text": "https://www.loc.gov/resource/ppmsca.23962/?fo=json&st=text"
+  }
+}

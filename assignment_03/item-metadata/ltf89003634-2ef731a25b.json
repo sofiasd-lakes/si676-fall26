@@ -1,0 +1,1316 @@
+{
+  "articles_and_essays": [
+    {
+      "score": 7.0315094,
+      "title": "Cool off this July with Vintage Ice Cream Recipes!",
+      "url": "https://blogs.loc.gov/headlinesandheroes/2020/07/cool-off-this-july-with-vintage-ice-cream-recipes/"
+    }
+  ],
+  "cite_this": {
+    "apa": "Williams, H. L. (1891) <cite>The Book of Ices, Ice Beverages, Ice-Creams and Ices: Full and Correct Instructions for Making All Kinds of Ice-Creams, Water Ices, Iced Puddings, Iced Kisses, Frozen Fruits, Iced Beverages, Harlequins, Macédoines, Iced Custards, Soufflés, Etc., Etc. For Home and Confectioners' Use</cite>. New York, De Witt Pub. House. [Pdf] Retrieved from the Library of Congress, https://www.loc.gov/item/ltf89003634/.",
+    "chicago": "Williams, H. Llewellyn, Mrs. <cite>The Book of Ices, Ice Beverages, Ice-Creams and Ices: Full and Correct Instructions for Making All Kinds of Ice-Creams, Water Ices, Iced Puddings, Iced Kisses, Frozen Fruits, Iced Beverages, Harlequins, Macédoines, Iced Custards, Soufflés, Etc., Etc. For Home and Confectioners' Use</cite>. New York, De Witt Pub. House, 1891. Pdf. https://www.loc.gov/item/ltf89003634/.",
+    "mla": "Williams, H. Llewellyn, Mrs. <cite>The Book of Ices, Ice Beverages, Ice-Creams and Ices: Full and Correct Instructions for Making All Kinds of Ice-Creams, Water Ices, Iced Puddings, Iced Kisses, Frozen Fruits, Iced Beverages, Harlequins, Macédoines, Iced Custards, Soufflés, Etc., Etc. For Home and Confectioners' Use</cite>. New York, De Witt Pub. House, 1891. Pdf. Retrieved from the Library of Congress, &lt;www.loc.gov/item/ltf89003634/&gt;."
+  },
+  "fulltext_service": "https://tile.loc.gov/text-services/word-coordinates-service?segment=/public/gdcmassbookdig/bookoficesicebev00will/bookoficesicebev00will_0035.alto.xml&format=alto_xml&full_text=1",
+  "item": {
+    "_version_": 1838065208010997760,
+    "access_restricted": false,
+    "aka": [
+      "http://lccn.loc.gov/ltf89003634",
+      "http://www.loc.gov/item/ltf89003634/",
+      "http://www.loc.gov/resource/gdcmassbookdig.bookoficesicebev00will/",
+      "https://hdl.loc.gov/loc.gdc/scd0001.00221608409",
+      "http://www.loc.gov/resource/scd0001.00221608409/"
+    ],
+    "call_number": [
+      "4TX 232"
+    ],
+    "campaigns": [],
+    "contributor_names": [
+      "Williams, H. Llewellyn, Mrs"
+    ],
+    "contributors": [
+      {
+        "williams, h. llewellyn": "https://www.loc.gov/search/?fa=contributor:williams,+h.+llewellyn&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created_published": [
+      "New York, De Witt Pub. House, 1891."
+    ],
+    "date": "1891",
+    "dates": [
+      {
+        "1891": "https://www.loc.gov/search/?dates=1891/1891&fo=json"
+      }
+    ],
+    "description": [
+      "Also available in digital form."
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2025-07-19T06:41:53.408Z",
+    "extract_urls": [
+      "https://repo.loc.gov/access/public/gdcmassbookdig/bookoficesicebev00will/.resource.json#paprika-iabooks",
+      "http://lccn.loc.gov/ltf89003634#catalog-split-07"
+    ],
+    "format": [
+      {
+        "book": "https://www.loc.gov/search/?fa=original_format:book&fo=json"
+      }
+    ],
+    "group": [
+      "paprika-iabooks",
+      "catalog-split-07",
+      "catalog",
+      "main-catalog-split-07"
+    ],
+    "hassegments": true,
+    "id": "http://www.loc.gov/item/ltf89003634/",
+    "image_url": [
+      "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:bookoficesicebev00will:bookoficesicebev00will_0005/full/pct:12.5/0/default.jpg",
+      "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:bookoficesicebev00will:bookoficesicebev00will_0005/full/pct:12.5/0/default.jpg#h=362&w=241",
+      "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:bookoficesicebev00will:bookoficesicebev00will_0005/full/pct:25.0/0/default.jpg#h=724&w=483",
+      "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:bookoficesicebev00will:bookoficesicebev00will_0005/full/pct:50.0/0/default.jpg#h=1448&w=967",
+      "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:bookoficesicebev00will:bookoficesicebev00will_0005/full/pct:100.0/0/default.jpg#h=2897&w=1935"
+    ],
+    "index": 35,
+    "item": {
+      "call_number": [
+        "4TX 232"
+      ],
+      "contributors": [
+        "Williams, H. Llewellyn, Mrs"
+      ],
+      "created_published": [
+        "New York, De Witt Pub. House, 1891."
+      ],
+      "date": "1891",
+      "format": [
+        "text"
+      ],
+      "language": [
+        "eng"
+      ],
+      "medium": [
+        "83 p. cm."
+      ],
+      "notes": [
+        "Also available in digital form."
+      ],
+      "subjects": [
+        "Ice cream, ices, etc"
+      ],
+      "title": "The book of ices, ice beverages, ice-creams and ices : full and correct instructions for making all kinds of ice-creams, water ices, iced puddings, iced kisses, frozen fruits, iced beverages, harlequins, macédoines, iced custards, soufflés, etc., etc. for home and confectioners' use"
+    },
+    "language": [
+      "english"
+    ],
+    "languages": [
+      {
+        "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "ltf89003634",
+    "medium": [
+      "83 p. cm."
+    ],
+    "mime_type": [
+      "text/xml",
+      "image/jpeg",
+      "image/jp2",
+      "text/plain",
+      "application/json",
+      "application/pdf"
+    ],
+    "notes": [
+      "Also available in digital form."
+    ],
+    "number": [
+      "2022-05-19t10:19:05",
+      "ltf89003634",
+      "http://www.loc.gov/resource/dcmsiabooks.bookoficesicebev00will"
+    ],
+    "number_former_id": [
+      "http://www.loc.gov/resource/dcmsiabooks.bookoficesicebev00will"
+    ],
+    "number_lccn": [
+      "ltf89003634"
+    ],
+    "number_source_modified": [
+      "2022-05-19t10:19:05"
+    ],
+    "online_format": [
+      "online text",
+      "image",
+      "pdf"
+    ],
+    "original_format": [
+      "book"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/ltf89003634/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/ltf89003634/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/ltf89003634/dc"
+      }
+    ],
+    "partof": [
+      {
+        "count": 170182,
+        "title": "selected digitized books",
+        "url": "https://www.loc.gov/collections/selected-digitized-books/?fo=json"
+      },
+      {
+        "count": 246715,
+        "title": "general collections",
+        "url": "https://www.loc.gov/search/?fa=partof:general+collections&fo=json"
+      },
+      {
+        "count": 1902686,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "resources": [
+      {
+        "files": 104,
+        "fulltext_derivative": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/bookoficesicebev00will/bookoficesicebev00will.text.json",
+        "image": "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:bookoficesicebev00will:bookoficesicebev00will_0005/full/pct:12.5/0/default.jpg",
+        "paprika_resource_path": "/sets/gdcmassbookdig/bookoficesicebev00will",
+        "pdf": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/bookoficesicebev00will/bookoficesicebev00will.pdf",
+        "representative_index": 4,
+        "schemaVersion": "v1",
+        "text_file": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/bookoficesicebev00will/bookoficesicebev00will.text.txt",
+        "url": "https://www.loc.gov/resource/gdcmassbookdig.bookoficesicebev00will/",
+        "version": 7
+      }
+    ],
+    "rights": [
+      "<p>The books in this collection are in the public domain and are free to use and reuse.</p>\r\n<p>Credit Line: Library of Congress</p>\r\n<p>More about <a href=\"/legal/\">Copyright and other Restrictions</a>.</p>\r\n<p>For guidance about compiling full citations consult <a href=\"https://www.loc.gov/teachers/usingprimarysources/citing.html\">Citing Primary Sources</a>.</p>\r\n"
+    ],
+    "score": 15.978855,
+    "shard": "08",
+    "shelf_id": "https://repo.loc.gov/access/public/gdcmassbookdig/bookoficesicebev00will/.resource.json",
+    "site": [
+      "catalog"
+    ],
+    "source_modified": "2000-01-01T12:00:00Z",
+    "subject": [
+      "ice cream, ices, etc"
+    ],
+    "subject_headings": [
+      "Ice cream, ices, etc"
+    ],
+    "subjects": [
+      {
+        "ice cream, ices, etc": "https://www.loc.gov/search/?fa=subject:ice+cream,+ices,+etc&fo=json"
+      }
+    ],
+    "timestamp": "2025-07-19T08:59:31.314Z",
+    "title": "The book of ices, ice beverages, ice-creams and ices : full and correct instructions for making all kinds of ice-creams, water ices, iced puddings, iced kisses, frozen fruits, iced beverages, harlequins, macédoines, iced custards, soufflés, etc., etc. for home and confectioners' use",
+    "type": [
+      "text"
+    ],
+    "url": "https://www.loc.gov/item/ltf89003634/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/22012990",
+        "http://www.loc.gov/item/22012990/",
+        "https://search.catalog.loc.gov/instances/d255689e-aa5f-5327-afe3-3045b1cd3655",
+        "http://www.loc.gov/resource/gdc.00008954057/",
+        "https://hdl.loc.gov/loc.gdc/gdcscd.00008954057"
+      ],
+      "campaigns": [],
+      "date": "1922",
+      "dates": [
+        "1922"
+      ],
+      "description": [
+        "Also available in digital form."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-05-21T09:34:36.244Z",
+      "group": [
+        "paprika-gdc",
+        "catalog-split-09",
+        "catalog",
+        "main-catalog-split-09"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/22012990/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:gdc:00008954057:0005/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:gdc:00008954057:0005/full/pct:12.5/0/default.jpg#h=347&w=217",
+        "https://tile.loc.gov/image-services/iiif/public:gdc:00008954057:0005/full/pct:25.0/0/default.jpg#h=694&w=435",
+        "https://tile.loc.gov/image-services/iiif/public:gdc:00008954057:0005/full/pct:50.0/0/default.jpg#h=1388&w=870",
+        "https://tile.loc.gov/image-services/iiif/public:gdc:00008954057:0005/full/pct:100.0/0/default.jpg#h=2776&w=1741"
+      ],
+      "index": 35,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "application/pdf",
+        "application/json",
+        "text/plain"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/gdcscd.00008954057",
+        "2026-05-18t12:16:47.500000",
+        "22012990"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "general collections",
+        "catalog",
+        "selected digitized books"
+      ],
+      "score": 7.067239,
+      "shelf_id": "SF253 .D4",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "testing",
+        "milk",
+        "analysis",
+        "dairy products",
+        "ice cream, ices, etc"
+      ],
+      "timestamp": "2026-05-21T09:42:27.635Z",
+      "title": "De Raef loose leaf manual on milk products and standardization of ice cream by weight per unit volume; showing food values, analysis, method of standardization, practical salesmanship and advertising",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/22012990/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2022695939",
+        "http://www.loc.gov/item/2022695939/",
+        "https://hdl.loc.gov/loc.law/llserialsetce.08687_00_00-022-1541-0000",
+        "http://www.loc.gov/resource/llserialsetce.08687_00_00-022-1541-0000/",
+        "https://purl.fdlp.gov/GPO/gpo166132"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "robinson, joseph taylor",
+        "united states. congress. senate. committee on military affairs"
+      ],
+      "date": "1927",
+      "dates": [
+        "1927"
+      ],
+      "description": [
+        "SERIALSETDELIVERY2"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-05-15T12:34:59.796Z",
+      "group": [
+        "ll/llserialset/mono",
+        "catalog-split-15",
+        "catalog",
+        "congressional-serial-set-document-level",
+        "main-catalog-split-15"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2022695939/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/ll/llserialsetce/08/68/7_/00/_0/0/08687_00_00/08687_00_00-022-1541-0000/0304.gif",
+        "https://tile.loc.gov/storage-services/service/ll/llserialsetce/08/68/7_/00/_0/0/08687_00_00/08687_00_00-022-1541-0000/0304.gif#h=150&w=93",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:08:68:7_:00:_0:0:08687_00_00:08687_00_00-022-1541-0000:0304/full/pct:12.5/0/default.jpg#h=459&w=283",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:08:68:7_:00:_0:0:08687_00_00:08687_00_00-022-1541-0000:0304/full/pct:25/0/default.jpg#h=919&w=567",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:08:68:7_:00:_0:0:08687_00_00:08687_00_00-022-1541-0000:0304/full/pct:50/0/default.jpg#h=1838&w=1135",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:08:68:7_:00:_0:0:08687_00_00:08687_00_00-022-1541-0000:0304/full/pct:100/0/default.jpg#h=3676&w=2270"
+      ],
+      "index": 36,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "application/pdf",
+        "text/plain",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "online resource",
+        "2023-06-01t09:39:38",
+        "2022695939"
+      ],
+      "online_format": [
+        "image",
+        "pdf",
+        "online text"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "catalog",
+        "law library of congress",
+        "senate report",
+        "69th congress, 2nd session",
+        "united states congressional serial set: serial no. 8687",
+        "united states congressional serial set (bound house and senate documents and reports)"
+      ],
+      "score": 7.067239,
+      "shelf_id": "KF12",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "military bases",
+        "fort riley (kan.)",
+        "legislative materials",
+        "claims",
+        "defense contracts",
+        "world war",
+        "franklin ice cream company",
+        "ice cream pies",
+        "dairy products industry",
+        "legislative amendments",
+        "government contractors",
+        "ice cream, ices, etc"
+      ],
+      "timestamp": "2025-05-17T00:08:04.597Z",
+      "title": "Authorizing settlement of claim of Franklin Ice Cream Co. January 17 (calendar day, February 21), 1927. -- Ordered to be printed",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2022695939/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2024890565",
+        "http://www.loc.gov/item/2024890565/",
+        "https://search.catalog.loc.gov/instances/a748908c-8b3e-4463-97c2-229df24f77b8",
+        "https://hdl.loc.gov/loc.law/llserialsetce.05712_00_00-002-0178-0000",
+        "http://www.loc.gov/resource/llserialsetce.05712_00_00-002-0178-0000/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "kastle, joseph h. (joseph hoeing)",
+        "schereschewsky, joseph w.",
+        "lumsden, l. l. (leslie leon)",
+        "united states congress. house",
+        "webster, ed. h. (edwin harrison)",
+        "schroeder, e. c.",
+        "wiley, harvey washington",
+        "melvin, a. d.",
+        "united states. hygienic laboratory",
+        "eager, j. m. (john macauley)",
+        "trask, john w. (john william)",
+        "rosenau, m. j. (milton joseph)",
+        "mccoy, george w.",
+        "mohler, john r. (john robbins)",
+        "anderson, john f.",
+        "united states. public health and marine hospital service",
+        "woodward, wm. c. (william creighton)",
+        "united states. department of the treasury",
+        "stiles, charles wardell",
+        "kerr, john w.",
+        "united states. congress. house",
+        "miller, william whitfield",
+        "wyman, walter",
+        "bolton, b. meade",
+        "united states. government publishing office",
+        "roberts, norman"
+      ],
+      "date": "1909",
+      "dates": [
+        "1909"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-02-01T08:46:03.442Z",
+      "group": [
+        "ll/llserialset/mono",
+        "catalog-split-09",
+        "catalog",
+        "congressional-serial-set-document-level",
+        "main-catalog-split-09"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2024890565/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:05:71:2_:00:_0:0:05712_00_00:05712_00_00-002-0178-0000:0003/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:05:71:2_:00:_0:0:05712_00_00:05712_00_00-002-0178-0000:0003/full/pct:12.5/0/default.jpg#h=444&w=273",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:05:71:2_:00:_0:0:05712_00_00:05712_00_00-002-0178-0000:0003/full/pct:25/0/default.jpg#h=888&w=547",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:05:71:2_:00:_0:0:05712_00_00:05712_00_00-002-0178-0000:0003/full/pct:50/0/default.jpg#h=1777&w=1094",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:05:71:2_:00:_0:0:05712_00_00:05712_00_00-002-0178-0000:0003/full/pct:100/0/default.jpg#h=3554&w=2189"
+      ],
+      "index": 37,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "application/pdf",
+        "text/plain",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2024890565",
+        "2026-01-22t23:00:21.300000",
+        "online resource"
+      ],
+      "online_format": [
+        "pdf",
+        "online text",
+        "image"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Cited as: H. Doc. 61-178"
+      ],
+      "partof": [
+        "catalog",
+        "law library of congress",
+        "house document",
+        "61th congress, 2nd session",
+        "united states congressional serial set: serial no. 5712",
+        "united states congressional serial set (bound house and senate documents and reports)"
+      ],
+      "score": 7.067239,
+      "shelf_id": "KF12",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "legislative materials",
+        "bacteria",
+        "food contamination",
+        "typhoid fever",
+        "ice cream pies",
+        "child health day",
+        "ice cream, ices, etc",
+        "sanitation",
+        "communicable diseases",
+        "consumer protection",
+        "infants",
+        "parasitic diseases",
+        "epidemiology",
+        "infant mortality awareness day",
+        "goats",
+        "research",
+        "diphtheria",
+        "pasteurization",
+        "government publication",
+        "public health",
+        "epidemics",
+        "milk",
+        "scarlatina",
+        "food adulteration and inspection",
+        "dairy products industry",
+        "child health services"
+      ],
+      "timestamp": "2026-02-01T09:32:50.953Z",
+      "title": "Milk and its relation to the public health (revised and enlarged edition of Bulletin No. 41), (by various authors). [U.S. Hygienic Laboratory Bulletin No. 56. March 1909.]",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2024890565/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2024874327",
+        "http://www.loc.gov/item/2024874327/",
+        "https://search.catalog.loc.gov/instances/ca8e5b19-b064-4350-a47e-11f68c1889a9",
+        "https://hdl.loc.gov/loc.law/llserialsetce.05954_00_00-004-1502-0000",
+        "http://www.loc.gov/resource/llserialsetce.05954_00_00-004-1502-0000/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "anderson, john f.",
+        "united states. congress. house",
+        "mcclintic, thomas b.",
+        "united states. hygienic laboratory",
+        "lumsden, l. l. (leslie leon)",
+        "frost, wade hampton",
+        "united states. public health and marine hospital service",
+        "united states congress. house",
+        "united states. government publishing office",
+        "united states. department of the treasury"
+      ],
+      "date": "1911",
+      "dates": [
+        "1911"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-02-21T22:35:29.471Z",
+      "group": [
+        "catalog-split-07",
+        "catalog",
+        "ll/llserialset/mono",
+        "main-catalog-split-07",
+        "congressional-serial-set-document-level"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2024874327/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:05:95:4_:00:_0:0:05954_00_00:05954_00_00-004-1502-0000:0253/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:05:95:4_:00:_0:0:05954_00_00:05954_00_00-004-1502-0000:0253/full/pct:12.5/0/default.jpg#h=431&w=275",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:05:95:4_:00:_0:0:05954_00_00:05954_00_00-004-1502-0000:0253/full/pct:25/0/default.jpg#h=862&w=550",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:05:95:4_:00:_0:0:05954_00_00:05954_00_00-004-1502-0000:0253/full/pct:50/0/default.jpg#h=1725&w=1100",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:05:95:4_:00:_0:0:05954_00_00:05954_00_00-004-1502-0000:0253/full/pct:100/0/default.jpg#h=3450&w=2200"
+      ],
+      "index": 38,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "application/pdf",
+        "text/plain",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2024874327",
+        "2026-02-10t23:48:52.500000",
+        "online resource"
+      ],
+      "online_format": [
+        "pdf",
+        "online text",
+        "image"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Cited as: H. Doc. 61-1502"
+      ],
+      "partof": [
+        "catalog",
+        "61th congress, 3rd session",
+        "law library of congress",
+        "united states congressional serial set: serial no. 5954",
+        "house document",
+        "united states congressional serial set (bound house and senate documents and reports)"
+      ],
+      "score": 7.067239,
+      "shelf_id": "KF12",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "government publication",
+        "public health",
+        "death",
+        "shellfish",
+        "water quality",
+        "legislative materials",
+        "fruit",
+        "medical care",
+        "mortality",
+        "milk",
+        "typhoid fever",
+        "ice cream pies",
+        "vegetables",
+        "ice cream, ices, etc",
+        "refuse and refuse disposal"
+      ],
+      "timestamp": "2026-02-27T22:17:16.109Z",
+      "title": "Report No. 4 on the origin and prevalence of typhoid fever in the District of Columbia (1909-1910), by L.L. Lumsden and John F. Anderson. [U.S. Hygienic Laboratory Bulletin No. 78. October 1911.]",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2024874327/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2026576368",
+        "http://www.loc.gov/item/2026576368/",
+        "https://search.catalog.loc.gov/instances/77e13eab-4737-4417-a4c5-3678fca15a56",
+        "https://hdl.loc.gov/loc.law/llserialsetce.09492_00_00-138-1023-0000",
+        "http://www.loc.gov/resource/llserialsetce.09492_00_00-138-1023-0000/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "united states. government publishing office",
+        "palmisano, vincent luke",
+        "united states congress. house. committee on the district of columbia",
+        "united states. congress. house"
+      ],
+      "date": "1932",
+      "dates": [
+        "1932"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-05-31T23:51:35.256Z",
+      "group": [
+        "ll/llserialset/mono",
+        "catalog-split-13",
+        "catalog",
+        "congressional-serial-set-document-level",
+        "main-catalog-split-13"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/2026576368/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:09:49:2_:00:_0:0:09492_00_00:09492_00_00-138-1023-0000:0661/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:09:49:2_:00:_0:0:09492_00_00:09492_00_00-138-1023-0000:0661/full/pct:12.5/0/default.jpg#h=444&w=272",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:09:49:2_:00:_0:0:09492_00_00:09492_00_00-138-1023-0000:0661/full/pct:25/0/default.jpg#h=889&w=544",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:09:49:2_:00:_0:0:09492_00_00:09492_00_00-138-1023-0000:0661/full/pct:50/0/default.jpg#h=1779&w=1088",
+        "https://tile.loc.gov/image-services/iiif/service:ll:llserialsetce:09:49:2_:00:_0:0:09492_00_00:09492_00_00-138-1023-0000:0661/full/pct:100/0/default.jpg#h=3559&w=2176"
+      ],
+      "index": 39,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "washington d.c."
+      ],
+      "mime_type": [
+        "application/pdf",
+        "text/plain",
+        "image/jpeg",
+        "image/jp2"
+      ],
+      "number": [
+        "2026576368",
+        "2026-05-29t21:47:11.200000",
+        "online resource"
+      ],
+      "online_format": [
+        "pdf",
+        "online text",
+        "image"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "other_title": [
+        "Cited as: H. Rept. 72-1023"
+      ],
+      "partof": [
+        "catalog",
+        "72th congress, 1st session",
+        "law library of congress",
+        "united states congressional serial set: serial no. 9492",
+        "united states congressional serial set (bound house and senate documents and reports)"
+      ],
+      "score": 7.067239,
+      "shelf_id": "KF12",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "government publication",
+        "legislative materials",
+        "machinery",
+        "district of columbia",
+        "ice industry",
+        "weights and measures",
+        "standards",
+        "ice cream pies",
+        "legislative amendments",
+        "ice cream, ices, etc"
+      ],
+      "timestamp": "2026-06-01T01:34:06.415Z",
+      "title": "Frozen-food containers. April 8, 1932. -- Committed to the Committee of the Whole House on the State of the Union and ordered to be printed",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2026576368/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/19018389",
+        "http://www.loc.gov/item/19018389/",
+        "https://search.catalog.loc.gov/instances/056d5d90-09fc-58ef-96e8-989e5b10fa46",
+        "http://www.loc.gov/resource/gdc.00145204124/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "[gienandt, fritz ludwig]"
+      ],
+      "date": "1919",
+      "dates": [
+        "1919"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-11-06T08:59:16.887Z",
+      "group": [
+        "paprika-gdc",
+        "catalog-split-07",
+        "catalog",
+        "main-catalog-split-07"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/19018389/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:gdc:00145204124:0001/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:gdc:00145204124:0001/full/pct:12.5/0/default.jpg#h=406&w=291",
+        "https://tile.loc.gov/image-services/iiif/public:gdc:00145204124:0001/full/pct:25.0/0/default.jpg#h=812&w=583",
+        "https://tile.loc.gov/image-services/iiif/public:gdc:00145204124:0001/full/pct:50.0/0/default.jpg#h=1625&w=1167",
+        "https://tile.loc.gov/image-services/iiif/public:gdc:00145204124:0001/full/pct:100.0/0/default.jpg#h=3250&w=2335"
+      ],
+      "index": 40,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "application/pdf",
+        "application/json",
+        "text/plain"
+      ],
+      "number": [
+        "2003-08-04t10:43:29",
+        "19018389"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "general collections",
+        "catalog",
+        "selected digitized books"
+      ],
+      "score": 7.067239,
+      "shelf_id": "TX763 .G4 1919",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "pastry",
+        "cake",
+        "ice cream, ices, etc"
+      ],
+      "timestamp": "2026-11-06T09:01:03.439Z",
+      "title": "The twentieth century book for the progressive baker, hotel confectioner, ornamenter and ice cream maker; the most up-to-date and practial book of its kind,",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/19018389/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "paprika-iabooks",
+      "catalog-split-07",
+      "catalog",
+      "main-catalog-split-07",
+      "paprika-gdc",
+      "catalog-split-09",
+      "main-catalog-split-09",
+      "ll/llserialset/mono",
+      "catalog-split-15",
+      "congressional-serial-set-document-level",
+      "main-catalog-split-15",
+      "catalog-split-13",
+      "main-catalog-split-13",
+      "nsr",
+      "national-screening-room"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "gdcmassbookdig.bookoficesicebev00will",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 1.4662821292877197,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/gdcmassbookdig.bookoficesicebev00will/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json&sp=35",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ],
+      "sp": [
+        "35"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/gdcmassbookdig.bookoficesicebev00will/?fo=json&sp=35",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": 35,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1796499855.457967,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "mimetype": "text/xml",
+      "size": 38671,
+      "url": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/bookoficesicebev00will/bookoficesicebev00will_0035.alto.xml",
+      "use": "ocr"
+    },
+    {
+      "fulltext_service": "https://tile.loc.gov/text-services/word-coordinates-service?segment=/public/gdcmassbookdig/bookoficesicebev00will/bookoficesicebev00will_0035.alto.xml&format=alto_xml&full_text=1",
+      "mimetype": "text/plain",
+      "use": "text"
+    },
+    {
+      "height": "2897",
+      "info": "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:bookoficesicebev00will:bookoficesicebev00will_0035/info.json",
+      "levels": "5",
+      "mimetype": "image/jp2",
+      "other_name": "bookoficesicebev00will_0035.jp2",
+      "size": 320784,
+      "url": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/bookoficesicebev00will/bookoficesicebev00will_0035.jp2",
+      "width": "1935"
+    },
+    {
+      "height": 2897,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:bookoficesicebev00will:bookoficesicebev00will_0035/full/pct:100.0/0/default.jpg",
+      "width": 1935
+    },
+    {
+      "height": 1448,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:bookoficesicebev00will:bookoficesicebev00will_0035/full/pct:50.0/0/default.jpg",
+      "width": 967
+    },
+    {
+      "height": 724,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:bookoficesicebev00will:bookoficesicebev00will_0035/full/pct:25.0/0/default.jpg",
+      "width": 483
+    },
+    {
+      "height": 362,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:bookoficesicebev00will:bookoficesicebev00will_0035/full/pct:12.5/0/default.jpg",
+      "width": 241
+    }
+  ],
+  "pagination": {
+    "current": 35,
+    "first": "https://www.loc.gov/resource/gdcmassbookdig.bookoficesicebev00will/?fo=json&sp=1",
+    "from": 35,
+    "last": "https://www.loc.gov/resource/gdcmassbookdig.bookoficesicebev00will/?fo=json&sp=37",
+    "next": "https://www.loc.gov/resource/gdcmassbookdig.bookoficesicebev00will/?fo=json&sp=36",
+    "of": 104,
+    "page_list": [
+      {
+        "number": 1,
+        "url": "https://www.loc.gov/resource/gdcmassbookdig.bookoficesicebev00will/?fo=json&sp=1"
+      },
+      {
+        "number": "...",
+        "url": "https://www.loc.gov/resource/gdcmassbookdig.bookoficesicebev00will/?fo=json&sp=32"
+      },
+      {
+        "number": 33,
+        "url": "https://www.loc.gov/resource/gdcmassbookdig.bookoficesicebev00will/?fo=json&sp=33"
+      },
+      {
+        "number": 34,
+        "url": "https://www.loc.gov/resource/gdcmassbookdig.bookoficesicebev00will/?fo=json&sp=34"
+      },
+      {
+        "number": 35,
+        "url": null
+      },
+      {
+        "number": 36,
+        "url": "https://www.loc.gov/resource/gdcmassbookdig.bookoficesicebev00will/?fo=json&sp=36"
+      },
+      {
+        "number": 37,
+        "url": "https://www.loc.gov/resource/gdcmassbookdig.bookoficesicebev00will/?fo=json&sp=37"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": "https://www.loc.gov/resource/gdcmassbookdig.bookoficesicebev00will/?fo=json&sp=34",
+    "results": "35 - 35",
+    "to": 35,
+    "total": 104
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2020600742",
+        "http://www.loc.gov/item/2020600742/",
+        "https://search.catalog.loc.gov/instances/1c08678e-c7bf-591b-8be3-f31d79da6999",
+        "https://hdl.loc.gov/loc.mbrsmi/ntscrm.02504470",
+        "http://www.loc.gov/resource/ntscrm.02504470/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "hathen productions",
+        "breyer ice cream company"
+      ],
+      "date": "194?",
+      "dates": [
+        "1940"
+      ],
+      "description": [
+        "Follows the production of Breyers ice cream from the farm to the home freezer. Shows the transportation of the cream to the ice cream plant and the pasteurization process. Highlights the addition or fresh fruits, roasted nuts, and other ingredients to flavor the ice cream. The packaging process is also shown, as well as the cleaning and sterilization of equipment."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-11-18T19:06:15.247Z",
+      "group": [
+        "nsr",
+        "catalog-split-07",
+        "catalog",
+        "national-screening-room",
+        "main-catalog-split-07"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2020600742/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/02504470/02504470.gif"
+      ],
+      "index": 35,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "video/mp4",
+        "image/jpeg",
+        "video/quicktime",
+        "application/x-video"
+      ],
+      "number": [
+        "2020600742",
+        "online resource",
+        "2025-06-07t10:18:54",
+        "2021-03-03t15:53:13"
+      ],
+      "online_format": [
+        "image",
+        "video"
+      ],
+      "original_format": [
+        "film, video"
+      ],
+      "partof": [
+        "national screening room",
+        "catalog"
+      ],
+      "score": 7.067239,
+      "shelf_id": "http://lccn.loc.gov/2020600742",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "food processing plants",
+        "promotional films",
+        "educational films",
+        "nonfiction films",
+        "ice cream, ices, etc"
+      ],
+      "timestamp": "2026-11-18T19:12:25.489Z",
+      "title": "The story of ice cream",
+      "type": [
+        "moving image"
+      ],
+      "url": "https://www.loc.gov/item/2020600742/"
+    }
+  ],
+  "resource": {
+    "caption": null,
+    "fulltext_derivative": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/bookoficesicebev00will/bookoficesicebev00will.text.json",
+    "fulltext_file": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/bookoficesicebev00will/bookoficesicebev00will.text.txt",
+    "iiif_manifest_url": "https://www.loc.gov/resource/gdcmassbookdig.bookoficesicebev00will/manifest.json",
+    "image": "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:bookoficesicebev00will:bookoficesicebev00will_0005/full/pct:12.5/0/default.jpg",
+    "item_display_type": null,
+    "paprika_resource_path": "/sets/gdcmassbookdig/bookoficesicebev00will",
+    "pdf": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/bookoficesicebev00will/bookoficesicebev00will.pdf",
+    "representative_index": 4,
+    "schemaVersion": "v1",
+    "segment_count": 104,
+    "url": "https://www.loc.gov/resource/gdcmassbookdig.bookoficesicebev00will/",
+    "version": 7
+  },
+  "resources": [
+    {
+      "caption": null,
+      "fulltext_derivative": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/bookoficesicebev00will/bookoficesicebev00will.text.json",
+      "fulltext_file": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/bookoficesicebev00will/bookoficesicebev00will.text.txt",
+      "iiif_manifest_url": "https://www.loc.gov/resource/gdcmassbookdig.bookoficesicebev00will/manifest.json",
+      "image": "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:bookoficesicebev00will:bookoficesicebev00will_0005/full/pct:12.5/0/default.jpg",
+      "item_display_type": null,
+      "paprika_resource_path": "/sets/gdcmassbookdig/bookoficesicebev00will",
+      "pdf": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/bookoficesicebev00will/bookoficesicebev00will.pdf",
+      "representative_index": 4,
+      "schemaVersion": "v1",
+      "segment_count": 104,
+      "url": "https://www.loc.gov/resource/gdcmassbookdig.bookoficesicebev00will/",
+      "version": 7
+    }
+  ],
+  "segment_id": "/public/gdcmassbookdig/bookoficesicebev00will/bookoficesicebev00will_0035.alto.xml",
+  "segments": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/resource/gdcmassbookdig.bookoficesicebev00will/?sp=35"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "williams, h. llewellyn"
+      ],
+      "date": "1891",
+      "dates": [
+        "1891"
+      ],
+      "description": [
+        "ICECREAMS 31 HOKEY POKEY is a simple cheap Harlequin ice cream or waterice JOSEPHINEHave your freezer ready in its packed pail and put in half vanilla icecream and half lemon icecream or waterice Mix well and freeze in union Named in honor of Empress Josephine of the French MARIELOUISEInto the freezer put one part of vanilla icecream to three parts of strawberry waterice or icecream Named in honor of the Archduchess MarieLouise the second wife of Napoleon I fLotsette FeeCream Cream I qt Sugar 3 Ib Yelks of eggs 6 White of egg hi Hazel nuts shelled 3 02 Lemon peel grated instead of a pinch of salt Blanch the nuts and pound them very fine Thin the emulsion with half a pint of the cream to make Milk of Hazelnuts With the remaining cream make the com position cook and combine the two when the latter is cooled Freeze ovary FceCream Noyaux is a liqueur or flavor made from the kernels of peaches apricots etc If not obtainable for this flavoring make by pounding up three or four ounces of blanched peach kernels with a little cream and sugar and put the paste thus made into the icecream"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2025-07-19T06:41:53.408Z",
+      "group": [
+        "paprika-iabooks",
+        "catalog-split-07",
+        "catalog",
+        "main-catalog-split-07"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/resource/gdcmassbookdig.bookoficesicebev00will/?sp=35",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:bookoficesicebev00will:bookoficesicebev00will_0035/full/pct:12.5/0/default.jpg#h=362&w=241",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:bookoficesicebev00will:bookoficesicebev00will_0035/full/pct:25.0/0/default.jpg#h=724&w=483",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:bookoficesicebev00will:bookoficesicebev00will_0035/full/pct:50.0/0/default.jpg#h=1448&w=967",
+        "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:bookoficesicebev00will:bookoficesicebev00will_0035/full/pct:100.0/0/default.jpg#h=2897&w=1935",
+        "https://tile.loc.gov/text-services/word-coordinates-service?segment=/public/gdcmassbookdig/bookoficesicebev00will/bookoficesicebev00will_0035.alto.xml&format=alto_xml"
+      ],
+      "index": 35,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "text/xml",
+        "text/plain",
+        "image/jp2",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg",
+        "image/jpeg"
+      ],
+      "number": [
+        "2022-05-19t10:19:05",
+        "ltf89003634",
+        "0000000035"
+      ],
+      "number_lccn": [
+        "ltf89003634"
+      ],
+      "number_page": [
+        "0000000035"
+      ],
+      "number_source_modified": [
+        "2022-05-19t10:19:05"
+      ],
+      "online_format": [
+        "online text",
+        "image"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "general collections",
+        "catalog",
+        "selected digitized books"
+      ],
+      "resources": [
+        {
+          "files": 1,
+          "url": "https://www.loc.gov/resource/gdcmassbookdig.bookoficesicebev00will/?sp=35"
+        }
+      ],
+      "segmentof": [
+        "http://www.loc.gov/resource/gdcmassbookdig.bookoficesicebev00will/"
+      ],
+      "shelf_id": "035",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "ice cream, ices, etc"
+      ],
+      "timestamp": "2025-07-19T08:55:38.389Z",
+      "title": "Image 35 of The book of ices, ice beverages, ice-creams and ices : full and correct instructions for making all kinds of ice-creams, water ices, iced puddings, iced kisses, frozen fruits, iced beverages, harlequins, macédoines, iced custards, soufflés, etc., etc. for home and confectioners' use ",
+      "type": [
+        "segment"
+      ],
+      "url": "https://www.loc.gov/resource/gdcmassbookdig.bookoficesicebev00will/?sp=35"
+    }
+  ],
+  "timestamp": 1796499856924,
+  "type": "zoom",
+  "viewer_pagination": {
+    "current": 35,
+    "first": "https://www.loc.gov/resource/gdcmassbookdig.bookoficesicebev00will/?fo=json&sp=1",
+    "from": 35,
+    "last": "https://www.loc.gov/resource/gdcmassbookdig.bookoficesicebev00will/?fo=json&sp=37",
+    "next": "https://www.loc.gov/resource/gdcmassbookdig.bookoficesicebev00will/?fo=json&sp=36",
+    "of": 104,
+    "page_list": [
+      {
+        "number": 1,
+        "url": "https://www.loc.gov/resource/gdcmassbookdig.bookoficesicebev00will/?fo=json&sp=1"
+      },
+      {
+        "number": "...",
+        "url": "https://www.loc.gov/resource/gdcmassbookdig.bookoficesicebev00will/?fo=json&sp=32"
+      },
+      {
+        "number": 33,
+        "url": "https://www.loc.gov/resource/gdcmassbookdig.bookoficesicebev00will/?fo=json&sp=33"
+      },
+      {
+        "number": 34,
+        "url": "https://www.loc.gov/resource/gdcmassbookdig.bookoficesicebev00will/?fo=json&sp=34"
+      },
+      {
+        "number": 35,
+        "url": null
+      },
+      {
+        "number": 36,
+        "url": "https://www.loc.gov/resource/gdcmassbookdig.bookoficesicebev00will/?fo=json&sp=36"
+      },
+      {
+        "number": 37,
+        "url": "https://www.loc.gov/resource/gdcmassbookdig.bookoficesicebev00will/?fo=json&sp=37"
+      }
+    ],
+    "perpage": 1,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": "https://www.loc.gov/resource/gdcmassbookdig.bookoficesicebev00will/?fo=json&sp=34",
+    "results": "35 - 35",
+    "to": 35,
+    "total": 104
+  },
+  "views": {
+    "brief": "https://www.loc.gov/resource/gdcmassbookdig.bookoficesicebev00will/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/gdcmassbookdig.bookoficesicebev00will/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/gdcmassbookdig.bookoficesicebev00will/?fo=json&sp=1&st=gallery",
+    "grid": "https://www.loc.gov/resource/gdcmassbookdig.bookoficesicebev00will/?fo=json&sp=1&st=grid",
+    "image": "https://www.loc.gov/resource/gdcmassbookdig.bookoficesicebev00will/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/gdcmassbookdig.bookoficesicebev00will/?fo=json&sp=2&st=list",
+    "pdf": "https://www.loc.gov/resource/gdcmassbookdig.bookoficesicebev00will/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/gdcmassbookdig.bookoficesicebev00will/?fo=json&sp=35",
+    "slideshow": "https://www.loc.gov/resource/gdcmassbookdig.bookoficesicebev00will/?fo=json&sp=1&st=slideshow",
+    "text": "https://www.loc.gov/resource/gdcmassbookdig.bookoficesicebev00will/?fo=json&sp=35&st=text"
+  }
+}

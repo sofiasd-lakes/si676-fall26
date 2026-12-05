@@ -1,0 +1,1722 @@
+{
+  "articles_and_essays": null,
+  "cite_this": {
+    "apa": "O'Halloran, T. J., photographer. (1979) <cite>Banned books including Brave New World by Aldous Huxley, Grapes of Wrath and Of Mice and Men by John Steinbeck, Slaugher House-Five by Kurt Vonnegut, Jr., To Kill a Mockingbird by Harper Lee and Laughing Boy by Oliver La Farge / TOH</cite>. United States, 1979. [May] [Photograph] Retrieved from the Library of Congress, https://www.loc.gov/item/2021637581/.",
+    "chicago": "O'Halloran, Thomas J, photographer. <cite>Banned books including Brave New World by Aldous Huxley, Grapes of Wrath and Of Mice and Men by John Steinbeck, Slaugher House-Five by Kurt Vonnegut, Jr., To Kill a Mockingbird by Harper Lee and Laughing Boy by Oliver La Farge / TOH</cite>. United States, 1979. [May] Photograph. https://www.loc.gov/item/2021637581/.",
+    "mla": "O'Halloran, Thomas J, photographer. <cite>Banned books including Brave New World by Aldous Huxley, Grapes of Wrath and Of Mice and Men by John Steinbeck, Slaugher House-Five by Kurt Vonnegut, Jr., To Kill a Mockingbird by Harper Lee and Laughing Boy by Oliver La Farge / TOH</cite>. [May] Photograph. Retrieved from the Library of Congress, &lt;www.loc.gov/item/2021637581/&gt;."
+  },
+  "item": {
+    "_version_": 1731705446858752000,
+    "access_restricted": false,
+    "aka": [
+      "https://www.loc.gov/pictures/item/2021637581/",
+      "http://www.loc.gov/item/2021637581/",
+      "http://www.loc.gov/pictures/item/2021637581/",
+      "https://www.loc.gov/pictures/collection/cph/item/2021637581/",
+      "http://www.loc.gov/pictures/collection/cph/item/2021637581/",
+      "http://www.loc.gov/resource/ppmsca.56584/",
+      "http://lccn.loc.gov/2021637581",
+      "https://hdl.loc.gov/loc.pnp/ppmsca.56584"
+    ],
+    "call_number": "LC-U9-37644-A- 22 [P&P]",
+    "campaigns": [],
+    "contributor_names": [
+      "O'Halloran, Thomas J., photographer"
+    ],
+    "contributors": [
+      {
+        "o'halloran, thomas j.": "https://www.loc.gov/search/?fa=contributor:o%27halloran,+thomas+j.&fo=json"
+      }
+    ],
+    "control_number": "",
+    "created": "2021-08-05T17:38:36Z",
+    "created_published": [
+      "[May 1979]"
+    ],
+    "created_published_date": "[May 1979]",
+    "date": "1979-05-01",
+    "dates": [
+      {
+        "1979": "https://www.loc.gov/search/?dates=1979/1979&fo=json"
+      },
+      {
+        "1979": "https://www.loc.gov/search/?dates=1979/1979&fo=json"
+      }
+    ],
+    "description": [
+      "1 photograph : safety negative ; film width 35mm (roll format)"
+    ],
+    "digital_id": [
+      "ppmsca 56584 //hdl.loc.gov/loc.pnp/ppmsca.56584"
+    ],
+    "digitized": true,
+    "display_offsite": true,
+    "extract_timestamp": "2021-08-25T14:13:26.404Z",
+    "extract_urls": [
+      "http://www.loc.gov/pictures/collection/cph/item/2021637581/#cph",
+      "http://lccn.loc.gov/2021637581#catalog-split-03"
+    ],
+    "format": [
+      {
+        "photo, print, drawing": "https://www.loc.gov/search/?fa=original_format:photo,+print,+drawing&fo=json"
+      }
+    ],
+    "format_headings": [
+      "Film negatives--1970-1980."
+    ],
+    "genre": [
+      "Film negatives--1970-1980"
+    ],
+    "group": [
+      "cph",
+      "catalog-split-03",
+      "catalog",
+      "miscellaneous-items-high-demand",
+      "main-catalog-split-03",
+      "main-catalog"
+    ],
+    "hassegments": false,
+    "id": "http://www.loc.gov/item/2021637581/",
+    "image_url": [
+      "https://tile.loc.gov/storage-services/service/pnp/ppmsca/56500/56584_150px.jpg#h=150&w=101",
+      "https://tile.loc.gov/storage-services/service/pnp/ppmsca/56500/56584r.jpg#h=640&w=430",
+      "https://tile.loc.gov/storage-services/service/pnp/ppmsca/56500/56584v.jpg#h=1024&w=688"
+    ],
+    "index": 1,
+    "item": {
+      "call_number": "LC-U9-37644-A- 22 [P&P]",
+      "contributors": [
+        "O'Halloran, Thomas J., photographer."
+      ],
+      "control_number": "2021637581",
+      "created": "2021-08-05T17:38:36Z",
+      "created_published": "[May 1979]",
+      "created_published_date": "[May 1979]",
+      "creators": [
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=name&q=O%27Halloran%2C%20Thomas%20J.&co=cph",
+          "role": "photographer",
+          "title": "O'Halloran, Thomas J."
+        }
+      ],
+      "date": "[May 1979]",
+      "digital_id": [
+        "ppmsca 56584 //hdl.loc.gov/loc.pnp/ppmsca.56584"
+      ],
+      "display_offsite": true,
+      "format": [
+        "still image"
+      ],
+      "formats": [
+        {
+          "link": "https://www.loc.gov/pictures/related/?fi=format&q=Film%20negatives--1970-1980.&co=cph",
+          "title": "Film negatives--1970-1980."
+        }
+      ],
+      "genre": [
+        "Film negatives--1970-1980"
+      ],
+      "id": "2021637581",
+      "language": [
+        "eng"
+      ],
+      "link": "https://www.loc.gov/pictures/item/2021637581/",
+      "location": [
+        "United States"
+      ],
+      "marc": "https://www.loc.gov/pictures/item/2021637581/marc/",
+      "medium": [
+        "1 photograph : safety negative ; film width 35mm (roll format)"
+      ],
+      "medium_brief": "1 photograph :",
+      "mediums": [
+        "1 photograph : safety negative ; film width 35mm (roll format)"
+      ],
+      "modified": "2021-08-05T17:38:37Z",
+      "notes": [
+        "Title devised by Library staff.",
+        "Contact sheet available for reference purposes: USN&WR COLL - Job no. 37644-A, frame 22.",
+        "Related contact sheet folder caption from USN&WR COLL - Job no. 37644-A: \"Banned books   blank   TOH.\"",
+        "Forms part of: U.S. News & World Report Magazine Photograph Collection (Library of Congress)."
+      ],
+      "other_control_numbers": [
+        "21953739"
+      ],
+      "part_of": "U.S. News & World Report Magazine Photograph Collection (Library of Congress)",
+      "place": [
+        {
+          "latitude": "",
+          "link": "https://www.loc.gov/pictures/related/?fi=place&q=United%20States&co=cph",
+          "longitude": "",
+          "title": "United States"
+        }
+      ],
+      "repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print",
+      "reproduction_number": "LC-DIG-ppmsca-56584 (digital file from original)",
+      "resource_links": [
+        "//hdl.loc.gov/loc.pnp/ppmsca.56584"
+      ],
+      "rights_advisory": "No known restrictions on publication. For information see \"U.S. News & World Report Magazine Collection,\" https://www.loc.gov/rr/print/res/078_usnw.html",
+      "rights_information": "No known restrictions on publication. For information see \"U.S. News & World Report Magazine Collection,\" https://www.loc.gov/rr/print/res/078_usnw.html",
+      "service_low": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/56500/56584_150px.jpg",
+      "service_medium": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/56500/56584r.jpg",
+      "sort_date": "19790500",
+      "source_collection": [
+        "U.S. News & World Report Magazine Photograph Collection (Library of Congress)"
+      ],
+      "source_created": "2021-03-22T00:00:00Z",
+      "source_modified": "2021-04-02T12:12:18Z",
+      "stmt_of_responsibility": "TOH.",
+      "subject_headings": [
+        "Censored works--United States--1970-1980.",
+        "Books--United States--1970-1980.",
+        "United States"
+      ],
+      "subjects": [
+        "Censored works--United States--1970-1980",
+        "Books--United States--1970-1980"
+      ],
+      "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/56500/56584_150px.jpg",
+      "title": "[Banned books including Brave New World by Aldous Huxley, Grapes of Wrath and Of Mice and Men by John Steinbeck, Slaugher House-Five by Kurt Vonnegut, Jr., To Kill a Mockingbird by Harper Lee and Laughing Boy by Oliver La Farge]"
+    },
+    "language": [
+      "english"
+    ],
+    "languages": [
+      {
+        "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+      }
+    ],
+    "library_of_congress_control_number": "2021637581",
+    "link": "https://www.loc.gov/pictures/item/2021637581/",
+    "location": [
+      "united states"
+    ],
+    "locations": [
+      {
+        "united states": "https://www.loc.gov/search/?fa=location:united+states&fo=json"
+      }
+    ],
+    "marc": "https://www.loc.gov/pictures/item/2021637581/marc/",
+    "medium": [
+      "1 photograph : safety negative ; film width 35mm (roll format)"
+    ],
+    "medium_brief": "1 photograph :",
+    "mime_type": [
+      "image/gif",
+      "image/jpg",
+      "image/tif"
+    ],
+    "modified": "2021-08-05T17:38:37Z",
+    "notes": [
+      "Title devised by Library staff.",
+      "Contact sheet available for reference purposes: USN&WR COLL - Job no. 37644-A, frame 22.",
+      "Related contact sheet folder caption from USN&WR COLL - Job no. 37644-A: \"Banned books   blank   TOH.\"",
+      "Forms part of: U.S. News & World Report Magazine Photograph Collection (Library of Congress)."
+    ],
+    "number": [
+      "http://www.loc.gov/item/21953739",
+      "sheet",
+      "2021637581",
+      "2021-04-02t12:12:18"
+    ],
+    "number_carrier_type": [
+      "sheet"
+    ],
+    "number_former_id": [
+      "http://www.loc.gov/item/21953739"
+    ],
+    "number_lccn": [
+      "2021637581"
+    ],
+    "number_source_modified": [
+      "2021-04-02t12:12:18"
+    ],
+    "online_format": [
+      "image"
+    ],
+    "original_format": [
+      "photo, print, drawing"
+    ],
+    "other_control_numbers": [
+      "21953739"
+    ],
+    "other_formats": [
+      {
+        "label": "MARCXML Record",
+        "link": "https://lccn.loc.gov/2021637581/marcxml"
+      },
+      {
+        "label": "MODS Record",
+        "link": "https://lccn.loc.gov/2021637581/mods"
+      },
+      {
+        "label": "Dublin Core Record",
+        "link": "https://lccn.loc.gov/2021637581/dc"
+      }
+    ],
+    "partof": [
+      {
+        "count": 109638,
+        "title": "miscellaneous items in high demand",
+        "url": "https://www.loc.gov/search/?fa=partof:miscellaneous+items+in+high+demand&fo=json"
+      },
+      {
+        "count": 908303,
+        "title": "prints & photographs online catalog (library of congress)",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+%26+photographs+online+catalog+%28library+of+congress%29&fo=json"
+      },
+      {
+        "count": 1163601,
+        "title": "prints and photographs division",
+        "url": "https://www.loc.gov/search/?fa=partof:prints+and+photographs+division&fo=json"
+      },
+      {
+        "count": 1902686,
+        "title": "catalog",
+        "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+      }
+    ],
+    "place": [
+      {
+        "latitude": "",
+        "link": "https://www.loc.gov/pictures/related/?fi=place&q=United%20States&co=cph",
+        "longitude": "",
+        "title": "United States"
+      }
+    ],
+    "related": {
+      "neighbors": "https://www.loc.gov/pictures/related/?&co=cph&pk=2021637581&st=gallery&sb=call_number#focus"
+    },
+    "repository": [
+      "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print"
+    ],
+    "reproduction_number": "LC-DIG-ppmsca-56584 (digital file from original)",
+    "reproductions": [],
+    "resource_links": [
+      "//hdl.loc.gov/loc.pnp/ppmsca.56584"
+    ],
+    "resources": [
+      {
+        "caption": "digital file from original",
+        "files": 1,
+        "image": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/56500/56584_150px.jpg",
+        "url": "https://www.loc.gov/resource/ppmsca.56584/"
+      }
+    ],
+    "rights": [],
+    "rights_advisory": "No known restrictions on publication. For information see \"U.S. News & World Report Magazine Collection,\" https://www.loc.gov/rr/print/res/078_usnw.html",
+    "rights_information": "No known restrictions on publication. For information see \"U.S. News & World Report Magazine Collection,\" https://www.loc.gov/rr/print/res/078_usnw.html",
+    "score": 19.47925,
+    "shard": "00",
+    "shelf_id": "LC-U9-37644-A- 22 [P&P]",
+    "site": [
+      "pictures",
+      "catalog"
+    ],
+    "sort_date": "19790500",
+    "source_collection": "U.S. News & World Report Magazine Photograph Collection (Library of Congress)",
+    "source_created": "2021-03-22T00:00:00Z",
+    "source_modified": "2021-04-02T12:12:18Z",
+    "stmt_of_responsibility": "TOH.",
+    "subject": [
+      "film negatives",
+      "books",
+      "united states",
+      "censored works"
+    ],
+    "subject_headings": [
+      "Censored works--United States--1970-1980",
+      "Books--United States--1970-1980"
+    ],
+    "subjects": [
+      {
+        "books": "https://www.loc.gov/search/?fa=subject:books&fo=json"
+      },
+      {
+        "censored works": "https://www.loc.gov/search/?fa=subject:censored+works&fo=json"
+      },
+      {
+        "film negatives": "https://www.loc.gov/search/?fa=subject:film+negatives&fo=json"
+      },
+      {
+        "united states": "https://www.loc.gov/search/?fa=subject:united+states&fo=json"
+      }
+    ],
+    "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/56500/56584_150px.jpg",
+    "timestamp": "2022-05-02T09:16:47.963Z",
+    "title": "[Banned books including Brave New World by Aldous Huxley, Grapes of Wrath and Of Mice and Men by John Steinbeck, Slaugher House-Five by Kurt Vonnegut, Jr., To Kill a Mockingbird by Harper Lee and Laughing Boy by Oliver La Farge] / TOH.",
+    "unrestricted": true,
+    "url": "https://www.loc.gov/item/2021637581/"
+  },
+  "more_like_this": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2002712180",
+        "http://www.loc.gov/resource/cph.3a10607/",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.02948",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.02949",
+        "http://www.loc.gov/resource/ppmsca.02949/",
+        "http://www.loc.gov/resource/ppmsca.02948/",
+        "http://www.loc.gov/item/2002712180/",
+        "https://hdl.loc.gov/loc.pnp/cph.3a10607",
+        "https://www.loc.gov/pictures/item/2002712180/",
+        "http://www.loc.gov/pictures/item/2002712180/",
+        "https://www.loc.gov/pictures/collection/cph/item/2002712180/",
+        "http://www.loc.gov/pictures/collection/cph/item/2002712180/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "revere, paul"
+      ],
+      "date": "1774-01-01",
+      "dates": [
+        "1774"
+      ],
+      "description": [
+        "Illus in: The Massachusetts spy, or, Thomas's Boston journal. Boston [Mass.] : Isaiah Thomas, 1774 July 7, masthead. Reference copy in Prints and Photographs Division, LOT 4412B. Published in: The American Revolution in drawings and prints; a checklist of 1765-1790 graphics in the Library of Congress / Compiled by Donald H. Cresswell, with a foreword by Sinclair H. Hitchings. Washington : [For sale by the Supt. of Docs., U.S. Govt. Print. Off.], 1975, no. 657. Published in: American women : a Library of Congress guide for the study of women's history and culture in the United States / edited by Sheridan Harvey ... [et al.]. Washington : Library of Congress, 2001, p. 180 (detail)."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2020-09-19T11:18:37.162Z",
+      "group": [
+        "awhbib",
+        "cph",
+        "catalog-split-07",
+        "catalog",
+        "american-womens-history",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-07",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2002712180/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3a10000/3a10000/3a10600/3a10607_150px.jpg#h=109&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3a10000/3a10000/3a10600/3a10607t.gif#h=109&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3a10000/3a10000/3a10600/3a10607r.jpg#h=467&w=640"
+      ],
+      "index": 1,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2002712180",
+        "http://www.loc.gov/item/2002712180",
+        "http://www.loc.gov/item/12864836",
+        "2014-06-16t09:54:25"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "american women: a gateway to library of congress resources for the study of women's history and culture in the united states",
+        "newspaper and periodicals reading room",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "prints and photographs division",
+        "miscellaneous items in high demand"
+      ],
+      "score": 19.296242,
+      "shelf_id": "Illus. in Newspaper Microfilm 2893",
+      "site": [
+        "catalog",
+        "pictures"
+      ],
+      "subject": [
+        "women",
+        "united states",
+        "revolution",
+        "history",
+        "snakes",
+        "newspapers",
+        "engravings",
+        "newspaper headlines"
+      ],
+      "timestamp": "2022-12-10T04:46:15.761Z",
+      "title": "[Masthead and part of front page of The Massachusetts spy, or, Thomas's Boston journal showing a female figure of Liberty in upper left and rattlesnake labeled \"Join or Die\" symbolizing the 13 colonies, challenging a griffin, across the top]",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2002712180/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/98502873",
+        "http://www.loc.gov/resource/cph.3b03863/",
+        "http://www.loc.gov/item/98502873/",
+        "https://hdl.loc.gov/loc.pnp/cph.3b03863",
+        "https://www.loc.gov/pictures/item/98502873/",
+        "http://www.loc.gov/pictures/item/98502873/",
+        "https://www.loc.gov/pictures/collection/cph/item/98502873/",
+        "http://www.loc.gov/pictures/collection/cph/item/98502873/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "berryman, clifford kennedy",
+        "donahey, j. h. (james harrison)",
+        "satterfield, robert w."
+      ],
+      "date": "1913-01-01",
+      "dates": [
+        "1913"
+      ],
+      "description": [
+        "Three cartoons depicting the National American Women's Suffrage Association march to Washington in March 1913 by women suffragists. Includes: \"Spirit of 1913\" by Berryman showing three women marching in snow and carrying a flag \"Votes for Women\" after Willard's \"Spirit of '76\" ; \"Spirit of 1913\" by Satterfield showing three women marching in snow while dreaming of voting for the first time ; and \"Gen. Jones crossing the Delaware\" by James Donahey after Leutze, showing General Rosalie Jones, leader of the New York State participants, standing up in boat."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2020-09-22T18:59:22.117Z",
+      "group": [
+        "awhbib",
+        "cph",
+        "catalog-split-10",
+        "catalog",
+        "american-womens-history",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-10",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/98502873/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b00000/3b03000/3b03800/3b03863_150px.jpg#h=150&w=113",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b00000/3b03000/3b03800/3b03863t.gif#h=150&w=113",
+        "https://tile.loc.gov/storage-services/service/pnp/cph/3b00000/3b03000/3b03800/3b03863r.jpg#h=640&w=481"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/98502873",
+        "http://www.loc.gov/item/11710571",
+        "98502873",
+        "2013-05-23t12:11:22"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "american women: a gateway to library of congress resources for the study of women's history and culture in the united states",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "prints and photographs division",
+        "miscellaneous items in high demand"
+      ],
+      "score": 19.296242,
+      "shelf_id": "Illus. in NC1300.C4",
+      "site": [
+        "catalog",
+        "pictures"
+      ],
+      "subject": [
+        "united states",
+        "women's suffrage",
+        "halftone photomechanical prints",
+        "book illustrations",
+        "drawings",
+        "cartoons (commentary)",
+        "jones, rosalie",
+        "reproductions"
+      ],
+      "timestamp": "2022-12-10T04:46:40.769Z",
+      "title": "The march to Washington",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/98502873/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/95504675",
+        "http://www.loc.gov/item/95504675/",
+        "https://hdl.loc.gov/loc.pnp/cph.3g05600",
+        "http://www.loc.gov/resource/ppmsca.12895/",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.12895",
+        "http://www.loc.gov/resource/cph.3c12283/",
+        "http://www.loc.gov/resource/cph.3g05600/",
+        "https://hdl.loc.gov/loc.pnp/cph.3c12283",
+        "https://www.loc.gov/pictures/item/95504675/",
+        "http://www.loc.gov/pictures/item/95504675/",
+        "https://www.loc.gov/pictures/collection/cph/item/95504675/",
+        "http://www.loc.gov/pictures/collection/cph/item/95504675/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "united states. office of war information. bureau of public inquiries",
+        "palmer, alfred t."
+      ],
+      "date": "1943-01-01",
+      "dates": [
+        "1943"
+      ],
+      "description": [
+        "Woman working in an airplane factory."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2020-09-22T14:28:55.955Z",
+      "group": [
+        "awhbib",
+        "cph",
+        "catalog-split-09",
+        "catalog",
+        "american-womens-history",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-09",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/95504675/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/12800/12895_150px.jpg#h=150&w=96",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/12800/12895t.gif#h=150&w=96",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/12800/12895r.jpg#h=640&w=409",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/12800/12895v.jpg#h=1024&w=655"
+      ],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "http://www.loc.gov/item/95504675",
+        "95504675",
+        "2006-10-02t12:15:32",
+        "http://www.loc.gov/item/11647060"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "american women: a gateway to library of congress resources for the study of women's history and culture in the united states",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "prints and photographs division",
+        "miscellaneous items in high demand"
+      ],
+      "score": 19.296242,
+      "shelf_id": "POS - WWII - US .F34.J71 1943",
+      "site": [
+        "catalog",
+        "pictures"
+      ],
+      "subject": [
+        "women",
+        "war posters",
+        "united states",
+        "halftone photomechanical prints",
+        "world war",
+        "color",
+        "employment",
+        "economic & industrial aspects",
+        "war work"
+      ],
+      "timestamp": "2022-12-10T04:46:40.769Z",
+      "title": "The more women at work the sooner we win! Women are needed also as [...] See your local U.S. Employment Service.",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/95504675/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/resource/ppmsca.02887/",
+        "http://www.loc.gov/item/2002716775/",
+        "http://lccn.loc.gov/2002716775",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.02887",
+        "https://www.loc.gov/pictures/item/2002716775/",
+        "http://www.loc.gov/pictures/item/2002716775/",
+        "https://www.loc.gov/pictures/collection/cph/item/2002716775/",
+        "http://www.loc.gov/pictures/collection/cph/item/2002716775/"
+      ],
+      "campaigns": [],
+      "date": "1850-01-01",
+      "dates": [
+        "1850"
+      ],
+      "description": [
+        "Wagon train of women, men, and children, moving through the mountains."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2020-09-19T11:19:55.674Z",
+      "group": [
+        "awhbib",
+        "cph",
+        "catalog-split-05",
+        "catalog",
+        "american-womens-history",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-05",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2002716775/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/02800/02887_150px.jpg#h=90&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/02800/02887t.gif#h=90&w=150",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/02800/02887r.jpg#h=385&w=640",
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/02800/02887v.jpg#h=616&w=1024"
+      ],
+      "index": 4,
+      "language": [
+        "english",
+        "german"
+      ],
+      "location": [
+        "united states"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2003-12-15t16:20:33",
+        "2002716775",
+        "http://www.loc.gov/item/12891134"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "american women: a gateway to library of congress resources for the study of women's history and culture in the united states",
+        "rare book and special collections division",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "prints and photographs division",
+        "miscellaneous items in high demand"
+      ],
+      "score": 18.841976,
+      "shelf_id": "Illus. in F865 .C14",
+      "site": [
+        "catalog",
+        "pictures"
+      ],
+      "subject": [
+        "women",
+        "hand-colored",
+        "wagon trains",
+        "westward movement",
+        "book illustrations",
+        "internal migration",
+        "frontispieces",
+        "engravings",
+        "west (u.s.)"
+      ],
+      "timestamp": "2022-12-10T04:46:15.761Z",
+      "title": "Emigrant party on the road to California",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2002716775/"
+    },
+    {
+      "access_restricted": true,
+      "aka": [
+        "http://www.loc.gov/item/2002716751/",
+        "http://lccn.loc.gov/2002716751",
+        "http://www.loc.gov/resource/ppmsca.02885/",
+        "https://hdl.loc.gov/loc.pnp/ppmsca.02885",
+        "https://www.loc.gov/pictures/item/2002716751/",
+        "http://www.loc.gov/pictures/item/2002716751/",
+        "https://www.loc.gov/pictures/collection/cph/item/2002716751/",
+        "http://www.loc.gov/pictures/collection/cph/item/2002716751/"
+      ],
+      "campaigns": [],
+      "date": "1943-01-01",
+      "dates": [
+        "1943"
+      ],
+      "description": [
+        "Advertisement for Camel cigarettes showing a Navy officer and a woman with cigarettes, and two scenes of a sailor and his girlfriend and one of the girlfriend gossiping with friends. Includes text that gives advice on what a girlfriend of a sailor should or should not say."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2020-09-19T11:19:55.674Z",
+      "group": [
+        "awhbib",
+        "cph",
+        "catalog-split-15",
+        "catalog",
+        "american-womens-history",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-15",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2002716751/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/02800/02885_150px.jpg#h=150&w=117"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2002716751",
+        "2011-03-16t18:53:21",
+        "http://www.loc.gov/item/12874351"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "american women: a gateway to library of congress resources for the study of women's history and culture in the united states",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "prints and photographs division",
+        "miscellaneous items in high demand"
+      ],
+      "score": 18.688194,
+      "shelf_id": "Illus. in AP2 .S2",
+      "site": [
+        "catalog",
+        "pictures"
+      ],
+      "subject": [
+        "cigarettes",
+        "women",
+        "united states",
+        "halftone photomechanical prints",
+        "people",
+        "navy",
+        "color",
+        "advertisements",
+        "smoking",
+        "periodical illustrations"
+      ],
+      "timestamp": "2022-12-10T04:46:15.761Z",
+      "title": "[Do remember Camels are first in the service]",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2002716751/"
+    },
+    {
+      "access_restricted": true,
+      "aka": [
+        "https://hdl.loc.gov/loc.pnp/ppmsca.02928",
+        "http://www.loc.gov/resource/ppmsca.02928/",
+        "http://lccn.loc.gov/2002719334",
+        "http://www.loc.gov/item/2002719334/",
+        "https://www.loc.gov/pictures/item/2002719334/",
+        "http://www.loc.gov/pictures/item/2002719334/",
+        "https://www.loc.gov/pictures/collection/cph/item/2002719334/",
+        "http://www.loc.gov/pictures/collection/cph/item/2002719334/"
+      ],
+      "campaigns": [],
+      "date": "1942-01-01",
+      "dates": [
+        "1942"
+      ],
+      "description": [
+        "Members of the Women's Army Auxiliary Corps standing in front of their commander, Captain Frank Stillman."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2020-09-19T11:20:40.810Z",
+      "group": [
+        "awhbib",
+        "cph",
+        "catalog-split-15",
+        "catalog",
+        "american-womens-history",
+        "miscellaneous-items-high-demand",
+        "main-catalog-split-15",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2002719334/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/pnp/ppmsca/02900/02928_150px.jpg#h=85&w=150"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "iowa",
+        "des moines"
+      ],
+      "mime_type": [
+        "image/gif",
+        "image/jpg",
+        "image/tif"
+      ],
+      "number": [
+        "2002719334",
+        "http://www.loc.gov/item/12928579",
+        "2009-09-04t13:39:33"
+      ],
+      "online_format": [
+        "image"
+      ],
+      "original_format": [
+        "photo, print, drawing"
+      ],
+      "partof": [
+        "american women: a gateway to library of congress resources for the study of women's history and culture in the united states",
+        "prints & photographs online catalog (library of congress)",
+        "catalog",
+        "prints and photographs division",
+        "miscellaneous items in high demand"
+      ],
+      "score": 18.688194,
+      "shelf_id": "Item in MSS Coll.",
+      "site": [
+        "catalog",
+        "pictures"
+      ],
+      "subject": [
+        "women",
+        "army",
+        "iowa",
+        "american",
+        "united states",
+        "des moines",
+        "photographic prints",
+        "people",
+        "world war",
+        "military service",
+        "military personnel",
+        "african americans",
+        "women's army auxiliary corps"
+      ],
+      "timestamp": "2022-12-10T04:46:15.761Z",
+      "title": "[Women's Army Auxiliary Corps, Third Platoon, Company 1, Fort Des Moines, Iowa]",
+      "type": [
+        "still image"
+      ],
+      "url": "https://www.loc.gov/item/2002719334/"
+    }
+  ],
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_shim": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [
+      "cph",
+      "catalog-split-03",
+      "catalog",
+      "miscellaneous-items-high-demand",
+      "main-catalog-split-03",
+      "main-catalog",
+      "awhbib",
+      "catalog-split-07",
+      "american-womens-history",
+      "main-catalog-split-07",
+      "catalog-split-10",
+      "main-catalog-split-10",
+      "catalog-split-09",
+      "main-catalog-split-09",
+      "catalog-split-05",
+      "main-catalog-split-05",
+      "catalog-split-15",
+      "main-catalog-split-15",
+      "collections-portal",
+      "rbpebib.mar",
+      "catalog-split-04",
+      "broadsides-and-printed-ephemera",
+      "main-catalog-split-04",
+      "catalog-split-08",
+      "main-catalog-split-08",
+      "paprika-rbc",
+      "paprika-gdc",
+      "gdc/scd",
+      "general-collections-scan-on-demand-new"
+    ],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": null,
+    "dates": null,
+    "default_count": 1,
+    "delimiter": null,
+    "digital_id": "ppmsca.56584",
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 1.60744047164917,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/resource/ppmsca.56584/",
+    "port": "443",
+    "proxypath": null,
+    "query_string": "fo=json",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "fo": [
+        "json"
+      ]
+    },
+    "request_url": "https://www.loc.gov/resource/ppmsca.56584/?fo=json",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": null,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "resource/base",
+    "timestamp": 1796499885.7224514,
+    "tz_aware": null,
+    "unionFacets": "",
+    "webcast_permalink": null
+  },
+  "page": [
+    {
+      "height": 0,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 13952667,
+      "url": "https://tile.loc.gov/storage-services/master/pnp/ppmsca/56500/56584u.tif",
+      "width": 0
+    },
+    {
+      "height": 0,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 27999185,
+      "url": "https://tile.loc.gov/storage-services/master/pnp/ppmsca/56500/56584a.tif",
+      "width": 0
+    },
+    {
+      "height": 150,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 25913,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/56500/56584_150px.jpg",
+      "width": 101
+    },
+    {
+      "height": 640,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 136378,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/56500/56584r.jpg",
+      "width": 430
+    },
+    {
+      "height": 1024,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "size": 304175,
+      "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/56500/56584v.jpg",
+      "width": 688
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": null,
+    "previous": null,
+    "total": 1
+  },
+  "related": {
+    "group_record": null,
+    "lot_link": null,
+    "neighbors": "https://www.loc.gov/pictures/related/?&co=cph&pk=2021637581&st=gallery&sb=call_number#focus",
+    "survey_link": null
+  },
+  "related_items": [
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/collections/federal-theatre-project-1935-to-1939/about-this-collection/",
+        "http://www.loc.gov/collections/ftp/",
+        "https://lccn.loc.gov/99401005",
+        "https://www.loc.gov/item/99401005",
+        "http://lccn.loc.gov/99401005",
+        "http://www.loc.gov/item/99401005/",
+        "https://search.catalog.loc.gov/instances/db5ad2a6-8b6a-56eb-b6d8-582880baf661",
+        "https://hdl.loc.gov/loc.music/collmus.mu000005"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "gottlieb, william p."
+      ],
+      "count": 9289,
+      "date": "1938",
+      "dates": [
+        "1938"
+      ],
+      "description": [
+        "This online presentation includes items selected from the Federal Theatre Project Collection at the Library of Congress. Featured here are stage and costume designs, photographs, posters, playbills, programs, and playscripts, including productions of Macbeth and The Tragical History of Dr. Faustus as staged by Orson Welles, and Power, a topical drama of the period. Selected administrative documents from the project are also available."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-12-05T06:18:21.798Z",
+      "group": [
+        "collections-portal"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/collections/federal-theatre-project-1935-to-1939/about-this-collection/",
+      "image_url": [
+        "https://www.loc.gov/static/collections/federal-theatre-project-1935-to-1939/500_500.jpg"
+      ],
+      "index": 1,
+      "items": "https://www.loc.gov/collections/federal-theatre-project-1935-to-1939/",
+      "language": [
+        "english"
+      ],
+      "number": [
+        "http://www.loc.gov/item/11727143",
+        "http://www.loc.gov/item/99401005",
+        "99401005",
+        "sheet",
+        "2026-07-15t19:03:08.800000"
+      ],
+      "original_format": [
+        "collection",
+        "manuscript/mixed material"
+      ],
+      "other_title": [
+        "Gottlieb photograph collection",
+        "William P. Gottlieb / Ira and Leonore S. Gershwin Fund Collection"
+      ],
+      "partof": [
+        "digital collections",
+        "music division",
+        "federal theatre project, 1935 to 1939"
+      ],
+      "score": 8.712016,
+      "shelf_id": "~/collections/federal-theatre-project-1935-to-1939/about-this-collection/",
+      "subject": [
+        "contact prints",
+        "photographic prints",
+        "portrait photographs",
+        "cityscape photographs",
+        "performing arts",
+        "art & architecture",
+        "film negatives",
+        "acetate negatives",
+        "film transparencies",
+        "color",
+        "photojournalism",
+        "gelatin silver prints",
+        "nitrate negatives",
+        "group portraits"
+      ],
+      "timestamp": "2026-12-05T08:57:29.557Z",
+      "title": "Federal Theatre Project, 1935 to 1939",
+      "type": [
+        "collection"
+      ],
+      "url": "https://www.loc.gov/collections/federal-theatre-project-1935-to-1939/about-this-collection/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://www.loc.gov/item/rbpe.13300200/",
+        "http://memory.loc.gov/cgi-bin/query/r?ammem/AMALL:@field(NUMBER+@band(rbpe+13300200))",
+        "http://www.loc.gov/resource/rbpe.13300200/",
+        "https://hdl.loc.gov/loc.rbc/rbpe.13300200",
+        "https://hdl.loc.gov/loc.rbc/rbpe.13300200",
+        "http://lccn.loc.gov/2020782708",
+        "http://www.loc.gov/item/2020782708/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "koch, theodore wesley",
+        "printed ephemera collection (library of congress)"
+      ],
+      "date": "1920",
+      "dates": [
+        "1920"
+      ],
+      "description": [
+        "Available also through the Library of Congress web site in two forms: as facsimile page images and as full text in SGML. Printed Ephemera Collection; Portfolio 133, Folder 2."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2020-09-17T08:42:52.094Z",
+      "group": [
+        "rbpebib.mar",
+        "catalog-split-04",
+        "catalog",
+        "broadsides-and-printed-ephemera",
+        "main-catalog-split-04",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2020782708/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe13/rbpe133/13300200/001dq.gif",
+        "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe13/rbpe133/13300200/001dt.gif#h=123&w=100",
+        "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe13/rbpe133/13300200/001dq.gif#h=739&w=600",
+        "https://tile.loc.gov/storage-services/service/rbc/rbpe/rbpe13/rbpe133/13300200/001dr.jpg#h=3905&w=3171"
+      ],
+      "index": 2,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "new york",
+        "united states"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/gif",
+        "application/xml",
+        "image/tiff",
+        "application/pdf"
+      ],
+      "number": [
+        "rbpe13300200",
+        "2020782708",
+        "2021-09-01t17:30:31"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "printed ephemera: three centuries of broadsides and other printed ephemera",
+        "american memory",
+        "rare book and special collections division",
+        "catalog"
+      ],
+      "score": 6.603872,
+      "shelf_id": "Portfolio 133, Folder 2",
+      "site": [
+        "ammem",
+        "catalog"
+      ],
+      "subject": [
+        "new york",
+        "broadsides",
+        "books",
+        "united states"
+      ],
+      "timestamp": "2023-06-08T14:26:55.941Z",
+      "title": "Books in the war by Theodore Wesley Koch. The romance of seven million books that went to war. What the reviewers say ... New York. March, 1920.",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2020782708/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://purl.access.gpo.gov/GPO/LPS119119",
+        "http://www.loc.gov/item/2009526574/",
+        "http://lccn.loc.gov/2009526574"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "united states. congress. house. committee on the judiciary"
+      ],
+      "date": "2009",
+      "dates": [
+        "2009"
+      ],
+      "description": [
+        "Shipping list no.: 2010-0093-P. Includes bibliographical references. \"Serial no. 111-31.\" Also available via the internet at the GPO Access website."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-06-02T20:41:14.337Z",
+      "group": [
+        "catalog-split-08",
+        "catalog",
+        "main-catalog-split-08",
+        "main-catalog"
+      ],
+      "hassegments": false,
+      "id": "http://lccn.loc.gov/2009526574",
+      "image_url": [],
+      "index": 3,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "number": [
+        "2009526574",
+        "2010-07-15t12:47:33",
+        "n503002807"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "catalog"
+      ],
+      "score": 6.603872,
+      "shelf_id": "KF27 .J8 2009d",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "fair use (copyright)",
+        "google (firm)",
+        "books",
+        "competition",
+        "united states",
+        "publishing",
+        "library materials",
+        "copyright infringement",
+        "digitization"
+      ],
+      "timestamp": "2023-07-13T23:50:54.129Z",
+      "title": "Competition and commerce in digital books : hearing before the Committee on the Judiciary, House of Representatives, One Hundred Eleventh Congress, first session, September 10, 2009.",
+      "type": [
+        "text"
+      ],
+      "url": "//lccn.loc.gov/2009526574"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2020655249",
+        "http://www.loc.gov/item/2020655249/",
+        "https://search.catalog.loc.gov/instances/50a9d2fb-2ab7-596f-90ea-d80544e74005",
+        "https://hdl.loc.gov/loc.afc/collafc.afc2017021"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "cline, charles",
+        "american folklife center",
+        "cameron, laura",
+        "ferrando, roberto",
+        "occupational folklife project",
+        "bendror, shmuel",
+        "glick, jeremy",
+        "flesher, jerome",
+        "osborne, connie",
+        "strauss, robert j.",
+        "parisi, maggie",
+        "heckman, jim",
+        "james, fritz",
+        "rebsamen, werner",
+        "pape, whitney",
+        "ocker, ralph",
+        "jacobsen, bruce",
+        "ogden, barclay w.",
+        "osborne, don",
+        "wiersma, suzanne",
+        "larsen, james",
+        "hancock, mark",
+        "sibert, robert l.",
+        "fairfield, jack",
+        "wightman, lang",
+        "foley, michael",
+        "ocker, john",
+        "tolbert, jack",
+        "drewes, jeanne m.",
+        "wingo, walter h.",
+        "flesher, ian",
+        "ogden, lee",
+        "mauritz, robert j.",
+        "comer, janice",
+        "parisi, paul a.",
+        "dykhouse, gerrit",
+        "roberts, stephen",
+        "salistean, john",
+        "bendror, jack",
+        "mckenna, tim",
+        "fairfield, jay"
+      ],
+      "date": "2017",
+      "dates": [
+        "2017"
+      ],
+      "description": [
+        "In 2017, Jeanne Drewes, Chief of the Library of Congress's Binding & Collections Care Division, undertook an independent oral history project as part of the Occupational Folklife Project to document the occupational trade and work-related experiences of professional book binders. In all, she interviewed 24 book binders throughout the United States and explored how the binders and book preservation professionals were trained, documented the histories of individual binderies, traced intertwined firm histories, and encouraged interviewees to discuss how the binders' occupation and the preservation of books have changed over the years. Many of the interviews were conducted at professional library meetings and conferences."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-06-16T06:38:14.200Z",
+      "group": [
+        "catalog-split-03",
+        "catalog",
+        "main-catalog-split-03"
+      ],
+      "hassegments": false,
+      "id": "http://lccn.loc.gov/2020655249",
+      "image_url": [],
+      "index": 4,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "number": [
+        "2020655249",
+        "2026-06-15t15:03:45.300000"
+      ],
+      "original_format": [
+        "manuscript/mixed material",
+        "collection"
+      ],
+      "other_title": [
+        "Oral histories with commercial bookbinders"
+      ],
+      "partof": [
+        "american folklife center",
+        "occupational folklife project",
+        "catalog"
+      ],
+      "score": 6.603872,
+      "shelf_id": "http://lccn.loc.gov/2020655249",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "books",
+        "book industries and trade",
+        "united states",
+        "sound recordings",
+        "interviews",
+        "bookbinders",
+        "preservation and restoration",
+        "oral histories",
+        "bookbinding industry",
+        "women bookbinders"
+      ],
+      "timestamp": "2026-06-16T07:08:38.637Z",
+      "title": "Commercial Bookbinders : Occupational Folklife Project, 2017-2018",
+      "type": [
+        "manuscript"
+      ],
+      "url": "//lccn.loc.gov/2020655249"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/04012666",
+        "http://www.loc.gov/item/04012666/",
+        "https://search.catalog.loc.gov/instances/4bc47150-9652-5c1c-81ce-9347923cfa55",
+        "http://www.loc.gov/resource/rbc.2025batch04012666-1857/",
+        "http://www.loc.gov/resource/gdc.00016847756/",
+        "http://www.loc.gov/resource/gdc.00531392991/",
+        "https://hdl.loc.gov/loc.rbc/Batchelder.04012666-1857"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "john davis batchelder collection (library of congress)"
+      ],
+      "date": "1857",
+      "dates": [
+        "[1857 TO 1932]"
+      ],
+      "description": [
+        "Monthly Vol. 1, no. 1 (Nov. 1857)-[v. 149] (June 1932). SERBIB/SERLOC merged record Title from cover. Subtitle varies slightly. Batchelder Collection: Vol. 142, no. 6 (Dec. 1928). Vols. 1 (1857)-38 (1876). 1 v.; Vols. 1 (1857)-62 (1888). 1 v.; Vols. 63 (1889)-68 (1901). 1 v.; Vols. 1 (1857)-46 (1880). 1 v. Atlantic (Boston, Mass. : 1932) 0160-6506 (DLC) 80642311 (OCoLC)1580813 LAC tnb 2021-08-16 update (1 card)"
+      ],
+      "digitized": true,
+      "extract_timestamp": "2026-08-13T14:35:32.771Z",
+      "group": [
+        "paprika-rbc",
+        "paprika-gdc",
+        "catalog-split-09",
+        "catalog",
+        "main-catalog-split-09"
+      ],
+      "hassegments": true,
+      "id": "http://www.loc.gov/item/04012666/",
+      "image_url": [
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2025batch04012666-1857:0002/full/pct:12.5/0/default.jpg",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2025batch04012666-1857:0002/full/pct:12.5/0/default.jpg#h=497&w=348",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2025batch04012666-1857:0002/full/pct:25.0/0/default.jpg#h=995&w=696",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2025batch04012666-1857:0002/full/pct:50.0/0/default.jpg#h=1991&w=1393",
+        "https://tile.loc.gov/image-services/iiif/public:rbc:2025batch04012666-1857:0002/full/pct:100.0/0/default.jpg#h=3983&w=2787"
+      ],
+      "index": 5,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "mime_type": [
+        "text/xml",
+        "image/jpeg",
+        "image/jp2",
+        "application/pdf",
+        "application/json",
+        "text/plain"
+      ],
+      "number": [
+        "http://www.loc.gov/resource/gdclccnderivrestricted.00016847756",
+        "80642311",
+        "04012666",
+        "10003689",
+        "http://www.loc.gov/resource/rbc0001.2025batch04012666-1857",
+        "1580798",
+        "05014047",
+        "2026-08-08t10:50:22.200000",
+        "0160-6514"
+      ],
+      "online_format": [
+        "online text",
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "periodical"
+      ],
+      "partof": [
+        "john davis batchelder collection",
+        "rare book and special collections division",
+        "rare book selections",
+        "the atlantic monthly (boston) 1857-1932",
+        "general collections",
+        "selected digitized books",
+        "catalog"
+      ],
+      "publication_frequency": [
+        "monthly"
+      ],
+      "score": 5.9599767,
+      "shelf_id": "AP2 .A8",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "littérature américaine",
+        "livres",
+        "political science",
+        "relations internationales",
+        "periodicals",
+        "books",
+        "world politics",
+        "actualité",
+        "recensions",
+        "périodiques",
+        "politique",
+        "ressource internet (descripteur de forme)",
+        "american literature",
+        "histoire",
+        "états-unis",
+        "current events",
+        "gouvernement",
+        "économie",
+        "société",
+        "politique mondiale",
+        "périodique électronique (descripteur de forme)",
+        "education",
+        "american essays",
+        "reviews",
+        "arts",
+        "essais américains"
+      ],
+      "timestamp": "2026-08-13T15:07:25.036Z",
+      "title": "The Atlantic monthly",
+      "type": [
+        "periodical"
+      ],
+      "url": "https://www.loc.gov/item/04012666/"
+    },
+    {
+      "access_restricted": false,
+      "aka": [
+        "http://lccn.loc.gov/2023694916",
+        "http://www.loc.gov/item/2023694916/",
+        "https://hdl.loc.gov/loc.gdc/gdcebookspublic.2023694916",
+        "http://www.loc.gov/resource/gdcebookspublic.2023694916/"
+      ],
+      "campaigns": [],
+      "contributor": [
+        "united states. congress. house. committee on the judiciary"
+      ],
+      "date": "2009",
+      "dates": [
+        "2009"
+      ],
+      "description": [
+        "\"Serial no. 111-31.\" Shipping list numbers: 2010-0093-P. Includes bibliographical references. Description based on print version record; resource not viewed."
+      ],
+      "digitized": true,
+      "extract_timestamp": "2023-12-02T15:13:34.341Z",
+      "group": [
+        "gdc/scd",
+        "general-collections-scan-on-demand-new"
+      ],
+      "hassegments": false,
+      "id": "http://www.loc.gov/item/2023694916/",
+      "image_url": [
+        "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/23/69/49/16/2023694916/2023694916.gif",
+        "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/23/69/49/16/2023694916/2023694916.gif#h=401&w=310"
+      ],
+      "index": 6,
+      "language": [
+        "english"
+      ],
+      "location": [
+        "united states"
+      ],
+      "mime_type": [
+        "image/gif",
+        "application/pdf"
+      ],
+      "number": [
+        "online",
+        "2023-11-17t09:57:03",
+        "2023694916"
+      ],
+      "online_format": [
+        "image",
+        "pdf"
+      ],
+      "original_format": [
+        "book"
+      ],
+      "partof": [
+        "general collections",
+        "catalog",
+        "u.s. government digital resources"
+      ],
+      "score": 5.9448104,
+      "shelf_id": "KF27",
+      "site": [
+        "catalog"
+      ],
+      "subject": [
+        "google (firm)",
+        "fair use (copyright)",
+        "books",
+        "competition",
+        "united states",
+        "publishing",
+        "library materials",
+        "copyright infringement",
+        "digitization"
+      ],
+      "timestamp": "2023-12-02T15:21:36.159Z",
+      "title": "Competition and commerce in digital books : hearing before the Committee on the Judiciary, House of Representatives, One Hundred Eleventh Congress, first session, September 10, 2009",
+      "type": [
+        "text"
+      ],
+      "url": "https://www.loc.gov/item/2023694916/"
+    }
+  ],
+  "reproductions": "<p>If an image is displaying, you can download it yourself. (Some images \ndisplay only as thumbnails outside the Library of Congress because of rights \nconsiderations, but you have access to larger size images on site.)\n</p>\n\n<p>  \nAlternatively, you can purchase copies of various types through Library \nof Congress Duplication Services</a>.\n</p>\n\n<p> \n<ol>\n<p>\n<li><strong>If a digital image is displaying:</strong> The qualities of the digital image \npartially depend on whether it was made from the original or an \nintermediate such as a copy negative or transparency. If the Reproduction \nNumber field above includes a reproduction number that starts with \nLC-DIG..., then there is a digital image that was made directly \nfrom the original and is of sufficient resolution for most publication\n purposes.\n</li> \n</p>\n\n<li><strong>If there is information listed in the Reproduction Number field above:</strong> \nYou can use the reproduction number to purchase a copy from Duplication \nServices.  It will be made from the source listed in the parentheses after\n the number.  \n<p> \nIf only black-and-white (&quot;b&w&quot;) sources are listed and you \n desire a copy showing color or tint (assuming the original has any), \n you can generally purchase a quality copy of the original in color by \n citing the Call Number listed above and including the catalog record \n (&quot;About This Item&quot;) with your request.\n </p>\n</li>\n\n<li><strong>If there is no information listed in the Reproduction Number field \nabove:</strong> You can generally purchase a quality copy through \nDuplication Services. Cite the Call Number listed above and include the catalog record (&quot;About This Item&quot;) with \n your request.\n</li>\n</ol>\n</p>\n\n<p> \nPrice lists, contact information, and order forms are available on the\n <a href=\"//www.loc.gov/duplicationservices/\">Duplication Services Web site</a>.  \n</p>\n\n\n\n",
+  "resource": {
+    "caption": "digital file from original",
+    "image": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/56500/56584_150px.jpg",
+    "segment_count": 1,
+    "url": "https://www.loc.gov/resource/ppmsca.56584/"
+  },
+  "resources": [
+    {
+      "caption": "digital file from original",
+      "image": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/56500/56584_150px.jpg",
+      "segment_count": 1,
+      "url": "https://www.loc.gov/resource/ppmsca.56584/"
+    }
+  ],
+  "thesaurus_entry": null,
+  "timestamp": 1796499887330,
+  "type": "legacyzoom",
+  "unrestricted": true,
+  "views": {
+    "brief": "https://www.loc.gov/resource/ppmsca.56584/?fo=json&st=brief",
+    "current": "single",
+    "epub": "https://www.loc.gov/resource/ppmsca.56584/?fo=json&st=pdf",
+    "gallery": "https://www.loc.gov/resource/ppmsca.56584/?fo=json&st=gallery",
+    "grid": "https://www.loc.gov/resource/ppmsca.56584/?fo=json&st=grid",
+    "image": "https://www.loc.gov/resource/ppmsca.56584/?fo=json&st=image",
+    "list": "https://www.loc.gov/resource/ppmsca.56584/?fo=json&st=list",
+    "pdf": "https://www.loc.gov/resource/ppmsca.56584/?fo=json&st=pdf",
+    "single": "https://www.loc.gov/resource/ppmsca.56584/?fo=json",
+    "slideshow": "https://www.loc.gov/resource/ppmsca.56584/?fo=json&st=slideshow",
+    "text": "https://www.loc.gov/resource/ppmsca.56584/?fo=json&st=text"
+  }
+}
