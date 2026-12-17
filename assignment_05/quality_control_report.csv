@@ -3,7 +3,7 @@ Omeka S,Resources and Metadata Identified,62,Resources and metadata sourced from
 Omeka S,Resources and Metadata Gathered,60,8 resources initially failed. 6 of those 8 failures were retried and succeeded. 2 resources remained ungathered: Hellen Keller at desk with Braille typewriter; and Rachel Carson Portrait in Evening Star. Both failures received a 403 Client Error: Forbidden for URL.
 Omeka S,Image Files Identified,60,60 image files were assigned an object ID and image URL for ingestion. Thumbnails were configured with ImageMagick and Prof. Johnston's Fix Thumbnail Generator tutorial.
 Omeka S,Image Files Ingested,55,5 image files failed to ingest or associate with their respective resources and metadata.
-CollectionBuilder,Resources and Metadata Identified,62,,
-CollectionBuilder,Resources and Metadata Gathered,60,,
-CollectionBuilder,Image Files Identified,60,,
-CollectionBuilder,Image Files Identified,,,
+CollectionBuilder,Resources and Metadata Identified,62,
+CollectionBuilder,Resources and Metadata Gathered,60,
+CollectionBuilder,Image Files Identified,60,
+CollectionBuilder,Image Files Identified,,
